@@ -1,0 +1,44 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/refund-policy/", "destination": "/refund-and-returns-policy/", "permanent": true },
+    { "source": "/shipping/", "destination": "/shipping-policy/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/about-us/", "destination": "/templates/page-about.html" },
+    { "source": "/contact-us/", "destination": "/templates/page-contact.html" },
+    { "source": "/faq/", "destination": "/templates/page-faq.html" },
+    { "source": "/request-a-quote/", "destination": "/templates/page-quote.html" },
+    { "source": "/cart/", "destination": "/templates/cart.html" },
+    { "source": "/wishlist/", "destination": "/templates/wishlist.html" },
+    { "source": "/privacy-policy/", "destination": "/templates/page-policy.html" },
+    { "source": "/terms-of-service/", "destination": "/templates/page-policy.html" },
+    { "source": "/shipping-policy/", "destination": "/templates/page-policy.html" },
+    { "source": "/refund-and-returns-policy/", "destination": "/templates/page-policy.html" },
+    { "source": "/office-chairs-melbourne/", "destination": "/templates/page-landing.html" },
+    { "source": "/reception-desks-melbourne/", "destination": "/templates/page-landing.html" },
+    { "source": "/commercial-office-furniture-melbourne/", "destination": "/templates/page-landing.html" },
+    { "source": "/office-furniture-melbourne/", "destination": "/templates/page-landing.html" },
+    { "source": "/pricing-guide/", "destination": "/templates/page-landing.html" },
+
+    { "source": "/shop/", "destination": "/templates/collection.html" },
+    { "source": "/shop/:path*/", "destination": "/templates/collection.html" },
+    { "source": "/product-category/:path*/", "destination": "/templates/collection.html" },
+    { "source": "/brand/:path*/", "destination": "/templates/collection.html" },
+    { "source": "/product-tag/:path*/", "destination": "/templates/collection.html" },
+
+    { "source": "/product/:slug/", "destination": "/templates/product.html" },
+
+    { "source": "/blog/", "destination": "/templates/blog-archive.html" },
+    { "source": "/blog/page/:page/", "destination": "/templates/blog-archive.html" },
+
+    { "source": "/my-account/", "destination": "/templates/account.html" },
+    { "source": "/my-account/:path*/", "destination": "/templates/account.html" },
+
+    { "source": "/:slug([^/.]+)/", "destination": "/templates/article.html" }
+  ]
+}

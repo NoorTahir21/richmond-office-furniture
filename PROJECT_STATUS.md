@@ -55,6 +55,30 @@ All repeating Stage 1 templates are implemented and wired in `routes.js`:
   - Verified with `tools/qa-compare.js` (`ONLY=local`, `WIDTHS=1440,390`): 0 console/network errors after fixing `check-circle-svgrepo-com-3.svg` 404, constraining inline SVG sizes, adding `.large-columns-2..5` grid rules, and scoping `.dark-band` contrast.
 - **Final production build:** `npm.cmd run build` passed (49 modules transformed, exit code 0).
 
+## Final Website-Wide QA Pass (2026-12-13)
+- **Pages checked (15 representative routes):** `/`, `/product-category/chairs/`, `/product/self-tapping-saddle-clip-hanging-kit/`, `/blog/`, `/what-is-the-best-office-chair-for-long-hours-2026-guide/`, `/about-us/`, `/contact-us/`, `/faq/`, `/request-a-quote/`, `/privacy-policy/`, `/office-chairs-melbourne/`, `/reception-desks-melbourne/`, `/commercial-office-furniture-melbourne/`, `/office-furniture-melbourne/`, `/pricing-guide/`.
+- **Viewports checked:** `1920px`, `1440px`, `1366px`, `1024px`, `768px`, `390px`, `360px` (105 route × viewport checks: 0 console/network errors, 0 broken images, 0 horizontal overflow after fix).
+- **Functional tests completed (all passed):** Desktop mega-menu hover, off-canvas drawer live search, collection sorting, product variation selection (SKU/price update), product gallery thumbnails, quantity `-/+`, Add to Cart, Wishlist toggle & page, Cart quantity/removal, Product tabs, FAQ accordions, Contact & Quote form validation.
+- **Issues fixed:**
+  - Added `overflow-x: clip` on `body` in `css/base.css` to eliminate 28px horizontal overflow on `/` at `1024px` and `768px`.
+  - Applied `.dark-band` to the 5-item USP band on `/reception-desks-melbourne/` and `/office-furniture-melbourne/`.
+- **Final production build:** `npm.cmd run build` passed (50 modules transformed, exit code 0).
+
+## Vercel Deployment Fixes (2026-12-13)
+- **Issues identified & root causes:**
+  1. **Internal route 404s on Vercel:** Localhost relied on Vite's `originalUrls()` middleware in `vite.config.js` to rewrite original paths (`/product/<slug>/`, `/product-category/...`, `/about-us/`, `/<post-slug>/`, etc.) to `/templates/*.html`. There was no `vercel.json`, so Vercel served static paths directly and returned 404.
+  2. **Missing product images & brochures on Vercel:** `.gitignore` excluded `assets/images/products/` (15,588 files, 196 MB) and `assets/brochures/` (4 PDFs), preventing them from being committed/uploaded to Vercel builds.
+  3. **Broken fallback logo path:** `js/templates/product.js` referenced `/assets/images/site/logo.webp` instead of `/assets/images/site/richmond-logo.webp`.
+- **Files modified / added:**
+  - Added `vercel.json` (`trailingSlash: true`, 301 redirects for `/refund-policy/` and `/shipping/`, and route rewrites matching `routes.js` to `/templates/*.html`).
+  - Added `.vercelignore` (excludes `node_modules/`, `dist/`, `tools/source/html/`, `docs/`, `.git/`) and removed `assets/images/products/` and `assets/brochures/` from `.gitignore`.
+  - Updated fallback image in `js/templates/product.js` to `/assets/images/site/richmond-logo.webp`.
+- **Verification:**
+  - Case-sensitivity & existence scan across 14,787 unique `/assets/` references: **0 case mismatches**.
+  - `npm.cmd run build` passed (50 modules transformed, `dist/` contains 14 template shells, 1,092 JSON files, 15,588 product images).
+  - `vite preview` verified HTTP 200 on representative nested routes, redirects, JSON data, and product/site images.
+- **Remaining:** Deploy updated repo (`vercel.json`, `.vercelignore`, `.gitignore`, `js/templates/product.js`) to Vercel and verify live URLs on the deployed domain.
+
 ## Known Limitations (By Design)
 - Frontend-only recreation: forms, express-pay buttons, checkout, and account login/register are validated on the client and show demo notices without backend submission.
 - `css/components.css` mega-menu dropdown refinement was measured at 1440px on Chairs; other dropdown menus share the same styles and were not individually measured.

@@ -31,7 +31,7 @@ export default async function product(main) {
   document.title = p.seo?.title || `${p.title} - Richmond Office Furniture`;
   setMeta(p.seo?.description);
 
-  const images = p.images?.length ? p.images : [{ src: '/assets/images/site/logo.webp', thumb: '/assets/images/site/logo.webp', alt: p.title }];
+  const images = p.images?.length ? p.images : [{ src: '/assets/images/site/richmond-logo.webp', thumb: '/assets/images/site/richmond-logo.webp', alt: p.title }];
   const cats = p.categories || [];
   const crumbItems = cats.length ? cats.slice(0, 2).map((c) => ({ title: c.title, url: c.url })) : [{ title: 'Shop', url: '/shop/' }];
   const crumbHtml = `<nav class="breadcrumbs product-breadcrumbs" aria-label="Breadcrumb">${[{ title: 'Home', url: '/' }, ...crumbItems].map((it, i, arr) =>

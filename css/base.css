@@ -1,7 +1,7 @@
 /* Reset, typography, grid, buttons, forms — mirrors Flatsome's base rules. */
 *, *::before, *::after { box-sizing: border-box; }
 html { background: var(--color-primary); -webkit-text-size-adjust: 100%; overflow-x: clip; }
-body { margin: 0; font-family: var(--font-body); font-size: 16px; font-weight: 400; line-height: 1.6; color: var(--color-text); background: #fff; -webkit-font-smoothing: antialiased; }
+body { margin: 0; font-family: var(--font-body); font-size: 16px; font-weight: 400; line-height: 1.6; color: var(--color-text); background: #fff; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 img { max-width: 100%; height: auto; display: inline-block; vertical-align: middle; border: 0; }
 a { color: var(--color-primary); text-decoration: none; transition: color var(--ease); }
 a:hover { color: var(--color-link-hover); }
