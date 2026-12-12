@@ -1,0 +1,132 @@
+{
+ "id": 68180,
+ "handle": "sm-france-bistro-table-top",
+ "title": "SM France Bistro Table Top",
+ "type": "variable",
+ "body_html": "<p><span class=\"\" id=\"result_box\" lang=\"en\"><span class=\"\">These table tops are manufactured in France by SM France, using the renown resin moulding process. Available in a select range of sizes and finishes, these tops are durable, weatherproof, inexpensive and attractive.</span></span></p>\n<p><span class=\"\" id=\"result_box\" lang=\"en\"><span class=\"\">SM France table tops are made of wood, glues and papers;</span></span>the technique of molding and lamination by hot pressing gives the product qualities unmatched to date, especially in terms of weather resistance.</p>\n<h3>Features</h3>\n<ul>\n<li>5 year structural<a class=\"pum-trigger\" href=\"https://furnlink.com.au/table-tops/sm-france-table-tops/sm-france-sienna-bistro-table-tops/#popmake-37520\">warranty</a></li>\n<li>Available Sizes (mm): 600R &amp; 700R</li>\n<li>Marble Finish with Brass Edge</li>\n<li>Edge Profile and Thickness: 25mm</li>\n<li>Made in France</li>\n<li>Moulded table top with a jointless, high impact and wear resistant surface also resistant to heat &amp; burns from cigarettes. Hygienic &amp; easy to clean</li>\n<li>Suitable for indoor &amp; outdoor commercial use</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-41569",
+ "price_min": 350.0,
+ "price_max": 422.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Marble",
+    "Sienna"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "600mmR",
+    "700mmR"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68192,
+   "title": "Sienna / 600mmR",
+   "options": [
+    "Sienna",
+    "600mmR"
+   ],
+   "price": 350.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41570",
+   "image": "/assets/images/products/2025/02/bistrosienna2-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 68194,
+   "title": "Sienna / 700mmR",
+   "options": [
+    "Sienna",
+    "700mmR"
+   ],
+   "price": 422.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41574",
+   "image": "/assets/images/products/2025/02/bistrosienna-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 68196,
+   "title": "Marble / 600mmR",
+   "options": [
+    "Marble",
+    "600mmR"
+   ],
+   "price": 350.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41578",
+   "image": "/assets/images/products/2025/02/bistro-mdg-510x203-1.webp",
+   "available": true
+  },
+  {
+   "id": 68198,
+   "title": "Marble / 700mmR",
+   "options": [
+    "Marble",
+    "700mmR"
+   ],
+   "price": 422.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41582",
+   "image": "/assets/images/products/2025/02/bistro-mdg-510x203-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/bistrosienna2-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/bistrosienna2-510x510-1-300.webp",
+   "alt": "bistrosienna2-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bistro-mdg-510x203-1.webp",
+   "thumb": "/assets/images/products/2025/02/bistro-mdg-510x203-1-300.webp",
+   "alt": "bistro-mdg-510×203-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bistrosienna-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/bistrosienna-510x510-1-300.webp",
+   "alt": "bistrosienna-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bistro-3-sienna-510x638-1.webp",
+   "thumb": "/assets/images/products/2025/02/bistro-3-sienna-510x638-1-300.webp",
+   "alt": "bistro-3-sienna-510×638-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop SM France Bistro Table Top | Melbourne - Richmond Office Furniture",
+  "description": "These tops are manufactured by SM France using the renown resin moulding process.  Available in a range of sizes & finishes these tops are durable weatherproof."
+ }
+}

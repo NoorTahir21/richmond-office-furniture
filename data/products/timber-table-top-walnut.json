@@ -1,0 +1,205 @@
+{
+ "id": 64547,
+ "handle": "timber-table-top-walnut",
+ "title": "Timber Table Top Walnut",
+ "type": "variable",
+ "body_html": "<p>These tops are made of 28mm thick solid timber, they come with metal angle reinforcement to stop warping &amp; twisting &amp; polyurethane finish. These solid timber table tops are designed for commercial use.</p>\n<p><strong>Feature</strong></p>\n<ul>\n<li>Solid Timber 28mm thick</li>\n<li>Polyurethane finish</li>\n<li>Metal angle set in to under side</li>\n<li>Fix to any table base</li>\n<li>Many size options</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-37249",
+ "price_min": 191.0,
+ "price_max": 427.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 700mm",
+    "1200 x 800mm",
+    "1500 x 700mm",
+    "1800 x 700mm",
+    "700 x 700mm",
+    "700mm Round",
+    "800 x 800mm",
+    "800mm Round"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64763,
+   "title": "700mm Round",
+   "options": [
+    "700mm Round"
+   ],
+   "price": 196.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37250",
+   "image": "/assets/images/products/2025/02/Timbertopround-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 64764,
+   "title": "800mm Round",
+   "options": [
+    "800mm Round"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37252",
+   "image": "/assets/images/products/2025/02/Timbertopround-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 64765,
+   "title": "700 x 700mm",
+   "options": [
+    "700 x 700mm"
+   ],
+   "price": 191.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37254",
+   "image": "/assets/images/products/2025/02/Timbertopsquare.webp",
+   "available": true
+  },
+  {
+   "id": 64766,
+   "title": "800 x 800mm",
+   "options": [
+    "800 x 800mm"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37256",
+   "image": "/assets/images/products/2025/02/Timbertopsquare.webp",
+   "available": true
+  },
+  {
+   "id": 64767,
+   "title": "1200 x 700mm",
+   "options": [
+    "1200 x 700mm"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37258",
+   "image": "/assets/images/products/2025/02/Timbertop1500x700.webp",
+   "available": true
+  },
+  {
+   "id": 64768,
+   "title": "1200 x 800mm",
+   "options": [
+    "1200 x 800mm"
+   ],
+   "price": 324.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37260",
+   "image": "/assets/images/products/2025/02/Timbertop1200x800.webp",
+   "available": true
+  },
+  {
+   "id": 64769,
+   "title": "1500 x 700mm",
+   "options": [
+    "1500 x 700mm"
+   ],
+   "price": 381.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37262",
+   "image": "/assets/images/products/2025/02/Timbertop1500x700.webp",
+   "available": true
+  },
+  {
+   "id": 64774,
+   "title": "1800 x 700mm",
+   "options": [
+    "1800 x 700mm"
+   ],
+   "price": 427.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37264",
+   "image": "/assets/images/products/2025/02/Timbertop1800x700.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Timbertopsquare.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertopsquare-300.webp",
+   "alt": "Timbertopsquare.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertopround-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertopround-scaled-300.webp",
+   "alt": "Timbertopround.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop1200x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop1200x700-300.webp",
+   "alt": "Timbertop1200x700.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop800x600.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop800x600-300.webp",
+   "alt": "Timbertop800x600.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop1200x800.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop1200x800-300.webp",
+   "alt": "Timbertop1200x800.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop1500x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop1500x700-300x300.png-300.webp",
+   "alt": "Timbertop1500x700.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop1800x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop1800x700-300.webp",
+   "alt": "Timbertop1800x700.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop2100x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop2100x700-300.webp",
+   "alt": "Timbertop2100x700.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertop2400x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertop2400x700-300x300.png-300.webp",
+   "alt": "Timbertop2400x700.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertopback.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertopback-300x300.png-300.webp",
+   "alt": "Timbertopback.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Timber Table Top Walnut | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

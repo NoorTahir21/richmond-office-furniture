@@ -1,0 +1,19 @@
+{
+ "handle": "tambour-cabinets",
+ "title": "Tambour Cabinets",
+ "url": "/product-category/storage/tambour-cabinets/",
+ "kind": "category",
+ "body_html": "",
+ "count": 5,
+ "image": "/assets/images/products/2026/01/tambour-cabinets-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Tambour Cabinets - Richmond Office Furniture",
+  "description": "Shop Tambour Cabinets at Richmond Office Furniture. Browse a wide range of Tambour Cabinets for all your office needs. Quality, style, and great prices."
+ }
+}

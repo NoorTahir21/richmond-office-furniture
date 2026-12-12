@@ -1,0 +1,210 @@
+{
+ "id": 39778,
+ "handle": "rapid-span-c-leg-corner-workstation",
+ "title": "Rapid Span C-Leg Corner Workstation",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Workstation C leg has a heavy duty frame and adjustable feet. Easy access when running soft wiring cables between workstations.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>E1 Enviroboard</li>\n<li>Sturdy, Heavy Duty Leg</li>\n<li>Easy to Use with Softwiring</li>\n<li>Adjustable Feet</li>\n<li>Perforated Metal Modesty Panel</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-c-leg-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "l-shaped-desks",
+  "office-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-45065",
+ "price_min": 383.0,
+ "price_max": 429.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500X1500X700D",
+    "1800X1200X700D",
+    "1800X1500X700D",
+    "1800X1800X700D"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39807,
+   "title": "1800X1200X700D / White",
+   "options": [
+    "1800X1200X700D",
+    "White"
+   ],
+   "price": 383.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45066",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000x668-1.webp",
+   "available": true
+  },
+  {
+   "id": 39808,
+   "title": "1800X1200X700D / Beech",
+   "options": [
+    "1800X1200X700D",
+    "Beech"
+   ],
+   "price": 383.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45068",
+   "image": "/assets/images/products/2025/02/Rapid_Span_C_Leg_Beech_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39809,
+   "title": "1500X1500X700D / White",
+   "options": [
+    "1500X1500X700D",
+    "White"
+   ],
+   "price": 407.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45070",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000x668-1.webp",
+   "available": true
+  },
+  {
+   "id": 39810,
+   "title": "1500X1500X700D / Beech",
+   "options": [
+    "1500X1500X700D",
+    "Beech"
+   ],
+   "price": 407.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45072",
+   "image": "/assets/images/products/2025/02/Rapid_Span_C_Leg_Beech_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39811,
+   "title": "1800X1500X700D / White",
+   "options": [
+    "1800X1500X700D",
+    "White"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45074",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000x668-1.webp",
+   "available": true
+  },
+  {
+   "id": 39814,
+   "title": "1800X1500X700D / Beech",
+   "options": [
+    "1800X1500X700D",
+    "Beech"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45076",
+   "image": "/assets/images/products/2025/02/Rapid_Span_C_Leg_Beech_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39815,
+   "title": "1800X1800X700D / White",
+   "options": [
+    "1800X1800X700D",
+    "White"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45078",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000x668-1.webp",
+   "available": true
+  },
+  {
+   "id": 39816,
+   "title": "1800X1800X700D / Beech",
+   "options": [
+    "1800X1800X700D",
+    "Beech"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45080",
+   "image": "/assets/images/products/2025/02/Rapid_Span_C_Leg_Beech_Top.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000x668-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000x668-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-White-CLEG-RCLCWS18187-SW-1000×668-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_C_Leg_Beech_Top.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_C_Leg_Beech_Top-300.webp",
+   "alt": "Rapid_Span_C_Leg_Beech_Top.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RCLCWS1812MSW.webp",
+   "thumb": "/assets/images/products/2025/02/RCLCWS1812MSW-300.webp",
+   "alt": "RCLCWS1812MSW.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RCLCWS1818M_W.webp",
+   "thumb": "/assets/images/products/2025/02/RCLCWS1818M_W-300.webp",
+   "alt": "RCLCWS1818M_W.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rapid Span C-Leg Corner Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

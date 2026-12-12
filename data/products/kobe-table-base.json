@@ -1,0 +1,69 @@
+{
+ "id": 59097,
+ "handle": "kobe-table-base",
+ "title": "Kobe Table Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Aluminium powdercoated<br data-mce-fragment=\"1\">Colours: Anthracite<br data-mce-fragment=\"1\">Origin: CHINA<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 500 mm<br>\nHeight: 720 mm<br>\nDepth: 500 mm<br>\nWeight: 3 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Cast aluminium spider<br>\nAdjustable foot glides<br>\nCounterweights available as optional extras<br>\nSuggested top dimensions 800mm round</p>\n<p class=\"pdethd\">",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-30043",
+ "price_min": 132.0,
+ "price_max": 132.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/btkoan_tn.webp",
+   "thumb": "/assets/images/products/2025/02/btkoan_tn-300x300.png-300.webp",
+   "alt": "kobe table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/btkoan04.webp",
+   "thumb": "/assets/images/products/2025/02/btkoan04-300.webp",
+   "alt": "kobe table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/btkoan11.webp",
+   "thumb": "/assets/images/products/2025/02/btkoan11-300.webp",
+   "alt": "kobe table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/btkoan01.webp",
+   "thumb": "/assets/images/products/2025/02/btkoan01-300.webp",
+   "alt": "kobe table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/btkoan02.webp",
+   "thumb": "/assets/images/products/2025/02/btkoan02-300.webp",
+   "alt": "kobe table base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Kobe Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

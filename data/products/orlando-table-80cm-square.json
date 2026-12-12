@@ -1,0 +1,137 @@
+{
+ "id": 66659,
+ "handle": "orlando-table-80cm-square",
+ "title": "Orlando Table 80cm Square",
+ "type": "variable",
+ "body_html": "<p>The Orlando Table is an injection moulded resin table, the non-metalic frame will never unravel, rust or decay, with rattan edges it matches the rattan chairs. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. Strong yet lightweight, this table will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this table is as charming as it is functional. Very easy to clean, just hose it down.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor use</li>\n<li>Suitable for shaded outdoor use*</li>\n<li>Made with an aluminium frame covered with semi UV stabilised polypropylene</li>\n<li>Dimensions: 800W x 800D x 750H</li>\n<li>Unit Weight: 14kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, semi UV Stabilised</li>\n<li>Stocked In: Anthracite, Chocolate</li>\n<li>Special Order Colours: White</li>\n<li>4 x adjustable Feet</li>\n<li>Replaceable feet</li>\n<li>Matching Products: Orlando Table 1400?800, All Resin Rattan Range Products</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40083",
+ "price_min": 434.0,
+ "price_max": 434.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66697,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 434.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40084",
+   "image": "/assets/images/products/2025/02/003_orlando_80_darkgrey_front_side9p01D6.webp",
+   "available": true
+  },
+  {
+   "id": 66698,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 434.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40086",
+   "image": "/assets/images/products/2025/02/001_orlando_80_brown_front_sideSYg3v.webp",
+   "available": true
+  },
+  {
+   "id": 66699,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 434.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40088",
+   "image": "/assets/images/products/2025/02/005_orlando_80_white_front_sideg6d0bi.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/003_orlando_80_darkgrey_front_side9p01D6.webp",
+   "thumb": "/assets/images/products/2025/02/003_orlando_80_darkgrey_front_side9p01D6-300.webp",
+   "alt": "003_orlando_80_darkgrey_front_side9p01D6.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_orlando_80_brown_front_sideSYg3v.webp",
+   "thumb": "/assets/images/products/2025/02/001_orlando_80_brown_front_sideSYg3v-300.webp",
+   "alt": "001_orlando_80_brown_front_sideSYg3v.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_orlando_80_white_front_sideg6d0bi.webp",
+   "thumb": "/assets/images/products/2025/02/005_orlando_80_white_front_sideg6d0bi-300x300.png-300.webp",
+   "alt": "005_orlando_80_white_front_sideg6d0bi.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_orlando_80_darkgrey_sidev8ef3M.webp",
+   "thumb": "/assets/images/products/2025/02/004_orlando_80_darkgrey_sidev8ef3M-300x300.png-300.webp",
+   "alt": "004_orlando_80_darkgrey_sidev8ef3M.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Orlando-80-DimensionsT8CW4r.webp",
+   "thumb": "/assets/images/products/2025/02/Orlando-80-DimensionsT8CW4r-300.webp",
+   "alt": "Orlando-80-DimensionsT8CW4r.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Orlando-Table-800-x-800-Chocolate-2-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Orlando-Table-800-x-800-Chocolate-2-510x510-1-300.webp",
+   "alt": "Orlando-Table-800-x-800-Chocolate-2-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/073_california_orlando_80u8ukzY.webp",
+   "thumb": "/assets/images/products/2025/02/073_california_orlando_80u8ukzY-300.webp",
+   "alt": "073_california_orlando_80u8ukzY.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Orlando Table 80cm Square | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

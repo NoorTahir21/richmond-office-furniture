@@ -1,0 +1,249 @@
+{
+ "id": 40139,
+ "handle": "overhead-hutch-rapid-worker",
+ "title": "Overhead Hutch Rapid Worker",
+ "type": "variable",
+ "body_html": "<p>The Overhead Hutch Rapid Worker is constructed of environmentally friendly melamine . The hutch comes with adjustable shelves and a space for a monitor under the shelves to maximise desk space and clear clutter from the desk top.</p>\n<p>The overhead hutch can be used on the Rapid Worker Desks, Rapid Worker Corner Workstations and the Rapid Worker Credenza ranges to add extra storage space.</p>\n<p>Overhead Melamine Hutch<br>\nIncludes Adjustable Shelves<br>\nSizes: 1200mmW x 315mmD x 1070mmH; 1500mmW x 315mmD x 1070mmH; 1800mmW x 315mmD x 1070mmH.<br>\nE0 Rated Melamine<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-hutch/?print-products=pdf\" title=\"Rapid Worker Hutch\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "desk-accessories",
+  "desk-hutch",
+  "desks",
+  "office-desks",
+  "storage",
+  "straight-desks"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "desk-hutch",
+   "title": "Desk Hutch",
+   "url": "/product-category/storage/desk-hutch/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  }
+ ],
+ "sku": "ROF00-45431",
+ "price_min": 248.0,
+ "price_max": 319.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "beech/ironstone",
+    "Natural Oak/Ironstone",
+    "Natural White/Ironstone"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1200W x 315D x 1070H",
+    "1500W x 315D x 1070H",
+    "1800W x 315D x 1070H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 40151,
+   "title": "beech/ironstone / 1200W x 315D x 1070H",
+   "options": [
+    "beech/ironstone",
+    "1200W x 315D x 1070H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45432",
+   "image": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791-1.webp",
+   "available": true
+  },
+  {
+   "id": 40152,
+   "title": "beech/ironstone / 1500W x 315D x 1070H",
+   "options": [
+    "beech/ironstone",
+    "1500W x 315D x 1070H"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45434",
+   "image": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_2.webp",
+   "available": true
+  },
+  {
+   "id": 40153,
+   "title": "beech/ironstone / 1800W x 315D x 1070H",
+   "options": [
+    "beech/ironstone",
+    "1800W x 315D x 1070H"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45436",
+   "image": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_2.webp",
+   "available": true
+  },
+  {
+   "id": 40154,
+   "title": "Natural Oak/Ironstone / 1200W x 315D x 1070H",
+   "options": [
+    "Natural Oak/Ironstone",
+    "1200W x 315D x 1070H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45438",
+   "image": "/assets/images/products/2025/02/CH15-NOI-1000x894_1.webp",
+   "available": true
+  },
+  {
+   "id": 40155,
+   "title": "Natural Oak/Ironstone / 1500W x 315D x 1070H",
+   "options": [
+    "Natural Oak/Ironstone",
+    "1500W x 315D x 1070H"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45440",
+   "image": "/assets/images/products/2025/02/CH15-NOI-1000x894-1.webp",
+   "available": true
+  },
+  {
+   "id": 40156,
+   "title": "Natural Oak/Ironstone / 1800W x 315D x 1070H",
+   "options": [
+    "Natural Oak/Ironstone",
+    "1800W x 315D x 1070H"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45442",
+   "image": "/assets/images/products/2025/02/CH18-NOI-1000x791-1.webp",
+   "available": true
+  },
+  {
+   "id": 40157,
+   "title": "Natural White/Ironstone / 1200W x 315D x 1070H",
+   "options": [
+    "Natural White/Ironstone",
+    "1200W x 315D x 1070H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45444",
+   "image": "/assets/images/products/2025/02/CH15-NWI-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 40158,
+   "title": "Natural White/Ironstone / 1500W x 315D x 1070H",
+   "options": [
+    "Natural White/Ironstone",
+    "1500W x 315D x 1070H"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45446",
+   "image": "/assets/images/products/2025/02/CH15-NWI-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 40159,
+   "title": "Natural White/Ironstone / 1800W x 315D x 1070H",
+   "options": [
+    "Natural White/Ironstone",
+    "1800W x 315D x 1070H"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45448",
+   "image": "/assets/images/products/2025/02/CH18-NWI-1000x750-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_1-300.webp",
+   "alt": "Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_2.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_2-300.webp",
+   "alt": "Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Work-Hutch-CH18-BI-e1492749104899-1000x791-1-300.webp",
+   "alt": "Rapid-Work-Hutch-CH18-BI-e1492749104899-1000×791-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CH15-NOI-1000x894_1.webp",
+   "thumb": "/assets/images/products/2025/02/CH15-NOI-1000x894_1-300.webp",
+   "alt": "CH15-NOI-1000x894_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CH15-NOI-1000x894-1.webp",
+   "thumb": "/assets/images/products/2025/02/CH15-NOI-1000x894-1-300.webp",
+   "alt": "CH15-NOI-1000×894-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CH18-NOI-1000x791-1.webp",
+   "thumb": "/assets/images/products/2025/02/CH18-NOI-1000x791-1-300.webp",
+   "alt": "CH18-NOI-1000×791-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CH15-NWI-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/CH15-NWI-1000x750-1-300.webp",
+   "alt": "CH15-NWI-1000×750-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CH18-NWI-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/CH18-NWI-1000x750-1-300.webp",
+   "alt": "CH18-NWI-1000×750-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Ovehead Hutch Rapid Worker - Office Furniture Melbourne",
+  "description": "The Overhead Hutch Rapid Worker can be used on the Rapid Worker Desks, Rapid Worker Corner Workstations and the Rapid Worker Credenza ranges to add extra storage space."
+ }
+}

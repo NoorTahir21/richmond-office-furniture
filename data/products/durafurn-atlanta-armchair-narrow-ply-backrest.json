@@ -1,0 +1,266 @@
+{
+ "id": 81177,
+ "handle": "durafurn-atlanta-armchair-narrow-ply-backrest",
+ "title": "Durafurn Atlanta Armchair – Narrow Ply Backrest",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Atlanta Armchair with Ply Backrest features a durable wood grain aluminium frame, offering stylish and comfortable seating for indoor commercial spaces. Built with a SWL of 150kg, stackable design, and 12-year warranty, this chair is perfect for buyers seeking a high-quality, space-efficient solution for busy environments.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWood Grain Alumnium Frame<br>\n2mm material thickness<br>\n12 Year Warranty<br>\nSWL: 150kg<br>\nSuitable for indoor commercial application<br>\nDimensions: 845mm H x 580mm W x 560mm D &#8211; SH 475mm &#8211; Arm H 660<br>\nStackable to 5 high<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "stacking-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 346.0,
+ "price_max": 346.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Oak",
+    "Wenge"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Navy Vinyl",
+    "Taupe Vinyl",
+    "Black Vinyl",
+    "Grey Fabric",
+    "Dark Grey Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81195,
+   "title": "Oak / Navy Vinyl",
+   "options": [
+    "Oak",
+    "Navy Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13028-536",
+   "image": "/assets/images/products/2026/02/oak-navy-vinyl-6.webp",
+   "available": true
+  },
+  {
+   "id": 81196,
+   "title": "Oak / Taupe Vinyl",
+   "options": [
+    "Oak",
+    "Taupe Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13028-228",
+   "image": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-11-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 81197,
+   "title": "Oak / Black Vinyl",
+   "options": [
+    "Oak",
+    "Black Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13028-116",
+   "image": "/assets/images/products/2026/02/oak-black-vinyl-6.webp",
+   "available": true
+  },
+  {
+   "id": 81198,
+   "title": "Oak / Grey Fabric",
+   "options": [
+    "Oak",
+    "Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13028-164",
+   "image": "/assets/images/products/2026/02/oak-grey-fabric-6.webp",
+   "available": true
+  },
+  {
+   "id": 81199,
+   "title": "Oak / Dark Grey Fabric",
+   "options": [
+    "Oak",
+    "Dark Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13028-158",
+   "image": "/assets/images/products/2026/02/oak-dark-grey-fabric-7.webp",
+   "available": true
+  },
+  {
+   "id": 81200,
+   "title": "Wenge / Navy Vinyl",
+   "options": [
+    "Wenge",
+    "Navy Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13029-536",
+   "image": "/assets/images/products/2026/02/wenge-navy-vinyl-7.webp",
+   "available": true
+  },
+  {
+   "id": 81201,
+   "title": "Wenge / Taupe Vinyl",
+   "options": [
+    "Wenge",
+    "Taupe Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13029-228",
+   "image": "/assets/images/products/2026/02/wenge-taupe-vinyl-8.webp",
+   "available": true
+  },
+  {
+   "id": 81202,
+   "title": "Wenge / Black Vinyl",
+   "options": [
+    "Wenge",
+    "Black Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13029-116",
+   "image": "/assets/images/products/2026/02/wenge-black-vinyl-7.webp",
+   "available": true
+  },
+  {
+   "id": 81203,
+   "title": "Wenge / Grey Fabric",
+   "options": [
+    "Wenge",
+    "Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13029-164",
+   "image": "/assets/images/products/2026/02/wenge-grey-fabric-8.webp",
+   "available": true
+  },
+  {
+   "id": 81204,
+   "title": "Wenge / Dark Grey Fabric",
+   "options": [
+    "Wenge",
+    "Dark Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13029-158",
+   "image": "/assets/images/products/2026/02/wenge-dark-grey-fabric-7.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-11-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-2-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-3-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-4-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-5-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-6-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-7-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-8-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-9-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-10-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-armchair-–-narrow-ply-backrest-11-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow ply backrest"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Atlanta Armchair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Atlanta Armchair Narrow Ply Backrest features a durable wood grain aluminium frame. This chair is a space-efficient solution for busy environments."
+ }
+}

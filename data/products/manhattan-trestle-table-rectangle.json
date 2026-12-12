@@ -1,0 +1,116 @@
+{
+ "id": 66573,
+ "handle": "manhattan-trestle-table-rectangle",
+ "title": "Manhattan Trestle Table",
+ "type": "variable",
+ "body_html": "<p>Pure polyethylene blow moulded top, shock proof and constructed to withstand heavy loads. Powder coated steel frame with welded joints, structured to optimise the weight resistance ratio. Features include plastic clips to hold the leg in position when folded and slip resistant fasteners for secure stacking together. Strong yet light weight, the Manhattan is the perfect choice for function tables.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Top: High density durable polyethylene blow moulded top</li>\n<li>Frame: Heavy duty steel frame</li>\n<li>Dimensions: 1830 x 760 x 740H &amp; 2420 x 760 x 740H &amp; 2420x760x740H</li>\n<li>Supplied assembled</li>\n<li>Easy folding leg system</li>\n<li>Stocked In: White with powder coated grey frame</li>\n<li>Replaceable feet</li>\n<li>Storage trolley available &#8211; holds 20 tables</li>\n<li>Made in China</li>\n</ul>\n<h4>Trolley Features:</h4>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Frame: Heavy duty steel frame</li>\n<li>Unit Weight: 30kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Replaceable castors</li>\n<li>Holds 20 Manhattan Trestle Tables</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "folding-tables",
+  "hospitality-furniture",
+  "tables",
+  "tables-with-tops",
+  "training-tables",
+  "trestle-tables"
+ ],
+ "categories": [
+  {
+   "handle": "folding-tables",
+   "title": "Folding Tables",
+   "url": "/product-category/tables/folding-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  },
+  {
+   "handle": "training-tables",
+   "title": "Training Tables",
+   "url": "/product-category/tables/training-tables/"
+  },
+  {
+   "handle": "trestle-tables",
+   "title": "Trestle Tables",
+   "url": "/product-category/tables/trestle-tables/"
+  }
+ ],
+ "sku": "ROF00-40013",
+ "price_min": 183.0,
+ "price_max": 260.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size/ Option",
+   "values": [
+    "1830 x 760mmW",
+    "2420 x 760mmW"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66617,
+   "title": "1830 x 760mmW",
+   "options": [
+    "1830 x 760mmW"
+   ],
+   "price": 183.0,
+   "compare_at_price": null,
+   "sku": "FL-100-10700-254",
+   "image": "/assets/images/products/2025/02/Manhattan-Table-Rectangle-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66622,
+   "title": "2420 x 760mmW",
+   "options": [
+    "2420 x 760mmW"
+   ],
+   "price": 260.0,
+   "compare_at_price": null,
+   "sku": "FL-100-10702-254",
+   "image": "/assets/images/products/2025/02/Manhattan-Table-Rectangle-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Manhattan-Table-Rectangle-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Manhattan-Table-Rectangle-510x510-1-300.webp",
+   "alt": "Manhattan-Table-Rectangle-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Manhattan-Trestle-Trolley-loaded.webp",
+   "thumb": "/assets/images/products/2025/02/Manhattan-Trestle-Trolley-loaded-300.webp",
+   "alt": "Manhattan-Trestle-Trolley-loaded.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/full-range-of-catering2.webp",
+   "thumb": "/assets/images/products/2025/02/full-range-of-catering2-300.webp",
+   "alt": "full-range-of-catering2.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Manhattan Trestle Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

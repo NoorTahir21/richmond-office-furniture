@@ -1,0 +1,91 @@
+{
+ "id": 39042,
+ "handle": "go-wardrobe-steel-storage",
+ "title": "GO Wardrobe Steel Storage",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The GO wardrobe is a useful combination of hanging and storage space.</p>\n<p>One side fitted with a coat rail and the other with shelves. Lockable swing doors and backed by a 10 year warranty.</p>\n<p>Size: 1830H x 910W x 450mmD</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Comes Assembled</li>\n<li>3 Point Flush Lock</li>\n<li>Completed with 2 Keys, Mastered Series</li>\n<li>Swing Doors</li>\n<li>Hanging and Storage Space</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/go-wardrobe-unit/?print-products=pdf\" title=\"GO Wardrobe Unit\">Download Brochure</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "metal-lockers",
+  "metal-office-shelving",
+  "office-cupboards",
+  "other",
+  "storage",
+  "storage-accessories"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "metal-office-shelving",
+   "title": "Metal Office Shelving",
+   "url": "/product-category/storage/metal-office-shelving/"
+  },
+  {
+   "handle": "office-cupboards",
+   "title": "Office Cupboards",
+   "url": "/product-category/storage/office-cupboards/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-accessories",
+   "title": "Storage Accessories",
+   "url": "/product-category/accessories/storage-accessories/"
+  }
+ ],
+ "sku": "ROF00-44331",
+ "price_min": 528.0,
+ "price_max": 528.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GO_WARDROBE_EMPTY.webp",
+   "thumb": "/assets/images/products/2025/02/GO_WARDROBE_EMPTY-300.webp",
+   "alt": "GO_WARDROBE_EMPTY.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GO_WARDROBE_FULL.webp",
+   "thumb": "/assets/images/products/2025/02/GO_WARDROBE_FULL-300.webp",
+   "alt": "GO_WARDROBE_FULL.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Wardrobe Steel Storage | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

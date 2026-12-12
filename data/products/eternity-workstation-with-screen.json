@@ -1,0 +1,1058 @@
+{
+ "id": 63517,
+ "handle": "eternity-workstation-with-screen",
+ "title": "Eternity Workstation With Screen",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Maximise space and create an efficient working environment with Rapid Eternity single sided workstations</p>\n<p>The stylish Eternity leg, in black or white, adds style to each workstation without being intrusive, while the recessed leg between joining workstations creates full leg access.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li class=\"p1\">Stylish 45 degree Eternity leg</li>\n<li class=\"p1\">Maximise office space</li>\n<li class=\"p1\">Large, medium or small desks</li>\n<li class=\"p2\">750mm Depth work top per user</li>\n</ul>\n<p><strong>Options</strong></p>\n<ul>\n<li class=\"p1\">Choose the number of persons required for your run of desks</li>\n<li class=\"p1\">Choose between 1200mm, 1500mm or 1800mm desks</li>\n<li class=\"p1\">Choose between black or white powdercoated frames and legs</li>\n<li class=\"p1\">Choose between natural oak or natural white scalloped top</li>\n<li class=\"p1\"><span class=\"s1\">C</span>omes with 500mm high x 30mm thick fabric screens</li>\n<li class=\"p2\">Choose between black fabric screen with white frame or grey fabric screen with black frame</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/eternity-single-sided-workstation/?print-products=pdf\" title=\"Eternity Single Sided Workstation\">Download Brochure</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "office-desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-35959",
+ "price_min": 517.0,
+ "price_max": 2688.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Desk Top Size",
+   "values": [
+    "1200 x 750mmD",
+    "1200 x 750mmD 2 Person",
+    "1200 x 750mmD 3 Person",
+    "1200 x 750mmD 4 Person",
+    "1200 x 750mmD 5 Person",
+    "1500 x 750mmD",
+    "1500 x 750mmD 2 Person",
+    "1500 x 750mmD 3 Person",
+    "1500 x 750mmD 4 Person",
+    "1500 x 750mmD 5 Person",
+    "1800 x 750mmD",
+    "1800 x 750mmD 2 Person",
+    "1800 x 750mmD 3 Person",
+    "1800 x 750mmD 4 Person",
+    "1800 x 750mmD 5 Person"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63574,
+   "title": "1200 x 750mmD / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35960",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63575,
+   "title": "1200 x 750mmD / White / White",
+   "options": [
+    "1200 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35962",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63576,
+   "title": "1200 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35964",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63577,
+   "title": "1200 x 750mmD / Black / White",
+   "options": [
+    "1200 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35966",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63578,
+   "title": "1500 x 750mmD / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 538.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35968",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63579,
+   "title": "1500 x 750mmD / White / White",
+   "options": [
+    "1500 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 538.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35970",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63580,
+   "title": "1500 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 538.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35972",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63581,
+   "title": "1500 x 750mmD / Black / White",
+   "options": [
+    "1500 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 538.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35974",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63582,
+   "title": "1800 x 750mmD / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 591.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35976",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63583,
+   "title": "1800 x 750mmD / White / White",
+   "options": [
+    "1800 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 591.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35978",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63584,
+   "title": "1800 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 591.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35980",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63585,
+   "title": "1800 x 750mmD / Black / White",
+   "options": [
+    "1800 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 591.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35982",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63586,
+   "title": "1200 x 750mmD 2 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 967.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35984",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63587,
+   "title": "1200 x 750mmD 2 Person / White / White",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "White",
+    "White"
+   ],
+   "price": 967.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35986",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63588,
+   "title": "1200 x 750mmD 2 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 967.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35988",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63589,
+   "title": "1200 x 750mmD 2 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "Black",
+    "White"
+   ],
+   "price": 967.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35990",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63590,
+   "title": "1500 x 750mmD 2 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1008.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35992",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63591,
+   "title": "1500 x 750mmD 2 Person / White / White",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "White",
+    "White"
+   ],
+   "price": 1008.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35994",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63592,
+   "title": "1500 x 750mmD 2 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1008.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35996",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63593,
+   "title": "1500 x 750mmD 2 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1008.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35998",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63594,
+   "title": "1800 x 750mmD 2 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36000",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63595,
+   "title": "1800 x 750mmD 2 Person / White / White",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "White",
+    "White"
+   ],
+   "price": 1115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36002",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63596,
+   "title": "1800 x 750mmD 2 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36004",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63597,
+   "title": "1800 x 750mmD 2 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36006",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63598,
+   "title": "1200 x 750mmD 3 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1417.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36008",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63599,
+   "title": "1200 x 750mmD 3 Person / White / White",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "White",
+    "White"
+   ],
+   "price": 1417.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36010",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63600,
+   "title": "1200 x 750mmD 3 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1417.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36012",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63601,
+   "title": "1200 x 750mmD 3 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1417.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36014",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63602,
+   "title": "1500 x 750mmD 3 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1479.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36016",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63603,
+   "title": "1500 x 750mmD 3 Person / White / White",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "White",
+    "White"
+   ],
+   "price": 1479.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36018",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63604,
+   "title": "1500 x 750mmD 3 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1479.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36020",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63605,
+   "title": "1500 x 750mmD 3 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1479.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36022",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63606,
+   "title": "1800 x 750mmD 3 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1639.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36024",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63607,
+   "title": "1800 x 750mmD 3 Person / White / White",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "White",
+    "White"
+   ],
+   "price": 1639.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36026",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63608,
+   "title": "1800 x 750mmD 3 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1639.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36028",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63609,
+   "title": "1800 x 750mmD 3 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1639.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36030",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63610,
+   "title": "1200 x 750mmD 4 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1867.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36032",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63611,
+   "title": "1200 x 750mmD 4 Person / White / White",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 1867.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36034",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63612,
+   "title": "1200 x 750mmD 4 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1867.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36036",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63613,
+   "title": "1200 x 750mmD 4 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1867.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36038",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63614,
+   "title": "1500 x 750mmD 4 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1950.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36040",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63615,
+   "title": "1500 x 750mmD 4 Person / White / White",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 1950.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36042",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63616,
+   "title": "1500 x 750mmD 4 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1950.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36044",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63617,
+   "title": "1500 x 750mmD 4 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1950.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36046",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63618,
+   "title": "1800 x 750mmD 4 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 2164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36048",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63619,
+   "title": "1800 x 750mmD 4 Person / White / White",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 2164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36050",
+   "image": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63620,
+   "title": "1800 x 750mmD 4 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 2164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36052",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63621,
+   "title": "1800 x 750mmD 4 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "Black",
+    "White"
+   ],
+   "price": 2164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36054",
+   "image": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63622,
+   "title": "1200 x 750mmD 5 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 5 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 2317.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36056",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NOWS-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63623,
+   "title": "1200 x 750mmD 5 Person / White / White",
+   "options": [
+    "1200 x 750mmD 5 Person",
+    "White",
+    "White"
+   ],
+   "price": 2317.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36058",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NWWS-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63624,
+   "title": "1200 x 750mmD 5 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 5 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 2317.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36060",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NOBL-1000x797_1351ff97-e5c1-40eb-a8ec-706fa8341c13.webp",
+   "available": true
+  },
+  {
+   "id": 63625,
+   "title": "1200 x 750mmD 5 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 5 Person",
+    "Black",
+    "White"
+   ],
+   "price": 2317.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36062",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NWBL-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63626,
+   "title": "1500 x 750mmD 5 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 5 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 2421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36064",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NOWS-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63627,
+   "title": "1500 x 750mmD 5 Person / White / White",
+   "options": [
+    "1500 x 750mmD 5 Person",
+    "White",
+    "White"
+   ],
+   "price": 2421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36066",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NWWS-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63628,
+   "title": "1500 x 750mmD 5 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 5 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 2421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36068",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NOBL-1000x797_1351ff97-e5c1-40eb-a8ec-706fa8341c13.webp",
+   "available": true
+  },
+  {
+   "id": 63629,
+   "title": "1500 x 750mmD 5 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 5 Person",
+    "Black",
+    "White"
+   ],
+   "price": 2421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36070",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NWBL-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63630,
+   "title": "1800 x 750mmD 5 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 5 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 2688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36072",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NOWS-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63631,
+   "title": "1800 x 750mmD 5 Person / White / White",
+   "options": [
+    "1800 x 750mmD 5 Person",
+    "White",
+    "White"
+   ],
+   "price": 2688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36074",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NWWS-1000x797-1.webp",
+   "available": true
+  },
+  {
+   "id": 63632,
+   "title": "1800 x 750mmD 5 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 5 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 2688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36076",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NOBL-1000x797_1351ff97-e5c1-40eb-a8ec-706fa8341c13.webp",
+   "available": true
+  },
+  {
+   "id": 63633,
+   "title": "1800 x 750mmD 5 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 5 Person",
+    "Black",
+    "White"
+   ],
+   "price": 2688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36078",
+   "image": "/assets/images/products/2025/02/D-ELSWS5P1575-NWBL-1000x797-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop-300.webp",
+   "alt": "Eternityscreenwhiteframeoaktop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktopside-300.webp",
+   "alt": "Eternityscreenwhiteframeoaktopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop2person-300.webp",
+   "alt": "Eternityscreenwhiteframeoaktop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop3person-300.webp",
+   "alt": "Eternityscreenwhiteframeoaktop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframeoaktop4person-300.webp",
+   "alt": "Eternityscreenwhiteframeoaktop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop-300.webp",
+   "alt": "Eternityscreenblackframeoaktop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframeoaktopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframeoaktopside-300.webp",
+   "alt": "Eternityscreenblackframeoaktopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop2person-300.webp",
+   "alt": "Eternityscreenblackframeoaktop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop3person-300.webp",
+   "alt": "Eternityscreenblackframeoaktop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframeoaktop4person-300.webp",
+   "alt": "Eternityscreenblackframeoaktop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop-300.webp",
+   "alt": "Eternityscreenblackframewhitetop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframewhitetopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframewhitetopside-300.webp",
+   "alt": "Eternityscreenblackframewhitetopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop2person-300.webp",
+   "alt": "Eternityscreenblackframewhitetop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop3person-300.webp",
+   "alt": "Eternityscreenblackframewhitetop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenblackframewhitetop4person-300.webp",
+   "alt": "Eternityscreenblackframewhitetop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop-300.webp",
+   "alt": "Eternityscreenwhiteframewhitetop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetopside-300.webp",
+   "alt": "Eternityscreenwhiteframewhitetopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop2person-300.webp",
+   "alt": "Eternityscreenwhiteframewhitetop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop3person-300.webp",
+   "alt": "Eternityscreenwhiteframewhitetop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityscreenwhiteframewhitetop4person-300.webp",
+   "alt": "Eternityscreenwhiteframewhitetop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ELSWS5P1575-NOBL-1000x797_1351ff97-e5c1-40eb-a8ec-706fa8341c13.webp",
+   "thumb": "/assets/images/products/2025/02/D-ELSWS5P1575-NOBL-1000x797_1351ff97-e5c1-40eb-a8ec-706fa8341c13-300.webp",
+   "alt": "D-ELSWS5P1575-NOBL-1000x797_1351ff97-e5c1-40eb-a8ec-706fa8341c13.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ELSWS5P1575-NOWS-1000x797-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ELSWS5P1575-NOWS-1000x797-1-300.webp",
+   "alt": "D-ELSWS5P1575-NOWS-1000×797-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ELSWS5P1575-NWBL-1000x797-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ELSWS5P1575-NWBL-1000x797-1-300.webp",
+   "alt": "D-ELSWS5P1575-NWBL-1000×797-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ELSWS5P1575-NWWS-1000x797-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ELSWS5P1575-NWWS-1000x797-1-300.webp",
+   "alt": "D-ELSWS5P1575-NWWS-1000×797-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Workstation With Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

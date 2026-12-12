@@ -1,0 +1,87 @@
+{
+ "id": 58562,
+ "handle": "congo-table-base",
+ "title": "Congo Table Base",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Congo Table Base is a galvanised cast iron base, it comes in Anthracite and White finish. This table base is suitable for tops up to SQ800mm.</p>\n<p data-mce-fragment=\"1\"><strong>Product Details</strong><br>\nFrame: Galvanised Cast iron<br>\nColours: Anthracite &amp; White<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p data-mce-fragment=\"1\"><strong>Dimensions</strong><br>\nWidth: 600 mm<br>\nHeight: 730 mm<br>\nDepth: 600 mm</p>\n<p data-mce-fragment=\"1\"><strong>Other Information</strong></p>\n<p data-mce-fragment=\"1\">Spider 435 x 435<br>\nColumn 50 x 50 x 2mm powdercoated aluminium<br>\nAdjustable foot glides<br>\nSuggested top dimensions &#8211; up to SQ800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-29077",
+ "price_min": 173.0,
+ "price_max": 173.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73912,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29077",
+   "image": "/assets/images/products/2025/02/btcoan.webp",
+   "available": true
+  },
+  {
+   "id": 73913,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29077",
+   "image": "/assets/images/products/2025/02/btcowh.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/btcoan.webp",
+   "thumb": "/assets/images/products/2025/02/btcoan-300.webp",
+   "alt": "congo table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/btcowh.webp",
+   "thumb": "/assets/images/products/2025/02/btcowh-300.webp",
+   "alt": "congo table base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Congo Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

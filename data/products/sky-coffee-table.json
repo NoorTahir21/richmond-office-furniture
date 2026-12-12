@@ -1,0 +1,202 @@
+{
+ "id": 66803,
+ "handle": "sky-coffee-table",
+ "title": "Sky Coffee Table",
+ "type": "variable",
+ "body_html": "<p>Sky Coffee Table is made of durable weather-resistant resin. Metallic frame will never unravel, rust or decay. It is UV protected which insures the colours will not fade. Can be disassembled. For indoor and outdoor use.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for light commercial use only</li>\n<li>5 year structural warranty</li>\n<li>Dimensions: 1000W x 600D x 400H</li>\n<li>Made in Europe</li>\n<li>Stocked in: Black, Anthracite, Red, White, Mango &amp; Taupe</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>Assembly required</li>\n<li>The Sky Lounge Table is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li>Unit Weight: 7.3kg</li>\n<li>Weather resistant, UV Stabilised</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40221",
+ "price_min": 173.0,
+ "price_max": 173.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Mango",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66845,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40222",
+   "image": "/assets/images/products/2025/02/008_sky_lounge_table_red_long_edge_low-1524663563-510x270-1.webp",
+   "available": true
+  },
+  {
+   "id": 66846,
+   "title": "Mango",
+   "options": [
+    "Mango"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40224",
+   "image": "/assets/images/products/2025/02/017_sky_lounge_table_yellow_long_edge_low-1524663277-510x270-1.webp",
+   "available": true
+  },
+  {
+   "id": 66847,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40226",
+   "image": "/assets/images/products/2025/02/014_sky_lounge_table_white_long_edge_low-1524663361-510x270-1.webp",
+   "available": true
+  },
+  {
+   "id": 66848,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40228",
+   "image": "/assets/images/products/2025/02/011_sky_lounge_table_taupe_long_edge_low-1524663436-510x270-1.webp",
+   "available": true
+  },
+  {
+   "id": 66849,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40230",
+   "image": "/assets/images/products/2025/02/005_sky_lounge_table_darkgrey_long_edge_low-1524663657-510x270-1.webp",
+   "available": true
+  },
+  {
+   "id": 66850,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40232",
+   "image": "/assets/images/products/2025/02/002_sky_lounge_table_black_long_edge_low-1524663742-510x270-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/008_sky_lounge_table_red_long_edge_low-1524663563-510x270-1.webp",
+   "thumb": "/assets/images/products/2025/02/008_sky_lounge_table_red_long_edge_low-1524663563-510x270-1-300x300.png-300.webp",
+   "alt": "008_sky_lounge_table_red_long_edge_low-1524663563-510×270-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/017_sky_lounge_table_yellow_long_edge_low-1524663277-510x270-1.webp",
+   "thumb": "/assets/images/products/2025/02/017_sky_lounge_table_yellow_long_edge_low-1524663277-510x270-1-300x300.png-300.webp",
+   "alt": "017_sky_lounge_table_yellow_long_edge_low-1524663277-510×270-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_sky_lounge_table_white_long_edge_low-1524663361-510x270-1.webp",
+   "thumb": "/assets/images/products/2025/02/014_sky_lounge_table_white_long_edge_low-1524663361-510x270-1-300x300.png-300.webp",
+   "alt": "014_sky_lounge_table_white_long_edge_low-1524663361-510×270-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011_sky_lounge_table_taupe_long_edge_low-1524663436-510x270-1.webp",
+   "thumb": "/assets/images/products/2025/02/011_sky_lounge_table_taupe_long_edge_low-1524663436-510x270-1-300x300.png-300.webp",
+   "alt": "011_sky_lounge_table_taupe_long_edge_low-1524663436-510×270-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_sky_lounge_table_darkgrey_long_edge_low-1524663657-510x270-1.webp",
+   "thumb": "/assets/images/products/2025/02/005_sky_lounge_table_darkgrey_long_edge_low-1524663657-510x270-1-300x300.png-300.webp",
+   "alt": "005_sky_lounge_table_darkgrey_long_edge_low-1524663657-510×270-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/002_sky_lounge_table_black_long_edge_low-1524663742-510x270-1.webp",
+   "thumb": "/assets/images/products/2025/02/002_sky_lounge_table_black_long_edge_low-1524663742-510x270-1-300x300.png-300.webp",
+   "alt": "002_sky_lounge_table_black_long_edge_low-1524663742-510×270-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_sky_lounge_table_darkgrey_short_edge_low-1524663620-510x520-1.webp",
+   "thumb": "/assets/images/products/2025/02/006_sky_lounge_table_darkgrey_short_edge_low-1524663620-510x520-1-300x300.png-300.webp",
+   "alt": "006_sky_lounge_table_darkgrey_short_edge_low-1524663620-510×520-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_sky_lounge_table_darkgrey_front_side_low-1524663685-510x297-1.webp",
+   "thumb": "/assets/images/products/2025/02/004_sky_lounge_table_darkgrey_front_side_low-1524663685-510x297-1-300x300.png-300.webp",
+   "alt": "004_sky_lounge_table_darkgrey_front_side_low-1524663685-510×297-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/619_sky_lounge_sky_lounge_table-1529393505-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/619_sky_lounge_sky_lounge_table-1529393505-510x388-1-300.webp",
+   "alt": "619_sky_lounge_sky_lounge_table-1529393505-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/620_sky_lounge_sky_lounge_table-1529393699-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/620_sky_lounge_sky_lounge_table-1529393699-510x388-1-300.webp",
+   "alt": "620_sky_lounge_sky_lounge_table-1529393699-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/617_sky_lounge_sky_lounge_table-1528466438-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/617_sky_lounge_sky_lounge_table-1528466438-510x388-1-300.webp",
+   "alt": "617_sky_lounge_sky_lounge_table-1528466438-510×388-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

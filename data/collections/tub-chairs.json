@@ -1,0 +1,19 @@
+{
+ "handle": "tub-chairs",
+ "title": "Tub Chairs",
+ "url": "/product-category/chairs/tub-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 22,
+ "image": "/assets/images/products/2026/01/tub-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Tub Chairs - Richmond Office Furniture",
+  "description": "Shop Tub Chairs at Richmond Office Furniture. Browse a wide range of Tub Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

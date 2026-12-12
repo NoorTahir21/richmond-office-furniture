@@ -1,0 +1,88 @@
+{
+ "id": 78928,
+ "handle": "liso-3-seater-lounge",
+ "title": "Liso 3 Seater Lounge",
+ "type": "simple",
+ "body_html": "<p>The Liso 3 Seater Lounge offers a comfortable and inviting seating option. Upholstered in high-quality commercial-grade PU leather with a 70,000 Martindale rating, it is designed for both style and longevity. Featuring a sleek frame with polished black anodised aluminum feet, this lounge adds a touch of sophistication to any space. Includes a 3-year warranty.</p>\n<p>Product Features</p>\n<p>Liso Three Seater Lounge – Forest Green<br>\n1810mm W x 720mm D x 700mm H<br>\nUpholstered In Commercial Grade PU Leather – 70,000 Martindale Rating<br>\nSeat Width: 1530mm<br>\nSeat Depth: 510mm<br>\nSeat Height: 440mm<br>\nBack Width: 1530mm<br>\nBack Height: 300mm<br>\nPolished Black Anodised Aluminium Feet<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "3-seater-lounges",
+  "breakout-seating",
+  "breakout-seating-sofas-lounges",
+  "chairs",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "3-seater-lounges",
+   "title": "3 Seater Lounges",
+   "url": "/product-category/sofas-lounges/3-seater-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "LISO-3 FG",
+ "price_min": 988.0,
+ "price_max": 988.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_3_fg_2.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_3_fg_2-300.webp",
+   "alt": "liso 3 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_3_fg.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_3_fg-300.webp",
+   "alt": "liso 3 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_3_fg_2.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_3_fg_2-300.webp",
+   "alt": "liso 3 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_3_fg_3.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_3_fg_3-300.webp",
+   "alt": "liso 3 seater lounge"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Liso 3 Seater Lounge - Reception Furniture Melbourne",
+  "description": "The Liso 3 Seater Lounge is a comfortable & inviting seating option. Upholstered in high-quality commercial-grade PU leather. Designed for style & longevity."
+ }
+}

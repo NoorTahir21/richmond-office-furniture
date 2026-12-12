@@ -1,0 +1,87 @@
+{
+ "id": 58568,
+ "handle": "moon-table-base-550mm-disc",
+ "title": "Moon Table Base 550mm Disc",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Moon Table Base is a cast iron 550mm disc base, it comes in Anthracite and White matt finish. This table base is suitable for tops up to D900mm.</p>\n<p data-mce-fragment=\"1\"><strong>Product Details</strong><br>\nFrame: Cast iron<br>\nColours: Anthracite &amp; White<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p data-mce-fragment=\"1\"><strong>Dimensions</strong><br>\nWidth: 550 mm<br>\nHeight: 730 mm<br>\nDepth: 550 mm</p>\n<p data-mce-fragment=\"1\"><strong>Other Information</strong><br data-mce-fragment=\"1\">Steel spider 475 x 475mm<br data-mce-fragment=\"1\">Column D60mm<br data-mce-fragment=\"1\">Adjustable foot glides<br data-mce-fragment=\"1\">Suggested top dimensions &#8211; up to D900mm<br data-mce-fragment=\"1\">Galvanized and powdercoated for outdoor use</p>\n<p class=\"pdethd\">",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-29085",
+ "price_min": 190.0,
+ "price_max": 190.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73998,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 190.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29085",
+   "image": "/assets/images/products/2025/02/btmodi55an.webp",
+   "available": true
+  },
+  {
+   "id": 73999,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 190.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29085",
+   "image": "/assets/images/products/2025/02/btmodi55wh.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/btmodi55an.webp",
+   "thumb": "/assets/images/products/2025/02/btmodi55an-300.webp",
+   "alt": "moon table base 550mm disc"
+  },
+  {
+   "src": "/assets/images/products/2025/02/btmodi55wh.webp",
+   "thumb": "/assets/images/products/2025/02/btmodi55wh-300.webp",
+   "alt": "moon table base 550mm disc"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Moon Table Base 550mm Disc | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

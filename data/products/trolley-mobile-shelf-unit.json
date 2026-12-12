@@ -1,0 +1,73 @@
+{
+ "id": 40082,
+ "handle": "trolley-mobile-shelf-unit",
+ "title": "Trolley Mobile Shelf Unit",
+ "type": "simple",
+ "body_html": "<p>The Trolley Mobile Shelf Unit Rapid Worker is useful for easy movement of files and paperwork, the ironstone trolley comes with 3 tiers and locking castors.</p>\n<p>Utility Trolley – Ironstone Only<br>\n800mm W x 600mm D x 900mm H<br>\n3 Tier – Includes Castors<br>\nE0 Melamine<br>\n100kg Weight Rating<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-3-tier-trolley/?print-products=pdf\" title=\"Rapid Worker 3 Tier Trolley\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "storage",
+  "storage-organisers",
+  "storage-trolley",
+  "trolleys"
+ ],
+ "categories": [
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-organisers",
+   "title": "Storage Organisers",
+   "url": "/product-category/storage/storage-organisers/"
+  },
+  {
+   "handle": "storage-trolley",
+   "title": "Storage Trolley",
+   "url": "/product-category/storage/storage-trolley/"
+  },
+  {
+   "handle": "trolleys",
+   "title": "Trolleys",
+   "url": "/product-category/accessories/trolleys/"
+  }
+ ],
+ "sku": "TR3",
+ "price_min": 250.0,
+ "price_max": 250.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/3_Tier_Trolley.webp",
+   "thumb": "/assets/images/products/2025/02/3_Tier_Trolley-300.webp",
+   "alt": "3_Tier_Trolley.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TR2_3.webp",
+   "thumb": "/assets/images/products/2025/02/TR2_3-300.webp",
+   "alt": "TR2_3.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Trolley Mobile Shelf Unit - Office Furniture Melbourne",
+  "description": "Trolley Mobile Shelf Unit Rapid Worker is useful for easy movement of files and paperwork, the ironstone trolley comes with 3 tiers and locking castors."
+ }
+}

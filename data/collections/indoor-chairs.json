@@ -1,0 +1,19 @@
+{
+ "handle": "indoor-chairs",
+ "title": "Indoor Chairs",
+ "url": "/product-category/hospitality-furniture/indoor-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 123,
+ "image": "/assets/images/products/2026/01/indoor-chairs-1-150x150-1.webp",
+ "parent": {
+  "handle": "hospitality-furniture",
+  "title": "Hospitality Furniture",
+  "url": "/product-category/hospitality-furniture/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Indoor Chairs - Richmond Office Furniture",
+  "description": "Shop Indoor Chairs at Richmond Office Furniture. Browse a wide range of Indoor Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

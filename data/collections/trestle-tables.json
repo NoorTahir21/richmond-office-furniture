@@ -1,0 +1,19 @@
+{
+ "handle": "trestle-tables",
+ "title": "Trestle Tables",
+ "url": "/product-category/tables/trestle-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 4,
+ "image": "/assets/images/products/2026/01/trestle-tables.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Trestle Tables - Richmond Office Furniture",
+  "description": "Shop Trestle Tables at Richmond Office Furniture. Browse a wide range of Trestle Tables for all your office needs. Quality, style, and great prices."
+ }
+}

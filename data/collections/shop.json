@@ -1,0 +1,26 @@
+{
+ "handle": "shop",
+ "title": "Shop",
+ "url": "/shop/",
+ "kind": "shop",
+ "body_html": "",
+ "image": null,
+ "parent": null,
+ "children": [
+  "accessories",
+  "chairs",
+  "desks",
+  "hospitality-furniture",
+  "lockers-2",
+  "office-furniture",
+  "other",
+  "sofas-lounges",
+  "storage",
+  "tables",
+  "workstations"
+ ],
+ "seo": {
+  "title": "Shop  -",
+  "description": ""
+ }
+}

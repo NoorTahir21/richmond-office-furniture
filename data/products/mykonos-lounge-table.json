@@ -1,0 +1,137 @@
+{
+ "id": 60798,
+ "handle": "mykonos-lounge-table",
+ "title": "Mykonos Lounge Table",
+ "type": "variable",
+ "body_html": "<p>Mykonos Lounge Table is made of durable weather-resistant resin. Non-metallic frame will never unravel, rust or decay. It is UV protected which insures the colours will not fade. Can be disassembled. For indoor and outdoor use. The Mykonos Lounge Table can be used as a backless seat as part of the Mykonos Lounge.</p>\n<p>Features</p>\n<ul>\n<li>Suitable for indoor and outdoor/commercial use</li>\n<li>Dimensions: 650W x 650D x 330H</li>\n<li>Unit Weight: 7kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, UV Stabilised</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-33179",
+ "price_min": 173.0,
+ "price_max": 173.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Silver Grey",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 60840,
+   "title": "Silver Grey",
+   "options": [
+    "Silver Grey"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33180",
+   "image": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-front-2.webp",
+   "available": true
+  },
+  {
+   "id": 60841,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33182",
+   "image": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-front-2.webp",
+   "available": true
+  },
+  {
+   "id": 60842,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33184",
+   "image": "/assets/images/products/2025/02/mykonos-resort-lounge-table-white-front-2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-front-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-front-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-silvergrey-front-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-front-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-front-side-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-silvergrey-front-side-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-silvergrey-side-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-silvergrey-side-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-front-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-front-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-taupe-front-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-front-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-front-side-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-taupe-front-side-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-taupe-side-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-taupe-side-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mykonos-resort-lounge-table-white-front-2.webp",
+   "thumb": "/assets/images/products/2025/02/mykonos-resort-lounge-table-white-front-2-300.webp",
+   "alt": "mykonos-resort-lounge-table-white-front-2.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mykonos Lounge Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

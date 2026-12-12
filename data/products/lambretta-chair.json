@@ -1,0 +1,104 @@
+{
+ "id": 37219,
+ "handle": "lambretta-chair",
+ "title": "Lambretta Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Aluminium</p>\n<p>Colours: Anthracite, White</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 850 mm</p>\n<p>Depth: 540 mm</p>\n<p>Seat Height: 450 mm</p>\n<p>Weight: 3 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Highly durable powder coat</p>\n<p>Matt finish</p>\n<p>Reinforced welds</p>\n<p>Stackable 4 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-42655",
+ "price_min": 197.0,
+ "price_max": 197.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37257,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 197.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42656",
+   "image": "/assets/images/products/2025/02/SCLAAN-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37258,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 197.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42658",
+   "image": "/assets/images/products/2025/02/SCLAWH-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37259,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42660",
+   "image": "/assets/images/products/2025/02/Lambrettaraw.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/SCLAAN-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/SCLAAN-scaled-300.webp",
+   "alt": "SCLAAN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SCLAWH-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/SCLAWH-scaled-300.webp",
+   "alt": "SCLAWH.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Lambrettaraw.webp",
+   "thumb": "/assets/images/products/2025/02/Lambrettaraw-300x300.png-300.webp",
+   "alt": "Lambrettaraw.png"
+  }
+ ],
+ "dimensions": "510 × 850 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lambretta Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

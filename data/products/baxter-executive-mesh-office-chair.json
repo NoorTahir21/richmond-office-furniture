@@ -1,0 +1,144 @@
+{
+ "id": 62274,
+ "handle": "baxter-executive-mesh-office-chair",
+ "title": "Baxter Executive Mesh Office Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Features</strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable seat depth (seat slider)</li>\n<li>Adjustable weight tension</li>\n<li>Adjustable Lumbar</li>\n<li>Adjustable arms</li>\n<li>Optional adjustable head rest</li>\n<li>Synchron mechanism with 3 locking positions</li>\n<li>700mm aluminium base</li>\n<li>Available in black only</li>\n<li>BIFMA tested</li>\n<li>Suitable for indoor use only</li>\n<li>5 year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-34657",
+ "price_min": 453.0,
+ "price_max": 518.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Headrest option",
+   "values": [
+    "No Headrest",
+    "With Headrest"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62315,
+   "title": "No Headrest / No Send in Box",
+   "options": [
+    "No Headrest",
+    "No Send in Box"
+   ],
+   "price": 453.0,
+   "compare_at_price": 488.0,
+   "sku": "ROF00-34658",
+   "image": "/assets/images/products/2025/02/baxter-low-back.webp",
+   "available": true
+  },
+  {
+   "id": 62316,
+   "title": "No Headrest / Yes Pre Assemble",
+   "options": [
+    "No Headrest",
+    "Yes Pre Assemble"
+   ],
+   "price": 478.0,
+   "compare_at_price": 513.0,
+   "sku": "ROF00-34660",
+   "image": "/assets/images/products/2025/02/baxter-low-back.webp",
+   "available": true
+  },
+  {
+   "id": 62317,
+   "title": "With Headrest / No Send in Box",
+   "options": [
+    "With Headrest",
+    "No Send in Box"
+   ],
+   "price": 493.0,
+   "compare_at_price": 531.0,
+   "sku": "ROF00-34662",
+   "image": "/assets/images/products/2025/02/baxter-high-back-with-head-rest.webp",
+   "available": true
+  },
+  {
+   "id": 62318,
+   "title": "With Headrest / Yes Pre Assemble",
+   "options": [
+    "With Headrest",
+    "Yes Pre Assemble"
+   ],
+   "price": 518.0,
+   "compare_at_price": 556.0,
+   "sku": "ROF00-34664",
+   "image": "/assets/images/products/2025/02/baxter-high-back-with-head-rest.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/baxter-high-back-with-head-rest.webp",
+   "thumb": "/assets/images/products/2025/02/baxter-high-back-with-head-rest-300.webp",
+   "alt": "baxter executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/baxter-executive-mesh-office-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/baxter-executive-mesh-office-chair-2-300x300.png-300.webp",
+   "alt": "baxter executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/baxter-executive-mesh-office-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/baxter-executive-mesh-office-chair-3-300x300.png-300.webp",
+   "alt": "baxter executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/baxter-executive-mesh-office-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/baxter-executive-mesh-office-chair-4-300x300.png-300.webp",
+   "alt": "baxter executive mesh office chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Baxter Executive Mesh Office Chair – Adjustable Melbourne",
+  "description": "Baxter Executive Mesh Office Chair $488-$581 – adjustable seat, back, lumbar, arms & headrest. BIFMA tested with 5-year warranty, in stock, fast delivery."
+ }
+}

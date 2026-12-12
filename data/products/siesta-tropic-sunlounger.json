@@ -1,0 +1,263 @@
+{
+ "id": 60896,
+ "handle": "siesta-tropic-sunlounger",
+ "title": "Siesta Tropic Sunlounger",
+ "type": "variable",
+ "body_html": "<p>Tropic sunlounger with legs in resin reinforced with glass fibre combined with lacquered aluminium structure. Cover in breathable synthetic replaceable fabric, back reclining in 5 positions, with non-slip feet and small wheels. Two materials combined together to make a very resistant, functional light-weight and stackable sunlounger.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Made in Europe by Siesta</li>\n<li>High quality polypropylene reinforced with fibre glass</li>\n<li>5 position back rest</li>\n<li>Arm colors available Black, Dark Grey, Taupe, White</li>\n<li>Hidden wheels and non slip feet</li>\n<li>CATAS tested</li>\n<li>Stackable</li>\n<li>Unit weight: 12kg</li>\n<li>SWL: 150kg</li>\n<li>High quality Batyline fabric by Serge Ferrari</li>\n<li>Multi-filament, high-tenacity polyester yarn</li>\n<li>Solution-dyed protective sheath</li>\n<li>Biaxiale tensioning for extreme resistance</li>\n<li>Extreme tear resistance</li>\n<li>Comfortable</li>\n<li>UV protected</li>\n<li>Weather protected</li>\n<li>Quick drying</li>\n<li>Hygienic &#8211; mould resistant treatment</li>\n<li>stain resistant</li>\n<li>Fabric can be replaced</li>\n<li>3 year warranty</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "ROF00-33283",
+ "price_min": 580.0,
+ "price_max": 637.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Black",
+    "Black",
+    "Taupe",
+    "White",
+    "White/Taupe"
+   ]
+  },
+  {
+   "name": "Arms",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73369,
+   "title": "Anthracite Black / No",
+   "options": [
+    "Anthracite Black",
+    "No"
+   ],
+   "price": 580.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13688-158-116",
+   "image": "/assets/images/products/2025/02/009_tropic_darkgrey_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73370,
+   "title": "Anthracite Black / Yes",
+   "options": [
+    "Anthracite Black",
+    "Yes"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33283",
+   "image": "/assets/images/products/2025/02/009_tropic_arm_darkgrey_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73371,
+   "title": "Black / No",
+   "options": [
+    "Black",
+    "No"
+   ],
+   "price": 580.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13688-116",
+   "image": "/assets/images/products/2025/02/004_tropic_black_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73372,
+   "title": "Black / Yes",
+   "options": [
+    "Black",
+    "Yes"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33283",
+   "image": "/assets/images/products/2025/02/004_tropic_arm_black_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73373,
+   "title": "Taupe / No",
+   "options": [
+    "Taupe",
+    "No"
+   ],
+   "price": 580.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13688-228",
+   "image": "/assets/images/products/2025/02/014_tropic_taupe_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73374,
+   "title": "Taupe / Yes",
+   "options": [
+    "Taupe",
+    "Yes"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33283",
+   "image": "/assets/images/products/2025/02/014_tropic_arm_taupe_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73375,
+   "title": "White / No",
+   "options": [
+    "White",
+    "No"
+   ],
+   "price": 580.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13688-254",
+   "image": "/assets/images/products/2025/02/024_tropic_white_white_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73376,
+   "title": "White / Yes",
+   "options": [
+    "White",
+    "Yes"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33283",
+   "image": "/assets/images/products/2025/02/024_tropic_arm_white_white_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73377,
+   "title": "White/Taupe / No",
+   "options": [
+    "White/Taupe",
+    "No"
+   ],
+   "price": 580.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13688-228-254",
+   "image": "/assets/images/products/2025/02/019_tropic_white_taupe_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 73378,
+   "title": "White/Taupe / Yes",
+   "options": [
+    "White/Taupe",
+    "Yes"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33283",
+   "image": "/assets/images/products/2025/02/Tropic_arms_taupe.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/004_tropic_black_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/004_tropic_black_black_front_side-300.webp",
+   "alt": "004_tropic_black_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_tropic_taupe_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/014_tropic_taupe_taupe_front_side-300.webp",
+   "alt": "014_tropic_taupe_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_tropic_white_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/019_tropic_white_taupe_front_side-300.webp",
+   "alt": "019_tropic_white_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024_tropic_white_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/024_tropic_white_white_front_side-300.webp",
+   "alt": "024_tropic_white_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_tropic_darkgrey_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/009_tropic_darkgrey_black_front_side-300.webp",
+   "alt": "009_tropic_darkgrey_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_tropic_arm_black_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/004_tropic_arm_black_black_front_side-300.webp",
+   "alt": "004_tropic_arm_black_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_tropic_arm_darkgrey_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/009_tropic_arm_darkgrey_black_front_side-300.webp",
+   "alt": "009_tropic_arm_darkgrey_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_tropic_arm_taupe_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/014_tropic_arm_taupe_taupe_front_side-300.webp",
+   "alt": "014_tropic_arm_taupe_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024_tropic_arm_white_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/024_tropic_arm_white_white_front_side-300.webp",
+   "alt": "024_tropic_arm_white_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_tropic_white_taupe_front_side-1.webp",
+   "thumb": "/assets/images/products/2025/02/019_tropic_white_taupe_front_side-1-300.webp",
+   "alt": "019_tropic_white_taupe_front_side-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tropic_arms_Anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/Tropic_arms_Anthracite-300x300.png-300.webp",
+   "alt": "Tropic_arms_Anthracite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tropic_arms_black.webp",
+   "thumb": "/assets/images/products/2025/02/Tropic_arms_black-300x300.png-300.webp",
+   "alt": "Tropic_arms_black.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tropic_arms_taupe.webp",
+   "thumb": "/assets/images/products/2025/02/Tropic_arms_taupe-300x300.png-300.webp",
+   "alt": "Tropic_arms_taupe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tropic_arms_white.webp",
+   "thumb": "/assets/images/products/2025/02/Tropic_arms_white-300x300.png-300.webp",
+   "alt": "Tropic_arms_white.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Tropic Sunlounger | Hospitality Furniture Melbourne",
+  "description": "The Siesta Tropic Sunlounger is covered in breathable synthetic replaceable fabric, back reclining in 5 positions with non-slip feet and small wheels."
+ }
+}

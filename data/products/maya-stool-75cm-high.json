@@ -1,0 +1,148 @@
+{
+ "id": 67001,
+ "handle": "maya-stool-75cm-high",
+ "title": "Maya Stool 75cm High",
+ "type": "variable",
+ "body_html": "<p>Maya stool 75 cm high is produced with a single injection of polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use. Available in Black, Dark Grey, Taupe and White.</p>\n<h3>Features</h3>\n<ul>\n<li>Stackable</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: 450W x 510D x 1080H x 750 Seat Height</li>\n<li>Unit Weight: 5kg</li>\n<li>SWL: 135 kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised</li>\n<li>Stocked in: Black, Anthracite, Taupe, White</li>\n<li>Matching product to the Maya Chair</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40385",
+ "price_min": 200.0,
+ "price_max": 200.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67019,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40386",
+   "image": "/assets/images/products/2025/02/009_maya65_darkgrey_front_sideD27BMD_d1db6039-4a34-4a78-84cd-026e5f517ca5.webp",
+   "available": true
+  },
+  {
+   "id": 67020,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40388",
+   "image": "/assets/images/products/2025/02/004_maya65_black_front_side2VMGI5_f0c61dcc-438c-41b5-9112-0f7ed4e1d8c6.webp",
+   "available": true
+  },
+  {
+   "id": 67021,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40390",
+   "image": "/assets/images/products/2025/02/014_maya65_taupe_front_sidevpmQl5_d70fb055-6699-4152-8c01-06322248841e.webp",
+   "available": true
+  },
+  {
+   "id": 67022,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40392",
+   "image": "/assets/images/products/2025/02/019_maya65_white_front_sideLbt2C0_a7d9bf2d-7f21-4bbd-9454-45082641738b.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/009_maya65_darkgrey_front_sideD27BMD_d1db6039-4a34-4a78-84cd-026e5f517ca5.webp",
+   "thumb": "/assets/images/products/2025/02/009_maya65_darkgrey_front_sideD27BMD_d1db6039-4a34-4a78-84cd-026e5f517ca5-300.webp",
+   "alt": "009_maya65_darkgrey_front_sideD27BMD_d1db6039-4a34-4a78-84cd-026e5f517ca5.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_maya65_black_front_side2VMGI5_f0c61dcc-438c-41b5-9112-0f7ed4e1d8c6.webp",
+   "thumb": "/assets/images/products/2025/02/004_maya65_black_front_side2VMGI5_f0c61dcc-438c-41b5-9112-0f7ed4e1d8c6-300.webp",
+   "alt": "004_maya65_black_front_side2VMGI5_f0c61dcc-438c-41b5-9112-0f7ed4e1d8c6.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_maya65_taupe_front_sidevpmQl5_d70fb055-6699-4152-8c01-06322248841e.webp",
+   "thumb": "/assets/images/products/2025/02/014_maya65_taupe_front_sidevpmQl5_d70fb055-6699-4152-8c01-06322248841e-300x300.png-300.webp",
+   "alt": "014_maya65_taupe_front_sidevpmQl5_d70fb055-6699-4152-8c01-06322248841e.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_maya65_white_front_sideLbt2C0_a7d9bf2d-7f21-4bbd-9454-45082641738b.webp",
+   "thumb": "/assets/images/products/2025/02/019_maya65_white_front_sideLbt2C0_a7d9bf2d-7f21-4bbd-9454-45082641738b-300x300.png-300.webp",
+   "alt": "019_maya65_white_front_sideLbt2C0_a7d9bf2d-7f21-4bbd-9454-45082641738b.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/020_maya65_white_side0q4HDo_16de17f7-3e58-453f-ad52-a11e2ba52760.webp",
+   "thumb": "/assets/images/products/2025/02/020_maya65_white_side0q4HDo_16de17f7-3e58-453f-ad52-a11e2ba52760-300x300.png-300.webp",
+   "alt": "020_maya65_white_side0q4HDo_16de17f7-3e58-453f-ad52-a11e2ba52760.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/017_maya65_white_back_sidej9D6J7_9a65ec98-6144-4c41-bd3c-4ae44d87e12b.webp",
+   "thumb": "/assets/images/products/2025/02/017_maya65_white_back_sidej9D6J7_9a65ec98-6144-4c41-bd3c-4ae44d87e12b-300x300.png-300.webp",
+   "alt": "017_maya65_white_back_sidej9D6J7_9a65ec98-6144-4c41-bd3c-4ae44d87e12b.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/021_maya65_stack3d00Kx_2a78f08b-e5cb-408d-8049-de3527c5a000.webp",
+   "thumb": "/assets/images/products/2025/02/021_maya65_stack3d00Kx_2a78f08b-e5cb-408d-8049-de3527c5a000-300x300.png-300.webp",
+   "alt": "021_maya65_stack3d00Kx_2a78f08b-e5cb-408d-8049-de3527c5a000.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Maya-Barstool-Amb22-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Maya-Barstool-Amb22-510x510-1-300.webp",
+   "alt": "Maya-Barstool-Amb22-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Maya-Barstool-Amb3-510x375-1.webp",
+   "thumb": "/assets/images/products/2025/02/Maya-Barstool-Amb3-510x375-1-300.webp",
+   "alt": "Maya-Barstool-Amb3-510×375-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Maya Stool 75cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

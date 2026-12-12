@@ -1,0 +1,164 @@
+{
+ "id": 37640,
+ "handle": "hartley-task-medium-mesh-back-chair",
+ "title": "Hartley Task Medium Mesh Back Chair",
+ "type": "variable",
+ "body_html": "<p>The Rapidline Hartley Task chair is a popular ergonomic task chair, featuring a quality mesh back and adjustable arms. The synchro mechanism ensures the chair moves with you as you change from task to task, while the back and seat pan tilt allows you to customise your seating position for ultimate comfort and support.</p>\n<p>BIFMA Tested<br>\nGreen Guard Gold Certification<br>\n10 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_hartley_task_line_drawing-scaled.jpg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_hartley_task_assembly_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/hartley-task-medium-mesh-back-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-43031",
+ "price_min": 236.0,
+ "price_max": 297.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Headrest option",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37660,
+   "title": "No / No Send in Box",
+   "options": [
+    "No",
+    "No Send in Box"
+   ],
+   "price": 236.0,
+   "compare_at_price": 250.0,
+   "sku": "ROF00-43032",
+   "image": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37661,
+   "title": "No / Yes Pre Assemble",
+   "options": [
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 256.0,
+   "compare_at_price": 270.0,
+   "sku": "ROF00-43034",
+   "image": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37662,
+   "title": "Yes / No Send in Box",
+   "options": [
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 277.0,
+   "compare_at_price": 295.0,
+   "sku": "ROF00-43036",
+   "image": "/assets/images/products/2025/02/Hartleyheadrestangle.webp",
+   "available": true
+  },
+  {
+   "id": 37663,
+   "title": "Yes / Yes Pre Assemble",
+   "options": [
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 297.0,
+   "compare_at_price": 315.0,
+   "sku": "ROF00-43038",
+   "image": "/assets/images/products/2025/02/Hartleyheadrestangle.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-2-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-3-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-4-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-5-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-6-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-7-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hartley-task-medium-mesh-back-chair-8-300x300.png-300.webp",
+   "alt": "hartley task medium mesh back chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Hartley Medium Mesh Back Chair - Office Chairs Melbo",
+  "description": "Hartley Medium Mesh Back Chair features a quality mesh back & adjustable arms. The synchro mechanism ensures the chair moves with you."
+ }
+}

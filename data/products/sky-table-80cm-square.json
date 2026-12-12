@@ -1,0 +1,183 @@
+{
+ "id": 66763,
+ "handle": "sky-table-80cm-square",
+ "title": "Sky Table 80cm Square",
+ "type": "variable",
+ "body_html": "<p>The Sky Table 80 by Siesta offers durability and style with its European craftsmanship and polypropylene construction reinforced with glass fibre. Backed by a 5-year structural warranty, it&#8217;s suitable for light commercial and domestic use, providing both indoor and outdoor spaces with a versatile and enduring furniture solution.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for light commercial use only</li>\n<li>5 year structural warranty</li>\n<li>Dimensions: 800W x 800D x 740H</li>\n<li>Made in Europe</li>\n<li>Stocked in: Black, Anthracite, White &amp; Taupe</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>Assembly required</li>\n<li>The Sky Table 80 is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li>Unit Weight: 14kg</li>\n<li>Weather resistant, UV Stabilised</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40161",
+ "price_min": 400.0,
+ "price_max": 400.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66785,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40162",
+   "image": "/assets/images/products/2025/02/004_sky_table_darkgrey_front_low-1526455521-1-510x521-1.webp",
+   "available": true
+  },
+  {
+   "id": 66786,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40164",
+   "image": "/assets/images/products/2025/02/007_sky_table_taupe_front_low-1526455446-1-510x521-1.webp",
+   "available": true
+  },
+  {
+   "id": 66787,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40166",
+   "image": "/assets/images/products/2025/02/010_sky_table_white_front_low-1526455376-1-510x521-1.webp",
+   "available": true
+  },
+  {
+   "id": 66788,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40168",
+   "image": "/assets/images/products/2025/02/001_sky_table_black_front_low-1526455595-1-510x521-1.webp",
+   "available": true
+  },
+  {
+   "id": 66789,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40170",
+   "image": "/assets/images/products/2025/02/sky-folding-table-olive-green-front.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/004_sky_table_darkgrey_front_low-1526455521-1-510x521-1.webp",
+   "thumb": "/assets/images/products/2025/02/004_sky_table_darkgrey_front_low-1526455521-1-510x521-1-300.webp",
+   "alt": "004_sky_table_darkgrey_front_low-1526455521-1-510×521-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_sky_table_taupe_front_low-1526455446-1-510x521-1.webp",
+   "thumb": "/assets/images/products/2025/02/007_sky_table_taupe_front_low-1526455446-1-510x521-1-300.webp",
+   "alt": "007_sky_table_taupe_front_low-1526455446-1-510×521-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010_sky_table_white_front_low-1526455376-1-510x521-1.webp",
+   "thumb": "/assets/images/products/2025/02/010_sky_table_white_front_low-1526455376-1-510x521-1-300x300.png-300.webp",
+   "alt": "010_sky_table_white_front_low-1526455376-1-510×521-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_sky_table_black_front_low-1526455595-1-510x521-1.webp",
+   "thumb": "/assets/images/products/2025/02/001_sky_table_black_front_low-1526455595-1-510x521-1-300x300.png-300.webp",
+   "alt": "001_sky_table_black_front_low-1526455595-1-510×521-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_sky_table_darkgrey_front_side_low-1526455493-1-510x489-1.webp",
+   "thumb": "/assets/images/products/2025/02/005_sky_table_darkgrey_front_side_low-1526455493-1-510x489-1-300x300.png-300.webp",
+   "alt": "005_sky_table_darkgrey_front_side_low-1526455493-1-510×489-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky_table_70_olive_green.webp",
+   "thumb": "/assets/images/products/2025/02/Sky_table_70_olive_green-300x300.png-300.webp",
+   "alt": "Sky_table_70_olive_green.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_sky_table_darkgrey_side_low-1526455472-1-510x484-1.webp",
+   "thumb": "/assets/images/products/2025/02/006_sky_table_darkgrey_side_low-1526455472-1-510x484-1-300x300.png-300.webp",
+   "alt": "006_sky_table_darkgrey_side_low-1526455472-1-510×484-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/606_sky_sky_table-1-1526457194-1-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/606_sky_sky_table-1-1526457194-1-510x388-1-300.webp",
+   "alt": "606_sky_sky_table-1-1526457194-1-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/606_sky_sky_table-1526457153-1-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/606_sky_sky_table-1526457153-1-510x388-1-300.webp",
+   "alt": "606_sky_sky_table-1526457153-1-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/631_sky_sky80-1531304629-1-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/631_sky_sky80-1531304629-1-510x388-1-300.webp",
+   "alt": "631_sky_sky80-1531304629-1-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/629_sky_sky80_air75-1530779149-1-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/629_sky_sky80_air75-1530779149-1-510x388-1-300.webp",
+   "alt": "629_sky_sky80_air75-1530779149-1-510×388-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Table 80cm Square | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

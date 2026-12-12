@@ -1,0 +1,246 @@
+{
+ "id": 65276,
+ "handle": "infinity-swing-door-cupboard",
+ "title": "Infinity Swing Door Cupboard",
+ "type": "variable",
+ "body_html": "<p>Add stylish storage with Rapid Infinity swing door cupboards. Featuring black rigid edging and a shark nose on the top of the door for easy opening.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-infinity-swing-door-cupboard/?print-products=pdf\" title=\"Rapid Infinity Swing Door Cupboard\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "credenzas-buffets",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "credenzas-buffets",
+   "title": "Credenzas/Buffets",
+   "url": "/product-category/storage/credenzas-buffets/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-39473",
+ "price_min": 287.0,
+ "price_max": 459.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200W x 450D x 730mmH",
+    "1500W x 450D x 730mmH",
+    "1800W x 450D x 730mmH",
+    "900W x 600D x 730mmH"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65294,
+   "title": "900W x 600D x 730mmH / Natural Oak",
+   "options": [
+    "900W x 600D x 730mmH",
+    "Natural Oak"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39474",
+   "image": "/assets/images/products/2025/02/IFSD96-NO-BL.1-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65295,
+   "title": "900W x 600D x 730mmH / White",
+   "options": [
+    "900W x 600D x 730mmH",
+    "White"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39476",
+   "image": "/assets/images/products/2025/02/IFSD96-NW-BL.0-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65296,
+   "title": "1200W x 450D x 730mmH / Natural Oak",
+   "options": [
+    "1200W x 450D x 730mmH",
+    "Natural Oak"
+   ],
+   "price": 312.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39478",
+   "image": "/assets/images/products/2025/02/IFSD96-NO-BL.2-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65297,
+   "title": "1200W x 450D x 730mmH / White",
+   "options": [
+    "1200W x 450D x 730mmH",
+    "White"
+   ],
+   "price": 312.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39480",
+   "image": "/assets/images/products/2025/02/IFSD96-NW-BL.1-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65298,
+   "title": "1500W x 450D x 730mmH / Natural Oak",
+   "options": [
+    "1500W x 450D x 730mmH",
+    "Natural Oak"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39482",
+   "image": "/assets/images/products/2025/02/IFSD1245-NO-BL.2-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65299,
+   "title": "1500W x 450D x 730mmH / White",
+   "options": [
+    "1500W x 450D x 730mmH",
+    "White"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39484",
+   "image": "/assets/images/products/2025/02/IFSD1245-NW-BL.0-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65300,
+   "title": "1800W x 450D x 730mmH / Natural Oak",
+   "options": [
+    "1800W x 450D x 730mmH",
+    "Natural Oak"
+   ],
+   "price": 459.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39486",
+   "image": "/assets/images/products/2025/02/IFSD1845-NO-BL.2-1024x741-1.webp",
+   "available": true
+  },
+  {
+   "id": 65301,
+   "title": "1800W x 450D x 730mmH / White",
+   "options": [
+    "1800W x 450D x 730mmH",
+    "White"
+   ],
+   "price": 459.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39488",
+   "image": "/assets/images/products/2025/02/IFSD1845-NW-BL.1-1024x741-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/IFSD1845-NO-BL.2-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1845-NO-BL.2-1024x741-1-300.webp",
+   "alt": "IFSD1845-NO-BL.2-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1845-NO-BL.3-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1845-NO-BL.3-1024x741-1-300.webp",
+   "alt": "IFSD1845-NO-BL.3-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1245-NO-BL.2-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1245-NO-BL.2-1024x741-1-300.webp",
+   "alt": "IFSD1245-NO-BL.2-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1245-NO-BL.4-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1245-NO-BL.4-1024x741-1-300.webp",
+   "alt": "IFSD1245-NO-BL.4-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NO-BL.2-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NO-BL.2-1024x741-1-300.webp",
+   "alt": "IFSD96-NO-BL.2-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NO-BL.1-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NO-BL.1-1024x741-1-300.webp",
+   "alt": "IFSD96-NO-BL.1-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NO-BL.4-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NO-BL.4-1024x741-1-300.webp",
+   "alt": "IFSD96-NO-BL.4-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NO-BL.0-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NO-BL.0-1024x741-1-300.webp",
+   "alt": "IFSD96-NO-BL.0-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1845-NW-BL.1-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1845-NW-BL.1-1024x741-1-300.webp",
+   "alt": "IFSD1845-NW-BL.1-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1845-NW-BL.3-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1845-NW-BL.3-1024x741-1-300.webp",
+   "alt": "IFSD1845-NW-BL.3-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1245-NW-BL.0-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1245-NW-BL.0-1024x741-1-300.webp",
+   "alt": "IFSD1245-NW-BL.0-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD1245-NW-BL.4-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD1245-NW-BL.4-1024x741-1-300.webp",
+   "alt": "IFSD1245-NW-BL.4-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NW-BL.0-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NW-BL.0-1024x741-1-300.webp",
+   "alt": "IFSD96-NW-BL.0-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NW-BL.1-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NW-BL.1-1024x741-1-300.webp",
+   "alt": "IFSD96-NW-BL.1-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NW-BL.3-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NW-BL.3-1024x741-1-300.webp",
+   "alt": "IFSD96-NW-BL.3-1024×741-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFSD96-NW-BL.2-1024x741-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFSD96-NW-BL.2-1024x741-1-300.webp",
+   "alt": "IFSD96-NW-BL.2-1024×741-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Infinity Swing Door Cupboard | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

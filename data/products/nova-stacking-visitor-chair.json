@@ -1,0 +1,177 @@
+{
+ "id": 39128,
+ "handle": "nova-stacking-visitor-chair",
+ "title": "Nova Stacking Visitor Chair",
+ "type": "variable",
+ "body_html": "<p>Great value chair, can be used for visitor, reception or general use. Stacks, links with fabric or vinyl upholstery and a strong black powder coated frame.</p>\n<p>Performance tested backed by a 3 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2019/01/NOVA-Chair-min.pdf\" rel=\"noopener\" target=\"_blank\">Specification Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-44403",
+ "price_min": 79.0,
+ "price_max": 95.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black",
+    "Black PU"
+   ]
+  },
+  {
+   "name": "Assembly option",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 72826,
+   "title": "Black / No",
+   "options": [
+    "Black",
+    "No"
+   ],
+   "price": 79.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44403",
+   "image": "/assets/images/products/2025/02/nova-stacking-visitor-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39168,
+   "title": "Black / Yes",
+   "options": [
+    "Black",
+    "Yes"
+   ],
+   "price": 94.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44404",
+   "image": "/assets/images/products/2025/02/nova-stacking-visitor-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39169,
+   "title": "Black PU / No",
+   "options": [
+    "Black PU",
+    "No"
+   ],
+   "price": 80.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44406",
+   "image": "/assets/images/products/2025/02/NovaBlackPUangle.webp",
+   "available": true
+  },
+  {
+   "id": 39170,
+   "title": "Black PU / Yes",
+   "options": [
+    "Black PU",
+    "Yes"
+   ],
+   "price": 95.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44408",
+   "image": "/assets/images/products/2025/02/NovaBlackPUangle.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-2-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-3-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-4-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-5-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-6-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/nova-stacking-visitor-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/nova-stacking-visitor-chair-7-300x300.png-300.webp",
+   "alt": "nova stacking visitor chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Nova Stacking Visitor Chair - Stacking Chairs Melbourne",
+  "description": "The Nova Stacking Visitor Chair is a quality visitor, reception or general use chair. Made from durable fabric upholstery & a strong black powder coated frame."
+ }
+}

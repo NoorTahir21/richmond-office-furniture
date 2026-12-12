@@ -1,0 +1,180 @@
+{
+ "id": 76937,
+ "handle": "aspen-sled-tub-chair",
+ "title": "Aspen Sled Tub Chair",
+ "type": "variable",
+ "body_html": "<p>Experience unparalleled comfort with the Aspen Sled Tub Chair. Its enveloping design and supportive molded foam cushioning create the perfect spot to unwind. Choose from light grey or olive fabric upholstery, both tested for lasting quality and enjoy the stability of a powder-coated sled base. This chair is made to last, and comes with a 5-year warranty to prove it.</p>\n<p>Product Features</p>\n<p>Aspen Sled Tub Chair<br>\n630mm W x 630mm D x 820mm H<br>\nUpholstered In Choice of Light Grey Or Olive Fabric<br>\nMolded Foam – TH:(90)mm/Hardness:(75±5)/Density:(65±5)kg/m3/Fire Retardant<br>\nSled Base Finished in Black Powder Coat<br>\n2.0mm Steel Thickness<br>\n16mm Dia Steel Rod<br>\nFabric Details-<br>\nComposition: 100% Polyester<br>\nColour Fastness To Wash(Discoloration): =4.0<br>\nColour Fastness To Wash(Staining): =3-4<br>\nColour Fastness To Light: =4.0<br>\nColour Fastness To Rubbing: Dry=4.0 Wet=3-4<br>\nPilling: 4.0@(5000rubs)<br>\nMartindale Test: &gt;40000rubs<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/videos_aspen_sled_chair_low_res.mp4\">360 View</a></p>\n<p><a href=\"https://rapidline.com.au/product/aspen-sled-tub-chair/?print-products=pdf\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_aspen_sled.pdf\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_line_drawings_aspensl_aspen_sled_chair.pdf\">Line Drawing</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "breakout-seating",
+  "chairs",
+  "meeting-chairs",
+  "reception-seating",
+  "sofas-lounges",
+  "tub-chairs",
+  "tub-chairs-sofas-lounges",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  },
+  {
+   "handle": "tub-chairs-sofas-lounges",
+   "title": "Tub Chairs",
+   "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ASPENSLEDMS",
+ "price_min": 475.0,
+ "price_max": 475.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Fabric Colour",
+   "values": [
+    "Light Grey Fabric",
+    "Olive Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76969,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ASPENSL LG/BK",
+   "image": "/assets/images/products/2025/08/aspensl-lg_bk-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 76970,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ASPENSL OL/BK",
+   "image": "/assets/images/products/2025/08/aspensl-ol_bk-2-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/08/aspensl-ol_bk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-ol_bk-2-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-lg_bk-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-lg_bk-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-lg_bk-5-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-lg_bk-5-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-lg_bk-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-lg_bk-4-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-lg_bk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-lg_bk-3-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-lg_bk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-lg_bk-2-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-ol_bk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-ol_bk-2-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-ol_bk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-ol_bk-3-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-ol_bk-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-ol_bk-4-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-ol_bk-5-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-ol_bk-5-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspensl-ol_bk-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspensl-ol_bk-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Aspen Sled Tub Chair - Visitor Chairs Melbourne",
+  "description": "The Aspen Sled Tub Chair offers supportive moulded foam cushioning you can create the perfect spot to unwind. Choose from light grey or olive fabric upholstery"
+ }
+}

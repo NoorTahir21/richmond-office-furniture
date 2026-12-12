@@ -1,0 +1,71 @@
+{
+ "id": 37463,
+ "handle": "reception-counter",
+ "title": "Reception Counter",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The simple design of the RC1809 works well in most small to medium size reception areas, finished in natural white with a black powder coated kick plate and metal perforated black cowl.</p>\n<p>Backed by a 5 year warranty.</p>\n<p>Size: 1800W x 800D x 1170mmH</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "straight-reception-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "straight-reception-desks",
+   "title": "Straight Reception Desks",
+   "url": "/product-category/desks/straight-reception-desks/"
+  }
+ ],
+ "sku": "ROF00-42877",
+ "price_min": 854.0,
+ "price_max": 854.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RC1809-1000x813-1.webp",
+   "thumb": "/assets/images/products/2025/02/RC1809-1000x813-1-300.webp",
+   "alt": "RC1809-1000×813-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RC1809-2-1000x698-1.webp",
+   "thumb": "/assets/images/products/2025/02/RC1809-2-1000x698-1-300.webp",
+   "alt": "RC1809-2-1000×698-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RC1809-3-1000x693-1.webp",
+   "thumb": "/assets/images/products/2025/02/RC1809-3-1000x693-1-300.webp",
+   "alt": "RC1809-3-1000×693-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RC1809-4-847x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/RC1809-4-847x1000-1-300.webp",
+   "alt": "RC1809-4-847×1000-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Reception Counter | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

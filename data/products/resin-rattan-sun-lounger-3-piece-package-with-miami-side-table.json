@@ -1,0 +1,130 @@
+{
+ "id": 60443,
+ "handle": "resin-rattan-sun-lounger-3-piece-package-with-miami-side-table",
+ "title": "Resin Rattan Sun Lounger 3 Piece Package with Miami Side Table",
+ "type": "variable",
+ "body_html": "<p>Indulge in European elegance with our Resin Rattan Sun Lounger 3 Piece Package, including a Tequila Side Table. Crafted by Siesta, this set boasts high-quality polypropylene reinforced with fiber glass, ensuring unmatched durability that won&#8217;t unravel or rust.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nWill not unravel or rust<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\nContain 20% recycled content<br>\nStocked In: Anthracite &#8211; Chocolate &#8211; White<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nPackage Includes 2x Fiji Sunlounger &amp; 1x Tequila Side Table<br>\nSUNLOUNGER<br>\n3 year warranty<br>\n5 position back rest<br>\nHidden wheels and non slip feet<br>\nFully weatherproof<br>\nStackable<br>\nDimensions 440H x 1870D x 730W<br>\nUnit weight: 14kg<br>\nSWL: 150kg<br>\nSIDE TABLE<br>\n5 year warranty<br>\nOverall dimensions: 450H x 450D x 450W<br>\nUnit weight: 2.5kg<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32493",
+ "price_min": 1160.0,
+ "price_max": 1160.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75832,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32493",
+   "image": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75833,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32493",
+   "image": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-brown-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75834,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32493",
+   "image": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/014-fiji-ml-sidetable.webp",
+   "thumb": "/assets/images/products/2025/02/014-fiji-ml-sidetable-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-brown-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-brown-front-side-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-side-table-brown-front-side-4.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-side-table-brown-front-side-4-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-darkgrey-front-side-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-side-table-darkgrey-front-side-4.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-side-table-darkgrey-front-side-4-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-white-front-side-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-side-table-white-front-side-4.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-side-table-white-front-side-4-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-stack.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-resin-rattan-fiji-sunlounger-stack-300.webp",
+   "alt": "resin rattan sun lounger 3 piece package with tequila side table"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Resin Rattan Sun Lounger 3 Piece Package with Miami Side Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

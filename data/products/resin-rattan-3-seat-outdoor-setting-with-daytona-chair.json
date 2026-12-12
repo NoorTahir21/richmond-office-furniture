@@ -1,0 +1,115 @@
+{
+ "id": 60452,
+ "handle": "resin-rattan-3-seat-outdoor-setting-with-daytona-chair",
+ "title": "Resin Rattan 3 Seat Outdoor Setting with Daytona Chair",
+ "type": "variable",
+ "body_html": "<p>Elevate your outdoor space with our Resin Rattan 3 Seat Outdoor Setting featuring the stylish Daytona Chair. The set includes three Daytona Chairs and one Tequila Lounge Table, creating an inviting atmosphere for relaxation. Backed by a 5-year warranty, this ensemble seamlessly blends European craftsmanship with top-tier materials, offering both style and durability for your outdoor spaces.</p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nWill not unravel or rust<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\nContain 20% recycled content<br>\n5 year warranty<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nSet Includes: 3x Daytona Chairs &amp; 1x Tequila Lounge Table<br>\nCHAIR</p>\n<p>Stocked In: Anthracite – Chocolate – White<br>\nSWL: 150kg<br>\nDimensions: 810H x 610D x 550W x 450 Seat Height<br>\nUnit weight: 3.5kg<br>\nStackable<br>\nLOUNGE TABLE</p>\n<p>Stocked In: Anthracite – Chocolate – White<br>\nDimensions: 450H x 530D x 920W<br>\nUnit weight: 4.6kg<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32509",
+ "price_min": 738.0,
+ "price_max": 738.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75917,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 738.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32509",
+   "image": "/assets/images/products/2025/02/resin-rattan-outdoor-daytona-chair-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75918,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 738.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32509",
+   "image": "/assets/images/products/2025/02/resin-rattan-outdoor-daytona-chair-brown-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75919,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 738.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32509",
+   "image": "/assets/images/products/2025/02/resin-rattan-outdoor-daytona-chair-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/115-daytona-ml-table.webp",
+   "thumb": "/assets/images/products/2025/02/115-daytona-ml-table-300.webp",
+   "alt": "resin rattan 3 seat outdoor setting with daytona chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-brown-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-brown-front-side-300.webp",
+   "alt": "resin rattan 3 seat outdoor setting with daytona chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-darkgrey-front-side-300.webp",
+   "alt": "resin rattan 3 seat outdoor setting with daytona chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-white-front-side-300.webp",
+   "alt": "resin rattan 3 seat outdoor setting with daytona chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-outdoor-daytona-chair-stack.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-outdoor-daytona-chair-stack-300.webp",
+   "alt": "resin rattan 3 seat outdoor setting with daytona chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Resin Rattan 3 Seat Outdoor Setting with Daytona Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

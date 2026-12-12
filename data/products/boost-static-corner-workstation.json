@@ -1,0 +1,824 @@
+{
+ "id": 58681,
+ "handle": "boost-static-corner-workstation",
+ "title": "Boost Static Corner Workstation",
+ "type": "variable",
+ "body_html": "<h2>Description</h2>\n<p>The Rapidline Boost Static Corner Workstation, a reliable and stylish fixed-height desk that perfectly complements the Boost+ range. Designed to meet your workspace needs, this workstation combines functionality, durability, and a sleek aesthetic.</p>\n<p>The E0 Rated 25mm thick table top, finished in Natural Oak or White with rigid edging, not only adds a touch of elegance but also ensures durability and resistance to wear and tear. The 50mm D scallop cut out to the rear provides convenient cable management, keeping your workspace organised and clutter-free.</p>\n<p>The underframe, finished in a powder coat, offers stability and a modern look, seamlessly integrating with your office decor. With a 10-year warranty, you can trust in the quality and longevity of this workstation.</p>\n<p>Additional items are also available to enhance your workspace, including a cable tray complete with power and data punch-outs, ensuring efficient connectivity. Plus, a 30mm thick pinnable privacy screen adds privacy and versatility to your workstation.</p>\n<h2><strong>Product Features</strong></h2>\n<ul>\n<li>E0 Rated 25mm T Table Top Finished In Natural Oak With Rigid Edging &amp; 80mm Dia Cable Entry With Cover</li>\n<li>Frame Height: 705mm ( Without Table Top )</li>\n<li>Adjustable Leveling Feet</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_boost_static_corner_workstation_pdf.pdf\" title=\"assembly instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/boost-static-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "office-desks",
+  "office-furniture"
+ ],
+ "categories": [
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "office-furniture",
+   "title": "Office Furniture",
+   "url": "/product-category/office-furniture/"
+  }
+ ],
+ "sku": "ROF00-29301",
+ "price_min": 713.0,
+ "price_max": 1164.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 1500mm",
+    "1500 x 1800mm",
+    "1800 x 1800mm"
+   ]
+  },
+  {
+   "name": "Color",
+   "values": [
+    "Black Satin Frame / Natural Oak Top",
+    "Black Satin Frame / White Top",
+    "White Satin Frame / Natural Oak Top",
+    "White Satin Frame / White Top"
+   ]
+  },
+  {
+   "name": "Optional Extra",
+   "values": [
+    "Add Cable Tray",
+    "Add Cable Tray and Screen",
+    "Add Screen",
+    "No Optional Extra"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74480,
+   "title": "1500 x 1500mm / White Satin Frame / White Top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / White Top",
+    "No Optional Extra"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74481,
+   "title": "1500 x 1500mm / White Satin Frame / White Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / White Top",
+    "Add Cable Tray"
+   ],
+   "price": 854.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74482,
+   "title": "1500 x 1500mm / White Satin Frame / White Top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / White Top",
+    "Add Screen"
+   ],
+   "price": 990.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74483,
+   "title": "1500 x 1500mm / White Satin Frame / White Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / White Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74484,
+   "title": "1500 x 1500mm / Black Satin Frame / White Top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / White Top",
+    "No Optional Extra"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74485,
+   "title": "1500 x 1500mm / Black Satin Frame / White Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / White Top",
+    "Add Cable Tray"
+   ],
+   "price": 854.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74486,
+   "title": "1500 x 1500mm / Black Satin Frame / White Top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / White Top",
+    "Add Screen"
+   ],
+   "price": 990.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74487,
+   "title": "1500 x 1500mm / Black Satin Frame / White Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / White Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74488,
+   "title": "1500 x 1500mm / White Satin Frame / Natural Oak Top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / Natural Oak Top",
+    "No Optional Extra"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74489,
+   "title": "1500 x 1500mm / White Satin Frame / Natural Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 854.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74490,
+   "title": "1500 x 1500mm / White Satin Frame / Natural Oak Top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Screen"
+   ],
+   "price": 990.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74491,
+   "title": "1500 x 1500mm / White Satin Frame / Natural Oak Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74492,
+   "title": "1500 x 1500mm / Black Satin Frame / Natural Oak Top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / Natural Oak Top",
+    "No Optional Extra"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74493,
+   "title": "1500 x 1500mm / Black Satin Frame / Natural Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 854.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74494,
+   "title": "1500 x 1500mm / Black Satin Frame / Natural Oak Top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Screen"
+   ],
+   "price": 990.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74495,
+   "title": "1500 x 1500mm / Black Satin Frame / Natural Oak Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74496,
+   "title": "1500 x 1800mm / White Satin Frame / White Top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / White Top",
+    "No Optional Extra"
+   ],
+   "price": 739.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74497,
+   "title": "1500 x 1800mm / White Satin Frame / White Top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / White Top",
+    "Add Cable Tray"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74498,
+   "title": "1500 x 1800mm / White Satin Frame / White Top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / White Top",
+    "Add Screen"
+   ],
+   "price": 1032.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74499,
+   "title": "1500 x 1800mm / White Satin Frame / White Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / White Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1157.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74500,
+   "title": "1500 x 1800mm / Black Satin Frame / White Top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / White Top",
+    "No Optional Extra"
+   ],
+   "price": 739.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74501,
+   "title": "1500 x 1800mm / Black Satin Frame / White Top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / White Top",
+    "Add Cable Tray"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74502,
+   "title": "1500 x 1800mm / Black Satin Frame / White Top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / White Top",
+    "Add Screen"
+   ],
+   "price": 1032.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74503,
+   "title": "1500 x 1800mm / Black Satin Frame / White Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / White Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1157.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74504,
+   "title": "1500 x 1800mm / White Satin Frame / Natural Oak Top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "No Optional Extra"
+   ],
+   "price": 739.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74505,
+   "title": "1500 x 1800mm / White Satin Frame / Natural Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74506,
+   "title": "1500 x 1800mm / White Satin Frame / Natural Oak Top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Screen"
+   ],
+   "price": 1032.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74507,
+   "title": "1500 x 1800mm / White Satin Frame / Natural Oak Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1157.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74508,
+   "title": "1500 x 1800mm / Black Satin Frame / Natural Oak Top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "No Optional Extra"
+   ],
+   "price": 739.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74509,
+   "title": "1500 x 1800mm / Black Satin Frame / Natural Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74510,
+   "title": "1500 x 1800mm / Black Satin Frame / Natural Oak Top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Screen"
+   ],
+   "price": 1032.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74511,
+   "title": "1500 x 1800mm / Black Satin Frame / Natural Oak Top / Add Cable Tray and Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1157.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74512,
+   "title": "1800 x 1800mm / White Satin Frame / White Top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / White Top",
+    "No Optional Extra"
+   ],
+   "price": 747.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74513,
+   "title": "1800 x 1800mm / White Satin Frame / White Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / White Top",
+    "Add Cable Tray"
+   ],
+   "price": 903.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74514,
+   "title": "1800 x 1800mm / White Satin Frame / White Top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / White Top",
+    "Add Screen"
+   ],
+   "price": 1039.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74515,
+   "title": "1800 x 1800mm / White Satin Frame / White Top / Add Cable Tray and Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / White Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74516,
+   "title": "1800 x 1800mm / Black Satin Frame / White Top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / White Top",
+    "No Optional Extra"
+   ],
+   "price": 747.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74517,
+   "title": "1800 x 1800mm / Black Satin Frame / White Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / White Top",
+    "Add Cable Tray"
+   ],
+   "price": 903.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74518,
+   "title": "1800 x 1800mm / Black Satin Frame / White Top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / White Top",
+    "Add Screen"
+   ],
+   "price": 1039.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74519,
+   "title": "1800 x 1800mm / Black Satin Frame / White Top / Add Cable Tray and Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / White Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74520,
+   "title": "1800 x 1800mm / White Satin Frame / Natural Oak Top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "No Optional Extra"
+   ],
+   "price": 747.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74521,
+   "title": "1800 x 1800mm / White Satin Frame / Natural Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 903.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74522,
+   "title": "1800 x 1800mm / White Satin Frame / Natural Oak Top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Screen"
+   ],
+   "price": 1039.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74523,
+   "title": "1800 x 1800mm / White Satin Frame / Natural Oak Top / Add Cable Tray and Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White Satin Frame / Natural Oak Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74524,
+   "title": "1800 x 1800mm / Black Satin Frame / Natural Oak Top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "No Optional Extra"
+   ],
+   "price": 747.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnr1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74525,
+   "title": "1800 x 1800mm / Black Satin Frame / Natural Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 903.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74526,
+   "title": "1800 x 1800mm / Black Satin Frame / Natural Oak Top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Screen"
+   ],
+   "price": 1039.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrws1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 74527,
+   "title": "1800 x 1800mm / Black Satin Frame / Natural Oak Top / Add Cable Tray and Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black Satin Frame / Natural Oak Top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1164.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29301",
+   "image": "/assets/images/products/2025/02/sbcnrwsct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/sbcnr1p1818-nwws-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnr1p1818-nwws-1000x750-1-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrwsct1p1818-nobl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrwsct1p1818-nobl-1000x750-1-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrws1p1818-nobl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrws1p1818-nobl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrct1p1818-nobl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrct1p1818-nobl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnr1p1818-nows-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnr1p1818-nows-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrct1p1818-nows-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrct1p1818-nows-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrws1p1818-nows-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrws1p1818-nows-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrwsct1p1818-nows-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrwsct1p1818-nows-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnr1p1818-nobl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnr1p1818-nobl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwbl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwbl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrws1p1818-nwbl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrws1p1818-nwbl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrct1p1818-nwbl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrct1p1818-nwbl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnr1p1818-nwbl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnr1p1818-nwbl-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwws-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrwsct1p1818-nwws-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrws1p1818-nwws-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrws1p1818-nwws-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sbcnrct1p1818-nwws-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/sbcnrct1p1818-nwws-1000x750-1-300x300.png-300.webp",
+   "alt": "boost static corner workstation"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Boost Static Corner Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

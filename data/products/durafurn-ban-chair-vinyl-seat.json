@@ -1,0 +1,157 @@
+{
+ "id": 64150,
+ "handle": "durafurn-ban-chair-vinyl-seat",
+ "title": "Durafurn Ban Chair Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Durafurn Ban Chair Vinyl Seat is manufactured using a solid European beech wood frame. It is a chair designed to withstand commercial use.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Suitable for indoor commercial use only</li>\n<li data-mce-fragment=\"1\">Seat: Quality foam and black vinyl</li>\n<li data-mce-fragment=\"1\">Frame: Quality stain finish solid European beech</li>\n<li data-mce-fragment=\"1\">Dimensions: 500W x 600D x 805H x 490 Seat Height (Approximately)</li>\n<li data-mce-fragment=\"1\">Unit Weight: 7.5kg (Approximately)</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">Supplied assembled</li>\n<li data-mce-fragment=\"1\">Stocked In: Chocolate, Natural</li>\n<li data-mce-fragment=\"1\">Matching Products: Ban Barstool &#8211; Vinyl Seat</li>\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Huge range of frame colours &amp; fabric/vinyl options available for custom orders</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-36865",
+ "price_min": 275.0,
+ "price_max": 275.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Frame",
+    "Oak Frame"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64183,
+   "title": "Oak Frame",
+   "options": [
+    "Oak Frame"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36866",
+   "image": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-frontsideright.webp",
+   "available": true
+  },
+  {
+   "id": 64184,
+   "title": "Black Frame",
+   "options": [
+    "Black Frame"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36868",
+   "image": "/assets/images/products/2025/02/BanChairBlack.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-frontsideright.webp",
+   "thumb": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-frontsideright-300.webp",
+   "alt": "banchair-naturalframe-blackvinylseat-frontsideright.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-sideright.webp",
+   "thumb": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-sideright-300.webp",
+   "alt": "banchair-naturalframe-blackvinylseat-sideright.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-backsideright.webp",
+   "thumb": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-backsideright-300.webp",
+   "alt": "banchair-naturalframe-blackvinylseat-backsideright.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-back.webp",
+   "thumb": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-back-300.webp",
+   "alt": "banchair-naturalframe-blackvinylseat-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-frontsideleft.webp",
+   "thumb": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-frontsideleft-300.webp",
+   "alt": "banchair-naturalframe-blackvinylseat-frontsideleft.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-front.webp",
+   "thumb": "/assets/images/products/2025/02/banchair-naturalframe-blackvinylseat-front-300.webp",
+   "alt": "banchair-naturalframe-blackvinylseat-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairBlack.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairBlack-300.webp",
+   "alt": "BanChairBlack.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairblackside.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairblackside-300.webp",
+   "alt": "BanChairblackside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairblackbackangle.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairblackbackangle-300.webp",
+   "alt": "BanChairblackbackangle.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairblackback.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairblackback-300.webp",
+   "alt": "BanChairblackback.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairblackfront.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairblackfront-300.webp",
+   "alt": "BanChairblackfront.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairblackangle.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairblackangle-300.webp",
+   "alt": "BanChairblackangle.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairPair.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairPair-300.webp",
+   "alt": "BanChairPair.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairinsitu1.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairinsitu1-300.webp",
+   "alt": "BanChairinsitu1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairinsitu2.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairinsitu2-300.webp",
+   "alt": "BanChairinsitu2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BanChairinsitu.webp",
+   "thumb": "/assets/images/products/2025/02/BanChairinsitu-300.webp",
+   "alt": "BanChairinsitu.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Ban Chair Vinyl Seat | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Ban Chair is an exquisite seating experience crafted in Europe, featuring a solid European beech wood frame, quality foam, and vinyl upholstery."
+ }
+}

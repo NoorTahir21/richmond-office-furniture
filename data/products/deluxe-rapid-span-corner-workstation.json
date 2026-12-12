@@ -1,0 +1,460 @@
+{
+ "id": 61117,
+ "handle": "deluxe-rapid-span-corner-workstation",
+ "title": "Deluxe Rapid Span Corner Workstation",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p class=\"p1\">Deluxe Rapid Span is a 750mm Deep desk top in Natural Oak or White finish. Tops match with Deluxe Infinity Storage.</p>\n<p class=\"p1\">The Span range of desking can be configured in back to back desk layouts and pods of workstations as well as stand alone desks.</p>\n<p class=\"p1\"><strong>Product Features</strong></p>\n<ul>\n<li>Sturdy powdercoated frame and legs</li>\n<li>Comes with metal perforated modesty panel</li>\n<li>Range of sizes to choose from to suit your space</li>\n<li>E0 Melamine top</li>\n<li>750mm Deep top for more workspace</li>\n<li>1 x Cable entry hole in corner of top</li>\n<li>Adjustable feet</li>\n<li>Use with Deluxe Infinity storage. See Similar or Matching items tab below</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_deluxe_rapid_span_corner_workstation_assembly_instructions_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/deluxe-rapid-span-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "l-shaped-desks",
+  "office-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-33485",
+ "price_min": 420.0,
+ "price_max": 477.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 1500mm",
+    "1800 x 1200mm",
+    "1800 x 1500mm",
+    "1800 x 1800mm"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Silver",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61138,
+   "title": "1800 x 1200mm / Oak / Black",
+   "options": [
+    "1800 x 1200mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33486",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61139,
+   "title": "1800 x 1200mm / Oak / Silver",
+   "options": [
+    "1800 x 1200mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33488",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61140,
+   "title": "1800 x 1200mm / Oak / White",
+   "options": [
+    "1800 x 1200mm",
+    "Oak",
+    "White"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33490",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61141,
+   "title": "1800 x 1200mm / White / Black",
+   "options": [
+    "1800 x 1200mm",
+    "White",
+    "Black"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33492",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000x584-1.webp",
+   "available": true
+  },
+  {
+   "id": 61142,
+   "title": "1800 x 1200mm / White / Silver",
+   "options": [
+    "1800 x 1200mm",
+    "White",
+    "Silver"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33494",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000x577-1.webp",
+   "available": true
+  },
+  {
+   "id": 61143,
+   "title": "1800 x 1200mm / White / White",
+   "options": [
+    "1800 x 1200mm",
+    "White",
+    "White"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33496",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000x672-1.webp",
+   "available": true
+  },
+  {
+   "id": 61144,
+   "title": "1500 x 1500mm / Oak / Black",
+   "options": [
+    "1500 x 1500mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33498",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61145,
+   "title": "1500 x 1500mm / Oak / Silver",
+   "options": [
+    "1500 x 1500mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33500",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61146,
+   "title": "1500 x 1500mm / Oak / White",
+   "options": [
+    "1500 x 1500mm",
+    "Oak",
+    "White"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33502",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61147,
+   "title": "1500 x 1500mm / White / Black",
+   "options": [
+    "1500 x 1500mm",
+    "White",
+    "Black"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33504",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000x584-1.webp",
+   "available": true
+  },
+  {
+   "id": 61148,
+   "title": "1500 x 1500mm / White / Silver",
+   "options": [
+    "1500 x 1500mm",
+    "White",
+    "Silver"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33506",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000x577-1.webp",
+   "available": true
+  },
+  {
+   "id": 61149,
+   "title": "1500 x 1500mm / White / White",
+   "options": [
+    "1500 x 1500mm",
+    "White",
+    "White"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33508",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000x672-1.webp",
+   "available": true
+  },
+  {
+   "id": 61150,
+   "title": "1800 x 1500mm / Oak / Black",
+   "options": [
+    "1800 x 1500mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33510",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61151,
+   "title": "1800 x 1500mm / Oak / Silver",
+   "options": [
+    "1800 x 1500mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33512",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61152,
+   "title": "1800 x 1500mm / Oak / White",
+   "options": [
+    "1800 x 1500mm",
+    "Oak",
+    "White"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33514",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61154,
+   "title": "1800 x 1500mm / White / Black",
+   "options": [
+    "1800 x 1500mm",
+    "White",
+    "Black"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33516",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000x584-1.webp",
+   "available": true
+  },
+  {
+   "id": 61155,
+   "title": "1800 x 1500mm / White / Silver",
+   "options": [
+    "1800 x 1500mm",
+    "White",
+    "Silver"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33518",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000x577-1.webp",
+   "available": true
+  },
+  {
+   "id": 61156,
+   "title": "1800 x 1500mm / White / White",
+   "options": [
+    "1800 x 1500mm",
+    "White",
+    "White"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33520",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000x672-1.webp",
+   "available": true
+  },
+  {
+   "id": 61157,
+   "title": "1800 x 1800mm / Oak / Black",
+   "options": [
+    "1800 x 1800mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33522",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61158,
+   "title": "1800 x 1800mm / Oak / Silver",
+   "options": [
+    "1800 x 1800mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33524",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61159,
+   "title": "1800 x 1800mm / Oak / White",
+   "options": [
+    "1800 x 1800mm",
+    "Oak",
+    "White"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33526",
+   "image": "/assets/images/products/2025/02/RSCWS151575M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61160,
+   "title": "1800 x 1800mm / White / Black",
+   "options": [
+    "1800 x 1800mm",
+    "White",
+    "Black"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33528",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000x584-1.webp",
+   "available": true
+  },
+  {
+   "id": 61161,
+   "title": "1800 x 1800mm / White / Silver",
+   "options": [
+    "1800 x 1800mm",
+    "White",
+    "Silver"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33530",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000x577-1.webp",
+   "available": true
+  },
+  {
+   "id": 61162,
+   "title": "1800 x 1800mm / White / White",
+   "options": [
+    "1800 x 1800mm",
+    "White",
+    "White"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33532",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000x672-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RSCWS151575M-BNO-1000x851-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS151575M-BNO-1000x851-1-300.webp",
+   "alt": "RSCWS151575M-BNO-1000×851-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000x584-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000x584-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-White-top-with-Black-Frame-GMP3-BL-6-1000×584-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS151575M-SNO-1000x851-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS151575M-SNO-1000x851-1-300.webp",
+   "alt": "RSCWS151575M-SNO-1000×851-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000x577-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000x577-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-White-Span-Leg-Silver-RSCWS18187-SW-1000×577-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS151575M-WNO-1000x851-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS151575M-WNO-1000x851-1-300.webp",
+   "alt": "RSCWS151575M-WNO-1000×851-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000x672-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000x672-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-White-White-Span-Leg1-RSCWS18187-WW-1-1000×672-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe Rapid Span Corner Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

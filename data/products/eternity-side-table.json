@@ -1,0 +1,152 @@
+{
+ "id": 64269,
+ "handle": "eternity-side-table",
+ "title": "Eternity Side Table",
+ "type": "variable",
+ "body_html": "<p>The Eternity side table features a powder coat cantilever frame in black or white that slides conveniently under lounges or sofas.</p>\n<p>Available with White or Natural Oak top to match our existing Eternity and Infinity ranges</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Powdercoated Frame</li>\n<li>Mix and Match Black and White frames</li>\n<li>Natural Oak or Natural White tops</li>\n<li class=\"p1\">Slides under lounges and sofas</li>\n<li class=\"p2\">Convenient surface for lounges</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/eternity-side-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_eternity_side_table_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "side-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "side-tables",
+   "title": "Side Tables",
+   "url": "/product-category/tables/side-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-37001",
+ "price_min": 113.0,
+ "price_max": 113.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64315,
+   "title": "White / Natural Oak",
+   "options": [
+    "White",
+    "Natural Oak"
+   ],
+   "price": 113.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37002",
+   "image": "/assets/images/products/2025/02/Eternitysidetablefrontwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 64316,
+   "title": "White / White",
+   "options": [
+    "White",
+    "White"
+   ],
+   "price": 113.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37004",
+   "image": "/assets/images/products/2025/02/Eternitysidetablefrontwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 64323,
+   "title": "Black / Natural Oak",
+   "options": [
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 113.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37006",
+   "image": "/assets/images/products/2025/02/Eternitysidetablefrontblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 64324,
+   "title": "Black / White",
+   "options": [
+    "Black",
+    "White"
+   ],
+   "price": 113.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37008",
+   "image": "/assets/images/products/2025/02/Eternitysidetablefrontblackwhite.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetablefrontwhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetablefrontwhiteoak-300.webp",
+   "alt": "Eternitysidetablefrontwhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetablewhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetablewhiteoak-300.webp",
+   "alt": "Eternitysidetablewhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetablefrontblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetablefrontblackoak-300.webp",
+   "alt": "Eternitysidetablefrontblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetableblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetableblackoak-300.webp",
+   "alt": "Eternitysidetableblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetablefrontblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetablefrontblackwhite-300.webp",
+   "alt": "Eternitysidetablefrontblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetableblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetableblackwhite-300.webp",
+   "alt": "Eternitysidetableblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetablefrontwhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetablefrontwhitewhite-300.webp",
+   "alt": "Eternitysidetablefrontwhitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitysidetablewhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitysidetablewhitewhite-300.webp",
+   "alt": "Eternitysidetablewhitewhite.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Side Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

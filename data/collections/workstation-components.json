@@ -1,0 +1,19 @@
+{
+ "handle": "workstation-components",
+ "title": "Workstation Components",
+ "url": "/product-category/workstations/workstation-components/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/workstation-components-150x150-1.webp",
+ "parent": {
+  "handle": "workstations",
+  "title": "Workstations",
+  "url": "/product-category/workstations/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Workstation Components - Richmond Office Furniture",
+  "description": "Shop Workstation Components at Richmond Office Furniture. Browse a wide range of Workstation Components for all your office needs. Quality, style, and great prices."
+ }
+}

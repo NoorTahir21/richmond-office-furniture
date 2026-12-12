@@ -1,0 +1,68 @@
+{
+ "id": 62169,
+ "handle": "capri-1-seater",
+ "title": "Capri 1 Seater",
+ "type": "simple",
+ "body_html": "<p><strong>Product Description</strong></p>\n<p>Enhance your reception area with this timeless design. The Capri 1 is a single-seat lounge chair, ideal for Reception areas or Executive offices. It offers long-lasting support and comfort through its durable plywood frame and black powdercoat steel base.</p>\n<p>It is backed by a 3-year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li class=\"p1\">Robust Steel Base Finished In Black Powdercoat</li>\n<li class=\"p1\">Seat Inner Made with Larchwood bracket and 12mm Plywood</li>\n<li class=\"p1\">Serpentine Spring, 4*50 Rubber Banding &amp; High-Density Foam</li>\n<li>High-Quality Fabric Upholstery Craftsmanship</li>\n<li>Up to 150kg weight rating</li>\n<li>3-year warranty on fabric</li>\n<li>10-year warranty on frame</li>\n<li>Overall 746mm W x 750mm D x 830mm H</li>\n<li>Fully Assembled</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_capri1_lg.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/product/capri-1-seater-lounge/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-34531",
+ "price_min": 915.0,
+ "price_max": 915.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/F376-1-seater.V2.webp",
+   "thumb": "/assets/images/products/2025/02/F376-1-seater.V2-300.webp",
+   "alt": "F376-1-seater.V2.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Capri 1 Seater | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

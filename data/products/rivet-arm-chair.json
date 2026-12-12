@@ -1,0 +1,82 @@
+{
+ "id": 68909,
+ "handle": "rivet-arm-chair",
+ "title": "Rivet Arm Chair",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rivet arm chair comes with quality stainless steel frame and thick padded upholstery, use in reception or commercial lounge areas.</p>\n<p><strong>Rivet Features</strong></p>\n<ul>\n<li>Stainless steel frame</li>\n<li>Solid timber inner frame</li>\n<li>High density foam</li>\n<li>Suitable for indoor use only</li>\n<li>Optional 1 or 2 seater</li>\n<li>Available in black PU only</li>\n<li>5 Year structural warranty</li>\n<li>Weight limit is 130kg per seat</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-42275",
+ "price_min": 329.0,
+ "price_max": 329.0,
+ "compare_at_price": 354.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RIVET-1.webp",
+   "thumb": "/assets/images/products/2025/02/RIVET-1-300.webp",
+   "alt": "RIVET-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RIVET-1_front_view.webp",
+   "thumb": "/assets/images/products/2025/02/RIVET-1_front_view-300.webp",
+   "alt": "RIVET-1_front_view.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RIVET-1_back_view.webp",
+   "thumb": "/assets/images/products/2025/02/RIVET-1_back_view-300.webp",
+   "alt": "RIVET-1_back_view.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RIVERT_SETTINGS_2.webp",
+   "thumb": "/assets/images/products/2025/02/RIVERT_SETTINGS_2-300.webp",
+   "alt": "RIVERT_SETTINGS_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RIVET-1_With_dimension.webp",
+   "thumb": "/assets/images/products/2025/02/RIVET-1_With_dimension-300.webp",
+   "alt": "RIVET-1_With_dimension.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rivet Arm Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

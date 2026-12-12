@@ -1,0 +1,66 @@
+{
+ "id": 68237,
+ "handle": "venus-ottoman",
+ "title": "Venus Ottoman",
+ "type": "simple",
+ "body_html": "<p>Add this ottoman to your Venus reception suite. Use as footstool or table. Button finish to black PU, easy clean upholstery. Stainless steel under frame and legs.</p>\n<p>Backed by a 3 year warranty.</p>\n<div><a href=\"https://cdn.shopify.com/s/files/1/1794/5349/files/Venus_Lounges_Spec._Sheet_0.pdf?2756604159196922706\" rel=\"noopener\" target=\"_blank\">Download Spec Sheet</a></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "ottomans",
+  "ottomans-sofas-lounges",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "ottomans",
+   "title": "Ottomans",
+   "url": "/product-category/chairs/ottomans/"
+  },
+  {
+   "handle": "ottomans-sofas-lounges",
+   "title": "Ottomans",
+   "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-41655",
+ "price_min": 262.0,
+ "price_max": 262.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/venus-ottoman-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/venus-ottoman-300x300.png-300.webp",
+   "alt": "venus ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/venus-ottoman-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/venus-ottoman-2-300x300.png-300.webp",
+   "alt": "venus ottoman"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Venus Ottoman - Office Furniture Melbourne",
+  "description": "The Venus Ottoman can be added to your reception suite. Use as footstool or table. Button finish & stainless steel underframe & legs."
+ }
+}

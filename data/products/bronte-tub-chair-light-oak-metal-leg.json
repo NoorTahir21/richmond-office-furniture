@@ -1,0 +1,200 @@
+{
+ "id": 64791,
+ "handle": "bronte-tub-chair-light-oak-metal-leg",
+ "title": "Bronte Tub Chair Light Oak Metal Leg",
+ "type": "variable",
+ "body_html": "<p>Product Details</p>\n<p>Frame: Mild steel<br>\nColours: Light oak veneer<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p>Other Information</p>\n<p>Warwick fabrics<br>\n100% polyester<br>\nMartindale rub test : (ISO 12947-2) 100,000 cycles<br>\nFiaa care label #3<br>\nFire tested<br>\nFully welded metal shell frame with moulded foam shell<br>\nTaper legs top D38mm bottom D20mm<br>\nReinforced welds on leg frame top cross bars</p>\n<div>\n<div class=\"stk-techsheets-cont\">\n<div class=\"stk-techsheets\">\n<div class=\"stk-techsheet\"></div>\n</div>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-38101",
+ "price_min": 352.0,
+ "price_max": 400.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Charcoal Vinyl",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64829,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38102",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64830,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38104",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64831,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38106",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 64832,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38108",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-denim-min.webp",
+   "available": true
+  },
+  {
+   "id": 64834,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38112",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64835,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38114",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64836,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38116",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64837,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38118",
+   "image": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-pelle-sage.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-steel-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-black-vinyl-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-charcoal-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-charcoal-vinyl-300x300.png-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-steel-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-pelle-navy.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-pelle-navy-300x300.png-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-denim-min.webp",
+   "thumb": "/assets/images/products/2025/02/bronte-tub-light-oak-frame-gravity-denim-min-300x300.png-300.webp",
+   "alt": "bronte tub chair light oak metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bronte Tub Chair Light Oak Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

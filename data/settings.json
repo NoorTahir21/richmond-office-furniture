@@ -1,0 +1,80 @@
+{
+  "site_name": "Richmond Office Furniture",
+  "logo": "/assets/images/site/richmond-logo.webp",
+  "logo_alt": "Richmond Office Furniture",
+  "announcement": {
+    "text": "Premium Quality & 100% Satisfaction Guaranteed |Over 45 Years In Supplying Commercial Furniture|",
+    "highlight": " Trusted & Backed With 5 Star Customer Reviews"
+  },
+  "email": "info@richmondofficefurniture.com.au",
+  "phone": "0459431767",
+  "quote_url": "/request-a-quote/",
+  "account_url": "/my-account/",
+  "cart_url": "/cart/",
+  "social": [
+    {
+      "name": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/melbournefurniture/"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/richmondofficefurniture/?hl=en"
+    }
+  ],
+  "footer": {
+    "tagline": "Sign up to keep up to date on future deals",
+    "locations_title": "Warehouse Locations",
+    "locations": [
+      "Eastern Creek, New South Wales",
+      "Laverton North, Victoria",
+      "Brendale, Queensland",
+      "Woodville North, South Australia",
+      "Wangara, Western Australia"
+    ],
+    "contact_title": "Contact Info",
+    "contact_lines": [
+      {
+        "bold": true,
+        "text": "VIC: Head Office (No Showroom) Unit 2, 366 Church Street, Richmond, 3121"
+      },
+      {
+        "bold": true,
+        "text": "Showroom: (By appointment only) - 95 Queen Street, Melbourne, 3000"
+      },
+      {
+        "bold": true,
+        "text": "Head Office: 0459 431 767"
+      },
+      {
+        "bold": true,
+        "text": "Email: info@richmondofficefurniture.com.au"
+      },
+      {
+        "bold": true,
+        "text": "Sales: 0426 803 121"
+      },
+      {
+        "bold": true,
+        "text": "Email: adam@richmondofficefurniture.com.au"
+      },
+      {
+        "bold": false,
+        "text": "ABN: 28 156 379 323"
+      }
+    ],
+    "copyright": "Copyright 2026 © Richmond Office furniture | Site by <a href=\"https://www.mitash.com/\" rel=\"noopener\">Wordpress Agency</a>",
+    "payment_icons": [
+      "visa",
+      "mastercard",
+      "amex",
+      "bank-transfer",
+      "paypal",
+      "stripe",
+      "apple-pay",
+      "google-pay"
+    ],
+    "agency_logo": "/assets/images/site/mitash-logo.webp"
+  }
+}

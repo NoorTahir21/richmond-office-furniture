@@ -1,0 +1,104 @@
+{
+ "id": 78729,
+ "handle": "neo-stacking-mesh-back-visitor-chair",
+ "title": "Neo Stacking Mesh Back Visitor Chair",
+ "type": "simple",
+ "body_html": "<p>The Neo Stacking Mesh Back Office Visitor Chair is the perfect seating solution for reception areas, meeting rooms, and collaborative spaces. Built with a strong square-tube metal frame finished in black powder coating, it offers long-lasting stability while maintaining a sleek, professional look. Designed for convenience, the Neo Chair is fully assembled and stackable for easy storage.</p>\n<p>Not available with arms<br>\nStackable<br>\nMaximum 5 chairs on floor<br>\nSquare tube<br>\nMesh back<br>\nPadded seat<br>\nBlack metal frame<br>\nAvailable in black only<br>\nMinor assembly required<br>\nSuitable for indoor use only<br>\n3 year warranty<br>\nWeight limit is 120kg</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "Neo",
+ "price_min": 110.0,
+ "price_max": 110.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-300x300.png-300.webp",
+   "alt": "neo stacking mesh back visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-2-300x300.png-300.webp",
+   "alt": "neo stacking mesh back visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-3-300x300.png-300.webp",
+   "alt": "neo stacking mesh back visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-4-300x300.png-300.webp",
+   "alt": "neo stacking mesh back visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-5-300x300.png-300.webp",
+   "alt": "neo stacking mesh back visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/neo-stacking-mesh-back-visitor-chair-6-300x300.png-300.webp",
+   "alt": "neo stacking mesh back visitor chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Neo Stacking Mesh Back Office Visitor Chair Melbourne Office Chairs",
+  "description": "Neo Stacking Mesh Back Office Visitor Chair is the perfect seating solution for reception areas, meeting rooms, and collaborative spaces."
+ }
+}

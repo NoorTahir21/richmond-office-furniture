@@ -1,0 +1,174 @@
+{
+ "id": 36928,
+ "handle": "evita-mesh-executive-chair",
+ "title": "Evita Mesh Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong><u>Evita-H/Evita-L Features</u></strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat depth</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable weight tension</li>\n<li>Adjustable arms</li>\n<li>Adjustable lumbar</li>\n<li>Adjustable headrest (high back only)</li>\n<li>Synchron mechanism with 3 locking positions</li>\n<li>700mm Aluminium base</li>\n<li>Moulded seat foam</li>\n<li>Korean mesh back</li>\n<li>Available in black only</li>\n<li>BIFMA tested</li>\n<li>5 Year Warranty</li>\n<li>Weight limit is 120kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-42385",
+ "price_min": 536.0,
+ "price_max": 607.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "High",
+    "Low"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 36965,
+   "title": "Low / No Send in Box",
+   "options": [
+    "Low",
+    "No Send in Box"
+   ],
+   "price": 536.0,
+   "compare_at_price": 578.0,
+   "sku": "ROF00-42386",
+   "image": "/assets/images/products/2025/02/Evita-L-B.webp",
+   "available": true
+  },
+  {
+   "id": 36966,
+   "title": "Low / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "Yes Pre Assemble"
+   ],
+   "price": 561.0,
+   "compare_at_price": 603.0,
+   "sku": "ROF00-42388",
+   "image": "/assets/images/products/2025/02/Evita-L-B.webp",
+   "available": true
+  },
+  {
+   "id": 36967,
+   "title": "High / No Send in Box",
+   "options": [
+    "High",
+    "No Send in Box"
+   ],
+   "price": 582.0,
+   "compare_at_price": 627.0,
+   "sku": "ROF00-42390",
+   "image": "/assets/images/products/2025/02/economic-chairs-2-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 36968,
+   "title": "High / Yes Pre Assemble",
+   "options": [
+    "High",
+    "Yes Pre Assemble"
+   ],
+   "price": 607.0,
+   "compare_at_price": 652.0,
+   "sku": "ROF00-42392",
+   "image": "/assets/images/products/2025/02/economic-chairs-2-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/economic-chairs-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/economic-chairs-2-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-2-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-3-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-4-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-5-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-6-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-7-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-8-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-9-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evita-mesh-executive-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evita-mesh-executive-chair-10-300x300.png-300.webp",
+   "alt": "evita mesh executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Evita Mesh Executive Chair – Fully Adjustable, 5 Yr Wty",
+  "description": "The Evita Mesh Executive Chair is $578.00–$677.00. Features fully adjustable comfort, Korean mesh back, and a 5-year warranty. Fast delivery. In stock."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "outdoor-stools",
+ "title": "Outdoor Stools",
+ "url": "/product-category/hospitality-furniture/outdoor-stools/",
+ "kind": "category",
+ "body_html": "",
+ "count": 32,
+ "image": "/assets/images/products/2026/01/outdoor-stools-1-150x150-1.webp",
+ "parent": {
+  "handle": "hospitality-furniture",
+  "title": "Hospitality Furniture",
+  "url": "/product-category/hospitality-furniture/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Outdoor Stools - Richmond Office Furniture",
+  "description": "Shop Outdoor Stools at Richmond Office Furniture. Browse a wide range of Outdoor Stools for all your office needs. Quality, style, and great prices."
+ }
+}

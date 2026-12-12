@@ -1,0 +1,199 @@
+{
+ "id": 65234,
+ "handle": "go-tambour-door-cupboard-1200mm-wide",
+ "title": "GO Tambour Door Cupboard 1200mm Wide",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Go Tambour door cupboard 1200mm wide needs no space to open doors, saving valuable floor space and can fit easily into a workstation layout with a range of heights and 2 widths to choose from.</p>\n<p>A range of accessories allows a full range of filing solutions.</p>\n<p>Fully riveted construction backed by a 10 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/go-tambour-door-cupboard-1200mm-w/?print-products=pdf\" title=\"Go Tambour Door Cupboard 1200mm W\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "storage",
+  "tambour-cabinets"
+ ],
+ "categories": [
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "tambour-cabinets",
+   "title": "Tambour Cabinets",
+   "url": "/product-category/storage/tambour-cabinets/"
+  }
+ ],
+ "sku": "ROF00-39449",
+ "price_min": 750.0,
+ "price_max": 1166.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1016mmH",
+    "1200mmH",
+    "1980mmH"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65263,
+   "title": "1016mmH / White",
+   "options": [
+    "1016mmH",
+    "White"
+   ],
+   "price": 750.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39450",
+   "image": "/assets/images/products/2025/02/GTD-1012-WC-Open-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 65264,
+   "title": "1016mmH / Black",
+   "options": [
+    "1016mmH",
+    "Black"
+   ],
+   "price": 750.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39452",
+   "image": "/assets/images/products/2025/02/GTD129-N-BL-8-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 65265,
+   "title": "1200mmH / White",
+   "options": [
+    "1200mmH",
+    "White"
+   ],
+   "price": 848.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39454",
+   "image": "/assets/images/products/2025/02/GTD129-WC-open_7e3727ff-cd51-41dc-bfd9-023e67528cfe.webp",
+   "available": true
+  },
+  {
+   "id": 65266,
+   "title": "1200mmH / Black",
+   "options": [
+    "1200mmH",
+    "Black"
+   ],
+   "price": 848.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39456",
+   "image": "/assets/images/products/2025/02/GTD129-N-BL-10-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 65267,
+   "title": "1980mmH / White",
+   "options": [
+    "1980mmH",
+    "White"
+   ],
+   "price": 1166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39458",
+   "image": "/assets/images/products/2025/02/GTD199-WC-664x1000_a8b61756-0c81-4153-a65b-55d53ada83ad.webp",
+   "available": true
+  },
+  {
+   "id": 65268,
+   "title": "1980mmH / Black",
+   "options": [
+    "1980mmH",
+    "Black"
+   ],
+   "price": 1166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39460",
+   "image": "/assets/images/products/2025/02/GTD199-N-BL-8-683x1024_2b8dcd88-6986-4082-845a-f15c4df33deb.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GTD-1012-WC-Open-1000x664_0727a188-13f6-441f-9d54-11afff894ddf.webp",
+   "thumb": "/assets/images/products/2025/02/GTD-1012-WC-Open-1000x664_0727a188-13f6-441f-9d54-11afff894ddf-300.webp",
+   "alt": "GTD-1012-WC-Open-1000x664_0727a188-13f6-441f-9d54-11afff894ddf.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD129-WC-open_7e3727ff-cd51-41dc-bfd9-023e67528cfe.webp",
+   "thumb": "/assets/images/products/2025/02/GTD129-WC-open_7e3727ff-cd51-41dc-bfd9-023e67528cfe-300.webp",
+   "alt": "GTD129-WC-open_7e3727ff-cd51-41dc-bfd9-023e67528cfe.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD199-WC-664x1000_a8b61756-0c81-4153-a65b-55d53ada83ad.webp",
+   "thumb": "/assets/images/products/2025/02/GTD199-WC-664x1000_a8b61756-0c81-4153-a65b-55d53ada83ad-300.webp",
+   "alt": "GTD199-WC-664x1000_a8b61756-0c81-4153-a65b-55d53ada83ad.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tambour-Door-Accessories-1000x609_c3e48ce0-e8af-4a28-870f-749bb828703d.webp",
+   "thumb": "/assets/images/products/2025/02/Tambour-Door-Accessories-1000x609_c3e48ce0-e8af-4a28-870f-749bb828703d-300.webp",
+   "alt": "Tambour-Door-Accessories-1000x609_c3e48ce0-e8af-4a28-870f-749bb828703d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD-Tambour-group-shot-WC-1000x664_e38043ff-ddaf-43b6-8ce4-c412e4816149.webp",
+   "thumb": "/assets/images/products/2025/02/GTD-Tambour-group-shot-WC-1000x664_e38043ff-ddaf-43b6-8ce4-c412e4816149-300.webp",
+   "alt": "GTD-Tambour-group-shot-WC-1000x664_e38043ff-ddaf-43b6-8ce4-c412e4816149.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GG12FF-ROLL-OUT-FRAME-1000x669_70c90ff3-0fc5-4d93-9f83-d72bdc7ebf0f.webp",
+   "thumb": "/assets/images/products/2025/02/GG12FF-ROLL-OUT-FRAME-1000x669_70c90ff3-0fc5-4d93-9f83-d72bdc7ebf0f-300.webp",
+   "alt": "GG12FF-ROLL-OUT-FRAME-1000x669_70c90ff3-0fc5-4d93-9f83-d72bdc7ebf0f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD129-N-BL-8-1024x1024_a00d9a41-36cd-40ca-87bb-7baeb97b5b07-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GTD129-N-BL-8-1024x1024_a00d9a41-36cd-40ca-87bb-7baeb97b5b07-300x300.png-300.webp",
+   "alt": "GTD129-N-BL-8-1024x1024_a00d9a41-36cd-40ca-87bb-7baeb97b5b07.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD129-N-BL-7-1024x1024_b11f98c3-fc8c-4522-9f6e-d679fdd233e8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GTD129-N-BL-7-1024x1024_b11f98c3-fc8c-4522-9f6e-d679fdd233e8-300x300.png-300.webp",
+   "alt": "GTD129-N-BL-7-1024x1024_b11f98c3-fc8c-4522-9f6e-d679fdd233e8.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD129-N-BL-10-1024x1024_9cde9053-aa87-442b-afe1-7bd38ecc3158-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GTD129-N-BL-10-1024x1024_9cde9053-aa87-442b-afe1-7bd38ecc3158-300x300.png-300.webp",
+   "alt": "GTD129-N-BL-10-1024x1024_9cde9053-aa87-442b-afe1-7bd38ecc3158.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD129-N-BL-9-1024x1024_42261e2c-f577-40e2-88e7-8f5ac458b366-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GTD129-N-BL-9-1024x1024_42261e2c-f577-40e2-88e7-8f5ac458b366-300x300.png-300.webp",
+   "alt": "GTD129-N-BL-9-1024x1024_42261e2c-f577-40e2-88e7-8f5ac458b366.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD199-N-BL-8-683x1024_2b8dcd88-6986-4082-845a-f15c4df33deb.webp",
+   "thumb": "/assets/images/products/2025/02/GTD199-N-BL-8-683x1024_2b8dcd88-6986-4082-845a-f15c4df33deb-300x300.png-300.webp",
+   "alt": "GTD199-N-BL-8-683x1024_2b8dcd88-6986-4082-845a-f15c4df33deb.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GTD199-N-BL-9-683x1024_035bcdf0-92ee-45e1-a681-0a69caadf6d8.webp",
+   "thumb": "/assets/images/products/2025/02/GTD199-N-BL-9-683x1024_035bcdf0-92ee-45e1-a681-0a69caadf6d8-300x300.png-300.webp",
+   "alt": "GTD199-N-BL-9-683x1024_035bcdf0-92ee-45e1-a681-0a69caadf6d8.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Tambour Door Cupboard 1200mm Wide | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

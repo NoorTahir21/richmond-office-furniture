@@ -1,0 +1,294 @@
+{
+ "id": 63257,
+ "handle": "torino-chair",
+ "title": "Torino Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p><span data-mce-fragment=\"1\">The Torino chair has American Oak timber frame with durable black vinyl upholstery on the seat &amp; back. Sturdy construction and made for commercial use.</span></p>\n<p><span data-mce-fragment=\"1\"><strong>Product Details</strong></span></p>\n<p>Frame: American Ash</p>\n<p>Colours: Natural, Light Oak, Light Walnut, Black</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 535 mm</p>\n<p>Height: 800 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 470 mm</p>\n<p>Weight: 6.8 kg</p>\n<p>&nbsp;</p>\n<p><span data-mce-fragment=\"1\"><strong>Other Information</strong></span></p>\n<p>Light oak timber colour THU-11</p>\n<p>Black vinyl colour VBK01</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Commercial vinyl rub tested 100000</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-35697",
+ "price_min": 285.0,
+ "price_max": 285.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63305,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35698",
+   "image": "/assets/images/products/2025/02/chatgpt-image-jun-17-2025-12_48_30-pm.webp",
+   "available": true
+  },
+  {
+   "id": 63306,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35700",
+   "image": "/assets/images/products/2025/02/KSCTOU2LOVBK_TN.webp",
+   "available": true
+  },
+  {
+   "id": 63307,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35702",
+   "image": "/assets/images/products/2025/02/KSCTOU2LWVBK_TN.webp",
+   "available": true
+  },
+  {
+   "id": 63308,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35704",
+   "image": "/assets/images/products/2025/02/KSCTOU2BKVBK_TN.webp",
+   "available": true
+  },
+  {
+   "id": 63309,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35706",
+   "image": "/assets/images/products/2025/02/KSCTOU2LOVBK_TN.webp",
+   "available": true
+  },
+  {
+   "id": 63310,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35708",
+   "image": "/assets/images/products/2025/02/KSCTOU2LOVBK01.webp",
+   "available": true
+  },
+  {
+   "id": 63311,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35710",
+   "image": "/assets/images/products/2025/02/KSCTOU2LOVBK02.webp",
+   "available": true
+  },
+  {
+   "id": 63312,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35712",
+   "image": "/assets/images/products/2025/02/KSCTOU2LOVBK03.webp",
+   "available": true
+  },
+  {
+   "id": 63313,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35714",
+   "image": "/assets/images/products/2025/02/KSCTOU2LOVBK04.webp",
+   "available": true
+  },
+  {
+   "id": 63314,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35716",
+   "image": "/assets/images/products/2025/02/KSCTOU2LWVBK_TN.webp",
+   "available": true
+  },
+  {
+   "id": 63315,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35718",
+   "image": "/assets/images/products/2025/02/KSCTOU2LWVBK01.webp",
+   "available": true
+  },
+  {
+   "id": 63316,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35720",
+   "image": "/assets/images/products/2025/02/KSCTOU2LWVBK04.webp",
+   "available": true
+  },
+  {
+   "id": 63317,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35722",
+   "image": "/assets/images/products/2025/02/KSCTOU2BKVBK_TN.webp",
+   "available": true
+  },
+  {
+   "id": 63318,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35724",
+   "image": "/assets/images/products/2025/02/KSCTOU2BKVBK01.webp",
+   "available": true
+  },
+  {
+   "id": 63319,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35726",
+   "image": "/assets/images/products/2025/02/KSCTOU2BKVBK02.webp",
+   "available": true
+  },
+  {
+   "id": 63320,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35728",
+   "image": "/assets/images/products/2025/02/KSCTOU2BKVBK03.webp",
+   "available": true
+  },
+  {
+   "id": 63321,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35730",
+   "image": "/assets/images/products/2025/02/KSCTOU2BKVBK04.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2NAVBK01-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2NAVBK01-1-300.webp",
+   "alt": "KSCTOU2NAVBK01"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2BKVBK01-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2BKVBK01-1-300.webp",
+   "alt": "KSCTOU2BKVBK01"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2LOVBK02-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2LOVBK02-1-300x300.webp-300.webp",
+   "alt": "KSCTOU2LOVBK02"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2BKVBK04-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2BKVBK04-1-300x300.webp-300.webp",
+   "alt": "KSCTOU2BKVBK04"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2NAVBK02-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2NAVBK02-1-300x300.webp-300.webp",
+   "alt": "KSCTOU2NAVBK02"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2NAVBK01-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2NAVBK01-1-300.webp",
+   "alt": "KSCTOU2NAVBK01"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCTOU2NAVBK03-1.webp",
+   "thumb": "/assets/images/products/2025/02/KSCTOU2NAVBK03-1-300x300.webp-300.webp",
+   "alt": "KSCTOU2NAVBK03"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Torino Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

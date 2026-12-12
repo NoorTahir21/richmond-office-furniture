@@ -1,0 +1,272 @@
+{
+ "id": 64479,
+ "handle": "albury-chair-light-walnut-metal-leg",
+ "title": "Albury Chair Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Light walnut veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 500 mm<br data-mce-fragment=\"1\">Height: 840 mm<br data-mce-fragment=\"1\">Depth: 610 mm<br data-mce-fragment=\"1\">Seat Height: 490 mm<br data-mce-fragment=\"1\">Weight: 9.6 kg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">Warwick gravity heavy commercial fabric<br data-mce-fragment=\"1\">93% polyester 5% cotton 2% nylon<br data-mce-fragment=\"1\">Martindale rub test : (ISO 12947-2 12kpa) 72000 cycles<br data-mce-fragment=\"1\">Fiaa care label #3<br data-mce-fragment=\"1\">Fire rated &#8211; Tested for AS1530.3<br data-mce-fragment=\"1\">High density foam seat<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-37179",
+ "price_min": 273.0,
+ "price_max": 292.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64513,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37180",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-denim.webp",
+   "available": true
+  },
+  {
+   "id": 64514,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37182",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 64515,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37184",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64516,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37186",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64517,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37188",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-eastwood-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64520,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37194",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-eastwood-tan.webp",
+   "available": true
+  },
+  {
+   "id": 64521,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37196",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64522,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37198",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64523,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37200",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-blue-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64525,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37204",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64527,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37208",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 64528,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37210",
+   "image": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-black-vinyl-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-blue-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-blue-vinyl-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-charcoal-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-charcoal-vinyl-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-eastwood-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-eastwood-slate-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-eastwood-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-eastwood-tan-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-denim.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-denim-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-gravity-steel-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-navy-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-walnut-frame-pelle-tan-300x300.png-300.webp",
+   "alt": "albury chair light walnut metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Chair Light Walnut Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

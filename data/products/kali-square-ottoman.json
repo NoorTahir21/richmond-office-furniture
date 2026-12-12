@@ -1,0 +1,109 @@
+{
+ "id": 79113,
+ "handle": "kali-square-ottoman",
+ "title": "Kali Square Ottoman",
+ "type": "variable",
+ "body_html": "<p>Need an ottoman that&#8217;s both comfortable and versatile? The Kali Square Ottoman offers a contemporary design perfect for any living space. Choose from two versatile fabric options, both built to last, and enjoy the comfort of its well-crafted construction. Backed by a 5-year warranty, this ottoman is a great addition to your home.</p>\n<p>Product Features</p>\n<p>Kali Square Ottoman<br>\n450mm W x 450mm D x 450mm H<br>\nChoice Of Charcoal 457 Or Stone 102 Fabric Upholstery<br>\n150mm Radius Corners<br>\nAdjustable Leveling Feet<br>\nFabric Details –<br>\nComposition: 97% Polyester, 3% Nylon<br>\nColour Fastness To Wash(Discoloration): =4.0<br>\nColour Fastness To Wash(Staining): =3-4<br>\nColour Fastness To Light: =4.0<br>\nColour Fastness To Rubbing: Dry=4.0 Wet=3-4<br>\nPilling: 4.0@(5000rubs)<br>\nMartindale Test: &gt;40000rubs<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ottomans",
+  "ottomans-sofas-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ottomans",
+   "title": "Ottomans",
+   "url": "/product-category/chairs/ottomans/"
+  },
+  {
+   "handle": "ottomans-sofas-lounges",
+   "title": "Ottomans",
+   "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "KALISQUARMS",
+ "price_min": 160.0,
+ "price_max": 160.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Charcoal Fabric",
+    "Stone Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79119,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "KALI4545 C457",
+   "image": "/assets/images/products/2025/02/kali-square-ottoman-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 79120,
+   "title": "Stone Fabric",
+   "options": [
+    "Stone Fabric"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "KALI4545 ST102",
+   "image": "/assets/images/products/2026/01/kali-square-ottoman-stone.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/kali-square-ottoman-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-square-ottoman-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-square-ottoman-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-square-ottoman-2-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-square-ottoman-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-square-ottoman-3-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-square-ottoman-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-square-ottoman-4-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Kali Square Ottoman - Office Furniture Melbourne",
+  "description": "Kali Square Ottoman offers a contemporary design perfect for any space. Choose from two versatile fabric options, both built to last."
+ }
+}

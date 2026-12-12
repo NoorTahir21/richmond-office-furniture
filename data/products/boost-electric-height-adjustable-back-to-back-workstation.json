@@ -1,0 +1,842 @@
+{
+ "id": 63088,
+ "handle": "boost-electric-height-adjustable-back-to-back-workstation",
+ "title": "Boost Electric Height Adjustable Back To Back Workstation",
+ "type": "variable",
+ "body_html": "<p>Boost Electric Height Adjustable Back to Back Workstation has a full range of configurations, from a Single, corner workstation or desk and return to Back to Back workstations with screen division.</p>\n<p>The range meets Australian standards for height range, has an LED digital controller, anti collision and anti tilt as standard and a 120kg plus weight rating.</p>\n<p>With low noise emission and easy assembly Boost Plus meets all Height Adjustable workstation requirements.</p>\n<p>The optional integrated cable tray and snake add ons make managing wiring simple.</p>\n<p>10 Year Warranty</p>\n<p><strong>Optional onsite assembly available for most metro areas, please contact us for assembly price.</strong></p>\n<p><strong>Features</strong></p>\n<ul>\n<li class=\"p1\">Dual motor &#8211; 3 stage motorised legs</li>\n<li class=\"p1\">120kg weight loading capacity</li>\n<li class=\"p1\">Smooth &amp; quiet adjustment at 38mm per second</li>\n<li>Digital Control Panel With 3 Pre-Set Positions, LED Display Panel, Keypad Safety Lock &amp; Reminder Alarm Setting</li>\n<li class=\"p1\">Anti-collision and anti-tilt safety features</li>\n<li class=\"p1\">Optional Portable Battery Packs allows desk mobility free from GPOs</li>\n<li class=\"p1\">Height range of 620mm &#8211; 1270mm H</li>\n<li class=\"p1\">750mm depth top with scalloped cable access</li>\n<li class=\"p2\">Available in 1200mm, 1500mm or 1800mm wide</li>\n<li>Additional Add ons available &#8211; Cable Snake, Cable Tray Bridge, Battery Pack or Bluetooth control box. See mini catalogue for more info</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_boost_back_to_back_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/boost-back-to-back-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "2-person-workstation",
+  "desks",
+  "height-adjustable-workstation",
+  "standing-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "2-person-workstation",
+   "title": "2 Person Workstation",
+   "url": "/product-category/workstations/2-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  },
+  {
+   "handle": "standing-desks",
+   "title": "Standing Desks",
+   "url": "/product-category/desks/standing-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-35409",
+ "price_min": 1348.0,
+ "price_max": 1924.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Desk Top Size",
+   "values": [
+    "1200 x 750mmD",
+    "1500 x 750mmD",
+    "1800 x 750mmD"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black Frame Oak Top",
+    "Black Frame White top",
+    "White Frame Oak Top",
+    "White Frame White Top"
+   ]
+  },
+  {
+   "name": "Optional Extras",
+   "values": [
+    "Add Cable Tray",
+    "Add Cable Tray & Divider Screen",
+    "Add Divider Screen",
+    "No Optional Extras"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63105,
+   "title": "1200 x 750mmD / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1348.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35410",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63106,
+   "title": "1200 x 750mmD / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1583.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35412",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63107,
+   "title": "1200 x 750mmD / Black Frame Oak Top / Add Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Divider Screen"
+   ],
+   "price": 1568.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35414",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63108,
+   "title": "1200 x 750mmD / Black Frame Oak Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1803.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35416",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63109,
+   "title": "1200 x 750mmD / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1348.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35418",
+   "image": "/assets/images/products/2025/02/Boostbacktobackwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63110,
+   "title": "1200 x 750mmD / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1583.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35420",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktraywhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63111,
+   "title": "1200 x 750mmD / Black Frame Oak Top / Add Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Divider Screen"
+   ],
+   "price": 1568.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35422",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63112,
+   "title": "1200 x 750mmD / White Frame Oak Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "White Frame Oak Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1803.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35424",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63113,
+   "title": "1200 x 750mmD / Black Frame White top / No Optional Extras",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 1348.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35426",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63114,
+   "title": "1200 x 750mmD / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 1583.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35428",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63115,
+   "title": "1200 x 750mmD / Black Frame White top / Add Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame White top",
+    "Add Divider Screen"
+   ],
+   "price": 1568.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35430",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63116,
+   "title": "1200 x 750mmD / Black Frame White top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Black Frame White top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1803.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35432",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63117,
+   "title": "1200 x 750mmD / White Frame White Top / No Optional Extras",
+   "options": [
+    "1200 x 750mmD",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 1348.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35434",
+   "image": "/assets/images/products/2025/02/Boostbacktobackwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63118,
+   "title": "1200 x 750mmD / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1200 x 750mmD",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 1583.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35436",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktraywhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63119,
+   "title": "1200 x 750mmD / White Frame White Top / Add Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "White Frame White Top",
+    "Add Divider Screen"
+   ],
+   "price": 1568.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35438",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63120,
+   "title": "1200 x 750mmD / White Frame White Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1200 x 750mmD",
+    "White Frame White Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1803.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35440",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63121,
+   "title": "1500 x 750mmD / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1369.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35442",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63122,
+   "title": "1500 x 750mmD / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35444",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63123,
+   "title": "1500 x 750mmD / Black Frame Oak Top / Add Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Divider Screen"
+   ],
+   "price": 1611.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35446",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63124,
+   "title": "1500 x 750mmD / Black Frame Oak Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1861.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35448",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63125,
+   "title": "1500 x 750mmD / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1369.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35450",
+   "image": "/assets/images/products/2025/02/Boostbacktobackwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63126,
+   "title": "1500 x 750mmD / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35452",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktraywhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63127,
+   "title": "1500 x 750mmD / White Frame Oak Top / Add Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame Oak Top",
+    "Add Divider Screen"
+   ],
+   "price": 1611.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35454",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63128,
+   "title": "1500 x 750mmD / White Frame Oak Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame Oak Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1861.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35456",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63129,
+   "title": "1500 x 750mmD / Black Frame White top / No Optional Extras",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 1369.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35458",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63130,
+   "title": "1500 x 750mmD / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35409",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63131,
+   "title": "1500 x 750mmD / Black Frame White top / Add Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame White top",
+    "Add Divider Screen"
+   ],
+   "price": 1611.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35462",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63132,
+   "title": "1500 x 750mmD / Black Frame White top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame White top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1861.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35464",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63133,
+   "title": "1500 x 750mmD / White Frame White Top / No Optional Extras",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 1369.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35466",
+   "image": "/assets/images/products/2025/02/Boostbacktobackwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63136,
+   "title": "1500 x 750mmD / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35468",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktraywhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63137,
+   "title": "1500 x 750mmD / Black Frame White top / Add Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Black Frame White top",
+    "Add Divider Screen"
+   ],
+   "price": 1611.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35470",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63138,
+   "title": "1500 x 750mmD / White Frame White Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1500 x 750mmD",
+    "White Frame White Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1861.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35472",
+   "image": "/assets/images/products/2025/02/boostbacktobackscreenwhitewhite-150x150-1.webp",
+   "available": true
+  },
+  {
+   "id": 63139,
+   "title": "1800 x 750mmD / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35474",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63140,
+   "title": "1800 x 750mmD / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35476",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63141,
+   "title": "1800 x 750mmD / Black Frame Oak Top / Add Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Divider Screen"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35478",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63142,
+   "title": "1800 x 750mmD / Black Frame Oak Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1924.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35480",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63143,
+   "title": "1800 x 750mmD / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35482",
+   "image": "/assets/images/products/2025/02/Boostbacktobackwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63144,
+   "title": "1800 x 750mmD / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35484",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63145,
+   "title": "1800 x 750mmD / White Frame Oak Top / Add Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame Oak Top",
+    "Add Divider Screen"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35486",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63146,
+   "title": "1800 x 750mmD / White Frame Oak Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame Oak Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1924.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35488",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63147,
+   "title": "1800 x 750mmD / Black Frame White top / No Optional Extras",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 1411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35490",
+   "image": "/assets/images/products/2025/02/Boostbacktobackblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63148,
+   "title": "1800 x 750mmD / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35492",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63149,
+   "title": "1800 x 750mmD / Black Frame White top / Add Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame White top",
+    "Add Divider Screen"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35494",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63150,
+   "title": "1800 x 750mmD / Black Frame White top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Black Frame White top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1924.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35496",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63151,
+   "title": "1800 x 750mmD / White Frame White Top / No Optional Extras",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 1411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35498",
+   "image": "/assets/images/products/2025/02/Boostbacktobackwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63152,
+   "title": "1800 x 750mmD / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35500",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktraywhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63153,
+   "title": "1800 x 750mmD / White Frame White Top / Add Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame White Top",
+    "Add Divider Screen"
+   ],
+   "price": 1668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35502",
+   "image": "/assets/images/products/2025/02/Boostbacktobackscreenwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63154,
+   "title": "1800 x 750mmD / White Frame White Top / Add Cable Tray & Divider Screen",
+   "options": [
+    "1800 x 750mmD",
+    "White Frame White Top",
+    "Add Cable Tray & Divider Screen"
+   ],
+   "price": 1924.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35504",
+   "image": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhitewhite.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackblackoak-300.webp",
+   "alt": "Boostbacktobackblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktrayblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktrayblackoak-300.webp",
+   "alt": "Boostbacktobacktrayblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackscreenblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackscreenblackoak-300.webp",
+   "alt": "Boostbacktobackscreenblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackoak-300.webp",
+   "alt": "Boostbacktobacktrayscreenblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackwhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackwhiteoak-300.webp",
+   "alt": "Boostbacktobackwhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktraywhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktraywhiteoak-300.webp",
+   "alt": "Boostbacktobacktraywhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackscreenwhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackscreenwhiteoak-300.webp",
+   "alt": "Boostbacktobackscreenwhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhiteoak-300.webp",
+   "alt": "Boostbacktobacktrayscreenwhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackblackwhite-300.webp",
+   "alt": "Boostbacktobackblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackscreenblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackscreenblackwhite-300.webp",
+   "alt": "Boostbacktobackscreenblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktrayblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktrayblackwhite-300.webp",
+   "alt": "Boostbacktobacktrayblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackwhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackwhitewhite-300.webp",
+   "alt": "Boostbacktobackwhitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktraywhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktraywhitewhite-300.webp",
+   "alt": "Boostbacktobacktraywhitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktrayscreenblackwhite-300.webp",
+   "alt": "Boostbacktobacktrayscreenblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobackscreenwhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobackscreenwhitewhite-300.webp",
+   "alt": "Boostbacktobackscreenwhitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostbacktobacktrayscreenwhitewhite-300.webp",
+   "alt": "Boostbacktobacktrayscreenwhitewhite.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Boost Electric Height Adjustable Back To Back Workstation",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

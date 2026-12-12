@@ -1,0 +1,142 @@
+{
+ "id": 65292,
+ "handle": "infinity-office-bookcase",
+ "title": "Infinity Office Bookcase",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Add stylish storage with a Rapid Infinity bookcase, with black edging and polished aluminium tapered legs.</p>\n<p>Backed by a 5 year warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-infinity-bookcase/?print-products=pdf\" title=\"Rapid Infinity Bookcase\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bookcases",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "bookcases",
+   "title": "Bookcases",
+   "url": "/product-category/storage/bookcases/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-39505",
+ "price_min": 278.0,
+ "price_max": 328.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200H x 900W x 315mmD",
+    "1800H x 900W x 315mmD"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65316,
+   "title": "1200H x 900W x 315mmD / Natural Oak",
+   "options": [
+    "1200H x 900W x 315mmD",
+    "Natural Oak"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39506",
+   "image": "/assets/images/products/2025/02/IFBK12-NO.4-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 65317,
+   "title": "1200H x 900W x 315mmD / White",
+   "options": [
+    "1200H x 900W x 315mmD",
+    "White"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39508",
+   "image": "/assets/images/products/2025/02/IFBK12-NW-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 65318,
+   "title": "1800H x 900W x 315mmD / Natural Oak",
+   "options": [
+    "1800H x 900W x 315mmD",
+    "Natural Oak"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39510",
+   "image": "/assets/images/products/2025/02/IFBK18-NO.5-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 65319,
+   "title": "1800H x 900W x 315mmD / White",
+   "options": [
+    "1800H x 900W x 315mmD",
+    "White"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39512",
+   "image": "/assets/images/products/2025/02/IFBK18-NW.8-1024x740-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/IFBK12-NO.4-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFBK12-NO.4-1024x740-1-300.webp",
+   "alt": "IFBK12-NO.4-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFBK18-NO.5-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFBK18-NO.5-1024x740-1-300.webp",
+   "alt": "IFBK18-NO.5-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFBK18-NW.8-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFBK18-NW.8-1024x740-1-300.webp",
+   "alt": "IFBK18-NW.8-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFBK12-NW-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFBK12-NW-1024x740-1-300.webp",
+   "alt": "IFBK12-NW-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFBK18-NO.6-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFBK18-NO.6-1024x740-1-300.webp",
+   "alt": "IFBK18-NO.6-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/IFBK12-NO.3-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/IFBK12-NO.3-1024x740-1-300.webp",
+   "alt": "IFBK12-NO.3-1024×740-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Infinity Office Bookcase | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

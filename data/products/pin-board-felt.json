@@ -1,0 +1,180 @@
+{
+ "id": 39473,
+ "handle": "pin-board-felt",
+ "title": "Pin Board Felt",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidline pin board is ideal for all those office notes and reminders. With a blue or grey pinable felt surface with a galvanised steel backing and a low density fibreboard core.</p>\n<p>Incorporating concealed fixing points and backed by an 8 year warranty</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "other",
+  "pinboards"
+ ],
+ "categories": [
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "pinboards",
+   "title": "Pinboards",
+   "url": "/product-category/other/pinboards/"
+  }
+ ],
+ "sku": "ROF00-44749",
+ "price_min": 77.0,
+ "price_max": 310.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200W x 1200mmH",
+    "1200W x 900mmW",
+    "1500W x 1200mmH",
+    "1500W x 900mmH",
+    "1800W x 1200mmH",
+    "1800W x 900mmH",
+    "2400W x 1200mmH",
+    "900W x 600mmH"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Blue",
+    "Grey"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39519,
+   "title": "900W x 600mmH / Grey",
+   "options": [
+    "900W x 600mmH",
+    "Grey"
+   ],
+   "price": 77.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44750",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39521,
+   "title": "1200W x 900mmW / Grey",
+   "options": [
+    "1200W x 900mmW",
+    "Grey"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44754",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39523,
+   "title": "1200W x 1200mmH / Grey",
+   "options": [
+    "1200W x 1200mmH",
+    "Grey"
+   ],
+   "price": 144.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44758",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39525,
+   "title": "1500W x 900mmH / Grey",
+   "options": [
+    "1500W x 900mmH",
+    "Grey"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44762",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39527,
+   "title": "1500W x 1200mmH / Grey",
+   "options": [
+    "1500W x 1200mmH",
+    "Grey"
+   ],
+   "price": 187.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44766",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39529,
+   "title": "1800W x 900mmH / Grey",
+   "options": [
+    "1800W x 900mmH",
+    "Grey"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44770",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39534,
+   "title": "1800W x 1200mmH / Grey",
+   "options": [
+    "1800W x 1200mmH",
+    "Grey"
+   ],
+   "price": 218.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44774",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39536,
+   "title": "2400W x 1200mmH / Grey",
+   "options": [
+    "2400W x 1200mmH",
+    "Grey"
+   ],
+   "price": 310.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44778",
+   "image": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/Pinboard-Grey-1-1000x664-1-300.webp",
+   "alt": "Pinboard-Grey-1-1000×664-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Pinboard-Grey-3-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/Pinboard-Grey-3-1000x664-1-300.webp",
+   "alt": "Pinboard-Grey-3-1000×664-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Pin Board Felt | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

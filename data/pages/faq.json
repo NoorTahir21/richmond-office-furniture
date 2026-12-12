@@ -1,0 +1,134 @@
+{
+ "handle": "faq",
+ "title": "FAQs",
+ "groups": [
+  {
+   "id": "shipping-delivery",
+   "title": "SHIPPING & DELIVERY",
+   "items": [
+    {
+     "q": "What are the shipping charges?",
+     "a": "<p><span data-contrast=\"auto\">For our Office Furniture range, we have a flat fee of $66 ($110 for CBD deliveries) covering standard metro areas for Melbourne, Adelaide, Sydney, Brisbane; some selected office furniture ranges for Perth. </span><span data-ccp-props=\"{}\"> </span></p> <p><span data-contrast=\"auto\">Major regional areas are covered starting at flat rate of $110, all other areas will need to be quoted for by contacting our team by email </span><a href=\"mailto:info@richmondofficefurniture.com.au\"><span data-contrast=\"none\">info@richmondofficefurniture.com.au</span></a><span data-contrast=\"auto\"> or call us on 0459431767.</span><span data-ccp-props=\"{}\"> </span></p>"
+    },
+    {
+     "q": "Where do you deliver?",
+     "a": "<p>Our delivery network covers most of the cities and towns in Australia, however, there are some remote areas we cannot reach, or the cost of shipping is too high to absorb. In these cases, our team will get in touch to discuss the delivery options and should none of these be acceptable we are happy to offer a refund. </p> <p>Customers in Tasmania and the Northern Territory will need to contact our sales team for a shipping quote.</p>"
+    },
+    {
+     "q": "Can I request a time specific delivery?",
+     "a": "<p>We can arrange for a special delivery to work in with your time window, this will need to be quoted for based on your requirements. Please <a href=\"/contact-us\"><strong>Contact us</strong></a> directly so we can work out the best option to suit your needs.</p>"
+    },
+    {
+     "q": "What happens if no one is there to receive my order?",
+     "a": "<p>It is required that someone be present to receive and sign for goods on delivery. If no one is present, the delivery will be rescheduled for another day. If the delivery fails too many times, it will be returned, and you may be charged for redelivery. </p> <p>If you need your order to be left unattended, please state in the checkout order notes that you give us ‘authority to leave’. We cannot be held responsible for the goods after they have been delivered as they are considered handed over to you at that point.</p>"
+    },
+    {
+     "q": "Can you deliver above ground floor?",
+     "a": "<p>Our standard delivery service is for ground floor only, if you require above ground floor delivery please contact us directly with your requirements.</p>"
+    },
+    {
+     "q": "Can I pick up my order?",
+     "a": "<p>If you wish to pick up your order directly from one of our warehouses, please contact us to confirm which depot is closest to you.</p>"
+    }
+   ]
+  },
+  {
+   "id": "assembly-installation",
+   "title": "ASSEMBLY & INSTALLATION",
+   "items": [
+    {
+     "q": "Does the furniture require assembly?",
+     "a": "<p>Most of the furniture is delivered flat packed to avoid damage and efficient transport costs. It usually requires easy assembly and includes assembly instructions.</p>"
+    },
+    {
+     "q": "Can on site assembly of my order be arranged?",
+     "a": "<p>Yes, we can offer a delivery &#038; assembly service to most metro and some regional areas by our installation teams. Please contact us for a quotation for this service.</p>"
+    }
+   ]
+  },
+  {
+   "id": "payments-orders",
+   "title": "PAYMENTS & ORDERS",
+   "items": [
+    {
+     "q": "What payment methods do you accept?",
+     "a": "<p>We accept all major credit cards, PayPal, and direct deposit. </p> <p>We offer the ability to pay by invoice as well. An invoice will be sent to you on checkout completion for you to make payment via direct deposit (please use the invoice number as a reference number) or you can call us to make a credit card payment. Please note, goods will not be shipped until payment is confirmed. </p> <p>If you are a government or Education organisation and are required to pay by purchase order, please contact our team directly.</p>"
+    },
+    {
+     "q": "What happens once I’ve placed my order online?",
+     "a": "<p>You will receive an order confirmation and once your order is processed you will receive an invoice to your email address. You will receive a shipping confirmation with an ETA once your order is dispatched. Please note, depending on the carrier used, you may or may not receive tracking details.</p>"
+    },
+    {
+     "q": "I need to change my order - What do I do?",
+     "a": "<p>You can cancel your order at anytime before it has been picked &#038; shipped, this however excludes custom made items. </p> <p>All custom-made items cannot be cancelled once ordered, you may be able to change measurements before production, please contact us immediately to discuss options.</p>"
+    },
+    {
+     "q": "What should I do if I’m having trouble checking out?",
+     "a": "<p>Refresh your browser and try again. Sometimes clearing your browser cookies can solve simple technical issues. If the issue persists, please contact our customer service team.</p>"
+    },
+    {
+     "q": "There is a problem with my order (missing item or damage).",
+     "a": "<p>We are so sorry your products did not arrive in perfect order! Please contact our customer service team who will be able to organise replacement parts and chase up any missing items.</p>"
+    },
+    {
+     "q": "I’m not sure about buying online - Is there any risk?",
+     "a": "<p><span data-contrast=\"none\">We use fully secure payment methods so no matter which way you would like to pay for your furniture rest assured your security and privacy is our priority. Credit card transactions on our site are all processed by a major Australian bank. If buying online doesn’t suit you, please call us on 0459431767 and one of our team members will be happy to assist with your enquiry.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p>"
+    }
+   ]
+  },
+  {
+   "id": "our-products-services",
+   "title": "OUR PRODUCTS & SERVICES",
+   "items": [
+    {
+     "q": "How do I know your furniture is commercial quality?",
+     "a": "<p>Richmond Office Furniture is run by commercial furniture industry veterans. The products we sell online are the same products that get delivered and installed at businesses around the country. All our products come with commercial warranties from 3 to 10 years or more, and many of our products are industry quality certified, including AFRDI, BIFMA, and Greenguard.</p>"
+    },
+    {
+     "q": "Will You Offer Discounts for Bulk Orders?",
+     "a": "<p>Yes! We will assess any bulk orders and offer discounts or match pricing on a case-by-case basis. Please give us a call and let us know your needs.</p>"
+    },
+    {
+     "q": "I have a project or commercial furniture fit out - can you help?",
+     "a": "<p>Our projects division specialises in commercial furniture fit outs of any size. We have worked on many different commercial projects from small to large, including office, hospitality &#038; hotel furniture projects made to order. We can help design and source for projects based on budget, we also project manage the logistics and installation. To learn more, please contact our team to discuss your project &#038; needs.</p>"
+    },
+    {
+     "q": "I can’t find exactly what I’m looking for - can you help?",
+     "a": "<p>Yes we can! Please call us on 0459431767 and you will be truly amazed with the product range we have available to us that may not be listed on our online store. We can also offer customising, so if you need something in a different colour, finish, or size, please get in touch.</p>"
+    }
+   ]
+  },
+  {
+   "id": "returns-warranties",
+   "title": "RETURNS & WARRANTIES",
+   "items": [
+    {
+     "q": "Does your furniture have a warranty period?",
+     "a": "<p>All our products come with a commercial use warranty, ranging from one year to 10 years or more. Please see the product page for the applicable warranty period for each product.</p>"
+    },
+    {
+     "q": "What are your refunds & returns policy?",
+     "a": "<p><span data-contrast=\"none\">We offer exchange or refunds if products are delivered faulty or not as described, and we ask that any issues with your order be raised within 5 days of receival. All other returns are at the discretion of management. Returns for change of mind will be done at the customers expense and provided that the products are unused and unopened in their original packaging. </span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p> <p><span data-contrast=\"none\">Please note due to the nature of items being bulky goods, returning items or cancelling an order will incur a re-stocking fee of 25% of the original purchase price. If you are returning an item, you will need to deliver the goods back to the original warehouse the items have been shipped out from (If this is shipped out from another state, you will need to send them back to the original warehouse), Richmond Office Furniture is not responsible for the return shipping freight cost.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p> <p><span data-contrast=\"none\">For all returns and refunds, we will require photographic evidence of the items to satisfy the above condition, as well as an email indicating the reasons for returns and refunds to be sent to info@richmondofficefurniture.com.au. The management team at Richmond Office Furniture reserves the right to refuse refunds for items upon inspection. </span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p>"
+    },
+    {
+     "q": "How do I claim on a product warranty?",
+     "a": "<p><span data-contrast=\"none\">Please contact our customer service team at info@richmondofficefurniture.com.au with details of your warranty claim, including your proof of purchase and any photos showing the warranty issue.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p>"
+    }
+   ]
+  },
+  {
+   "id": "get-a-quote",
+   "title": "Get a Quote",
+   "items": [
+    {
+     "q": "Quick Links",
+     "a": "<div class=\"ux-menu stack stack-col justify-start ux-menu--divider-solid\"> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/privacy-policy/\" > <span class=\"ux-menu-link__text\"> Privacy Policy </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/shipping/\" > <span class=\"ux-menu-link__text\"> Shipping Policy </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/refund-policy/\" > <span class=\"ux-menu-link__text\"> Refund Policy </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/terms-of-service/\" > <span class=\"ux-menu-link__text\"> Terms &amp; Condition </span> </a>"
+    },
+    {
+     "q": "Information",
+     "a": "<div class=\"ux-menu stack stack-col justify-start ux-menu--divider-solid\"> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/about-us\" > <span class=\"ux-menu-link__text\"> About Us </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/faq\" > <span class=\"ux-menu-link__text\"> Faqs </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/blog\" > <span class=\"ux-menu-link__text\"> Blog </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/contact-us/\" > <span class=\"ux-menu-link__text\"> Contact Us </span> </a> </div> <div class=\"ux-menu-link flex menu-item\"> <a class=\"ux-menu-link__link flex\" href=\"https://richmondofficefurniture.com.au/request-a-quote/\" > <span class=\"ux-menu-link__text\"> Request A Quote </span> </a>"
+    }
+   ]
+  }
+ ]
+}

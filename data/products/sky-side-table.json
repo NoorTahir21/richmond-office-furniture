@@ -1,0 +1,192 @@
+{
+ "id": 66802,
+ "handle": "sky-side-table",
+ "title": "Sky Side Table",
+ "type": "variable",
+ "body_html": "<p>The Sky Side Table 600&#215;500 is a durable and stylish addition to any space, backed by a solid 5-year structural warranty. Made in Europe and suitable for both indoor and outdoor use, it boasts UV stabilisation to prevent fading under the Aussie sun, ensuring long-lasting beauty and functionality.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for light commercial use only</li>\n<li>5 year structural warranty</li>\n<li>Dimensions: 600W x 500D x 400H</li>\n<li>Made in Europe</li>\n<li>Stocked in: Black, Anthracite, Red, White, Mango &amp; Taupe</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>Assembly required</li>\n<li>The Sky Side Table is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li>Unit Weight: 4.5kg</li>\n<li>Weather resistant, UV Stabilised</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "side-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "side-tables",
+   "title": "Side Tables",
+   "url": "/product-category/tables/side-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40197",
+ "price_min": 119.0,
+ "price_max": 119.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Mango",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66820,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40198",
+   "image": "/assets/images/products/2025/02/010_sky_side_table_taupe_front_side-1540284748-510x390-1.webp",
+   "available": true
+  },
+  {
+   "id": 66822,
+   "title": "Mango",
+   "options": [
+    "Mango"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40202",
+   "image": "/assets/images/products/2025/02/016_sky_side_table_yellow_front_side-1540284618-510x390-1.webp",
+   "available": true
+  },
+  {
+   "id": 66824,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40206",
+   "image": "/assets/images/products/2025/02/013_sky_side_table_white_front_side-1540284679-510x390-1.webp",
+   "available": true
+  },
+  {
+   "id": 66826,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40210",
+   "image": "/assets/images/products/2025/02/007_sky_side_table_red_front_side-1540284817-510x390-1.webp",
+   "available": true
+  },
+  {
+   "id": 66828,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40214",
+   "image": "/assets/images/products/2025/02/004_sky_side_table_darkgrey_front_side-1540284882-510x390-1.webp",
+   "available": true
+  },
+  {
+   "id": 66830,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40218",
+   "image": "/assets/images/products/2025/02/001_sky_side_table_black_front_side-1540284948-510x390-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/010_sky_side_table_taupe_front_side-1540284748-510x390-1.webp",
+   "thumb": "/assets/images/products/2025/02/010_sky_side_table_taupe_front_side-1540284748-510x390-1-300.webp",
+   "alt": "010_sky_side_table_taupe_front_side-1540284748-510×390-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/016_sky_side_table_yellow_front_side-1540284618-510x390-1.webp",
+   "thumb": "/assets/images/products/2025/02/016_sky_side_table_yellow_front_side-1540284618-510x390-1-300.webp",
+   "alt": "016_sky_side_table_yellow_front_side-1540284618-510×390-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/013_sky_side_table_white_front_side-1540284679-510x390-1.webp",
+   "thumb": "/assets/images/products/2025/02/013_sky_side_table_white_front_side-1540284679-510x390-1-300x300.png-300.webp",
+   "alt": "013_sky_side_table_white_front_side-1540284679-510×390-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_sky_side_table_red_front_side-1540284817-510x390-1.webp",
+   "thumb": "/assets/images/products/2025/02/007_sky_side_table_red_front_side-1540284817-510x390-1-300x300.png-300.webp",
+   "alt": "007_sky_side_table_red_front_side-1540284817-510×390-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_sky_side_table_darkgrey_front_side-1540284882-510x390-1.webp",
+   "thumb": "/assets/images/products/2025/02/004_sky_side_table_darkgrey_front_side-1540284882-510x390-1-300x300.png-300.webp",
+   "alt": "004_sky_side_table_darkgrey_front_side-1540284882-510×390-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_sky_side_table_black_front_side-1540284948-510x390-1.webp",
+   "thumb": "/assets/images/products/2025/02/001_sky_side_table_black_front_side-1540284948-510x390-1-300x300.png-300.webp",
+   "alt": "001_sky_side_table_black_front_side-1540284948-510×390-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/002_sky_side_table_black_long_edge-1540284926-510x417-1.webp",
+   "thumb": "/assets/images/products/2025/02/002_sky_side_table_black_long_edge-1540284926-510x417-1-300x300.png-300.webp",
+   "alt": "002_sky_side_table_black_long_edge-1540284926-510×417-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_sky_side_table_black_short_edge-1540284904-510x512-1-300x300.png.webp",
+   "thumb": "/assets/images/products/2025/02/003_sky_side_table_black_short_edge-1540284904-510x512-1-300x300.png-300.webp",
+   "alt": "003_sky_side_table_black_short_edge-1540284904-510×512-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/image-small-1540283146-4784-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/image-small-1540283146-4784-510x388-1-300.webp",
+   "alt": "image-small-1540283146-4784-510×388-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Side Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

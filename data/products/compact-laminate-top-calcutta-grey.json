@@ -1,0 +1,760 @@
+{
+ "id": 59429,
+ "handle": "compact-laminate-top-calcutta-grey",
+ "title": "Compact Laminate Top Calcutta Grey",
+ "type": "variable",
+ "body_html": "<p>The Compact Laminate Top, boasting a 13mm high-impact surface that&#8217;s incredibly durable and resistant to scratches, wear, stains, and moisture. Suitable for both indoor and outdoor use, this Australian-made tabletop comes with a 5-year structural warranty and offers custom sizing options, making it a versatile and long-lasting addition to your furniture.</p>\n<h3><strong>Features</strong></h3>\n<p>Suitable for indoor &amp; outdoor<br>\ncommercial use<br>\n5 Year Warranty<br>\n13mm thick ? extremely durable<br>\nhardwearing high impact surface<br>\nresistant to scratches, wear, stains<br>\nand moisture<br>\nStandard colours include: Black,<br>\nWhite, Calacutta Grey, Dark Cement<br>\n&amp; Prime Oak<br>\nAdditional range of colours available<br>\non order<br>\nMinimum 2 week lead time on all<br>\norder<br>\nCustom sizes and shapes can be ordered</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-30621",
+ "price_min": 109.0,
+ "price_max": 1135.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1000 x 1000 x 13",
+    "1150 x 1000 x 13",
+    "1150 x 400 x 13",
+    "1150 x 500 x 13",
+    "1150 x 600 x 13",
+    "1150 x 700 x 13",
+    "1150 x 750 x 13",
+    "1150 x 800 x 13",
+    "1350 x 1000 x 13",
+    "1350 x 400x 13",
+    "1350 x 500 x 13",
+    "1350 x 600 x 13",
+    "1350 x 700 x 13",
+    "1350 x 750 x 13",
+    "1350 x 800 x 13",
+    "1500 x 1000 x 13",
+    "1500 x 400 x 13",
+    "1500 x 500 x 13",
+    "1500 x 600 x 13",
+    "1500 x 700 x 13",
+    "1500 x 750 x 13",
+    "1500 x 800 x 13",
+    "1800 x 1000 x 13",
+    "1800 x 400 x13",
+    "1800 x 500 x 13",
+    "1800 x 600 x 13",
+    "1800 x 700 x 13",
+    "1800 x 750 x 13",
+    "1800 x 800 x 13",
+    "400 x 1000 x 13",
+    "400 x 400 x 13",
+    "400 x 500 x 13",
+    "400 x 600 x 13",
+    "400 x 700 x 13",
+    "400 x 750 x 13",
+    "400 x 800 x 13",
+    "500 x 1000 x 13",
+    "500 x 500 x 13",
+    "500 x 600 x 13",
+    "500 x 700 x 13",
+    "500 x 750 x 13",
+    "500 x 800 x 13",
+    "600 x 1000 x 13",
+    "600 x 600 x 13",
+    "600 x 700 x 13",
+    "600 x 750 x 13",
+    "600 x 800 x 13",
+    "700 x 1000 x 13",
+    "700 x 700 x 13",
+    "700 x 750 x 13",
+    "700 x 800 x 13",
+    "750 x 1000 x 13",
+    "750 x 750 x 13",
+    "750 x 800 x 13",
+    "800 x 1000 x 13",
+    "800 x 800 x 13"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75676,
+   "title": "400 x 400 x 13",
+   "options": [
+    "400 x 400 x 13"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75677,
+   "title": "400 x 500 x 13",
+   "options": [
+    "400 x 500 x 13"
+   ],
+   "price": 155.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75678,
+   "title": "400 x 600 x 13",
+   "options": [
+    "400 x 600 x 13"
+   ],
+   "price": 155.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75679,
+   "title": "400 x 700 x 13",
+   "options": [
+    "400 x 700 x 13"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75680,
+   "title": "400 x 750 x 13",
+   "options": [
+    "400 x 750 x 13"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75681,
+   "title": "400 x 800 x 13",
+   "options": [
+    "400 x 800 x 13"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75682,
+   "title": "400 x 1000 x 13",
+   "options": [
+    "400 x 1000 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75683,
+   "title": "500 x 500 x 13",
+   "options": [
+    "500 x 500 x 13"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75684,
+   "title": "500 x 600 x 13",
+   "options": [
+    "500 x 600 x 13"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75685,
+   "title": "500 x 700 x 13",
+   "options": [
+    "500 x 700 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75686,
+   "title": "500 x 750 x 13",
+   "options": [
+    "500 x 750 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75687,
+   "title": "500 x 800 x 13",
+   "options": [
+    "500 x 800 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75688,
+   "title": "600 x 600 x 13",
+   "options": [
+    "600 x 600 x 13"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75689,
+   "title": "600 x 700 x 13",
+   "options": [
+    "600 x 700 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75690,
+   "title": "600 x 750 x 13",
+   "options": [
+    "600 x 750 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75691,
+   "title": "600 x 800 x 13",
+   "options": [
+    "600 x 800 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75692,
+   "title": "600 x 1000 x 13",
+   "options": [
+    "600 x 1000 x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75693,
+   "title": "700 x 700 x 13",
+   "options": [
+    "700 x 700 x 13"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75694,
+   "title": "700 x 750 x 13",
+   "options": [
+    "700 x 750 x 13"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75695,
+   "title": "700 x 800 x 13",
+   "options": [
+    "700 x 800 x 13"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75696,
+   "title": "700 x 1000 x 13",
+   "options": [
+    "700 x 1000 x 13"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75697,
+   "title": "750 x 750 x 13",
+   "options": [
+    "750 x 750 x 13"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75698,
+   "title": "750 x 800 x 13",
+   "options": [
+    "750 x 800 x 13"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75699,
+   "title": "750 x 1000 x 13",
+   "options": [
+    "750 x 1000 x 13"
+   ],
+   "price": 505.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75700,
+   "title": "800 x 800 x 13",
+   "options": [
+    "800 x 800 x 13"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75701,
+   "title": "1000 x 1000 x 13",
+   "options": [
+    "1000 x 1000 x 13"
+   ],
+   "price": 625.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75702,
+   "title": "1150 x 400 x 13",
+   "options": [
+    "1150 x 400 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75703,
+   "title": "1150 x 500 x 13",
+   "options": [
+    "1150 x 500 x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75704,
+   "title": "1150 x 600 x 13",
+   "options": [
+    "1150 x 600 x 13"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75705,
+   "title": "1150 x 700 x 13",
+   "options": [
+    "1150 x 700 x 13"
+   ],
+   "price": 529.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75706,
+   "title": "1150 x 750 x 13",
+   "options": [
+    "1150 x 750 x 13"
+   ],
+   "price": 605.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75707,
+   "title": "1150 x 800 x 13",
+   "options": [
+    "1150 x 800 x 13"
+   ],
+   "price": 605.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75708,
+   "title": "1150 x 1000 x 13",
+   "options": [
+    "1150 x 1000 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75709,
+   "title": "1350 x 400x 13",
+   "options": [
+    "1350 x 400x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75710,
+   "title": "1350 x 500 x 13",
+   "options": [
+    "1350 x 500 x 13"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75711,
+   "title": "1350 x 600 x 13",
+   "options": [
+    "1350 x 600 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75712,
+   "title": "1350 x 700 x 13",
+   "options": [
+    "1350 x 700 x 13"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75713,
+   "title": "1350 x 750 x 13",
+   "options": [
+    "1350 x 750 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75714,
+   "title": "1350 x 800 x 13",
+   "options": [
+    "1350 x 800 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75715,
+   "title": "1350 x 1000 x 13",
+   "options": [
+    "1350 x 1000 x 13"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75716,
+   "title": "1500 x 400 x 13",
+   "options": [
+    "1500 x 400 x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75717,
+   "title": "1500 x 500 x 13",
+   "options": [
+    "1500 x 500 x 13"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75718,
+   "title": "1500 x 600 x 13",
+   "options": [
+    "1500 x 600 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75719,
+   "title": "1500 x 700 x 13",
+   "options": [
+    "1500 x 700 x 13"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75720,
+   "title": "1500 x 750 x 13",
+   "options": [
+    "1500 x 750 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75721,
+   "title": "1500 x 800 x 13",
+   "options": [
+    "1500 x 800 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75722,
+   "title": "1500 x 1000 x 13",
+   "options": [
+    "1500 x 1000 x 13"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75723,
+   "title": "1800 x 400 x13",
+   "options": [
+    "1800 x 400 x13"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75724,
+   "title": "1800 x 500 x 13",
+   "options": [
+    "1800 x 500 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 76340,
+   "title": "1800 x 700 x 13",
+   "options": [
+    "1800 x 700 x 13"
+   ],
+   "price": 789.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 75725,
+   "title": "1800 x 600 x 13",
+   "options": [
+    "1800 x 600 x 13"
+   ],
+   "price": 679.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 76342,
+   "title": "1800 x 800 x 13",
+   "options": [
+    "1800 x 800 x 13"
+   ],
+   "price": 899.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 76341,
+   "title": "1800 x 750 x 13",
+   "options": [
+    "1800 x 750 x 13"
+   ],
+   "price": 899.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  },
+  {
+   "id": 76343,
+   "title": "1800 x 1000 x 13",
+   "options": [
+    "1800 x 1000 x 13"
+   ],
+   "price": 1135.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30621",
+   "image": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/calacutta-grey.webp",
+   "thumb": "/assets/images/products/2025/07/calacutta-grey-300.webp",
+   "alt": "calacutta grey"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Compact Laminate Top Calcutta Grey | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

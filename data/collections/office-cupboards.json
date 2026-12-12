@@ -1,0 +1,19 @@
+{
+ "handle": "office-cupboards",
+ "title": "Office Cupboards",
+ "url": "/product-category/storage/office-cupboards/",
+ "kind": "category",
+ "body_html": "",
+ "count": 9,
+ "image": "/assets/images/products/2026/01/office-cupboards-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Office Cupboards - Richmond Office Furniture",
+  "description": "Shop Office Cupboards at Richmond Office Furniture. Browse a wide range of Office Cupboards for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "id": 66764,
+ "handle": "sky-table-70cm-square",
+ "title": "Sky Table 70cm Square",
+ "type": "variable",
+ "body_html": "<p>The Sky Table 70 by Siesta offers a blend of durability and contemporary design, perfect for light commercial and domestic use. With its UV-stabilised, weather-resistant construction and easy assembly, it&#8217;s a stylish and reliable choice for indoor and outdoor settings alike.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Suitable for light commercial use only</li>\n<li>5 year structural warranty</li>\n<li>Dimensions: 700W x 700D x 740H</li>\n<li>Made in Europe</li>\n<li>Stocked in: Black, Anthracite, White &amp; Taupe</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>Assembly required</li>\n<li>The Sky Table 70 is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li>Unit Weight: 13.5kg</li>\n<li>Weather resistant, UV Stabilised</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40183",
+ "price_min": 370.0,
+ "price_max": 370.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66804,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40184",
+   "image": "/assets/images/products/2025/02/009_sky_table_70_taupe_side-1540282097-1-510x526-1.webp",
+   "available": true
+  },
+  {
+   "id": 66805,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40186",
+   "image": "/assets/images/products/2025/02/006_sky_table_70_darkgrey_side-1540282160-1-510x526-1.webp",
+   "available": true
+  },
+  {
+   "id": 66806,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40188",
+   "image": "/assets/images/products/2025/02/003_sky_table_70_black_side-1540282223-1-510x526-1.webp",
+   "available": true
+  },
+  {
+   "id": 66807,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40190",
+   "image": "/assets/images/products/2025/02/011_sky_table_70_white_front_side-1540282028-1-510x531-1.webp",
+   "available": true
+  },
+  {
+   "id": 66808,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40192",
+   "image": "/assets/images/products/2025/02/Sky_table_70_olive_green.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/009_sky_table_70_taupe_side-1540282097-1-510x526-1.webp",
+   "thumb": "/assets/images/products/2025/02/009_sky_table_70_taupe_side-1540282097-1-510x526-1-300.webp",
+   "alt": "009_sky_table_70_taupe_side-1540282097-1-510×526-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_sky_table_70_darkgrey_side-1540282160-1-510x526-1.webp",
+   "thumb": "/assets/images/products/2025/02/006_sky_table_70_darkgrey_side-1540282160-1-510x526-1-300.webp",
+   "alt": "006_sky_table_70_darkgrey_side-1540282160-1-510×526-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_sky_table_70_black_side-1540282223-1-510x526-1.webp",
+   "thumb": "/assets/images/products/2025/02/003_sky_table_70_black_side-1540282223-1-510x526-1-300x300.png-300.webp",
+   "alt": "003_sky_table_70_black_side-1540282223-1-510×526-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky_table_70_olive_green.webp",
+   "thumb": "/assets/images/products/2025/02/Sky_table_70_olive_green-300x300.png-300.webp",
+   "alt": "Sky_table_70_olive_green.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011_sky_table_70_white_front_side-1540282028-1-510x531-1.webp",
+   "thumb": "/assets/images/products/2025/02/011_sky_table_70_white_front_side-1540282028-1-510x531-1-300x300.png-300.webp",
+   "alt": "011_sky_table_70_white_front_side-1540282028-1-510×531-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010_sky_table_70_white_front-1540282058-1-510x582-1.webp",
+   "thumb": "/assets/images/products/2025/02/010_sky_table_70_white_front-1540282058-1-510x582-1-300x300.png-300.webp",
+   "alt": "010_sky_table_70_white_front-1540282058-1-510×582-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/image-small-1540283087-7512-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/image-small-1540283087-7512-510x388-1-300.webp",
+   "alt": "image-small-1540283087-7512-510×388-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Table 70cm Square | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

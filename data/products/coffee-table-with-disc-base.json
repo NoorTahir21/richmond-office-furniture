@@ -1,0 +1,229 @@
+{
+ "id": 39920,
+ "handle": "coffee-table-with-disc-base",
+ "title": "Coffee Table With Disc Base",
+ "type": "variable",
+ "body_html": "<p>The Round coffee table has a 600mm round top with a flat disc base that sits flush to the floor.</p>\n<p>With a choice of 4 top finishes and 3 base colours.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Flush Flat Disc Base</li>\n<li>Available with Natural White, Natural Oak, Beech or Cherry Top</li>\n<li>Available in White or Black Powder coated Finish or Stainless Steel Base</li>\n<li>Easy to assemble</li>\n<li>E1 rated melamine board</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/estillo-round-coffee-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_cbt990_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-45257",
+ "price_min": 166.0,
+ "price_max": 175.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black",
+    "Stainless Steel",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39970,
+   "title": "Oak / White",
+   "options": [
+    "Oak",
+    "White"
+   ],
+   "price": 166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45258",
+   "image": "/assets/images/products/2025/02/CCT6-NOWS-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39971,
+   "title": "Oak / Black",
+   "options": [
+    "Oak",
+    "Black"
+   ],
+   "price": 166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45260",
+   "image": "/assets/images/products/2025/02/CCT6-NOBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39972,
+   "title": "Oak / Stainless Steel",
+   "options": [
+    "Oak",
+    "Stainless Steel"
+   ],
+   "price": 175.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45262",
+   "image": "/assets/images/products/2025/02/CCT6-NOSS-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39973,
+   "title": "White / White",
+   "options": [
+    "White",
+    "White"
+   ],
+   "price": 166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45264",
+   "image": "/assets/images/products/2025/02/CCT6-NWWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39974,
+   "title": "White / Black",
+   "options": [
+    "White",
+    "Black"
+   ],
+   "price": 166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45266",
+   "image": "/assets/images/products/2025/02/CCT6-NWBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39975,
+   "title": "White / Stainless Steel",
+   "options": [
+    "White",
+    "Stainless Steel"
+   ],
+   "price": 175.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45268",
+   "image": "/assets/images/products/2025/02/CCT6-NWSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39976,
+   "title": "Beech / White",
+   "options": [
+    "Beech",
+    "White"
+   ],
+   "price": 166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45270",
+   "image": "/assets/images/products/2025/02/CCT6-BWS-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39977,
+   "title": "Beech / Black",
+   "options": [
+    "Beech",
+    "Black"
+   ],
+   "price": 166.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45272",
+   "image": "/assets/images/products/2025/02/CCT6-BBL-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39978,
+   "title": "Beech / Stainless Steel",
+   "options": [
+    "Beech",
+    "Stainless Steel"
+   ],
+   "price": 175.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45274",
+   "image": "/assets/images/products/2025/02/CCT6-BSS-1024x1024-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CCT6-NOWS-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-NOWS-1024x1024-1-300.webp",
+   "alt": "CCT6-NOWS-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-NOBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-NOBL-1024x1024-1-300.webp",
+   "alt": "CCT6-NOBL-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-NOSS-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-NOSS-1024x1024-1-300x300.png-300.webp",
+   "alt": "CCT6-NOSS-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-NWWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-NWWS-1024x1024-1-300.webp",
+   "alt": "CCT6-NWWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-NWBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-NWBL-1024x1024-1-300.webp",
+   "alt": "CCT6-NWBL-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-NWSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-NWSS-1024x1024-1-300.webp",
+   "alt": "CCT6-NWSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-BWS-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-BWS-1024x1024-1-300x300.png-300.webp",
+   "alt": "CCT6-BWS-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-BBL-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-BBL-1024x1024-1-300x300.png-300.webp",
+   "alt": "CCT6-BBL-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-BSS-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-BSS-1024x1024-1-300x300.png-300.webp",
+   "alt": "CCT6-BSS-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CCT6-CSS-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/CCT6-CSS-1024x1024-1-300x300.png-300.webp",
+   "alt": "CCT6-CSS-1024×1024-1.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Coffee Table With Disc Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

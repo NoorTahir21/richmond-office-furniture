@@ -1,0 +1,516 @@
+{
+ "id": 81095,
+ "handle": "durafurn-tiramisu-chair",
+ "title": "Durafurn Tiramisu Chair",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Tiramisu Chair offers a sleek, modern design with a solid metal frame and upholstered seat and backrest, perfect for high-traffic commercial environments like cafes, restaurants, and resorts. With a 3-year warranty, SWL 150kg, and a wide range of customizable options, this versatile chair provides comfort, durability, and style to suit any indoor space.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nSolid Metal Frame<br>\nOverall dimensions: 460W x 515D x 820H &#8211; SH460<br>\n3 year warranty<br>\nSWL: 150kg<br>\nSuitable for indoor commercial application<br>\nStocked in other colours<br>\nHuge range of frame colours &amp; fabric/vinyl options available for custom orders<br>\nSupplied Unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 195.0,
+ "price_max": 230.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Seat &amp; Back Rest",
+   "values": [
+    "Black Vinyl",
+    "Burnt Orange Velvet",
+    "Forest Green Velvet",
+    "Denim Velvet",
+    "Oak Ply",
+    "Black Ply",
+    "Charcoal Fabric"
+   ]
+  },
+  {
+   "name": "Frame",
+   "values": [
+    "Black Frame with Brass Tip",
+    "Brass Frame",
+    "Black Frame"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81098,
+   "title": "Black Vinyl / Black Frame with Brass Tip",
+   "options": [
+    "Black Vinyl",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14003-116",
+   "image": "/assets/images/products/2026/02/black-vinyl-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81099,
+   "title": "Black Vinyl / Brass Frame",
+   "options": [
+    "Black Vinyl",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14005-116",
+   "image": "/assets/images/products/2026/02/black-vinyl-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81100,
+   "title": "Black Vinyl / Black Frame",
+   "options": [
+    "Black Vinyl",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14001-116",
+   "image": "/assets/images/products/2026/02/black-vinyl-black-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81101,
+   "title": "Burnt Orange Velvet / Black Frame with Brass Tip",
+   "options": [
+    "Burnt Orange Velvet",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14002-562",
+   "image": "/assets/images/products/2026/02/burnt-orange-velvet-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81102,
+   "title": "Burnt Orange Velvet / Brass Frame",
+   "options": [
+    "Burnt Orange Velvet",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14004-562",
+   "image": "/assets/images/products/2026/02/burnt-orange-velvet-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81103,
+   "title": "Burnt Orange Velvet / Black Frame",
+   "options": [
+    "Burnt Orange Velvet",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14000-562",
+   "image": "/assets/images/products/2026/02/burnt-orange-velvet-black-frame-1.webp",
+   "available": true
+  },
+  {
+   "id": 81104,
+   "title": "Forest Green Velvet / Black Frame with Brass Tip",
+   "options": [
+    "Forest Green Velvet",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14002-556",
+   "image": "/assets/images/products/2026/02/forest-green-velvet-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81105,
+   "title": "Forest Green Velvet / Brass Frame",
+   "options": [
+    "Forest Green Velvet",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14004-556",
+   "image": "/assets/images/products/2026/02/forest-green-velvet-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81106,
+   "title": "Forest Green Velvet / Black Frame",
+   "options": [
+    "Forest Green Velvet",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14000-556",
+   "image": "/assets/images/products/2026/02/forest-green-velvel-black-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81107,
+   "title": "Denim Velvet / Black Frame with Brass Tip",
+   "options": [
+    "Denim Velvet",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14002-536",
+   "image": "/assets/images/products/2026/02/denim-velvet-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81108,
+   "title": "Denim Velvet / Brass Frame",
+   "options": [
+    "Denim Velvet",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14004-536",
+   "image": "/assets/images/products/2026/02/denim-velvet-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81109,
+   "title": "Denim Velvet / Black Frame",
+   "options": [
+    "Denim Velvet",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14000-536",
+   "image": "/assets/images/products/2026/02/denim-velvet-black-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81110,
+   "title": "Oak Ply / Black Frame with Brass Tip",
+   "options": [
+    "Oak Ply",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14008-564",
+   "image": "/assets/images/products/2026/02/oak-ply-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81111,
+   "title": "Oak Ply / Brass Frame",
+   "options": [
+    "Oak Ply",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14010-564",
+   "image": "/assets/images/products/2026/02/oak-ply-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81112,
+   "title": "Oak Ply / Black Frame",
+   "options": [
+    "Oak Ply",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14006-564",
+   "image": "/assets/images/products/2026/02/oak-ply-black-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81113,
+   "title": "Black Ply / Black Frame with Brass Tip",
+   "options": [
+    "Black Ply",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14008-116",
+   "image": "/assets/images/products/2026/02/black-ply-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81114,
+   "title": "Black Ply / Brass Frame",
+   "options": [
+    "Black Ply",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14010-116",
+   "image": "/assets/images/products/2026/02/black-ply-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81115,
+   "title": "Black Ply / Black Frame",
+   "options": [
+    "Black Ply",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14006-116",
+   "image": "/assets/images/products/2026/02/black-ply-black-frame-2.webp",
+   "available": true
+  },
+  {
+   "id": 81116,
+   "title": "Charcoal Fabric / Black Frame with Brass Tip",
+   "options": [
+    "Charcoal Fabric",
+    "Black Frame with Brass Tip"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14002-420",
+   "image": "/assets/images/products/2026/02/charcoal-fabric-brass-tip.webp",
+   "available": true
+  },
+  {
+   "id": 81117,
+   "title": "Charcoal Fabric / Brass Frame",
+   "options": [
+    "Charcoal Fabric",
+    "Brass Frame"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14004-420",
+   "image": "/assets/images/products/2026/02/charcoal-fabric-brass-frame.webp",
+   "available": true
+  },
+  {
+   "id": 81118,
+   "title": "Charcoal Fabric / Black Frame",
+   "options": [
+    "Charcoal Fabric",
+    "Black Frame"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-14000-420",
+   "image": "/assets/images/products/2026/02/charcoal-fabric-black-frame.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/tan-fabric-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/tan-fabric-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-ply-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/black-ply-brass-tip-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-velvet-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/black-velvet-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-vinyl-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/black-vinyl-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/burnt-orange-velvet-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/burnt-orange-velvet-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/charcoal-fabric-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/charcoal-fabric-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/denim-velvet-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/denim-velvet-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/forest-green-velvet-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/forest-green-velvet-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/mocha-fabric-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/mocha-fabric-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/oak-ply-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/oak-ply-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/tan-fabric-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/tan-fabric-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/taupe-vinyl-brass-tip.webp",
+   "thumb": "/assets/images/products/2026/02/taupe-vinyl-brass-tip-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-ply-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/black-ply-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-velvet-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/black-velvet-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-vinyl-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/black-vinyl-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/burnt-orange-velvet-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/burnt-orange-velvet-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/charcoal-fabric-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/charcoal-fabric-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/denim-velvet-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/denim-velvet-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/forest-green-velvet-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/forest-green-velvet-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/mocha-fabric-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/mocha-fabric-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/oak-ply-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/oak-ply-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/tan-fabric-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/tan-fabric-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/taupe-vinyl-brass-frame.webp",
+   "thumb": "/assets/images/products/2026/02/taupe-vinyl-brass-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-velvet-black-frame-1.webp",
+   "thumb": "/assets/images/products/2026/02/black-velvet-black-frame-1-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/black-vinyl-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/black-vinyl-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/burnt-orange-velvet-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/burnt-orange-velvet-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/charcoal-fabric-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/charcoal-fabric-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/denim-velvet-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/denim-velvet-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/forest-green-velvel-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/forest-green-velvel-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/mocha-fabric-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/mocha-fabric-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/oak-ply-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/oak-ply-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/tan-fabric-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/tan-fabric-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/taupe-vinyl-black-frame.webp",
+   "thumb": "/assets/images/products/2026/02/taupe-vinyl-black-frame-300x300.webp-300.webp",
+   "alt": "durafurn tiramisu chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Tiramisu Chair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Tiramisu Chair offers a sleek, modern design with a solid metal frame, upholstered seat and backrest, this chair will suit any indoor space."
+ }
+}

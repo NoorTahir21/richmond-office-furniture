@@ -1,0 +1,148 @@
+{
+ "id": 39646,
+ "handle": "credenza-rapid-span",
+ "title": "Credenza Rapid Span",
+ "type": "variable",
+ "body_html": "<p>The Rapid Span storage range comes in a choice of solid White or Beech and is constructed of environmentally friendly melamine.</p>\n<p>Strong and durable and backed by a 5 year warranty.</p>\n<p>The sliding door credenza has sliding doors and internal shelf, available in 2 sizes.</p>\n<div>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-credenza/?print-products=pdf\" title=\"Rapid Span Credenza\">Download Brochure</a></p>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "credenzas-buffets",
+  "sliding-door-cabinets",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "credenzas-buffets",
+   "title": "Credenzas/Buffets",
+   "url": "/product-category/storage/credenzas-buffets/"
+  },
+  {
+   "handle": "sliding-door-cabinets",
+   "title": "Sliding Door Cabinets",
+   "url": "/product-category/storage/sliding-door-cabinets/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44909",
+ "price_min": 281.0,
+ "price_max": 364.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1200W x 450D x 730H",
+    "1800W x 450D x 730H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39660,
+   "title": "White / 1200W x 450D x 730H",
+   "options": [
+    "White",
+    "1200W x 450D x 730H"
+   ],
+   "price": 281.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44910",
+   "image": "/assets/images/products/2025/02/Credenza_SPC12_W.webp",
+   "available": true
+  },
+  {
+   "id": 39661,
+   "title": "White / 1800W x 450D x 730H",
+   "options": [
+    "White",
+    "1800W x 450D x 730H"
+   ],
+   "price": 364.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44912",
+   "image": "/assets/images/products/2025/02/Credenza_SPC12_W.webp",
+   "available": true
+  },
+  {
+   "id": 39662,
+   "title": "Beech / 1200W x 450D x 730H",
+   "options": [
+    "Beech",
+    "1200W x 450D x 730H"
+   ],
+   "price": 281.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44914",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Credenza_Beech_-_SPC12_B.webp",
+   "available": true
+  },
+  {
+   "id": 39663,
+   "title": "Beech / 1800W x 450D x 730H",
+   "options": [
+    "Beech",
+    "1800W x 450D x 730H"
+   ],
+   "price": 364.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44916",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Credenza_Beech_-_SPC12_B.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Credenza_SPC12_W.webp",
+   "thumb": "/assets/images/products/2025/02/Credenza_SPC12_W-300.webp",
+   "alt": "Credenza_SPC12_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Credenza_1800_Beech_OPEN_SPC18_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Credenza_1800_Beech_OPEN_SPC18_B-300.webp",
+   "alt": "Rapid_Span_Credenza_1800_Beech_OPEN_SPC18_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Credenza_1800_Beech_SPC18_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Credenza_1800_Beech_SPC18_B-300.webp",
+   "alt": "Rapid_Span_Credenza_1800_Beech_SPC18_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Credenza_Beech_-_SPC12_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Credenza_Beech_-_SPC12_B-300.webp",
+   "alt": "Rapid_Span_Credenza_Beech_-_SPC12_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rpaid_Span_Credenza_1200_Beech_SPBC12_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rpaid_Span_Credenza_1200_Beech_SPBC12_B-300.webp",
+   "alt": "Rpaid_Span_Credenza_1200_Beech_SPBC12_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPC18W-low-res-e1493273869820.webp",
+   "thumb": "/assets/images/products/2025/02/SPC18W-low-res-e1493273869820-300.webp",
+   "alt": "SPC18W-low-res-e1493273869820.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Credenza Rapid Span | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

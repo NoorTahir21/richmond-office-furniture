@@ -1,0 +1,204 @@
+{
+ "id": 68182,
+ "handle": "siesta-fiji-sunlounger",
+ "title": "Siesta Fiji Sunlounger",
+ "type": "variable",
+ "body_html": "<p>The Fiji Sunlounger by Sesta is an injection moulded resin lounge, the non-metalic frame will never unravel, rust or decay, with rattan look seat and back.</p>\n<p><strong>Features</strong><br>\n3 year structural warranty<br>\nStackable<br>\nSuitable for indoor and outdoor commercial use<br>\nMade of UV stabilised polypropylene reinforced with glass fibre<br>\nSeat: Beige cushion available at an extra cost &#8211; 50mm thick cushion covered with<br>\npolyester fabric &amp; finished with piping, washable &amp; suitable for outdoor use<br>\nDimensions: 730W x 187D x 440H<br>\nUnit Weight: 14kg, SWL: 150kg, Supplied assembled<br>\nWeather resistant, UV Stabilised, Glass fibre reinforced<br>\nStocked In: Anthracite, Chocolate, White<br>\nReplaceable feet<br>\nCATAS Tested<br>\nMatching Products: All Resin Rattan Range Products<br>\nMade in Europe</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "ROF00-41609",
+ "price_min": 548.0,
+ "price_max": 713.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  },
+  {
+   "name": "With Cushion",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68239,
+   "title": "Anthracite / No",
+   "options": [
+    "Anthracite",
+    "No"
+   ],
+   "price": 548.0,
+   "compare_at_price": null,
+   "sku": "FL-118-10520-254",
+   "image": "/assets/images/products/2025/02/002_fiji_darkgrey_front_sideNNMq9o.webp",
+   "available": true
+  },
+  {
+   "id": 68240,
+   "title": "Anthracite / Yes",
+   "options": [
+    "Anthracite",
+    "Yes"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41612",
+   "image": "/assets/images/products/2025/02/002_fiji_c_darkgrey_front_sideZgt0XC.webp",
+   "available": true
+  },
+  {
+   "id": 68241,
+   "title": "Chocolate / No",
+   "options": [
+    "Chocolate",
+    "No"
+   ],
+   "price": 548.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41614",
+   "image": "/assets/images/products/2025/02/001_fiji_brown_front_side6bAZc6.webp",
+   "available": true
+  },
+  {
+   "id": 68242,
+   "title": "Chocolate / Yes",
+   "options": [
+    "Chocolate",
+    "Yes"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41616",
+   "image": "/assets/images/products/2025/02/001_fiji_c_brown_front_side4WuDY1-510x383-1.webp",
+   "available": true
+  },
+  {
+   "id": 68243,
+   "title": "White / No",
+   "options": [
+    "White",
+    "No"
+   ],
+   "price": 548.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41618",
+   "image": "/assets/images/products/2025/02/003_fiji_white_front_sided8ej0s.webp",
+   "available": true
+  },
+  {
+   "id": 68244,
+   "title": "White / Yes",
+   "options": [
+    "White",
+    "Yes"
+   ],
+   "price": 713.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41620",
+   "image": "/assets/images/products/2025/02/003_fiji_c_white_front_sideCcPgGu-510x383-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/002_fiji_darkgrey_front_sideNNMq9o.webp",
+   "thumb": "/assets/images/products/2025/02/002_fiji_darkgrey_front_sideNNMq9o-300x300.png-300.webp",
+   "alt": "002_fiji_darkgrey_front_sideNNMq9o.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_fiji_brown_front_side6bAZc6.webp",
+   "thumb": "/assets/images/products/2025/02/001_fiji_brown_front_side6bAZc6-300x300.png-300.webp",
+   "alt": "001_fiji_brown_front_side6bAZc6.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_fiji_white_front_sided8ej0s.webp",
+   "thumb": "/assets/images/products/2025/02/003_fiji_white_front_sided8ej0s-300x300.png-300.webp",
+   "alt": "003_fiji_white_front_sided8ej0s.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_fiji_stackAaOtM9-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/004_fiji_stackAaOtM9-510x383-1-300x300.png-300.webp",
+   "alt": "004_fiji_stackAaOtM9-510×383-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/002_fiji_c_darkgrey_front_sideZgt0XC.webp",
+   "thumb": "/assets/images/products/2025/02/002_fiji_c_darkgrey_front_sideZgt0XC-300x300.png-300.webp",
+   "alt": "002_fiji_c_darkgrey_front_sideZgt0XC.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_fiji_c_brown_front_side4WuDY1-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/001_fiji_c_brown_front_side4WuDY1-510x383-1-300x300.png-300.webp",
+   "alt": "001_fiji_c_brown_front_side4WuDY1-510×383-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_fiji_c_white_front_sideCcPgGu-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/003_fiji_c_white_front_sideCcPgGu-510x383-1-300x300.png-300.webp",
+   "alt": "003_fiji_c_white_front_sideCcPgGu-510×383-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Fiji-Tile.webp",
+   "thumb": "/assets/images/products/2025/02/Fiji-Tile-300.webp",
+   "alt": "Fiji-Tile.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_fiji_ml_sidetable2agG44-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/009_fiji_ml_sidetable2agG44-510x383-1-300.webp",
+   "alt": "009_fiji_ml_sidetable2agG44-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/012_fiji_ml_sidetablea2UOvR-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/012_fiji_ml_sidetablea2UOvR-510x383-1-300.webp",
+   "alt": "012_fiji_ml_sidetablea2UOvR-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_fiji_ml_sidetablenmS9sf-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/014_fiji_ml_sidetablenmS9sf-510x383-1-300.webp",
+   "alt": "014_fiji_ml_sidetablenmS9sf-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/026_fiji_ml_sidetable2e54q1-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/026_fiji_ml_sidetable2e54q1-510x383-1-300.webp",
+   "alt": "026_fiji_ml_sidetable2e54q1-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/070_fiji16GbmL-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/070_fiji16GbmL-510x383-1-300.webp",
+   "alt": "070_fiji16GbmL-510×383-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Fiji Sunlounger | Hosptality Furniture Melbourne",
+  "description": "The Siesta Fiji Sunlounger is an injection moulded resin lounge, the non-metalic frame will never unravel, rust or decay, with rattan look seat and back"
+ }
+}

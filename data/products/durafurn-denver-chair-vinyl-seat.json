@@ -1,0 +1,141 @@
+{
+ "id": 32646,
+ "handle": "durafurn-denver-chair-vinyl-seat",
+ "title": "Durafurn Denver Chair – Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p>Introducing the Denver Chair from Durafurn, a versatile seating solution designed to elevate any environment, from bustling cafes to modern homes. Crafted with a robust powder coated steel frame, this chair promises durability without compromising on aesthetics. What sets the Denver Chair apart is its customizable features: a sleek black vinyl seat pad and the option of either vinyl or veneered plywood for the backrest, allowing for tailored configurations to suit individual preferences and interior themes.</p>\n<p>Built for comfort and longevity, the Denver Chair is supported by a generous 3-year warranty, offering peace of mind in high-traffic areas. Its stackable design and modest dimensions (820mm H x 510mm W x 570mm D, seat height 460mm) make it not only practical but also space-efficient for storage and movement. Suitable for indoor commercial use, it effortlessly marries functionality with style, making it an ideal choice for discerning furniture retailers catering to both the hospitality and residential sectors.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Brand: Durafurn</li>\n<li>Powder coated steel frame</li>\n<li>Black vinyl seat pad</li>\n<li>Vinyl or Veneered plywood backrest</li>\n<li>3 year warranty</li>\n<li>SWL: 150kg</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 820mm H x 510mm W x 570mm D &#8211; SH 460mm</li>\n<li>Stackable</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-1665",
+ "price_min": 171.0,
+ "price_max": 171.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Ply",
+    "Black Vinyl",
+    "Dark Natural Ply",
+    "Natural Ply",
+    "Rustic Wood Ply"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32652,
+   "title": "Rustic Wood Ply",
+   "options": [
+    "Rustic Wood Ply"
+   ],
+   "price": 171.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1666",
+   "image": "/assets/images/products/2024/12/FL-100-13870-550_05.webp",
+   "available": true
+  },
+  {
+   "id": 32653,
+   "title": "Dark Natural Ply",
+   "options": [
+    "Dark Natural Ply"
+   ],
+   "price": 171.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1668",
+   "image": "/assets/images/products/2024/12/FL-100-13870-186_05_1.webp",
+   "available": true
+  },
+  {
+   "id": 32654,
+   "title": "Natural Ply",
+   "options": [
+    "Natural Ply"
+   ],
+   "price": 171.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1670",
+   "image": "/assets/images/products/2024/12/Denver_chair_vinyl_seat_natural_back.webp",
+   "available": true
+  },
+  {
+   "id": 32655,
+   "title": "Black Ply",
+   "options": [
+    "Black Ply"
+   ],
+   "price": 171.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1672",
+   "image": "/assets/images/products/2024/12/FL-100-13870-116_05.webp",
+   "available": true
+  },
+  {
+   "id": 32656,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 171.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1674",
+   "image": "/assets/images/products/2024/12/FL-100-13870-134_05.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/FL-100-13870-550_05.webp",
+   "thumb": "/assets/images/products/2024/12/FL-100-13870-550_05-300x300.png-300.webp",
+   "alt": "FL-100-13870-550_05.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denver_chair_vinyl_seat_natural_back.webp",
+   "thumb": "/assets/images/products/2024/12/Denver_chair_vinyl_seat_natural_back-300.webp",
+   "alt": "Denver_chair_vinyl_seat_natural_back.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-100-13870-186_05_1.webp",
+   "thumb": "/assets/images/products/2024/12/FL-100-13870-186_05_1-300x300.png-300.webp",
+   "alt": "FL-100-13870-186_05_1.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-100-13870-134_05.webp",
+   "thumb": "/assets/images/products/2024/12/FL-100-13870-134_05-300x300.png-300.webp",
+   "alt": "FL-100-13870-134_05.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-100-13870-116_05.webp",
+   "thumb": "/assets/images/products/2024/12/FL-100-13870-116_05-300x300.png-300.webp",
+   "alt": "FL-100-13870-116_05.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Denver Chair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Denver Chair with vinyl seat combines versatility with durability, ideal for both hospitality and residential settings."
+ }
+}

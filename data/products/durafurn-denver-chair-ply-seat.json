@@ -1,0 +1,203 @@
+{
+ "id": 32616,
+ "handle": "durafurn-denver-chair-ply-seat",
+ "title": "Durafurn Denver Chair – Ply Seat",
+ "type": "variable",
+ "body_html": "<p>The Denver Chair by Durafurn combines versatility with durability, ideal for both hospitality and residential settings. Its powder coated steel frame, customizable seat pad, and backrest options ensure comfort and style, backed by a 3-year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Brand: Durafurn</li>\n<li>Powder coated steel frame</li>\n<li>Veneered plywood seat pad &amp; backrest</li>\n<li>3 year warranty</li>\n<li>SWL: 150kg</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 820mm H x 510mm W x 570mm D &#8211; SH 460mm</li>\n<li>Stackable</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-1623",
+ "price_min": 188.0,
+ "price_max": 188.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Ply",
+    "Dark Natural Ply",
+    "Natural Ply",
+    "Rustic Wood Ply"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32625,
+   "title": "Rustic Wood Ply",
+   "options": [
+    "Rustic Wood Ply"
+   ],
+   "price": 188.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1624",
+   "image": "/assets/images/products/2024/12/Denverchairrusticseat.webp",
+   "available": true
+  },
+  {
+   "id": 32626,
+   "title": "Natural Ply",
+   "options": [
+    "Natural Ply"
+   ],
+   "price": 188.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1626",
+   "image": "/assets/images/products/2024/12/Denverchairnatural.webp",
+   "available": true
+  },
+  {
+   "id": 32627,
+   "title": "Dark Natural Ply",
+   "options": [
+    "Dark Natural Ply"
+   ],
+   "price": 188.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1628",
+   "image": "/assets/images/products/2024/12/Denverchairdarktimber.webp",
+   "available": true
+  },
+  {
+   "id": 32628,
+   "title": "Black Ply",
+   "options": [
+    "Black Ply"
+   ],
+   "price": 188.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1630",
+   "image": "/assets/images/products/2024/12/Denverchairblack.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/Denverchairrusticseat.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairrusticseat-300x300.png-300.webp",
+   "alt": "Denverchairrusticseat.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairrusticseat1.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairrusticseat1-300.webp",
+   "alt": "Denverchairrusticseat1.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairrusticseat2.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairrusticseat2-300x300.png-300.webp",
+   "alt": "Denverchairrusticseat2.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairrusticseat3.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairrusticseat3-300x300.png-300.webp",
+   "alt": "Denverchairrusticseat3.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairrusticseat4.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairrusticseat4-300x300.png-300.webp",
+   "alt": "Denverchairrusticseat4.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairnatural.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairnatural-300x300.png-300.webp",
+   "alt": "Denverchairnatural.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairnatural1.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairnatural1-300x300.png-300.webp",
+   "alt": "Denverchairnatural1.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairnatural2.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairnatural2-300x300.png-300.webp",
+   "alt": "Denverchairnatural2.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairnatural3.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairnatural3-300x300.png-300.webp",
+   "alt": "Denverchairnatural3.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairnatural4.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairnatural4-300x300.png-300.webp",
+   "alt": "Denverchairnatural4.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairblack.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairblack-300x300.png-300.webp",
+   "alt": "Denverchairblack.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairblack4.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairblack4-300x300.png-300.webp",
+   "alt": "Denverchairblack4.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairblack1.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairblack1-300x300.png-300.webp",
+   "alt": "Denverchairblack1.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairblack2.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairblack2-300x300.png-300.webp",
+   "alt": "Denverchairblack2.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairblack3.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairblack3-300x300.png-300.webp",
+   "alt": "Denverchairblack3.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairdarktimber.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairdarktimber-300x300.png-300.webp",
+   "alt": "Denverchairdarktimber.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairdarktimber3.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairdarktimber3-300x300.png-300.webp",
+   "alt": "Denverchairdarktimber3.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairdarktimber2.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairdarktimber2-300x300.png-300.webp",
+   "alt": "Denverchairdarktimber2.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairdarktimber1.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairdarktimber1-300x300.png-300.webp",
+   "alt": "Denverchairdarktimber1.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/Denverchairdarktimber4.webp",
+   "thumb": "/assets/images/products/2024/12/Denverchairdarktimber4-300x300.png-300.webp",
+   "alt": "Denverchairdarktimber4.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Denver Chair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Denver Chair - Ply Seat combines versatility with durability, ideal for both hospitality and residential settings."
+ }
+}

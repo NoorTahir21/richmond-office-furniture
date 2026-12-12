@@ -1,0 +1,611 @@
+{
+ "id": 80573,
+ "handle": "new-orleans-bourbon-armchair",
+ "title": "New Orleans Bourbon Armchair",
+ "type": "variable",
+ "body_html": "<p>The New Orleans Bourbon Armchair by Durafurn offers premium and luxurious seating, combining welded steel legs, high-density foam, and elegant finishes for unmatched style and durability. Backed by a 12-year warranty, it’s the perfect choice for those who demand quality and sophistication.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWelded Aluminium Legs<br>\nRealistic, Textured Wood Look or Durable Powder Coat Finishes<br>\nHigh Density Commercial Foam<br>\n12 Year Warranty<br>\nSuitable for indoor commercial application<br>\nSupplied unassembled<br>\nSWL: 150kg<br>\nDimensions (with Legs): 910mm H x 580mm W x 625mm D<br>\nDimensions (Sled Base): 905mm H x 580mm W x 625mm D</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 335.0,
+ "price_max": 360.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame",
+   "values": [
+    "Black Round Legs",
+    "Oak Round Legs",
+    "Sled Base",
+    "Wenge Round Legs"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Charcoal Fabric",
+    "Mocha Fabric",
+    "Tan Fabric",
+    "Nougat Vinyl",
+    "Black Vinyl",
+    "Stone Vinyl",
+    "Anthracite Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80611,
+   "title": "Black Round Legs / Charcoal Fabric",
+   "options": [
+    "Black Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-420",
+   "image": "/assets/images/products/2026/02/fl-162-14134-420_bourbonchair-charcoal-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80612,
+   "title": "Black Round Legs / Mocha Fabric",
+   "options": [
+    "Black Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-418",
+   "image": "/assets/images/products/2026/02/fl-162-14134-418_bourbonchair-mocha-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80613,
+   "title": "Black Round Legs / Tan Fabric",
+   "options": [
+    "Black Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-416",
+   "image": "/assets/images/products/2026/02/fl-162-14134-416_bourbonchair-tan-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80617,
+   "title": "Black Round Legs / Anthracite Fabric",
+   "options": [
+    "Black Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-102",
+   "image": "/assets/images/products/2026/02/fl-162-14134-102_bourbonchair-anthracitefabric-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80614,
+   "title": "Black Round Legs / Nougat Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-228",
+   "image": "/assets/images/products/2026/02/fl-162-14134-228_bourbonchair-nougat-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80615,
+   "title": "Black Round Legs / Black Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-134",
+   "image": "/assets/images/products/2026/02/fl-162-14134-134_bourbonchair-black-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80616,
+   "title": "Black Round Legs / Stone Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 348.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14134-103",
+   "image": "/assets/images/products/2026/02/fl-162-14134-103_bourbonchair-stone-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80618,
+   "title": "Oak Round Legs / Charcoal Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-420",
+   "image": "/assets/images/products/2026/02/fl-162-14130-420_bourbonchair-charcoal-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80619,
+   "title": "Oak Round Legs / Mocha Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-418",
+   "image": "/assets/images/products/2026/02/fl-162-14130-418_bourbonchair-mocha-naturallegs.webp",
+   "available": true
+  },
+  {
+   "id": 80620,
+   "title": "Oak Round Legs / Tan Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-416",
+   "image": "/assets/images/products/2026/02/fl-162-14130-416_bourbonchair-tan-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80624,
+   "title": "Oak Round Legs / Anthracite Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-102",
+   "image": "/assets/images/products/2026/02/fl-162-14130-102_bourbonchair-anthracitefabric-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80621,
+   "title": "Oak Round Legs / Nougat Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-228",
+   "image": "/assets/images/products/2026/02/fl-162-14130-228_bourbonchair-nougat-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80622,
+   "title": "Oak Round Legs / Black Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-134",
+   "image": "/assets/images/products/2026/02/fl-162-14130-134_bourbonchair-black-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80623,
+   "title": "Oak Round Legs / Stone Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14130-103",
+   "image": "/assets/images/products/2026/02/fl-162-14130-103_bourbonchair-stone-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80625,
+   "title": "Sled Base / Charcoal Fabric",
+   "options": [
+    "Sled Base",
+    "Charcoal Fabric"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-420",
+   "image": "/assets/images/products/2026/02/fl-162-14135-420_bourbonchairsled-charcoalfabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80626,
+   "title": "Sled Base / Mocha Fabric",
+   "options": [
+    "Sled Base",
+    "Mocha Fabric"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-418",
+   "image": "/assets/images/products/2026/02/fl-162-14135-418_bourbonchairsled-mochafabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80627,
+   "title": "Sled Base / Tan Fabric",
+   "options": [
+    "Sled Base",
+    "Tan Fabric"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-416",
+   "image": "/assets/images/products/2026/02/fl-162-14135-416_bourbonchairsled-tanfabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80631,
+   "title": "Sled Base / Anthracite Fabric",
+   "options": [
+    "Sled Base",
+    "Anthracite Fabric"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-102",
+   "image": "/assets/images/products/2026/02/fl-162-14135-102_bourbonchairsled-anthracitefabric.webp",
+   "available": true
+  },
+  {
+   "id": 80628,
+   "title": "Sled Base / Nougat Vinyl",
+   "options": [
+    "Sled Base",
+    "Nougat Vinyl"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-228",
+   "image": "/assets/images/products/2026/02/fl-162-14135-228_bourbonchairsled-nougatvinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80629,
+   "title": "Sled Base / Black Vinyl",
+   "options": [
+    "Sled Base",
+    "Black Vinyl"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-134",
+   "image": "/assets/images/products/2026/02/fl-162-14135-134_bourbonchairsled-blackvinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80630,
+   "title": "Sled Base / Stone Vinyl",
+   "options": [
+    "Sled Base",
+    "Stone Vinyl"
+   ],
+   "price": 335.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14135-103",
+   "image": "/assets/images/products/2026/02/fl-162-14135-103_bourbonchairsled-stonevinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80632,
+   "title": "Wenge Round Legs / Charcoal Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-420",
+   "image": "/assets/images/products/2026/02/fl-162-14132-420_bourbonchair-charcoal-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80633,
+   "title": "Wenge Round Legs / Mocha Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-418",
+   "image": "/assets/images/products/2026/02/fl-162-14132-418_bourbonchair-mocha-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80634,
+   "title": "Wenge Round Legs / Tan Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-416",
+   "image": "/assets/images/products/2026/02/fl-162-14132-416_bourbonchair-tan-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80638,
+   "title": "Wenge Round Legs / Anthracite Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-102",
+   "image": "/assets/images/products/2026/02/fl-162-14132-102_bourbonchair-anthracitefabric-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80635,
+   "title": "Wenge Round Legs / Nougat Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-228",
+   "image": "/assets/images/products/2026/02/fl-162-14132-228_bourbonchair-nougat-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80636,
+   "title": "Wenge Round Legs / Black Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-134",
+   "image": "/assets/images/products/2026/02/fl-162-14132-134_bourbonchair-black-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80637,
+   "title": "Wenge Round Legs / Stone Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 360.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14132-103",
+   "image": "/assets/images/products/2026/02/fl-162-14132-103_bourbonchair-stone-wengelegs-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-418_bourbonchair-mocha-naturallegs.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-418_bourbonchair-mocha-naturallegs-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-102_bourbonchairsled-anthracitefabric.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-102_bourbonchairsled-anthracitefabric-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-103_bourbonchairsled-stonevinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-103_bourbonchairsled-stonevinyl-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-134_bourbonchairsled-blackvinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-134_bourbonchairsled-blackvinyl-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-228_bourbonchairsled-nougatvinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-228_bourbonchairsled-nougatvinyl-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-416_bourbonchairsled-tanfabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-416_bourbonchairsled-tanfabric-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-418_bourbonchairsled-mochafabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-418_bourbonchairsled-mochafabric-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14135-420_bourbonchairsled-charcoalfabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14135-420_bourbonchairsled-charcoalfabric-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14184-420_crescentstool-charcoal-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14184-420_crescentstool-charcoal-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-102_bourbonchair-anthracitefabric-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-102_bourbonchair-anthracitefabric-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-103_bourbonchair-stone-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-103_bourbonchair-stone-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-134_bourbonchair-black-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-134_bourbonchair-black-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-228_bourbonchair-nougat-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-228_bourbonchair-nougat-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-416_bourbonchair-tan-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-416_bourbonchair-tan-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-418_bourbonchair-mocha-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-418_bourbonchair-mocha-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14134-420_bourbonchair-charcoal-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14134-420_bourbonchair-charcoal-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-102_bourbonchair-anthracitefabric-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-102_bourbonchair-anthracitefabric-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-103_bourbonchair-stone-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-103_bourbonchair-stone-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-134_bourbonchair-black-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-134_bourbonchair-black-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-228_bourbonchair-nougat-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-228_bourbonchair-nougat-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-416_bourbonchair-tan-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-416_bourbonchair-tan-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-418_bourbonchair-mocha-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-418_bourbonchair-mocha-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14132-420_bourbonchair-charcoal-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14132-420_bourbonchair-charcoal-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-102_bourbonchair-anthracitefabric-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-102_bourbonchair-anthracitefabric-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-103_bourbonchair-stone-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-103_bourbonchair-stone-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-134_bourbonchair-black-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-134_bourbonchair-black-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-228_bourbonchair-nougat-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-228_bourbonchair-nougat-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-416_bourbonchair-tan-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-416_bourbonchair-tan-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-418_bourbonchair-mocha-naturallegs.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-418_bourbonchair-mocha-naturallegs-300.webp",
+   "alt": "new orleans bourbon armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/02/fl-162-14130-420_bourbonchair-charcoal-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/fl-162-14130-420_bourbonchair-charcoal-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans bourbon armchair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "New Orleans Bourbon Armchair | Hospitality Furniture Melbourne",
+  "description": "The New Orleans Bourbon Armchair offers premium & luxurious seating, elegant finishes for style & durability & quality & sophistication."
+ }
+}

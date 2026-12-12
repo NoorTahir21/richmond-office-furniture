@@ -1,0 +1,19 @@
+{
+ "handle": "chair-accessories",
+ "title": "Chair Accessories",
+ "url": "/product-category/accessories/chair-accessories/",
+ "kind": "category",
+ "body_html": "<p data-end=\"1144\" data-start=\"985\">Browse a wide selection of chair accessories to enhance comfort and style. Choose from cushions, armrests, lumbar supports, and more.</p>",
+ "count": 6,
+ "image": "/assets/images/products/2026/01/chair-accessories-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Chair Accessories - Richmond Office Furniture",
+  "description": "Shop chair accessories for added comfort and style. From cushions to armrest pads, find everything to personalize your office chairs."
+ }
+}

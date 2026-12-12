@@ -1,0 +1,98 @@
+{
+ "id": 78900,
+ "handle": "eclipse-2-seater-lounge",
+ "title": "Eclipse 2 Seater Lounge",
+ "type": "simple",
+ "body_html": "<p>The Eclipse 2 Seater Lounge offers a contemporary seating solution with a chrome wrap-around frame and black PU leather upholstery. Designed for comfort and durability, it features adjustable feet for leveling on uneven surfaces and is tested to meet rigorous safety standards. Backed by a 3-year warranty for peace of mind.</p>\n<p>Product Features</p>\n<p>Eclipse Two Seater Lounge – Black PU<br>\n1250mm W x 730mm D x 730mm H<br>\nChrome Wrap Around Frame with Black PU Leather Upholstery<br>\nSeat Width: 1030mm<br>\nSeat Depth: 500mm<br>\nSeat Height: 435mm<br>\nBack Width: 1040mm<br>\nBack Height: 320mm<br>\nAdjustable Feet For Leveling Purposes<br>\nMartindale Rating On Black PU Leather: 70,000<br>\n200kg Weight Rating<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "breakout-seating-sofas-lounges",
+  "breakout-seating",
+  "chairs",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ECLIP-2 BPU",
+ "price_min": 799.0,
+ "price_max": 799.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_2.webp",
+   "thumb": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_2-300.webp",
+   "alt": "eclipse 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu.webp",
+   "thumb": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu-300.webp",
+   "alt": "eclipse 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_2.webp",
+   "thumb": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_2-300.webp",
+   "alt": "eclipse 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_3.webp",
+   "thumb": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_3-300.webp",
+   "alt": "eclipse 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_4.webp",
+   "thumb": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_4-300.webp",
+   "alt": "eclipse 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_5.webp",
+   "thumb": "/assets/images/products/2026/01/eclipse_lounge_eclip_2_bpu_5-300.webp",
+   "alt": "eclipse 2 seater lounge"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Eclipse 2 Seater Lounge - Reception Furniture Melbourne",
+  "description": "The Eclipse 2 Seater Lounge offers a contemporary seating solution with a chrome wrap-around frame and black PU leather upholstery."
+ }
+}

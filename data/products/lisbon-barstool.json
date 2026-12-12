@@ -1,0 +1,138 @@
+{
+ "id": 59994,
+ "handle": "lisbon-barstool",
+ "title": "Lisbon Barstool",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Lisbon Bar Stool comes with a sleek, sophisticated polished finish, and a lightweight yet strong aluminium construction making it the perfect addition to your outdoor space.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Brand: Durafurn</li>\n<li data-mce-fragment=\"1\">Powder coated aluminium frame</li>\n<li data-mce-fragment=\"1\">Lightweight</li>\n<li data-mce-fragment=\"1\">Sleek, sophisticated polished finish</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; outdoor commercial application</li>\n<li data-mce-fragment=\"1\">Stocked in Blue, Olive Green, Black &amp; White</li>\n<li data-mce-fragment=\"1\">Custom colours can be made to order</li>\n<li data-mce-fragment=\"1\">Dimensions: 1030mm H x 430mm W x 575mm &#8211; Sea D &#8211; SH730mm</li>\n<li data-mce-fragment=\"1\">Stackable</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-31679",
+ "price_min": 206.63,
+ "price_max": 206.63,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Blue",
+    "Olive Green",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74632,
+   "title": "Blue",
+   "options": [
+    "Blue"
+   ],
+   "price": 206.63,
+   "compare_at_price": null,
+   "sku": "ROF00-31679",
+   "image": "/assets/images/products/2025/02/lisbon-barstool-blue.webp",
+   "available": true
+  },
+  {
+   "id": 74633,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 206.63,
+   "compare_at_price": null,
+   "sku": "ROF00-31679",
+   "image": "/assets/images/products/2025/02/lisbon-barstool-olive-green.webp",
+   "available": true
+  },
+  {
+   "id": 74631,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 206.63,
+   "compare_at_price": null,
+   "sku": "ROF00-31679",
+   "image": "/assets/images/products/2025/02/lisbon-barstool-black.webp",
+   "available": true
+  },
+  {
+   "id": 74634,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 206.63,
+   "compare_at_price": null,
+   "sku": "ROF00-31679",
+   "image": "/assets/images/products/2025/02/lisbon-barstool-white.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-blue.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-blue-300.webp",
+   "alt": "lisbon barstool set of 2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-black.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-black-300.webp",
+   "alt": "lisbon barstool set of 2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-white.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-white-300.webp",
+   "alt": "lisbon barstool set of 2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-black-1.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-black-1-300.webp",
+   "alt": "lisbon barstool set of 2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-black-2.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-black-2-300.webp",
+   "alt": "lisbon barstool set of 2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-black-3.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-black-3-300.webp",
+   "alt": "lisbon barstool set of 2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-barstool-black-4.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-barstool-black-4-300.webp",
+   "alt": "lisbon barstool set of 2"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lisbon Barstool | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

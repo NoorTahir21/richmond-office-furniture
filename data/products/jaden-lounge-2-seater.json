@@ -1,0 +1,103 @@
+{
+ "id": 78862,
+ "handle": "jaden-lounge-2-seater",
+ "title": "Jaden Lounge 2 Seater",
+ "type": "simple",
+ "body_html": "<p>Jaden lounge 2 seater for reception areas and lounge areas, built for commercial use with solid timber frame and high quality foam support. The base is stainless steel for easy maintenance and style and the black PU upholstery is easy to clean and durable.</p>\n<p>Optional 1 or 2 seater<br>\nHigh density foam<br>\nStainless steel frame<br>\nSolid timber inner frame<br>\nAvailable in black PU only<br>\nMinor assembly required<br>\nSuitable for indoor use only<br>\n5 year structural warranty<br>\nWeight limit for 1 seater is 130kg<br>\nWeight limit for 2 seater is 260kg</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "breakout-seating-sofas-lounges",
+  "breakout-seating",
+  "chairs",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "JADEN-2",
+ "price_min": 796.0,
+ "price_max": 796.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/jaden-2.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-2-300.webp",
+   "alt": "jaden single armchair lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/jaden-setting-1.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-setting-1-300.webp",
+   "alt": "jaden single armchair lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/jaden-2.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-2-300.webp",
+   "alt": "jaden single armchair lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/jaden-2-front-view.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-2-front-view-300.webp",
+   "alt": "jaden single armchair lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/jaden-2-back-view.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-2-back-view-300.webp",
+   "alt": "jaden single armchair lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/jaden-setting-3.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-setting-3-300.webp",
+   "alt": "jaden single armchair lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/jaden-2-with-dimension.webp",
+   "thumb": "/assets/images/products/2026/01/jaden-2-with-dimension-300.webp",
+   "alt": "jaden single armchair lounge"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Jaden Lounge 2 Seater Reception Furniture Melbourne",
+  "description": "Jaden lounge 2 seater for reception areas and lounge areas, built for commercial use with solid timber frame and high quality foam support."
+ }
+}

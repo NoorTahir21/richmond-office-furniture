@@ -1,0 +1,1028 @@
+{
+ "id": 58898,
+ "handle": "halo-corner-workstation",
+ "title": "Halo+ Corner Workstation",
+ "type": "variable",
+ "body_html": "<p>The latest addition to our height adjustable range, the Halo+ boasts a designer round leg with options for privacy screens and tidy cable trays.</p>\n<p>With a digital control panel featuring three pre-set positions, an LED display panel, keypad safety lock, and reminder alarm setting, you can easily adjust your workstation to your preferred height with just the touch of a button.</p>\n<p>Our innovative anti-collision and anti-tilt technology ensures that your desk is protected from accidental damage, while operating quietly with a noise emission of less than 50DB.</p>\n<p>With a 10-year warranty, you can trust that the Halo+ is built to last and will enhance your workspace for years to come.</p>\n<p>Choose from single, corner and back to back configurations.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>E0 Rated 25mm T Table Top Finished In Natural White With Rigid Edging &amp; 50mm D Scallop Cut Out To Rear</li>\n<li>Digital Control Panel With 3 Pre-Set Postions, LED Display Panel, Keypad Safety Lock &amp; Reminder Alarm Setting</li>\n<li>Anti- Collision &amp; Anti-Tilt Technology</li>\n<li>Column Size: 70mm Dia</li>\n<li>Height Range: 595mm-1245mm ( Without Table Top )</li>\n<li>Lifting Capacity: 120 Kg</li>\n<li>Max Speed: 38mm Per Second</li>\n<li>Adjustable Leveling Feet</li>\n<li>Dual Motor</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_halo_corner_workstation_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/halo-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "height-adjustable-workstation",
+  "standing-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  },
+  {
+   "handle": "standing-desks",
+   "title": "Standing Desks",
+   "url": "/product-category/desks/standing-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-29681",
+ "price_min": 1292.0,
+ "price_max": 1743.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 1500mm",
+    "1500 x 1800mm",
+    "1800 x 1800mm"
+   ]
+  },
+  {
+   "name": "Color",
+   "values": [
+    "Black Frame with Natual Oak top",
+    "Black frame with White top",
+    "White frame with Natural Oak top",
+    "White frame with White top"
+   ]
+  },
+  {
+   "name": "Optional Extra",
+   "values": [
+    "Add Cable Tray",
+    "Add Cable Tray & Screen",
+    "Add Screen",
+    "No Optional Extra"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73805,
+   "title": "1500 x 1500mm / White frame with White top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nwws-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73806,
+   "title": "1500 x 1500mm / White frame with White top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 1433.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nwws-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73807,
+   "title": "1500 x 1500mm / White frame with White top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with White top",
+    "Add Screen"
+   ],
+   "price": 1570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nwws-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73808,
+   "title": "1500 x 1500mm / White frame with White top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1679.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nwws-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73809,
+   "title": "1500 x 1500mm / Black frame with White top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "Black frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nwbl-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73810,
+   "title": "1500 x 1500mm / Black frame with White top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "Black frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 1433.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73811,
+   "title": "1500 x 1500mm / Black frame with White top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black frame with White top",
+    "Add Screen"
+   ],
+   "price": 1570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nwbl-1000x750_430x-1.webp",
+   "available": true
+  },
+  {
+   "id": 73812,
+   "title": "1500 x 1500mm / Black frame with White top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black frame with White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1679.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73813,
+   "title": "1500 x 1500mm / White frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73814,
+   "title": "1500 x 1500mm / White frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1433.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73815,
+   "title": "1500 x 1500mm / White frame with Natural Oak top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73816,
+   "title": "1500 x 1500mm / White frame with Natural Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1679.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73817,
+   "title": "1500 x 1500mm / Black Frame with Natual Oak top / No Optional Extra",
+   "options": [
+    "1500 x 1500mm",
+    "Black Frame with Natual Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73818,
+   "title": "1500 x 1500mm / Black Frame with Natual Oak top / Add Cable Tray",
+   "options": [
+    "1500 x 1500mm",
+    "Black Frame with Natual Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1433.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nobl-1000x750_1.webp",
+   "available": true
+  },
+  {
+   "id": 73819,
+   "title": "1500 x 1500mm / Black Frame with Natual Oak top / Add Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black Frame with Natual Oak top",
+    "Add Screen"
+   ],
+   "price": 1570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73820,
+   "title": "1500 x 1500mm / Black Frame with Natual Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500mm",
+    "Black Frame with Natual Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1679.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73821,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73822,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73823,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1610.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nows-1000x750-2.webp",
+   "available": true
+  },
+  {
+   "id": 73824,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1735.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73825,
+   "title": "1500 x 1800mm / Black frame with White top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "Black frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 1319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73826,
+   "title": "1500 x 1800mm / Black frame with White top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "Black frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 1475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73827,
+   "title": "1500 x 1800mm / Black frame with White top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black frame with White top",
+    "Add Screen"
+   ],
+   "price": 1610.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nwbl-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73828,
+   "title": "1500 x 1800mm / Black frame with White top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black frame with White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1736.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73829,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73830,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73831,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1611.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nows-1000x750-2.webp",
+   "available": true
+  },
+  {
+   "id": 73832,
+   "title": "1500 x 1800mm / White frame with Natural Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1736.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73833,
+   "title": "1500 x 1800mm / Black Frame with Natual Oak top / No Optional Extra",
+   "options": [
+    "1500 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73834,
+   "title": "1500 x 1800mm / Black Frame with Natual Oak top / Add Cable Tray",
+   "options": [
+    "1500 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nobl-1000x750_1.webp",
+   "available": true
+  },
+  {
+   "id": 73835,
+   "title": "1500 x 1800mm / Black Frame with Natual Oak top / Add Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "Add Screen"
+   ],
+   "price": 1611.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73836,
+   "title": "1500 x 1800mm / Black Frame with Natual Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1736.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73837,
+   "title": "1800 x 1800mm / White frame with White top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 1326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73838,
+   "title": "1800 x 1800mm / White frame with White top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 1482.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73839,
+   "title": "1800 x 1800mm / White frame with White top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with White top",
+    "Add Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nwws-1000x750-2.webp",
+   "available": true
+  },
+  {
+   "id": 73840,
+   "title": "1800 x 1800mm / White frame with White top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1743.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73841,
+   "title": "1800 x 1800mm / Black frame with White top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "Black frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 1326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73842,
+   "title": "1800 x 1800mm / Black frame with White top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "Black frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 1482.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73843,
+   "title": "1800 x 1800mm / Black frame with White top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black frame with White top",
+    "Add Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73844,
+   "title": "1800 x 1800mm / Black frame with White top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black frame with White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1743.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nwbl-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73845,
+   "title": "1800 x 1800mm / White frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73846,
+   "title": "1800 x 1800mm / White frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1482.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73847,
+   "title": "1800 x 1800mm / White frame with Natural Oak top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nows-1000x750-2.webp",
+   "available": true
+  },
+  {
+   "id": 73848,
+   "title": "1800 x 1800mm / White frame with Natural Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800mm",
+    "White frame with Natural Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1743.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nows-1000x750_430x.webp",
+   "available": true
+  },
+  {
+   "id": 73849,
+   "title": "1800 x 1800mm / Black Frame with Natual Oak top / No Optional Extra",
+   "options": [
+    "1800 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "No Optional Extra"
+   ],
+   "price": 1326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnr1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73850,
+   "title": "1800 x 1800mm / Black Frame with Natual Oak top / Add Cable Tray",
+   "options": [
+    "1800 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 1482.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrct1p1818-nobl-1000x750_1.webp",
+   "available": true
+  },
+  {
+   "id": 73851,
+   "title": "1800 x 1800mm / Black Frame with Natual Oak top / Add Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "Add Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrws1p1818-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 73852,
+   "title": "1800 x 1800mm / Black Frame with Natual Oak top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800mm",
+    "Black Frame with Natual Oak top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1743.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29681",
+   "image": "/assets/images/products/2025/07/hcnrwsct1p1818-nobl-1000x750-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/halo-corner-white-oak.webp",
+   "thumb": "/assets/images/products/2025/02/halo-corner-white-oak-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1p1818-no_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1p1818-no_bl-scaled-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1815-nwws.84.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1815-nwws.84-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1815-nwbl.83.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1815-nwbl.83-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1815-nows.85.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1815-nows.85-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1815-nobl.82.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1815-nobl.82-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1515-nwws.67.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1515-nwws.67-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1515-nwbl.68.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1515-nwbl.68-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1515-nows.66.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1515-nows.66-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1p1818-nw_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1p1818-nw_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1p1818-no_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1p1818-no_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1p1818-no_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1p1818-no_bl-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1p-no_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1p-no_ws-scaled-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1815-nwws.87.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1815-nwws.87-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1815-nwbl.88.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1815-nwbl.88-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1815-nows.86.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1815-nows.86-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1815-nobl.89.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1815-nobl.89-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1515-nwws.72.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1515-nwws.72-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1515-nwbl.71.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1515-nwbl.71-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1515-nows.73.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1515-nows.73-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrws1515-nobl.70.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrws1515-nobl.70-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1p1818-nw_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1p1818-nw_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1p1818-nw_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1p1818-nw_bl-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1p1818-no_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1p1818-no_bl-scaled-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1p1818-no_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1p1818-no_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1p1818-no_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1p1818-no_bl-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nwws.97.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nwws.97-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nwws.92.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nwws.92-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nwbl.96.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nwbl.96-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nwbl.91.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nwbl.91-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nows.94.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nows.94-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nows.93.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nows.93-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nobl.95.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nobl.95-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1815-nobl.90.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1815-nobl.90-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1515-nwws.75.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1515-nwws.75-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1515-nwbl.76.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1515-nwbl.76-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1515-nows.74.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1515-nows.74-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrct1515-nobl.77.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrct1515-nobl.77-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-nw_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-nw_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-nw_ws-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-nw_ws-1-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-nw_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-nw_bl-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-nw_bl-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-nw_bl-1-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-no_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-no_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-no_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-no_bl-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1p1818-no_bl-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1p1818-no_bl-1-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1p1818-nw_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1p1818-nw_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1p1818-nw_bl-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1p1818-nw_bl-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnrwsct1p1818-no_ws-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/hcnrwsct1p1818-no_ws-scaled-300x300.png-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1515-nwws.80.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1515-nwws.80-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1515-nwbl.79.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1515-nwbl.79-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1515-nows.81.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1515-nows.81-300.webp",
+   "alt": "halo+ corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hcnr1515-nobl.78.webp",
+   "thumb": "/assets/images/products/2025/02/hcnr1515-nobl.78-300.webp",
+   "alt": "halo+ corner workstation"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Halo+ Corner Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

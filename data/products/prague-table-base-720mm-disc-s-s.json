@@ -1,0 +1,121 @@
+{
+ "id": 38222,
+ "handle": "prague-table-base-720mm-disc-s-s",
+ "title": "Prague Table Base 720mm Disc S/S",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p><span data-mce-fragment=\"1\">The Prague table base 720mm Disc S/S finished in stainless steel is part of the Prague range of table bases designed for commercial venues, add any top to complete.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Stainless steel #201</p>\n<p>Colours: Brushed</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 720 mm</p>\n<p>Height: 700 mm &amp; 730 mm</p>\n<p>Depth: 720 mm</p>\n<p>Weight: 30 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Steel spider 800 x 800 x 20mm</p>\n<p>Column D102mm</p>\n<p>Adjustable foot glides to 6mm</p>\n<p>Suggested top dimensions &#8211; up to D1200mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43589",
+ "price_min": 244.0,
+ "price_max": 244.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "700mmH",
+    "730mmH"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38250,
+   "title": "700mmH",
+   "options": [
+    "700mmH"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43590",
+   "image": "/assets/images/products/2025/02/1_25dfcad2-eae2-4f21-8542-13babe1a4ae9.webp",
+   "available": true
+  },
+  {
+   "id": 38251,
+   "title": "730mmH",
+   "options": [
+    "730mmH"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43592",
+   "image": "/assets/images/products/2025/02/1_25dfcad2-eae2-4f21-8542-13babe1a4ae9.webp",
+   "available": true
+  },
+  {
+   "id": 38252,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43594",
+   "image": "/assets/images/products/2025/02/BTPRDI72SS02.webp",
+   "available": true
+  },
+  {
+   "id": 38253,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43596",
+   "image": "/assets/images/products/2025/02/BTPRDI72SS01.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_25dfcad2-eae2-4f21-8542-13babe1a4ae9.webp",
+   "thumb": "/assets/images/products/2025/02/1_25dfcad2-eae2-4f21-8542-13babe1a4ae9-300.webp",
+   "alt": "1_25dfcad2-eae2-4f21-8542-13babe1a4ae9.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTPRDI72SS03.webp",
+   "thumb": "/assets/images/products/2025/02/BTPRDI72SS03-300.webp",
+   "alt": "BTPRDI72SS03.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTPRDI72SS02.webp",
+   "thumb": "/assets/images/products/2025/02/BTPRDI72SS02-300.webp",
+   "alt": "BTPRDI72SS02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTPRDI72SS01.webp",
+   "thumb": "/assets/images/products/2025/02/BTPRDI72SS01-300.webp",
+   "alt": "BTPRDI72SS01.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Prague Table Base 720mm Disc S/S | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

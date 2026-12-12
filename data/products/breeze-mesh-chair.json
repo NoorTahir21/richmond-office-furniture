@@ -1,0 +1,143 @@
+{
+ "id": 59976,
+ "handle": "breeze-mesh-chair",
+ "title": "Breeze Mesh Chair",
+ "type": "variable",
+ "body_html": "<p>The popular Breeze Mesh Chair features a black mesh back with black fabric seat pan, height adjustable lumbar support and a quality 5 star spider base on castors.</p>\n<p>10 Year Warranty</p>\n<h3><strong>Features</strong></h3>\n<p>Black Mesh Back<br>\nBlack Fabric Seat pan<br>\n680mm Dia Black Nylon 5 Star Spider Base<br>\nHeight Adjustable Lumbar Support<br>\n4 Lever Ergonomic Mechanism With Seat Slide<br>\nManual Back Rest Tensioner<br>\nAS/NZS4438 Level 6 SGS Certified<br>\nBack Height: 570mm<br>\nBack Width: 450mm<br>\nSeat Width: 530mm<br>\nSeat Depth: 500mm<br>\nSeat Height: 480mm-580mm<br>\nOverall, Height: 995mm-1095mm<br>\nOverall Width: 650mm<br>\nOverall Depth: 650mm<br>\nAFRDI LVL 6 Certified</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_breeze-scaled.jpg\" title=\"Line drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_breeze_bl_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/breeze-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<h3></h3>\n<h2></h2>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-31649",
+ "price_min": 250.0,
+ "price_max": 320.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Adjustable Arms",
+   "values": [
+    "No Arms",
+    "With Arms"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75071,
+   "title": "No Arms / No Send in Box",
+   "options": [
+    "No Arms",
+    "No Send in Box"
+   ],
+   "price": 250.0,
+   "compare_at_price": 260.0,
+   "sku": "ROF00-31649",
+   "image": "/assets/images/products/2025/02/breeze-bk-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 75072,
+   "title": "No Arms / Yes Pre Assemble",
+   "options": [
+    "No Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 270.0,
+   "compare_at_price": 280.0,
+   "sku": "ROF00-31649",
+   "image": "/assets/images/products/2025/02/breeze-bk-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 75073,
+   "title": "With Arms / No Send in Box",
+   "options": [
+    "With Arms",
+    "No Send in Box"
+   ],
+   "price": 300.0,
+   "compare_at_price": 312.0,
+   "sku": "ROF00-31649",
+   "image": "/assets/images/products/2025/02/breeze-chair-arms-6-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 75074,
+   "title": "With Arms / Yes Pre Assemble",
+   "options": [
+    "With Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 320.0,
+   "compare_at_price": 332.0,
+   "sku": "ROF00-31649",
+   "image": "/assets/images/products/2025/02/breeze-chair-arms-6-1000x1000-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/economic-chairs-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/economic-chairs-300x300.png-300.webp",
+   "alt": "breeze mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/breeze-mesh-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/breeze-mesh-chair-2-300x300.png-300.webp",
+   "alt": "breeze mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/breeze-mesh-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/breeze-mesh-chair-3-300x300.png-300.webp",
+   "alt": "breeze mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/breeze-mesh-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/breeze-mesh-chair-4-300x300.png-300.webp",
+   "alt": "breeze mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/breeze-mesh-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/breeze-mesh-chair-300x300.png-300.webp",
+   "alt": "breeze mesh chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Breeze Mesh Chair – Office Chairs Melbourne",
+  "description": "The Breeze Mesh Chair features a black mesh back with black fabric seat pan, height adjustable lumbar support and a quality 5 star spider base on castors."
+ }
+}

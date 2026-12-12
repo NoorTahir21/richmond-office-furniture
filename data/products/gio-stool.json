@@ -1,0 +1,161 @@
+{
+ "id": 67003,
+ "handle": "gio-stool",
+ "title": "Gio Stool",
+ "type": "variable",
+ "body_html": "<p>The Gio Stool is shaped for maximum comfort, and built to withstand the roughest and toughest conditions. Extremely popular and versatile, the Gio Stool look just right in any commercial venue. The plastic shell is UV stable so it will not fade or go brittle in Australia&#8217;s harsh outdoors. The aluminium legs have been anodised so they will not rust even when used in coastal areas. Tried, tested and proven in the Australian market, the Gio Stool has exceeded all expectations with it&#8217;s long lasting durability.</p>\n<p><em>Matching stool to the Vita Chair and Dolce Armchair</em></p>\n<h3>Features</h3>\n<ul>\n<li>Stackable</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Seat: Made of UV stabilised polypropylene</li>\n<li>Legs: Strong 25x25MM anodized aluminium legs &#8211; Will not rust</li>\n<li>Dimensions: 470W x 490D x 955H x 765 Seat Height</li>\n<li>Unit Weight: 4kg</li>\n<li>SWL: 135kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised</li>\n<li>Stocked In: Black, Green, Red, Orange, White</li>\n<li>Special Order Colours: Beige</li>\n<li>Replaceable feet</li>\n<li>Matching Products: Vita Chair, Dolce Armchair</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40419",
+ "price_min": 154.0,
+ "price_max": 154.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Green",
+    "Orange",
+    "Red",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67055,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40420",
+   "image": "/assets/images/products/2025/02/001_gio_white_front_sidewTm58I.webp",
+   "available": true
+  },
+  {
+   "id": 67056,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40422",
+   "image": "/assets/images/products/2025/02/003_gio_red_front_sideg1fKvY.webp",
+   "available": true
+  },
+  {
+   "id": 67057,
+   "title": "Orange",
+   "options": [
+    "Orange"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40424",
+   "image": "/assets/images/products/2025/02/004_gio_orange_front_side3cALBe.webp",
+   "available": true
+  },
+  {
+   "id": 67058,
+   "title": "Green",
+   "options": [
+    "Green"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40426",
+   "image": "/assets/images/products/2025/02/005_gio_green_front_side5ZurSh.webp",
+   "available": true
+  },
+  {
+   "id": 67059,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40428",
+   "image": "/assets/images/products/2025/02/006_gio_black_front_sidesCTgxb.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/001_gio_white_front_sidewTm58I.webp",
+   "thumb": "/assets/images/products/2025/02/001_gio_white_front_sidewTm58I-300.webp",
+   "alt": "001_gio_white_front_sidewTm58I.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_gio_red_front_sideg1fKvY.webp",
+   "thumb": "/assets/images/products/2025/02/003_gio_red_front_sideg1fKvY-300.webp",
+   "alt": "003_gio_red_front_sideg1fKvY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_gio_orange_front_side3cALBe.webp",
+   "thumb": "/assets/images/products/2025/02/004_gio_orange_front_side3cALBe-300x300.png-300.webp",
+   "alt": "004_gio_orange_front_side3cALBe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_gio_green_front_side5ZurSh.webp",
+   "thumb": "/assets/images/products/2025/02/005_gio_green_front_side5ZurSh-300x300.png-300.webp",
+   "alt": "005_gio_green_front_side5ZurSh.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_gio_black_front_sidesCTgxb.webp",
+   "thumb": "/assets/images/products/2025/02/006_gio_black_front_sidesCTgxb-300x300.png-300.webp",
+   "alt": "006_gio_black_front_sidesCTgxb.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Gio-Stool-Dimensions39o307.webp",
+   "thumb": "/assets/images/products/2025/02/Gio-Stool-Dimensions39o307-300.webp",
+   "alt": "Gio-Stool-Dimensions39o307.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011_gio_stack_01917CFK.webp",
+   "thumb": "/assets/images/products/2025/02/011_gio_stack_01917CFK-300x300.png-300.webp",
+   "alt": "011_gio_stack_01917CFK.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/064_gio01t6NN.webp",
+   "thumb": "/assets/images/products/2025/02/064_gio01t6NN-300.webp",
+   "alt": "064_gio01t6NN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/379_gio_octopus_bar81KzKO.webp",
+   "thumb": "/assets/images/products/2025/02/379_gio_octopus_bar81KzKO-300.webp",
+   "alt": "379_gio_octopus_bar81KzKO.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Gio Stool | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "id": 61832,
+ "handle": "durafurn-semifreddo-stool-black-leg",
+ "title": "Durafurn Semifreddo Stool Black Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Semifreddo Stool is manufactured using a solid European wood frame. Choose from 2 different leg colours and a range of vinyl or fabrics. Designed for commercial use.</p>\n<h2 data-mce-fragment=\"1\">Features</h2>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Brand: Durafurn</li>\n<li data-mce-fragment=\"1\">Solid european wood frame</li>\n<li data-mce-fragment=\"1\">Quality foam and vinyl</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 520W x 580D x 1140H &#8211; SH780</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">Suitable for indoor commercial application</li>\n<li data-mce-fragment=\"1\">Stocked in other colours</li>\n<li data-mce-fragment=\"1\">Huge range of frame colours &amp; fabric/vinyl options available for custom orders</li>\n<li data-mce-fragment=\"1\">RFU version available: Quality foam &#8211; 35kg Density Seat &amp; 25kg Density Backrest</li>\n<li data-mce-fragment=\"1\">Supplied Unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-34243",
+ "price_min": 527.0,
+ "price_max": 582.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Fabric",
+    "Anthracite Vinyl",
+    "Avocado Velvet",
+    "Black Vinyl",
+    "Charcoal Fabric",
+    "Denim Velvet",
+    "Light Grey Fabric",
+    "Mocha Fabric",
+    "Navy Fabric",
+    "Tan Fabric",
+    "Taupe Fabric",
+    "Taupe Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61882,
+   "title": "Anthracite Vinyl",
+   "options": [
+    "Anthracite Vinyl"
+   ],
+   "price": 527.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34244",
+   "image": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61883,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 527.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34246",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Black-7.webp",
+   "available": true
+  },
+  {
+   "id": 61884,
+   "title": "Taupe Vinyl",
+   "options": [
+    "Taupe Vinyl"
+   ],
+   "price": 527.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34248",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Taupe-5.webp",
+   "available": true
+  },
+  {
+   "id": 61885,
+   "title": "Navy Fabric",
+   "options": [
+    "Navy Fabric"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34250",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Navy-7.webp",
+   "available": true
+  },
+  {
+   "id": 61886,
+   "title": "Taupe Fabric",
+   "options": [
+    "Taupe Fabric"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34252",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Taupe-Woven-5.webp",
+   "available": true
+  },
+  {
+   "id": 61887,
+   "title": "Anthracite Fabric",
+   "options": [
+    "Anthracite Fabric"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34254",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Anthracite-Woven-7.webp",
+   "available": true
+  },
+  {
+   "id": 61888,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34256",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Light-Grey-Woven-8.webp",
+   "available": true
+  },
+  {
+   "id": 61889,
+   "title": "Tan Fabric",
+   "options": [
+    "Tan Fabric"
+   ],
+   "price": 582.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34258",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Tan-7.webp",
+   "available": true
+  },
+  {
+   "id": 61890,
+   "title": "Mocha Fabric",
+   "options": [
+    "Mocha Fabric"
+   ],
+   "price": 582.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34260",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Mocha-7.webp",
+   "available": true
+  },
+  {
+   "id": 61891,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 582.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34262",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Charcoal-7.webp",
+   "available": true
+  },
+  {
+   "id": 61892,
+   "title": "Denim Velvet",
+   "options": [
+    "Denim Velvet"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34264",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Legs-Denim-Vlevet.webp",
+   "available": true
+  },
+  {
+   "id": 61893,
+   "title": "Avocado Velvet",
+   "options": [
+    "Avocado Velvet"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34266",
+   "image": "/assets/images/products/2025/02/Semifreddo-Stool-Black-Legs-Avocado-Velvet.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-2-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-3-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-4-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-5-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-6-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-7-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-8-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-9-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-10-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-11-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-semifreddo-stool-black-leg-12-300x300.png-300.webp",
+   "alt": "durafurn semifreddo stool black leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Semifreddo Stool Black Leg - Hospitality Furn Melbourne",
+  "description": "The Durafurn Semifreddo Stool Black Leg. Featuring sleek black metal legs with gold leg tips and premium foam and vinyl upholstery,"
+ }
+}

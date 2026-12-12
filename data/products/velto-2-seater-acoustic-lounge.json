@@ -1,0 +1,113 @@
+{
+ "id": 80699,
+ "handle": "velto-2-seater-acoustic-lounge",
+ "title": "Velto 2 Seater Acoustic Lounge",
+ "type": "variable",
+ "body_html": "<p>The Velto 2 Seater High Back Lounge in Olive fabric introduces a more private and considered seating option for commercial interiors. With its tall enveloping back and generous proportions, it naturally suits waiting areas, breakout settings, and informal spaces where comfort and a greater sense of separation are important.</p>\n<p>Velto brings a muted, contemporary warmth that works beautifully against the clean contrast of its black powdercoated base. It offers a roomy sit, while the high back gives the piece its distinctive sheltering feel. Built for commercial use and supported by a 5-year warranty, it is also available in other fabric colours on an 8 week lead time.</p>\n<p><strong>Product Features</strong></p>\n<p>Velto 2 Seater High Back Lounge – Olive<br>\nFabric Colour: Lena 353 Olive<br>\nBase Colour: Black P/C<br>\n1510mm W x 740mm D x 1250mm H<br>\nSeat Height: 440mm<br>\nSeat Width: 1390mm<br>\nBack Height: 830mm<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "breakout-seating",
+  "breakout-seating-sofas-lounges",
+  "chairs",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "VL2",
+ "price_min": 1725.0,
+ "price_max": 1725.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Olive Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 88426,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 1725.0,
+   "compare_at_price": 1848.0,
+   "sku": "VL-2 OLIVE",
+   "image": "/assets/images/products/2026/02/velto-2-seat-sofa-olive.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/velto-2-seat-sofa-olive.webp",
+   "thumb": "/assets/images/products/2026/02/velto-2-seat-sofa-olive-300.webp",
+   "alt": "velto 2 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/02/velto-2-seat-sofa-olive-front.webp",
+   "thumb": "/assets/images/products/2026/02/velto-2-seat-sofa-olive-front-300.webp",
+   "alt": "velto 2 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/02/velto-2-seater-acoustic-lounge-grey.webp",
+   "thumb": "/assets/images/products/2026/02/velto-2-seater-acoustic-lounge-grey-300.webp",
+   "alt": "velto 2 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/02/velto-2-seater-acoustic-lounge-rust.webp",
+   "thumb": "/assets/images/products/2026/02/velto-2-seater-acoustic-lounge-rust-300.webp",
+   "alt": "velto 2 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/02/velto-2-seater-acoustic-lounge-stone.webp",
+   "thumb": "/assets/images/products/2026/02/velto-2-seater-acoustic-lounge-stone-300.webp",
+   "alt": "velto 2 seater acoustic lounge"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Velto 2 Seater Acoustic Lounge - Acoustic Seating Melbourne",
+  "description": "The Velto 2 Seater Acoustic Lounge is an acoustic solution, high back sides help reduce ambient noise, making ideal for individual work or close collaboration."
+ }
+}

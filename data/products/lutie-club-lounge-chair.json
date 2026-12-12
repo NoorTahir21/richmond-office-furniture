@@ -1,0 +1,150 @@
+{
+ "id": 32417,
+ "handle": "lutie-club-lounge-chair",
+ "title": "Lutie Club Lounge Chair",
+ "type": "variable",
+ "body_html": "<h3>Description</h3>\n<p>The Lutie Club 4 Star Base Breakout Lounge Chair combines comfort and style seamlessly. Featuring a solid steel 4-leg leaf base, steel inner frame and molded foam for the backrest and seat, it is a inviting piece for any reception, meeting or breakout area.</p>\n<p>GreenGuard Gold and BIFMA certified.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Lutie Club 4 Star Base Breakout Lounge Chair ? Olive</p>\n<p>755mm W x 730mm D x 760mm H</p>\n<p>Upholstered In OTE Fabrics ? Lena ? 353 (Olive)</p>\n<p>Solid Steel 4 Leg Leaf Base Finished In Black P/C</p>\n<p>Seat Height: 425mm</p>\n<p>Seat Depth: 515mm</p>\n<p>Seat Width: 570mm</p>\n<p>Fabric Details ?</p>\n<p>Fabric Colour: 353 Olive</p>\n<p>Composition: 97% Polyester, 3% Nylon</p>\n<p>Colour Fastness To Wash (Discoloration): =4.0</p>\n<p>Colour Fastness To Wash(Staining): =3-4</p>\n<p>Colour Fastness To Light: =4.0</p>\n<p>Colour Fastness To Rubbing: Dry=4.0 Wet=3-4</p>\n<p>Pilling: 4.0@(5000rubs)</p>\n<p>Martindale Test: &gt;40000rubs</p>\n<p>Bifma X5.4</p>\n<p>GreenGuard Gold Certified</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/lutie-club-lounge-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-1239",
+ "price_min": 572.0,
+ "price_max": 592.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32420,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 572.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1240",
+   "image": "/assets/images/products/2024/12/prod_images_lutie_club_olive_5-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32421,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 592.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1242",
+   "image": "/assets/images/products/2024/12/prod_images_lutie_club_olive_5-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32422,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1244",
+   "image": "/assets/images/products/2024/12/prod_images_lutie_club_olive_3-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32423,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1246",
+   "image": "/assets/images/products/2024/12/prod_images_lutie_club_olive_4-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32424,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1248",
+   "image": "/assets/images/products/2024/12/prod_images_lutie_club_olive-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_lutie_club_olive_5-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_lutie_club_olive_5-scaled-1-300.webp",
+   "alt": "prod_images_lutie_club_olive_5-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_lutie_club_olive_2-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_lutie_club_olive_2-scaled-1-300.webp",
+   "alt": "prod_images_lutie_club_olive_2-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_lutie_club_olive_3-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_lutie_club_olive_3-scaled-1-300.webp",
+   "alt": "prod_images_lutie_club_olive_3-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_lutie_club_olive_4-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_lutie_club_olive_4-scaled-1-300.webp",
+   "alt": "prod_images_lutie_club_olive_4-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_lutie_club_olive-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_lutie_club_olive-scaled-1-300.webp",
+   "alt": "prod_images_lutie_club_olive-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Lutie Club Lounge Chair - Reception Lounges Melbourne",
+  "description": "The Lutie Club Lounge Chair combines comfort and style. Featuring a solid steel 4-leg leaf base, steel inner frame & moulded foam for the backrest and seat,"
+ }
+}

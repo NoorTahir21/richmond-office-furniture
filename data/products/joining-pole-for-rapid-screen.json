@@ -1,0 +1,130 @@
+{
+ "id": 39574,
+ "handle": "joining-pole-for-rapid-screen",
+ "title": "Joining Pole For Rapid Screen",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Joining pole for Rapid Screen system, use to join the screens in a 90 &amp; 120 degree angle.</p>\n<p>&nbsp;</p>\n<div></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "acoustic-screens",
+  "other",
+  "screen-accessories"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "screen-accessories",
+   "title": "Screen Accessories",
+   "url": "/product-category/accessories/screen-accessories/"
+  }
+ ],
+ "sku": "ROF00-44835",
+ "price_min": 42.0,
+ "price_max": 42.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "Joinging Pole 3 Way 1250H (120 Degree)",
+    "Joining Pole 3 Way 1650H (120 Degree)",
+    "Joining Pole 4 Way 1250H (90 Degree)",
+    "Joining Pole 4 Way 1650H (90 Degree)"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39580,
+   "title": "Joinging Pole 3 Way 1250H (120 Degree)",
+   "options": [
+    "Joinging Pole 3 Way 1250H (120 Degree)"
+   ],
+   "price": 42.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44836",
+   "image": "/assets/images/products/2025/02/Rapid-3-way-joiner.webp",
+   "available": true
+  },
+  {
+   "id": 39581,
+   "title": "Joining Pole 4 Way 1250H (90 Degree)",
+   "options": [
+    "Joining Pole 4 Way 1250H (90 Degree)"
+   ],
+   "price": 42.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44838",
+   "image": "/assets/images/products/2025/02/Rapid-4-way-joiner-900x900-1.webp",
+   "available": true
+  },
+  {
+   "id": 39582,
+   "title": "Joining Pole 3 Way 1650H (120 Degree)",
+   "options": [
+    "Joining Pole 3 Way 1650H (120 Degree)"
+   ],
+   "price": 42.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44840",
+   "image": "/assets/images/products/2025/02/Rapid-3-way-joiner.webp",
+   "available": true
+  },
+  {
+   "id": 39583,
+   "title": "Joining Pole 4 Way 1650H (90 Degree)",
+   "options": [
+    "Joining Pole 4 Way 1650H (90 Degree)"
+   ],
+   "price": 42.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44842",
+   "image": "/assets/images/products/2025/02/Rapid-4-way-joiner-900x900-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid-4-way-joiner-900x900-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-4-way-joiner-900x900-1-300.webp",
+   "alt": "Rapid-4-way-joiner-900×900-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-3-way-joiner.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-3-way-joiner-300.webp",
+   "alt": "Rapid-3-way-joiner.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Screen_Joining_Poles.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Screen_Joining_Poles-300.webp",
+   "alt": "Rapid_Screen_Joining_Poles.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Joining Pole For Rapid Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

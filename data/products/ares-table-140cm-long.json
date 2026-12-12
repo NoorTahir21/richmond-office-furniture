@@ -1,0 +1,183 @@
+{
+ "id": 66895,
+ "handle": "ares-table-140cm-long",
+ "title": "Ares Table 140cm Long",
+ "type": "variable",
+ "body_html": "<p>The Ares Table 140cm long is an injection moulded resin table, the non-metalic frame will never unravel, rust or decay. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. The Ares Table is designed for shaded outdoor use, semi UV stable and weather proof. Strong yet lightweight, this table will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this table is as charming as it is functional. Very easy to clean, just hose it down.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor use</li>\n<li>Suitable for shaded outdoor use*</li>\n<li>Available in: Black, White, Anthracite, Chocolate, Taupe &amp; Teak</li>\n<li>Dimensions: 1400L x 800W x 750H</li>\n<li>Supplied unassembled</li>\n<li>The Ares Table is produced with a single injection of polypropylene by means of the latest generation of air moulding technology</li>\n<li>Unit Weight: 23 kg</li>\n<li>Weather resistant, semi UV Stabilised</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40299",
+ "price_min": 540.0,
+ "price_max": 540.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Chocolate",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77071,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40299",
+   "image": "/assets/images/products/2025/09/010_fl-118-10136-228_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 66928,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40300",
+   "image": "/assets/images/products/2025/02/016_ares_140_white_front_sidewSG99W.webp",
+   "available": true
+  },
+  {
+   "id": 66929,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40302",
+   "image": "/assets/images/products/2025/02/004_ares_140_brown_front_side2-BHBX.webp",
+   "available": true
+  },
+  {
+   "id": 66930,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40304",
+   "image": "/assets/images/products/2025/02/001_ares_140_black_front_sideGp1WlW.webp",
+   "available": true
+  },
+  {
+   "id": 66931,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40306",
+   "image": "/assets/images/products/2025/02/007_ares_140_darkgrey_front_sidedEsPqt.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/016_ares_140_white_front_sidewSG99W.webp",
+   "thumb": "/assets/images/products/2025/02/016_ares_140_white_front_sidewSG99W-300.webp",
+   "alt": "016_ares_140_white_front_sidewSG99W.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010_ares_140_dovegrey_front_side38Uda7.webp",
+   "thumb": "/assets/images/products/2025/02/010_ares_140_dovegrey_front_side38Uda7-300.webp",
+   "alt": "010_ares_140_dovegrey_front_side38Uda7.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_ares_140_brown_front_side2-BHBX.webp",
+   "thumb": "/assets/images/products/2025/02/004_ares_140_brown_front_side2-BHBX-300x300.png-300.webp",
+   "alt": "004_ares_140_brown_front_side2-BHBX.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_ares_140_black_front_sideGp1WlW.webp",
+   "thumb": "/assets/images/products/2025/02/001_ares_140_black_front_sideGp1WlW-300x300.png-300.webp",
+   "alt": "001_ares_140_black_front_sideGp1WlW.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_ares_140_darkgrey_front_sidedEsPqt.webp",
+   "thumb": "/assets/images/products/2025/02/007_ares_140_darkgrey_front_sidedEsPqt-300x300.png-300.webp",
+   "alt": "007_ares_140_darkgrey_front_sidedEsPqt.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/013_ares_140_teak_front_sideMQsAtR.webp",
+   "thumb": "/assets/images/products/2025/02/013_ares_140_teak_front_sideMQsAtR-300x300.png-300.webp",
+   "alt": "013_ares_140_teak_front_sideMQsAtR.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Capture2MmkKx.webp",
+   "thumb": "/assets/images/products/2025/02/Capture2MmkKx-300.webp",
+   "alt": "Capture2MmkKx.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/332_artemis_ares140G0C6bH.webp",
+   "thumb": "/assets/images/products/2025/02/332_artemis_ares140G0C6bH-300.webp",
+   "alt": "332_artemis_ares140G0C6bH.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/322_artemis_ares140Y9arEL.webp",
+   "thumb": "/assets/images/products/2025/02/322_artemis_ares140Y9arEL-300.webp",
+   "alt": "322_artemis_ares140Y9arEL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/336_maya_ares140y21_EZ.webp",
+   "thumb": "/assets/images/products/2025/02/336_maya_ares140y21_EZ-300.webp",
+   "alt": "336_maya_ares140y21_EZ.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/443_ares_ares140dqUJ5A.webp",
+   "thumb": "/assets/images/products/2025/02/443_ares_ares140dqUJ5A-300.webp",
+   "alt": "443_ares_ares140dqUJ5A.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ares Table 140cm Long | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

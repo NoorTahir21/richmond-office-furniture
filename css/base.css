@@ -1,0 +1,60 @@
+/* Reset, typography, grid, buttons, forms — mirrors Flatsome's base rules. */
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--color-primary); -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { margin: 0; font-family: var(--font-body); font-size: 16px; font-weight: 400; line-height: 1.6; color: var(--color-text); background: #fff; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: inline-block; vertical-align: middle; border: 0; }
+a { color: var(--color-primary); text-decoration: none; transition: color var(--ease); }
+a:hover { color: var(--color-link-hover); }
+p { margin: 0 0 1.3em; }
+ul, ol { margin: 0; padding: 0; }
+button { font-family: inherit; }
+h1, h2, h3, h4, h5, h6 { margin: 0 0 0.5em; font-weight: 700; color: var(--color-text); text-rendering: optimizeSpeed; }
+h1 { font-size: 1.7em; line-height: 1.3; }
+h2 { font-size: 1.6em; line-height: 1.3; }
+h3 { font-size: 1.25em; line-height: 1.3; }
+h4 { font-size: 1.125em; line-height: 1.3; }
+h5 { font-size: 1em; line-height: 1.3; }
+.uppercase { text-transform: uppercase; letter-spacing: 0.05em; line-height: 1.05; }
+.screen-reader-text { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.text-center { text-align: center; }
+.is-hidden { display: none !important; }
+
+/* Layout */
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+.row { display: flex; flex-wrap: wrap; max-width: var(--container); margin: 0 auto; }
+.row .row { margin: 0 calc(-1 * var(--gutter)); }
+.col { position: relative; width: 100%; padding: 0 var(--gutter) 30px; }
+.row-small { max-width: 1262.5px; }
+.row-small > .col { padding: 0 var(--gutter-small) 19.6px; }
+.row-collapse > .col { padding: 0; }
+.section { position: relative; padding: 30px 0; }
+
+/* Buttons */
+.button { position: relative; display: inline-block; min-height: 2.5em; margin: 0 1em 1em 0; padding: 0 1.2em; border: 1px solid rgba(0, 0, 0, 0.05); border-radius: var(--radius); font-size: 0.97em; font-weight: 700; line-height: 2.4em; letter-spacing: 0.03em; text-transform: uppercase; text-align: center; vertical-align: middle; cursor: pointer; background: var(--color-primary); color: #fff; transition: transform 0.3s, border 0.3s, background 0.3s, box-shadow 0.3s, opacity 0.3s, color 0.3s; }
+.button:hover { color: #fff; box-shadow: inset 0 0 0 100px rgba(0, 0, 0, 0.2); }
+.button.is-white { background: #fff; color: var(--color-primary); }
+.button.is-white:hover { color: var(--color-primary); box-shadow: inset 0 0 0 100px rgba(0, 0, 0, 0.08); }
+.button.is-outline { background: transparent; color: var(--color-primary); border: 2px solid currentColor; }
+.button.is-small { font-size: 0.85em; }
+.button.is-xsmall { font-size: 0.8125em; }
+.button.is-large { font-size: 1.15em; }
+.button.is-normal-case { text-transform: none; }
+
+/* Forms */
+label { display: block; margin-bottom: 0.4em; font-size: 0.9em; font-weight: 700; }
+input[type='text'], input[type='email'], input[type='tel'], input[type='search'], input[type='number'], input[type='password'], textarea, select {
+  width: 100%; max-width: 100%; height: 2.507em; padding: 0 0.75em; font: inherit; font-size: 0.97em; color: #333; background: #fff;
+  border: 1px solid var(--color-border); border-radius: 0; box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1); transition: color 0.3s, border 0.3s, background 0.3s;
+}
+textarea { height: auto; min-height: 120px; padding-top: 0.7em; }
+input:focus, textarea:focus, select:focus { outline: 0; border-color: #ccc; box-shadow: 0 0 5px #ccc; }
+select { appearance: none; padding-right: 1.9em; background: #fff url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") right 0.45em top 50% / auto 16px no-repeat; box-shadow: inset 0 -1.4em 1em 0 rgba(0, 0, 0, 0.02); }
+.field-error { margin-top: 4px; font-size: 0.85em; color: var(--color-alert); }
+.is-invalid { border-color: var(--color-alert) !important; }
+
+/* Lists of plain links */
+.nav { display: flex; align-items: center; list-style: none; }
+.nav > li { position: relative; list-style: none; }
+
+/* Icons (inline SVG) */
+.icon { display: inline-block; width: 1em; height: 1em; fill: currentColor; vertical-align: middle; flex: none; }

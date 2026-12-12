@@ -1,0 +1,103 @@
+{
+ "id": 32392,
+ "handle": "mirage-high-back-executive-chair-black-leather",
+ "title": "Mirage High Back Executive Chair Black Leather",
+ "type": "variable",
+ "body_html": "<p>Mirage Executive High Back chair black leather, experience unparalleled comfort and support. Crafted with supple genuine leather upholstery and featuring a polished aluminum base, this chair offers effortless adjustability and a robust design. Upgrade your workspace with a chair built for lasting comfort and backed by a 10-year warranty. Take command of your workday with the Mirage Executive High Back.</p>\n<p>Product Features</p>\n<p>Mirage Executive High Back<br>\n645mm W x 680mm D x 1140mm-1200mm H<br>\nSeat And Back Rest Upholstered In Soft Genuine Tan Or Black Leather<br>\n700mm Dia Polished Aluminium 5 Star Base On Castors<br>\nEasy Adjust Tilt Tension Control<br>\nHeavy Duty Tilt Mechanism<br>\nSleek Fixed Height Aluminium Arm Rest Finished In Hard Wearing Black Vinyl</p>\n<p>Overall Height: 1140mm-1200mm H<br>\nOverall Width: 645mm<br>\nOverall Depth: 680mm<br>\nSeat Height: 440mm-500mm<br>\nFloor To Top Of Arm Height: 625mm – 685mm<br>\n120 Kg Weight Rating<br>\n10 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "leather-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "leather-chairs",
+   "title": "Leather Chairs",
+   "url": "/product-category/chairs/leather-chairs/"
+  }
+ ],
+ "sku": "MIRAGE HB GBL",
+ "price_min": 722.0,
+ "price_max": 747.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32409,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 722.0,
+   "compare_at_price": 750.0,
+   "sku": "ROF00-1224",
+   "image": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32410,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 747.0,
+   "compare_at_price": 775.0,
+   "sku": "ROF00-1226",
+   "image": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-300x300.png-300.webp",
+   "alt": "mirage high back executive chair black leather"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-2-300x300.png-300.webp",
+   "alt": "mirage high back executive chair black leather"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-3-300x300.png-300.webp",
+   "alt": "mirage high back executive chair black leather"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-high-back-executive-chair-black-leather-4-300x300.png-300.webp",
+   "alt": "mirage high back executive chair black leather"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "120 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Mirage High Back Executive Chair Black Leather - Office Chairs Melbourne",
+  "description": "The Mirage Executive High Back chair Black Leather offers crafted supple genuine leather upholstery, a polished aluminium base & effortless adjustability."
+ }
+}

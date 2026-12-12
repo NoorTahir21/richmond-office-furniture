@@ -1,0 +1,147 @@
+{
+ "id": 66716,
+ "handle": "bali-outdoor-table",
+ "title": "Bali Outdoor Table",
+ "type": "variable",
+ "body_html": "<p>The Bali outdoor table is an injection moulded resin table, the non-metalic frame will never unravel, rust or decay. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. The Bali Table is designed for shaded outdoor use, with toughened glass it is stylish and safe, semi UV stable and weather proof. Strong yet lightweight, this table will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this table is as charming as it is functional. Very easy to clean, just hose it down.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor use</li>\n<li>Suitable for shaded outdoor use*</li>\n<li>Top: 5MM dark tempered glass top</li>\n<li>Frame: Aluminium frame covered with semi UV stabilised polypropylene</li>\n<li>Dimensions: 940W x 940D x 750H</li>\n<li>Unit Weight: 22kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, semi UV Stabilised</li>\n<li>Stocked In: Anthracite, Chocolate &#8211; Special Order Colours: White</li>\n<li>4 x adjustable Feet</li>\n<li>Replaceable feet</li>\n<li>CATAS Tested</li>\n<li>Matching Products: Tahiti Table, All Resin Rattan Range Products</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40143",
+ "price_min": 520.0,
+ "price_max": 520.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66765,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40144",
+   "image": "/assets/images/products/2025/02/Bali-White-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66766,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40146",
+   "image": "/assets/images/products/2025/02/Bali-Chocolate-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66767,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40148",
+   "image": "/assets/images/products/2025/02/Bali-Anthracite-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Bali-White-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bali-White-510x510-1-300.webp",
+   "alt": "Bali-White-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bali-Chocolate-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bali-Chocolate-510x510-1-300.webp",
+   "alt": "Bali-Chocolate-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bali-Anthracite-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bali-Anthracite-510x510-1-300.webp",
+   "alt": "Bali-Anthracite-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bali-Table-DimensionsGWAZ02-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bali-Table-DimensionsGWAZ02-768x576-1-300.webp",
+   "alt": "Bali-Table-DimensionsGWAZ02-768×576-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_verona_capri_baliBHHo0X.webp",
+   "thumb": "/assets/images/products/2025/02/004_verona_capri_baliBHHo0X-300.webp",
+   "alt": "004_verona_capri_baliBHHo0X.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/013_verona_capri_baliGl13f3-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/013_verona_capri_baliGl13f3-768x576-1-300.webp",
+   "alt": "013_verona_capri_baliGl13f3-768×576-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/038_florida_baliTkJlJ0-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/038_florida_baliTkJlJ0-768x576-1-300.webp",
+   "alt": "038_florida_baliTkJlJ0-768×576-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/046_capri_bali5x4QIc-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/046_capri_bali5x4QIc-768x576-1-300.webp",
+   "alt": "046_capri_bali5x4QIc-768×576-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/107_florida_baliuFYC8P-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/107_florida_baliuFYC8P-768x576-1-300.webp",
+   "alt": "107_florida_baliuFYC8P-768×576-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bali Outdoor Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

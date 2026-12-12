@@ -1,0 +1,337 @@
+{
+ "id": 62833,
+ "handle": "albury-chair-birch-metal-leg",
+ "title": "Albury Chair Birch Metal Leg",
+ "type": "variable",
+ "body_html": "<p class=\"pdethd\" data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Birch veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 510 mm<br data-mce-fragment=\"1\">Height: 840 mm<br data-mce-fragment=\"1\">Depth: 620 mm<br data-mce-fragment=\"1\">Seat Height: 480 mm<br data-mce-fragment=\"1\">Weight: 9.6 kg</p>\n<p class=\"pdethd\" data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Warwick gravity heavy commercial fabric<br data-mce-fragment=\"1\">93% polyester 5% cotton 2% nylon<br data-mce-fragment=\"1\">Martindale rub test : (ISO 12947-2, 12kpa) 72,000 cycles<br data-mce-fragment=\"1\">Fiaa care label #3<br data-mce-fragment=\"1\">Fire rated &#8211; Tested for AS1530.3<br data-mce-fragment=\"1\">High density foam seat<br data-mce-fragment=\"1\">Taper legs top D50mm, bottom D25mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-35181",
+ "price_min": 273.0,
+ "price_max": 292.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62867,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35182",
+   "image": "/assets/images/products/2025/02/AlburyChairGravityDenimBirchMetalLeg_92ccb0b9-4662-489f-839f-5f51bc24be09.webp",
+   "available": true
+  },
+  {
+   "id": 62868,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35184",
+   "image": "/assets/images/products/2025/02/AlburyChairGravitySteelBirchMetalLeg_9c99a712-f3c2-45ce-b6b1-8ddec0d82f71.webp",
+   "available": true
+  },
+  {
+   "id": 62869,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35186",
+   "image": "/assets/images/products/2025/02/AlburyChairGravitySlateBirchMetalLeg_5809e468-74a4-4301-a72d-07d1b6943d2d.webp",
+   "available": true
+  },
+  {
+   "id": 62870,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35188",
+   "image": "/assets/images/products/2025/02/AlburyChairGravityNavyBirchMetalLeg_e96a3391-4452-47a8-9dd5-bb97ed5cc65d.webp",
+   "available": true
+  },
+  {
+   "id": 62871,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35190",
+   "image": "/assets/images/products/2025/02/AlburyChairEastwoodSlateBirchMetalLeg_e58c8ba9-5545-43c9-b25b-09311fee2942.webp",
+   "available": true
+  },
+  {
+   "id": 62872,
+   "title": "eastwood-donkey",
+   "options": [
+    "eastwood-donkey"
+   ],
+   "price": 276.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35192",
+   "image": "/assets/images/products/2025/02/AlburyChairEastwoodDonkeyBirchMetalLeg_eb4f1860-a329-44a5-aed9-636516bc95fb.webp",
+   "available": true
+  },
+  {
+   "id": 62873,
+   "title": "eastwood-bison",
+   "options": [
+    "eastwood-bison"
+   ],
+   "price": 276.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35194",
+   "image": "/assets/images/products/2025/02/AlburyChairEastwoodBisonBirchMetalLeg_54c18d5b-262a-4f61-a280-fa3cc129b33e.webp",
+   "available": true
+  },
+  {
+   "id": 62874,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35196",
+   "image": "/assets/images/products/2025/02/AlburyChairEastwoodTanBirchMetalLeg_0b0b12ba-7f2e-4a61-9579-0c74d0026e64.webp",
+   "available": true
+  },
+  {
+   "id": 62875,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35198",
+   "image": "/assets/images/products/2025/02/AlburyChairBlackVinylBirchMetalLeg_cb93fcf5-13e6-45dd-8ea7-d34cca1d7b69.webp",
+   "available": true
+  },
+  {
+   "id": 62876,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35200",
+   "image": "/assets/images/products/2025/02/AlburyChairCharcoalVinylBirchMetalLeg_383f83ed-a3fc-48b3-98c5-954cad837850.webp",
+   "available": true
+  },
+  {
+   "id": 62877,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35202",
+   "image": "/assets/images/products/2025/02/AlburyChairBlueVinylBirchMetalLeg_757125fa-b1ea-4d36-a338-a59f369fa70a.webp",
+   "available": true
+  },
+  {
+   "id": 62878,
+   "title": "Pelle Java",
+   "options": [
+    "Pelle Java"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35204",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleJavaBirchMetalLeg_90ec8b4c-c550-4626-b4c7-c048b72d9a24.webp",
+   "available": true
+  },
+  {
+   "id": 62879,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35206",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleNavyBirchMetalLeg_89fd84de-3030-4c92-a924-c64b0000d814.webp",
+   "available": true
+  },
+  {
+   "id": 62880,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35208",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleOnyxBirchMetalLeg_188f8cb9-0355-48eb-a01b-1066747a6248.webp",
+   "available": true
+  },
+  {
+   "id": 62881,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35210",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleSageBirchMetalLeg_b77d1641-faff-41db-83d3-518e33c584ef.webp",
+   "available": true
+  },
+  {
+   "id": 62882,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35212",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleTanBirchMetalLeg_5861e6b8-0f70-4e67-8868-9f6a57671c0a.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravityDenimBirchMetalLeg_92ccb0b9-4662-489f-839f-5f51bc24be09.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravityDenimBirchMetalLeg_92ccb0b9-4662-489f-839f-5f51bc24be09-300x300.png-300.webp",
+   "alt": "AlburyChairGravityDenimBirchMetalLeg_92ccb0b9-4662-489f-839f-5f51bc24be09.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravitySteelBirchMetalLeg_9c99a712-f3c2-45ce-b6b1-8ddec0d82f71.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravitySteelBirchMetalLeg_9c99a712-f3c2-45ce-b6b1-8ddec0d82f71-300x300.png-300.webp",
+   "alt": "AlburyChairGravitySteelBirchMetalLeg_9c99a712-f3c2-45ce-b6b1-8ddec0d82f71.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravitySlateBirchMetalLeg_5809e468-74a4-4301-a72d-07d1b6943d2d.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravitySlateBirchMetalLeg_5809e468-74a4-4301-a72d-07d1b6943d2d-300x300.png-300.webp",
+   "alt": "AlburyChairGravitySlateBirchMetalLeg_5809e468-74a4-4301-a72d-07d1b6943d2d.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravityNavyBirchMetalLeg_e96a3391-4452-47a8-9dd5-bb97ed5cc65d.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravityNavyBirchMetalLeg_e96a3391-4452-47a8-9dd5-bb97ed5cc65d-300x300.png-300.webp",
+   "alt": "AlburyChairGravityNavyBirchMetalLeg_e96a3391-4452-47a8-9dd5-bb97ed5cc65d.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairEastwoodSlateBirchMetalLeg_e58c8ba9-5545-43c9-b25b-09311fee2942.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairEastwoodSlateBirchMetalLeg_e58c8ba9-5545-43c9-b25b-09311fee2942-300x300.png-300.webp",
+   "alt": "AlburyChairEastwoodSlateBirchMetalLeg_e58c8ba9-5545-43c9-b25b-09311fee2942.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairEastwoodDonkeyBirchMetalLeg_eb4f1860-a329-44a5-aed9-636516bc95fb.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairEastwoodDonkeyBirchMetalLeg_eb4f1860-a329-44a5-aed9-636516bc95fb-300x300.png-300.webp",
+   "alt": "AlburyChairEastwoodDonkeyBirchMetalLeg_eb4f1860-a329-44a5-aed9-636516bc95fb.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairEastwoodBisonBirchMetalLeg_54c18d5b-262a-4f61-a280-fa3cc129b33e.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairEastwoodBisonBirchMetalLeg_54c18d5b-262a-4f61-a280-fa3cc129b33e-300x300.png-300.webp",
+   "alt": "AlburyChairEastwoodBisonBirchMetalLeg_54c18d5b-262a-4f61-a280-fa3cc129b33e.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairEastwoodTanBirchMetalLeg_0b0b12ba-7f2e-4a61-9579-0c74d0026e64.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairEastwoodTanBirchMetalLeg_0b0b12ba-7f2e-4a61-9579-0c74d0026e64-300x300.png-300.webp",
+   "alt": "AlburyChairEastwoodTanBirchMetalLeg_0b0b12ba-7f2e-4a61-9579-0c74d0026e64.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairBlackVinylBirchMetalLeg_cb93fcf5-13e6-45dd-8ea7-d34cca1d7b69.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairBlackVinylBirchMetalLeg_cb93fcf5-13e6-45dd-8ea7-d34cca1d7b69-300x300.png-300.webp",
+   "alt": "AlburyChairBlackVinylBirchMetalLeg_cb93fcf5-13e6-45dd-8ea7-d34cca1d7b69.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairCharcoalVinylBirchMetalLeg_383f83ed-a3fc-48b3-98c5-954cad837850.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairCharcoalVinylBirchMetalLeg_383f83ed-a3fc-48b3-98c5-954cad837850-300x300.png-300.webp",
+   "alt": "AlburyChairCharcoalVinylBirchMetalLeg_383f83ed-a3fc-48b3-98c5-954cad837850.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairBlueVinylBirchMetalLeg_757125fa-b1ea-4d36-a338-a59f369fa70a.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairBlueVinylBirchMetalLeg_757125fa-b1ea-4d36-a338-a59f369fa70a-300x300.png-300.webp",
+   "alt": "AlburyChairBlueVinylBirchMetalLeg_757125fa-b1ea-4d36-a338-a59f369fa70a.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleJavaBirchMetalLeg_90ec8b4c-c550-4626-b4c7-c048b72d9a24.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleJavaBirchMetalLeg_90ec8b4c-c550-4626-b4c7-c048b72d9a24-300x300.png-300.webp",
+   "alt": "AlburyChairPelleJavaBirchMetalLeg_90ec8b4c-c550-4626-b4c7-c048b72d9a24.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleNavyBirchMetalLeg_89fd84de-3030-4c92-a924-c64b0000d814.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleNavyBirchMetalLeg_89fd84de-3030-4c92-a924-c64b0000d814-300x300.png-300.webp",
+   "alt": "AlburyChairPelleNavyBirchMetalLeg_89fd84de-3030-4c92-a924-c64b0000d814.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleOnyxBirchMetalLeg_188f8cb9-0355-48eb-a01b-1066747a6248.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleOnyxBirchMetalLeg_188f8cb9-0355-48eb-a01b-1066747a6248-300x300.png-300.webp",
+   "alt": "AlburyChairPelleOnyxBirchMetalLeg_188f8cb9-0355-48eb-a01b-1066747a6248.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleSageBirchMetalLeg_b77d1641-faff-41db-83d3-518e33c584ef.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleSageBirchMetalLeg_b77d1641-faff-41db-83d3-518e33c584ef-300x300.png-300.webp",
+   "alt": "AlburyChairPelleSageBirchMetalLeg_b77d1641-faff-41db-83d3-518e33c584ef.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleTanBirchMetalLeg_5861e6b8-0f70-4e67-8868-9f6a57671c0a.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleTanBirchMetalLeg_5861e6b8-0f70-4e67-8868-9f6a57671c0a-300x300.png-300.webp",
+   "alt": "AlburyChairPelleTanBirchMetalLeg_5861e6b8-0f70-4e67-8868-9f6a57671c0a.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Chair Birch Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

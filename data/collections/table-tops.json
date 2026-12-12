@@ -1,0 +1,19 @@
+{
+ "handle": "table-tops",
+ "title": "Table Tops",
+ "url": "/product-category/hospitality-furniture/table-tops/",
+ "kind": "category",
+ "body_html": "",
+ "count": 25,
+ "image": "/assets/images/products/2026/01/table-tops-150x150-1.webp",
+ "parent": {
+  "handle": "hospitality-furniture",
+  "title": "Hospitality Furniture",
+  "url": "/product-category/hospitality-furniture/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Table Tops - Richmond Office Furniture",
+  "description": "Shop Table Tops at Richmond Office Furniture. Browse a wide range of Table Tops for all your office needs. Quality, style, and great prices."
+ }
+}

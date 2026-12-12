@@ -1,0 +1,124 @@
+{
+ "id": 79121,
+ "handle": "velto-1-seater-acoustic-lounge",
+ "title": "Velto 1 Seater Acoustic Lounge",
+ "type": "variable",
+ "body_html": "<p>The Velto Single Seater High Back Lounge introduces a more private and considered seating option for commercial interiors. With its tall enveloping back and generous proportions, it naturally suits waiting areas, breakout settings, and informal spaces where comfort and a greater sense of separation are important.</p>\n<p>Velto brings a muted, contemporary warmth that works beautifully against the clean contrast of its black powdercoated base. It offers a roomy sit, while the high back gives the piece its distinctive sheltering feel. Built for commercial use and supported by a 5-year warranty, it is also available in other fabric colours on an 8 week lead time.</p>\n<p><strong>Product Features</strong></p>\n<p>Velto Single Seater High Back Lounge – Olive<br>\nFabric Colour: Lena 353 Olive<br>\nBase Colour: Black P/C<br>\n900mm W x 740mm D x 1250mm H<br>\nSeat Height: 440mm<br>\nSeat Width: 870mm<br>\nBack Height: 830mm<br>\n5 Year Warranty<br>\n** Other Fabric Colours Available On 8 Week Lead Time **</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating",
+  "breakout-seating-sofas-lounges",
+  "chairs",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "VL1 MISC",
+ "price_min": 1180.0,
+ "price_max": 1180.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Olive Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 88432,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 1180.0,
+   "compare_at_price": 1232.0,
+   "sku": "VL1 MISC",
+   "image": "/assets/images/products/2026/01/velto-1-seat-sofa-olive.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/velto-1-seat-sofa-olive.webp",
+   "thumb": "/assets/images/products/2026/01/velto-1-seat-sofa-olive-300.webp",
+   "alt": "velto 1 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/velto-1-seat-rust-fabric.webp",
+   "thumb": "/assets/images/products/2026/01/velto-1-seat-rust-fabric-300.webp",
+   "alt": "velto 1 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/velto-1-seat-stone-fabric.webp",
+   "thumb": "/assets/images/products/2026/01/velto-1-seat-stone-fabric-300.webp",
+   "alt": "velto 1 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/velto-1-seat-grey-fabric.webp",
+   "thumb": "/assets/images/products/2026/01/velto-1-seat-grey-fabric-300.webp",
+   "alt": "velto 1 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/velto-1-seat-sofa-olive-front.webp",
+   "thumb": "/assets/images/products/2026/01/velto-1-seat-sofa-olive-front-300.webp",
+   "alt": "velto 1 seater acoustic lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/velto-1-seat-sofa-olive.webp",
+   "thumb": "/assets/images/products/2026/01/velto-1-seat-sofa-olive-300.webp",
+   "alt": "velto 1 seater acoustic lounge"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Velto 1 Seater Acoustic Lounge - Acoustic Lounges Melbourne",
+  "description": "The Velto 1 Seater Acoustic Lounge is a refined acoustic solution that restores a sense of privacy, creating a functional sanctuary within busy environments."
+ }
+}

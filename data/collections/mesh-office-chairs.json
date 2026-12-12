@@ -1,0 +1,19 @@
+{
+ "handle": "mesh-office-chairs",
+ "title": "Mesh Office Chairs",
+ "url": "/product-category/chairs/mesh-office-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 33,
+ "image": "/assets/images/products/2026/01/oasis-mesh-chair-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Mesh Office Chairs - Richmond Office Furniture",
+  "description": "Shop Mesh Office Chairs at Richmond Office Furniture. Browse a wide range of Mesh Office Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

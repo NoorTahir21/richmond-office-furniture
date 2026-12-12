@@ -1,0 +1,308 @@
+{
+ "id": 38006,
+ "handle": "albury-chair-castor-base",
+ "title": "Albury Chair Castor Base",
+ "type": "variable",
+ "body_html": "<p>&nbsp;</p>\n<div></div>\n<div>\n<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Warranty: 12 Months</p>\n</div>\n<div><strong>Dimensions</strong></div>\n<div>\n<p>Width: 660 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 690 mm</p>\n<p>Seat Height: 490 mm</p>\n<p>Weight: 11.9 kg</p>\n</div>\n<div>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Adjustable height 480 &#8211; 540mm</p>\n<p>Castors D60mm unhood twin wheel no brake</p>\n<p>Top plate 170 x 170 x 5mm</p>\n</div>\n<div></div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-43395",
+ "price_min": 361.0,
+ "price_max": 380.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38053,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43396",
+   "image": "/assets/images/products/2025/02/albury-chair-castor-base-361.00-–-380.00-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 38054,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43398",
+   "image": "/assets/images/products/2025/02/Alburycastorsage.webp",
+   "available": true
+  },
+  {
+   "id": 38055,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43400",
+   "image": "/assets/images/products/2025/02/Alburychairpelletanblackcastor.webp",
+   "available": true
+  },
+  {
+   "id": 38056,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 366.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43402",
+   "image": "/assets/images/products/2025/02/Alburycastorsteel.webp",
+   "available": true
+  },
+  {
+   "id": 38057,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 366.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43404",
+   "image": "/assets/images/products/2025/02/Alburycastorslate.webp",
+   "available": true
+  },
+  {
+   "id": 38058,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 366.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43406",
+   "image": "/assets/images/products/2025/02/Alburycastordemin.webp",
+   "available": true
+  },
+  {
+   "id": 38059,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 366.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43408",
+   "image": "/assets/images/products/2025/02/Alburycastornavy.webp",
+   "available": true
+  },
+  {
+   "id": 38060,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 361.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43410",
+   "image": "/assets/images/products/2025/02/Alburycastorblack.webp",
+   "available": true
+  },
+  {
+   "id": 38061,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 361.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43412",
+   "image": "/assets/images/products/2025/02/Alburycastorcharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 38062,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 361.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43414",
+   "image": "/assets/images/products/2025/02/Alburycastorblue.webp",
+   "available": true
+  },
+  {
+   "id": 38063,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43416",
+   "image": "/assets/images/products/2025/02/Alburycastoreastwoodslate.webp",
+   "available": true
+  },
+  {
+   "id": 38064,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43418",
+   "image": "/assets/images/products/2025/02/Alburycastortan.webp",
+   "available": true
+  },
+  {
+   "id": 38065,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43420",
+   "image": "/assets/images/products/2025/02/Alburycastortan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-castor-base-361.00-–-380.00-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-castor-base-361.00-–-380.00-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/2-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/3-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/4-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/5-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/6-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/7-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/8-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/9-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/10-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/11-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/12-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/13-300x300.png-300.webp",
+   "alt": "albury chair castor base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Chair Castor Base – Adjustable Comfort Melbourne",
+  "description": "Albury Chair Castor Base $361‑$380 – steel frame, adjustable height & foam seat on castors. Fast delivery Australia‑wide, 12‑month warranty, in stock"
+ }
+}

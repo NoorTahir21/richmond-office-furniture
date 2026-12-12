@@ -1,0 +1,19 @@
+{
+ "handle": "reception-seating",
+ "title": "Reception Seating",
+ "url": "/product-category/sofas-lounges/reception-seating/",
+ "kind": "category",
+ "body_html": "",
+ "count": 30,
+ "image": "/assets/images/products/2026/01/reception-seating-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Reception Seating - Richmond Office Furniture",
+  "description": "Shop Reception Seating at Richmond Office Furniture. Browse a wide range of Reception Seating for all your office needs. Quality, style, and great prices."
+ }
+}

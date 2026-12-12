@@ -1,0 +1,197 @@
+{
+ "id": 66361,
+ "handle": "siesta-miami-tequila-lounge-sofa",
+ "title": "Siesta Miami (Tequila) Lounge Sofas",
+ "type": "variable",
+ "body_html": "<p>The Tequila Lounge Sofa is an injection moulded resin chair the non-metallic frame will never unravel rust or decay with rattan look seat and back. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. The Tequila Lounge Sofa is stackable designed for outdoor use UV stable and weather proof it will not fade or go brittle in Australia&#8217;s harsh outdoor conditions. Strong yet lightweight this chair will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this chair is as charming as it is functional. Very easy to clean just hose it down.</p>\n<p><em>Matching chair to the Tequila Lounge Armchair</em></p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Made in Europe by Siesta</li>\n<li>High quality polypropylene reinforced with glass fibre</li>\n<li>UV stabilised (will not fade)</li>\n<li>Weather resistant</li>\n<li>CATAS tested</li>\n<li>Produced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard</li>\n<li>SWL: 150kg</li>\n<li>Contain 20% recycled content</li>\n<li>5 year warranty on the Chair</li>\n<li>Stocked In: Anthracite – Chocolate</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n<li>Dimensions: 1280W x 770D x 890H x 380 Seat Height</li>\n<li>Arm Height: 670H</li>\n<li>Unit Weight: 12.5kg</li>\n<li>Stackable</li>\n<li>Replaceable feet</li>\n<li>Supplied assembled</li>\n</ul>\n<p>CUSHION</p>\n<ul>\n<li>Stocked In: Beige</li>\n<li>Fabric: 100% Polyester</li>\n<li>Foam: 100% Polyester fibres</li>\n<li>3 month warranty</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "hospitality-furniture",
+  "outdoor-chairs",
+  "outdoor-furniture-sets",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-39785",
+ "price_min": 599.0,
+ "price_max": 682.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  },
+  {
+   "name": "Seat Cushion",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 85742,
+   "title": "White / No",
+   "options": [
+    "White",
+    "No"
+   ],
+   "price": 599.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11720-254",
+   "image": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-white.webp",
+   "available": true
+  },
+  {
+   "id": 85743,
+   "title": "White / Yes",
+   "options": [
+    "White",
+    "Yes"
+   ],
+   "price": 682.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11842-254",
+   "image": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-cushion-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 66377,
+   "title": "Chocolate / No",
+   "options": [
+    "Chocolate",
+    "No"
+   ],
+   "price": 599.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11720-146",
+   "image": "/assets/images/products/2025/02/004_ml_sofa_brown_front_side6AKiPy-682x512-1.webp",
+   "available": true
+  },
+  {
+   "id": 66378,
+   "title": "Chocolate / Yes",
+   "options": [
+    "Chocolate",
+    "Yes"
+   ],
+   "price": 682.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11842-146",
+   "image": "/assets/images/products/2025/02/017_ml_sofa_cushion_brown_front_sideM5FB2d-1-682x512-1.webp",
+   "available": true
+  },
+  {
+   "id": 66379,
+   "title": "Anthracite / No",
+   "options": [
+    "Anthracite",
+    "No"
+   ],
+   "price": 599.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11720-102",
+   "image": "/assets/images/products/2025/02/009_ml_sofa_darkgrey_front_sidewKUw26-682x512-1.webp",
+   "available": true
+  },
+  {
+   "id": 66380,
+   "title": "Anthracite / Yes",
+   "options": [
+    "Anthracite",
+    "Yes"
+   ],
+   "price": 682.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11842-102",
+   "image": "/assets/images/products/2025/02/018_ml_sofa_cushion_darkgrey_front_sidefx-Etb-1-682x512-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/017_ml_sofa_cushion_brown_front_sideM5FB2d-1-682x512-1.webp",
+   "thumb": "/assets/images/products/2025/02/017_ml_sofa_cushion_brown_front_sideM5FB2d-1-682x512-1-300.webp",
+   "alt": "017_ml_sofa_cushion_brown_front_sideM5FB2d-1-682×512-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/031_ml_setxo3SRp-682x512-1.webp",
+   "thumb": "/assets/images/products/2025/02/031_ml_setxo3SRp-682x512-1-300.webp",
+   "alt": "031_ml_setxo3SRp-682×512-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-anthracite-with-cushion.webp",
+   "thumb": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-anthracite-with-cushion-300.webp",
+   "alt": "siesta miami (tequila) lounge sofas"
+  },
+  {
+   "src": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-anthracite-300.webp",
+   "alt": "siesta miami (tequila) lounge sofas"
+  },
+  {
+   "src": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-chocolate-with-cushion.webp",
+   "thumb": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-chocolate-with-cushion-300.webp",
+   "alt": "siesta miami (tequila) lounge sofas"
+  },
+  {
+   "src": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-chocolate.webp",
+   "thumb": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-chocolate-300.webp",
+   "alt": "siesta miami (tequila) lounge sofas"
+  },
+  {
+   "src": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-cushion-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-cushion-300x300.webp-300.webp",
+   "alt": "siesta miami (tequila) lounge sofas"
+  },
+  {
+   "src": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-white.webp",
+   "thumb": "/assets/images/products/2025/02/siesta-miami-tequila-sofa-white-300.webp",
+   "alt": "siesta miami (tequila) lounge sofas"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Miami (Tequila) Lounge Sofas | Hospitality Furn Melb",
+  "description": "The Siesta (Tequila) Lounge Sofa is an injection moulded resin chair the non-metallic frame will never unravel rust or decay with rattan look seat and back."
+ }
+}

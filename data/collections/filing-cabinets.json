@@ -1,0 +1,19 @@
+{
+ "handle": "filing-cabinets",
+ "title": "Filing Cabinets",
+ "url": "/product-category/storage/filing-cabinets/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/filing-cabinets-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Filing Cabinets - Richmond Office Furniture",
+  "description": "Shop Filing Cabinets at Richmond Office Furniture. Browse a wide range of Filing Cabinets for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": 80432,
+ "handle": "siesta-casablanca-sun-lounger",
+ "title": "Siesta Casablanca Sun Lounger",
+ "type": "variable",
+ "body_html": "<p>The Casablanca Sun Lounger is suitable for commercial and residential environments . Made in Europe by Siesta, this stylish and stackable lounger features a lacquered aluminium frame combined with glass-fibre reinforced polypropylene legs—providing outstanding strength without compromising on design.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nLegs: high quality polypropylene reinforced with glass fibre<br>\nFrame: lacquered aluminium<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5 position back rest<br>\nRubber wheels and non slip feet<br>\nHigh quality Batyline fabric by Serge Ferrari<br>\nMulti-filament, high-tenacity polyester yarn<br>\nSolution-dyed protective sheath<br>\nBiaxial tensioning for extreme resistance<br>\nExtreme tear resistance<br>\nHygienic &#8211; mould resistant treatment &amp; stain resistant<br>\nSWL: 150kg<br>\n3 year warranty<br>\nStocked In: Black – Taupe – Taupe/White &#8211; White<br>\nDimensions: 190L x 740W x 310H<br>\nUnit weight: 13kg<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nStackable</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "",
+ "price_min": 798.0,
+ "price_max": 798.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Taupe",
+    "White",
+    "White/Taupe"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80442,
+   "title": "White/Taupe",
+   "options": [
+    "White/Taupe"
+   ],
+   "price": 798.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14058-262",
+   "image": "/assets/images/products/2026/01/014_casablanca_white_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 80440,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 798.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14058-228",
+   "image": "/assets/images/products/2026/01/009_casablanca_taupe_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 80439,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 798.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14058-116",
+   "image": "/assets/images/products/2026/01/004_casablanca_black_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 80441,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 798.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14058-254",
+   "image": "/assets/images/products/2026/01/019_casablanca_white_white_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/014_casablanca_white_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/014_casablanca_white_taupe_front_side-300x300.webp-300.webp",
+   "alt": "siesta casablanca sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/004_casablanca_black_black_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/004_casablanca_black_black_front_side-300x300.webp-300.webp",
+   "alt": "siesta casablanca sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/009_casablanca_taupe_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/009_casablanca_taupe_taupe_front_side-300x300.webp-300.webp",
+   "alt": "siesta casablanca sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/014_casablanca_white_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/014_casablanca_white_taupe_front_side-300x300.webp-300.webp",
+   "alt": "siesta casablanca sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/019_casablanca_white_white_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/019_casablanca_white_white_front_side-300x300.webp-300.webp",
+   "alt": "siesta casablanca sun lounger"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Casablanca Sun Lounger | Hospitality Furniture Melbourne",
+  "description": "The Casablanca Sun Lounger is a lightweight & stackable. With timeless styling, it’s the perfect product for the home or in a commercial setting.."
+ }
+}

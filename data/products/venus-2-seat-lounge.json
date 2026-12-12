@@ -1,0 +1,67 @@
+{
+ "id": 68277,
+ "handle": "venus-2-seat-lounge",
+ "title": "Venus 2 Seat Lounge",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Elegant reception area two seater arm chair with button finish to black PU, easy clean upholstery. Stainless steel underframe and legs.</p>\n<p>Backed by a 3 year warranty.</p>\n<div><a href=\"https://cdn.shopify.com/s/files/1/1794/5349/files/Venus_Lounges_Spec._Sheet_0.pdf?2756604159196922706\" rel=\"noopener\" target=\"_blank\">Download Spec Sheet</a></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-41661",
+ "price_min": 928.0,
+ "price_max": 928.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Venus2_ef850b5f-ce17-43a0-aff3-c04e0635f711.webp",
+   "thumb": "/assets/images/products/2025/02/Venus2_ef850b5f-ce17-43a0-aff3-c04e0635f711-300.webp",
+   "alt": "Venus2_ef850b5f-ce17-43a0-aff3-c04e0635f711.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/VENUS2-2-1024x660-1.webp",
+   "thumb": "/assets/images/products/2025/02/VENUS2-2-1024x660-1-300.webp",
+   "alt": "VENUS2-2-1024×660-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Venus 2 Seat Lounge | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

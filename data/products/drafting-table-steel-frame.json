@@ -1,0 +1,160 @@
+{
+ "id": 39863,
+ "handle": "drafting-table-steel-frame",
+ "title": "Drafting Table Steel Frame",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>At 900mm high the Drafting height table is ideal for a Drafting or sorting table.</p>\n<p>Comes with a black powder coated frame with a 25mm top with a choice of top colours and backed by a 3 year warranty</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Full underframe for strength</li>\n<li>Adjustable feet</li>\n<li>E1 rated melamine board</li>\n<li>100kg weight rating *evenly spread</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/drafting-height-steel-frame-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_drafting_height_table_frame_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "drafting-tables",
+  "office-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "drafting-tables",
+   "title": "Drafting Tables",
+   "url": "/product-category/tables/drafting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-45169",
+ "price_min": 251.0,
+ "price_max": 287.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 750mm",
+    "1800 X 900MM"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39892,
+   "title": "1500 x 750mm / Natural Oak",
+   "options": [
+    "1500 x 750mm",
+    "Natural Oak"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45170",
+   "image": "/assets/images/products/2025/02/9SFT1575-NO-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39893,
+   "title": "1500 x 750mm / White",
+   "options": [
+    "1500 x 750mm",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45172",
+   "image": "/assets/images/products/2025/02/Steel-Frame-Table-900H-WHITE-1024x862-1.webp",
+   "available": true
+  },
+  {
+   "id": 39894,
+   "title": "1500 x 750mm / Beech",
+   "options": [
+    "1500 x 750mm",
+    "Beech"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45174",
+   "image": "/assets/images/products/2025/02/9sft.webp",
+   "available": true
+  },
+  {
+   "id": 39895,
+   "title": "1800 X 900MM / Natural Oak",
+   "options": [
+    "1800 X 900MM",
+    "Natural Oak"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45176",
+   "image": "/assets/images/products/2025/02/9SFT1575-NO-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39896,
+   "title": "1800 X 900MM / White",
+   "options": [
+    "1800 X 900MM",
+    "White"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45178",
+   "image": "/assets/images/products/2025/02/Steel-Frame-Table-900H-WHITE-1024x862-1.webp",
+   "available": true
+  },
+  {
+   "id": 39897,
+   "title": "1800 X 900MM / Beech",
+   "options": [
+    "1800 X 900MM",
+    "Beech"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45180",
+   "image": "/assets/images/products/2025/02/9sft.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/9SFT1575-NO-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/9SFT1575-NO-1000x723-1-300.webp",
+   "alt": "9SFT1575-NO-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Steel-Frame-Table-900H-WHITE-1024x862-1.webp",
+   "thumb": "/assets/images/products/2025/02/Steel-Frame-Table-900H-WHITE-1024x862-1-300.webp",
+   "alt": "Steel-Frame-Table-900H-WHITE-1024×862-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/9sft.webp",
+   "thumb": "/assets/images/products/2025/02/9sft-300.webp",
+   "alt": "9sft.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Drafting Table Steel Frame | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

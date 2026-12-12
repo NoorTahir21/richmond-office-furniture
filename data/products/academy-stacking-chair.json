@@ -1,0 +1,234 @@
+{
+ "id": 85550,
+ "handle": "academy-stacking-chair",
+ "title": "Academy Stacking Chair",
+ "type": "variable",
+ "body_html": "<p>The Academy Stacking Chair is built for high-use spaces, combining everyday comfort with the durability needed for training rooms, meeting areas, and community environments.</p>\n<p>A fully moulded polypropylene shell provides dependable strength, while the fixed upholstered seat pad adds a softer, more comfortable feel for extended seating. Lightweight, practical, and easy to handle, Academy stacks up to 10 high for efficient storage and quick room reconfiguration.</p>\n<p>With a 135kg weight rating, UV-stabilised construction, and optional tablet arm and linking features available, the Academy is a reliable seating solution designed to adapt to a wide range of applications and backed by a 10-year warranty.</p>\n<p><strong>Features</strong></p>\n<p>Academy Stacking Chair Available With Or Without Upholstered Seat Cushion<br>\n530mm W x 530mm D x 800mm H<br>\nSeat Height:450mm<br>\nSeat Depth:400mm<br>\nBack Height:400mm<br>\nBack Width:430mm<br>\nFully Moulded Robust Polyprop Shell – Choice Of Black Or White<br>\nSeat Upholstery Choices: Black Fabric, Light Grey Fabric Or Emerald Green Fabric<br>\n135Kg Weight Rating<br>\nStackable Design Up To 15 High<br>\nUV Stabilised<br>\nTablet Arm &amp; Linking Feature Available As Optional Extras<br>\n10 Year Warranty</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ACADSPMS",
+ "price_min": 119.0,
+ "price_max": 145.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Chair Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Seat Pad",
+   "values": [
+    "Emerald Green Fabric",
+    "Black Fabric",
+    "Light Grey Fabric",
+    "No Seat Pad"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 85560,
+   "title": "Black / Emerald Green Fabric",
+   "options": [
+    "Black",
+    "Emerald Green Fabric"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ACAD-WSP BL/EGN",
+   "image": "/assets/images/products/2026/08/academy-black-frame-emerald-green-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 85561,
+   "title": "Black / Black Fabric",
+   "options": [
+    "Black",
+    "Black Fabric"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ACAD-WSP BL/FBK",
+   "image": "/assets/images/products/2026/08/academy-black-frame-black-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 85562,
+   "title": "Black / Light Grey Fabric",
+   "options": [
+    "Black",
+    "Light Grey Fabric"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ACAD-WSP BL/LGR",
+   "image": "/assets/images/products/2026/08/academy-stacking-chair-2-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 85563,
+   "title": "Black / No Seat Pad",
+   "options": [
+    "Black",
+    "No Seat Pad"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ACADCHA BK",
+   "image": "/assets/images/products/2026/08/academy-stacking-chair-black.webp",
+   "available": true
+  },
+  {
+   "id": 85564,
+   "title": "White / Emerald Green Fabric",
+   "options": [
+    "White",
+    "Emerald Green Fabric"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ACAD-WSP WH/EGN",
+   "image": "/assets/images/products/2026/08/academy-white-frame-emerald-green-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 85565,
+   "title": "White / Black Fabric",
+   "options": [
+    "White",
+    "Black Fabric"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ACAD-WSP WH/FBK",
+   "image": "/assets/images/products/2026/08/academy-white-frame-black-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 85566,
+   "title": "White / Light Grey Fabric",
+   "options": [
+    "White",
+    "Light Grey Fabric"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ACAD-WSP WH/LGR",
+   "image": "/assets/images/products/2026/08/academy-white-frame-light-grey-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 85567,
+   "title": "White / No Seat Pad",
+   "options": [
+    "White",
+    "No Seat Pad"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ACADCHA WH",
+   "image": "/assets/images/products/2026/08/academy-stacking-chair-white.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-2-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-4-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-2-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-6-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-7-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/8-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-8-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/10-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-9-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/academy-stacking-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/academy-stacking-chair-10-300x300.png-300.webp",
+   "alt": "academy stacking chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Academy Stacking Chair - Stacking Chairs Melbourne",
+  "description": "The Academy Stacking Chair combines everyday comfort with the durability needed for training rooms, meeting areas, & community environments."
+ }
+}

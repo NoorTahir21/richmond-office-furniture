@@ -1,0 +1,177 @@
+{
+ "id": 37163,
+ "handle": "cube-table-800mm",
+ "title": "Cube Table 800mm",
+ "type": "variable",
+ "body_html": "<p>Frame: Aluminium</p>\n<p>Colours: Anthracite, White, Taupe</p>\n<p>Origin: Italy</p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 800 mm</p>\n<p>Height: 750 mm</p>\n<p>Depth: 800 mm</p>\n<p>Weight: 11.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Sturdy, functional outdoor table</p>\n<p>Powdercoat aluminium legs</p>\n<p>Adjustable foot glides</p>\n<p>Supplied in KD form</p>\n<p>Other colours available via indent</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-42581",
+ "price_min": 372.0,
+ "price_max": 372.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37194,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42582",
+   "image": "/assets/images/products/2025/02/TACU80AN.webp",
+   "available": true
+  },
+  {
+   "id": 37195,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42584",
+   "image": "/assets/images/products/2025/02/TACU80WH.webp",
+   "available": true
+  },
+  {
+   "id": 37196,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42586",
+   "image": "/assets/images/products/2025/02/TACU80TA.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/TACU80AN.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80AN-300.webp",
+   "alt": "TACU80AN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80WH.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80WH-300.webp",
+   "alt": "TACU80WH.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80TA.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80TA-300.webp",
+   "alt": "TACU80TA.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80AN01.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80AN01-300.webp",
+   "alt": "TACU80AN01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80AN04.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80AN04-300.webp",
+   "alt": "TACU80AN04.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80AN03.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80AN03-300.webp",
+   "alt": "TACU80AN03.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80AN02-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80AN02-scaled-300.webp",
+   "alt": "TACU80AN02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80WH01.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80WH01-300.webp",
+   "alt": "TACU80WH01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80WH04.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80WH04-300.webp",
+   "alt": "TACU80WH04.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80WH03.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80WH03-300.webp",
+   "alt": "TACU80WH03.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TACU80WH02-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/TACU80WH02-scaled-300.webp",
+   "alt": "TACU80WH02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTACU80TA_TN.webp",
+   "thumb": "/assets/images/products/2025/02/KTACU80TA_TN-300x300.png-300.webp",
+   "alt": "KTACU80TA_TN.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTACU80TA01.webp",
+   "thumb": "/assets/images/products/2025/02/KTACU80TA01-300x300.png-300.webp",
+   "alt": "KTACU80TA01.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTACU80TA02.webp",
+   "thumb": "/assets/images/products/2025/02/KTACU80TA02-300x300.png-300.webp",
+   "alt": "KTACU80TA02.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTACU80TA04.webp",
+   "thumb": "/assets/images/products/2025/02/KTACU80TA04-300x300.png-300.webp",
+   "alt": "KTACU80TA04.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cube Table 800mm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "id": 66414,
+ "handle": "mykonos-lounge-arm-chair",
+ "title": "Mykonos Lounge Arm Chair",
+ "type": "variable",
+ "body_html": "<p><strong>MINIMUM OF 2 CHAIRS MUST BE ORDERED</strong></p>\n<p><strong>Description</strong></p>\n<p>Mykonos Lounge Arm chair is designed for easy self assembly, it is made of durable weather-resistant resin reinforced with glass fibre. Non-metallic frame will never unravel, rust or decay. It is UV protected which insures the colours will not fade. Can be disassembled. For indoor and outdoor contract use.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>5 year structural warranty</li>\n<li>Dimensions: 730W x 720D x 750H x 330 Seat Height</li>\n<li>Made in Europe</li>\n<li>Optional cushions available in Beige, Anthracite, Light Brown &amp; White only &#8211; 100mm thick cushion covered with Etisilk polyster fabric and finished with piping. Cushions are specially designed for Mykonos Lounge Set. Water resistant with UV for indoor/outdoor use.</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>Supplied unassembled &#8211; Easy assembly</li>\n<li>SWL: 150 kg</li>\n<li>Unit Weight: 14kg</li>\n<li>Weather resistant, UV Stabilised &#8211; Will not fade under direct sunlight</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "modular-lounges",
+  "outdoor-furniture-sets",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "modular-lounges",
+   "title": "Modular Lounges",
+   "url": "/product-category/sofas-lounges/modular-lounges/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-39859",
+ "price_min": 414.0,
+ "price_max": 710.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Silver Grey",
+    "Taupe",
+    "White"
+   ]
+  },
+  {
+   "name": "Cushion Colour",
+   "values": [
+    "Beige Cushions",
+    "Black Cushions",
+    "Dark Grey Cushions",
+    "Light Brown Cushions",
+    "No Cushion"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77423,
+   "title": "Taupe / No Cushion",
+   "options": [
+    "Taupe",
+    "No Cushion"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39859",
+   "image": "/assets/images/products/2025/02/024_fl-118-10884-228_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 66459,
+   "title": "Taupe / Light Brown Cushions",
+   "options": [
+    "Taupe",
+    "Light Brown Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39860",
+   "image": "/assets/images/products/2025/02/034-ml-armchair-taupe-brown-front-side-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66460,
+   "title": "Taupe / Dark Grey Cushions",
+   "options": [
+    "Taupe",
+    "Dark Grey Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39862",
+   "image": "/assets/images/products/2025/02/011-mykonos-seat-darkgrey-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 66461,
+   "title": "Taupe / Beige Cushions",
+   "options": [
+    "Taupe",
+    "Beige Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39864",
+   "image": "/assets/images/products/2025/02/010-mykonos-seat-beige-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 66462,
+   "title": "Taupe / Black Cushions",
+   "options": [
+    "Taupe",
+    "Black Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39866",
+   "image": "/assets/images/products/2025/02/008-mykonos-seat-black-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 77424,
+   "title": "White / No Cushion",
+   "options": [
+    "White",
+    "No Cushion"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39859",
+   "image": "/assets/images/products/2025/02/039_fl-118-10884-254_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 66463,
+   "title": "White / Light Brown Cushions",
+   "options": [
+    "White",
+    "Light Brown Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39868",
+   "image": "/assets/images/products/2025/02/044-ml-armchair-white-brown-front-side-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66464,
+   "title": "White / Dark Grey Cushions",
+   "options": [
+    "White",
+    "Dark Grey Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39870",
+   "image": "/assets/images/products/2025/02/011-mykonos-seat-darkgrey-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 66465,
+   "title": "White / Beige Cushions",
+   "options": [
+    "White",
+    "Beige Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39872",
+   "image": "/assets/images/products/2025/02/010-mykonos-seat-beige-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 66466,
+   "title": "White / Black Cushions",
+   "options": [
+    "White",
+    "Black Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39874",
+   "image": "/assets/images/products/2025/02/008-mykonos-seat-black-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 77425,
+   "title": "Silver Grey / No Cushion",
+   "options": [
+    "Silver Grey",
+    "No Cushion"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39859",
+   "image": "/assets/images/products/2025/02/003_fl-118-10884-216_front.webp",
+   "available": true
+  },
+  {
+   "id": 66467,
+   "title": "Silver Grey / Light Brown Cushions",
+   "options": [
+    "Silver Grey",
+    "Light Brown Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39876",
+   "image": "/assets/images/products/2025/02/003_FL-118-11806-290_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 66468,
+   "title": "Silver Grey / Dark Grey Cushions",
+   "options": [
+    "Silver Grey",
+    "Dark Grey Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39878",
+   "image": "/assets/images/products/2025/02/011-mykonos-seat-darkgrey-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 66469,
+   "title": "Silver Grey / Beige Cushions",
+   "options": [
+    "Silver Grey",
+    "Beige Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39880",
+   "image": "/assets/images/products/2025/02/010-mykonos-seat-beige-cushion.webp",
+   "available": true
+  },
+  {
+   "id": 66470,
+   "title": "Silver Grey / Black Cushions",
+   "options": [
+    "Silver Grey",
+    "Black Cushions"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39882",
+   "image": "/assets/images/products/2025/02/008-mykonos-seat-black-cushion.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/049-ml-armchair-white-darkgrey-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/049-ml-armchair-white-darkgrey-front-side-510x510-1-300.webp",
+   "alt": "049-ml-armchair-white-darkgrey-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/044-ml-armchair-white-brown-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/044-ml-armchair-white-brown-front-side-510x510-1-300.webp",
+   "alt": "044-ml-armchair-white-brown-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/029-ml-armchair-taupe-beige-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/029-ml-armchair-taupe-beige-front-side-510x510-1-300.webp",
+   "alt": "029-ml-armchair-taupe-beige-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/034-ml-armchair-taupe-brown-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/034-ml-armchair-taupe-brown-front-side-510x510-1-300.webp",
+   "alt": "034-ml-armchair-taupe-brown-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019-ml-armchair-silvergrey-brown-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/019-ml-armchair-silvergrey-brown-front-side-510x510-1-300.webp",
+   "alt": "019-ml-armchair-silvergrey-brown-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014-ml-armchair-silvergrey-black-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/014-ml-armchair-silvergrey-black-front-side-510x510-1-300.webp",
+   "alt": "014-ml-armchair-silvergrey-black-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001-ml-armchair-silvergrey-darkgrey-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/001-ml-armchair-silvergrey-darkgrey-front-side-510x510-1-300.webp",
+   "alt": "001-ml-armchair-silvergrey-darkgrey-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009-mykonos-seat-brown-cushion.webp",
+   "thumb": "/assets/images/products/2025/02/009-mykonos-seat-brown-cushion-300.webp",
+   "alt": "009-mykonos-seat-brown-cushion.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011-mykonos-seat-darkgrey-cushion.webp",
+   "thumb": "/assets/images/products/2025/02/011-mykonos-seat-darkgrey-cushion-300.webp",
+   "alt": "011-mykonos-seat-darkgrey-cushion.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/008-mykonos-seat-black-cushion.webp",
+   "thumb": "/assets/images/products/2025/02/008-mykonos-seat-black-cushion-300.webp",
+   "alt": "008-mykonos-seat-black-cushion.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010-mykonos-seat-beige-cushion.webp",
+   "thumb": "/assets/images/products/2025/02/010-mykonos-seat-beige-cushion-300.webp",
+   "alt": "010-mykonos-seat-beige-cushion.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_FL-118-11806-290_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/003_FL-118-11806-290_front_side-300x300.png-300.webp",
+   "alt": "003_FL-118-11806-290_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024_fl-118-10884-228_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/024_fl-118-10884-228_front_side-300x300.webp-300.webp",
+   "alt": "mykonos lounge arm chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/039_fl-118-10884-254_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/039_fl-118-10884-254_front_side-300x300.webp-300.webp",
+   "alt": "mykonos lounge arm chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_fl-118-10884-216_front.webp",
+   "thumb": "/assets/images/products/2025/02/003_fl-118-10884-216_front-300x300.webp-300.webp",
+   "alt": "mykonos lounge arm chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mykonos Lounge Arm Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

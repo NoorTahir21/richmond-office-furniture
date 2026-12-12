@@ -1,0 +1,188 @@
+{
+ "id": 60581,
+ "handle": "durafurn-ottoman-rectangle-set-of-2",
+ "title": "Durafurn Ottoman Rectangle",
+ "type": "variable",
+ "body_html": "<p>The Ottoman &#8211; Rectangle by Durafurn, crafted in Europe, combines a solid timber frame with high-density foam and quality vinyl upholstery for both comfort and durability. With customizable fabric options and a 3-year warranty, it&#8217;s a versatile seating solution suitable for various indoor commercial settings.</p>\n<p>Product Features</p>\n<p>Made in Europe<br>\nBrand: Durafurn<br>\nSolid European beech wood timber frame<br>\nHigh quality foam &amp; vinyl<br>\nSWL: 120kg<br>\n3 year warranty<br>\nStocked In: Black – Chocolate – Green – Orange – Red – White<br>\nSuitable for indoor commercial application<br>\nDimensions: 1200W x 430D x 450 Seat Height<br>\nUnit Weight: 25kg<br>\nExtensive selection of frame &amp; upholstery choices available for custom orders<br>\nReplaceable feet<br>\nSupplied assembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "ottomans",
+  "ottomans-sofas-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "ottomans",
+   "title": "Ottomans",
+   "url": "/product-category/chairs/ottomans/"
+  },
+  {
+   "handle": "ottomans-sofas-lounges",
+   "title": "Ottomans",
+   "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-32739",
+ "price_min": 395.0,
+ "price_max": 395.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Chocolate Vinyl",
+    "Green Vinyl",
+    "Orange Vinyl",
+    "Red Vinyl",
+    "White Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78339,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "FL-106-10926-116",
+   "image": "/assets/images/products/2025/02/ottoman-rectangle-black-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78340,
+   "title": "Chocolate Vinyl",
+   "options": [
+    "Chocolate Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "FL-106-10926-146",
+   "image": "/assets/images/products/2025/02/ottoman-rectangle-chocolate-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78341,
+   "title": "Green Vinyl",
+   "options": [
+    "Green Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "FL-106-10926-162",
+   "image": "/assets/images/products/2025/02/ottoman-rectangle-green-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78342,
+   "title": "Orange Vinyl",
+   "options": [
+    "Orange Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "106-10926-198",
+   "image": "/assets/images/products/2025/02/ottoman-rectangle-orange-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78343,
+   "title": "Red Vinyl",
+   "options": [
+    "Red Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "FL-106-10926-200",
+   "image": "/assets/images/products/2025/02/ottoman-rectangle-red-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78344,
+   "title": "White Vinyl",
+   "options": [
+    "White Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "FL-106-10926-254",
+   "image": "/assets/images/products/2025/02/ottoman-rectangle-white-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-2-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-3-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-4-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-5-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-6-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-rectangle-7-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Ottoman Rectangle | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Ottoman Rectangle, combines a solid timber frame with high-density foam and quality vinyl upholstery for both comfort and durability."
+ }
+}

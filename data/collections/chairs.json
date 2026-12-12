@@ -1,0 +1,35 @@
+{
+ "handle": "chairs",
+ "title": "Chairs",
+ "url": "/product-category/chairs/",
+ "kind": "category",
+ "body_html": "Browse our selection of office chairs, including ergonomic chairs, executive chairs, task chairs, and visitor seating to suit all office environments.",
+ "count": 325,
+ "image": "/assets/images/products/2026/01/untitled-design-2026-01-07t172041.213.webp",
+ "parent": null,
+ "children": [
+  "bar-stools",
+  "breakout-seating",
+  "drafting-chairs",
+  "ergonomic-chairs",
+  "event-conference-chairs",
+  "executive-chairs",
+  "heavy-duty-chairs",
+  "lab-chairs-stools",
+  "leather-chairs",
+  "meeting-chairs",
+  "mesh-office-chairs",
+  "ottomans",
+  "outdoor-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "task-chairs",
+  "training-chairs",
+  "tub-chairs",
+  "visitor-chairs"
+ ],
+ "seo": {
+  "title": "Office Chairs - Richmond Office Furniture",
+  "description": "Explore a wide range of office chairs designed for comfort and style. Shop ergonomic, executive, task, and visitor chairs for every office need."
+ }
+}

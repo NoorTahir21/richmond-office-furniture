@@ -1,0 +1,156 @@
+{
+ "id": 67448,
+ "handle": "siesta-monna-chair",
+ "title": "Siesta Monna Chair",
+ "type": "variable",
+ "body_html": "<p>The Siesta Monna chair is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Stackable: 4 to 6 high</li>\n<li>Suitable for indoor or outdoor use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: W450 x D530 x H820 Seat Height 450</li>\n<li>Unit Weight: 3.4kg</li>\n<li>SWL: 150Kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Stocked in: Black, White, Anthracite &amp; Taupe</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40839",
+ "price_min": 149.0,
+ "price_max": 149.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67496,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 149.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40840",
+   "image": "/assets/images/products/2025/02/009-monna-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 67497,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 149.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40842",
+   "image": "/assets/images/products/2025/02/004-monna-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 67498,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 149.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40844",
+   "image": "/assets/images/products/2025/02/ctmc4u2e.webp",
+   "available": true
+  },
+  {
+   "id": 67499,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 149.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40846",
+   "image": "/assets/images/products/2025/02/z6zj3ljq.webp",
+   "available": true
+  },
+  {
+   "id": 67500,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 149.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40848",
+   "image": "/assets/images/products/2025/02/yl5dn56a-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/009-monna-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/009-monna-darkgrey-front-side-300.webp",
+   "alt": "009-monna-darkgrey-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004-monna-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/004-monna-black-front-side-300.webp",
+   "alt": "004-monna-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024-monna-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/024-monna-taupe-front-side-300.webp",
+   "alt": "024-monna-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/029-monna-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/029-monna-white-front-side-300.webp",
+   "alt": "029-monna-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/MonaChairOliveGreen.webp",
+   "thumb": "/assets/images/products/2025/02/MonaChairOliveGreen-300.webp",
+   "alt": "MonaChairOliveGreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/032-monna-stack-510x771-1.webp",
+   "thumb": "/assets/images/products/2025/02/032-monna-stack-510x771-1-300.webp",
+   "alt": "032-monna-stack-510×771-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/717-monna-air80-510x340-1.webp",
+   "thumb": "/assets/images/products/2025/02/717-monna-air80-510x340-1-300.webp",
+   "alt": "717-monna-air80-510×340-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/751-monna-air180-510x389-1.webp",
+   "thumb": "/assets/images/products/2025/02/751-monna-air180-510x389-1-300.webp",
+   "alt": "751-monna-air180-510×389-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Monna Chair | Hospitality Furniture Melbourne",
+  "description": "The Monna chair is produced with a single injection of polypropylene reinforced with glass fibre, offering neutral tones. Suitable for indoor and outdoor use."
+ }
+}

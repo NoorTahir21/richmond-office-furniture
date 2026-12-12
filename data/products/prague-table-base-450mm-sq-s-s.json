@@ -1,0 +1,61 @@
+{
+ "id": 62369,
+ "handle": "prague-table-base-450mm-sq-s-s",
+ "title": "Prague Table Base 450mm SQ S/S",
+ "type": "simple",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Description</strong></p>\n<p data-mce-fragment=\"1\">The Prague table base 450mm SQ S/S is part of the Prague range of table bases designed for commercial venues, add any top to complete.</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Stainless steel #201<br data-mce-fragment=\"1\">Colours: Brushed<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 450 mm<br data-mce-fragment=\"1\">Height: 730 mm<br data-mce-fragment=\"1\">Depth: 450 mm<br data-mce-fragment=\"1\">Weight: 15 kg</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Steel spider 500 x 500 x 20mm<br data-mce-fragment=\"1\">Column SQ60mm<br data-mce-fragment=\"1\">Adjustable foot glides to 6mm<br data-mce-fragment=\"1\">Suggested top dimensions &#8211; up to SQ 800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-34747",
+ "price_min": 116.0,
+ "price_max": 116.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PragueTableBase450mmSQSS.webp",
+   "thumb": "/assets/images/products/2025/02/PragueTableBase450mmSQSS-300.webp",
+   "alt": "PragueTableBase450mmSQSS.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PragueTableBase450mmSQ.webp",
+   "thumb": "/assets/images/products/2025/02/PragueTableBase450mmSQ-300.webp",
+   "alt": "PragueTableBase450mmSQ.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Prague Table Base 450mm SQ S/S | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

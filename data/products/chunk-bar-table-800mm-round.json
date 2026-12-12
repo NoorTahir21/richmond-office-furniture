@@ -1,0 +1,157 @@
+{
+ "id": 38596,
+ "handle": "chunk-bar-table-800mm-round",
+ "title": "Chunk Bar Table 800mm Round",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Rubberwood</p>\n<p>Colours: Walnut, Light Oak</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 800 mm</p>\n<p>Height: 1050 mm</p>\n<p>Depth: 800 mm</p>\n<p>Weight: 22 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Walnut colour THU-5</p>\n<p>Hand made &amp; crafted</p>\n<p>90 x 40mm solid legs</p>\n<p>Metal support within timber brace</p>\n<p>Deep stain polyurethane process</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "hospitality-furniture",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-43997",
+ "price_min": 466.0,
+ "price_max": 466.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Light Oak",
+    "Natural",
+    "Walnut"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38736,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43998",
+   "image": "/assets/images/products/2025/02/Chunkroundtablenatural-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38737,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44000",
+   "image": "/assets/images/products/2025/02/Chunkroundtablelightoak-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38738,
+   "title": "Walnut",
+   "options": [
+    "Walnut"
+   ],
+   "price": 466.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44002",
+   "image": "/assets/images/products/2025/02/2_7c29bfc4-303b-4515-a1f5-4a6a9d65f3d3.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Chunkroundtablenatural-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/Chunkroundtablenatural-scaled-300.webp",
+   "alt": "Chunkroundtablenatural.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Chunkroundtablelightoak-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/Chunkroundtablelightoak-scaled-300.webp",
+   "alt": "Chunkroundtablelightoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_7c29bfc4-303b-4515-a1f5-4a6a9d65f3d3.webp",
+   "thumb": "/assets/images/products/2025/02/2_7c29bfc4-303b-4515-a1f5-4a6a9d65f3d3-300.webp",
+   "alt": "2_7c29bfc4-303b-4515-a1f5-4a6a9d65f3d3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_04e4be33-5d13-4b5d-b9bf-938b3bfd8787.webp",
+   "thumb": "/assets/images/products/2025/02/3_04e4be33-5d13-4b5d-b9bf-938b3bfd8787-300.webp",
+   "alt": "3_04e4be33-5d13-4b5d-b9bf-938b3bfd8787.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_f5cf6731-04cd-48b3-a883-173778c2f07d.webp",
+   "thumb": "/assets/images/products/2025/02/4_f5cf6731-04cd-48b3-a883-173778c2f07d-300.webp",
+   "alt": "4_f5cf6731-04cd-48b3-a883-173778c2f07d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5_9822feba-7088-41f9-b8db-fedf5ba1149a.webp",
+   "thumb": "/assets/images/products/2025/02/5_9822feba-7088-41f9-b8db-fedf5ba1149a-300.webp",
+   "alt": "5_9822feba-7088-41f9-b8db-fedf5ba1149a.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/6_c033b8cb-3bde-40f5-ae8a-49970b41b019.webp",
+   "thumb": "/assets/images/products/2025/02/6_c033b8cb-3bde-40f5-ae8a-49970b41b019-300.webp",
+   "alt": "6_c033b8cb-3bde-40f5-ae8a-49970b41b019.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/7_6b4725e1-f17b-4100-8501-1d960ab06908.webp",
+   "thumb": "/assets/images/products/2025/02/7_6b4725e1-f17b-4100-8501-1d960ab06908-300.webp",
+   "alt": "7_6b4725e1-f17b-4100-8501-1d960ab06908.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/8_29aaadb7-f85c-4e8f-a36f-74716afd861a.webp",
+   "thumb": "/assets/images/products/2025/02/8_29aaadb7-f85c-4e8f-a36f-74716afd861a-300.webp",
+   "alt": "8_29aaadb7-f85c-4e8f-a36f-74716afd861a.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/9_249da6c2-bdb4-4c71-81a1-4880ffbbec71.webp",
+   "thumb": "/assets/images/products/2025/02/9_249da6c2-bdb4-4c71-81a1-4880ffbbec71-300.webp",
+   "alt": "9_249da6c2-bdb4-4c71-81a1-4880ffbbec71.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/10_cafab2b2-aa9d-4a3a-a95a-eaae39733518.webp",
+   "thumb": "/assets/images/products/2025/02/10_cafab2b2-aa9d-4a3a-a95a-eaae39733518-300.webp",
+   "alt": "10_cafab2b2-aa9d-4a3a-a95a-eaae39733518.jpg"
+  }
+ ],
+ "dimensions": "800 × 1050 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chunk Bar Table 800mm Round | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

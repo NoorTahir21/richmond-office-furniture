@@ -1,0 +1,181 @@
+{
+ "id": 61476,
+ "handle": "vegas-extendable-table-260-300",
+ "title": "Vegas Extendable Table 260-300",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Extendable table from 260 to 300 cm in polypropylene reinforced with glass fiber. Easily expandable, giving you a choice of two size options. Smart extending mechanism makes it easy to adjust the table to your preferred size. For indoor and outdoor use with UV protection.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe by Siesta</li>\n<li data-mce-fragment=\"1\">High quality polypropylene reinforced with fibre glass</li>\n<li data-mce-fragment=\"1\">Will not unravel or rust</li>\n<li data-mce-fragment=\"1\">UV resistant</li>\n<li data-mce-fragment=\"1\">Extendable table from 2600 to 3000mm</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 2600/3000x1000x750h</li>\n<li data-mce-fragment=\"1\">Unit weight: 36kg</li>\n<li data-mce-fragment=\"1\">5 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; shaded outdoor commercial application</li>\n<li data-mce-fragment=\"1\">Supplied unassembled</li>\n<li data-mce-fragment=\"1\">Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-33885",
+ "price_min": 1100.0,
+ "price_max": 1100.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Anthracite R",
+    "Black",
+    "Chocolate",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61504,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33886",
+   "image": "/assets/images/products/2025/02/010-vegas-xl-table-260-rattan-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61505,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33888",
+   "image": "/assets/images/products/2025/02/004_vegas_table_xl_260_darkgrey_front_sideAnthracite.webp",
+   "available": true
+  },
+  {
+   "id": 61506,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33890",
+   "image": "/assets/images/products/2025/02/007-vegas-xl-table-260-rattan-brown-front-sidechocolate.webp",
+   "available": true
+  },
+  {
+   "id": 61507,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33892",
+   "image": "/assets/images/products/2025/02/007_vegas_table_xl_260_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61508,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33894",
+   "image": "/assets/images/products/2025/02/016-vegas-xl-table-260-white-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61509,
+   "title": "Anthracite R",
+   "options": [
+    "Anthracite R"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33896",
+   "image": "/assets/images/products/2025/02/010-vegas-xl-table-260-rattan-darkgrey-front-sideAnthraciteR.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/010-vegas-xl-table-260-rattan-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/010-vegas-xl-table-260-rattan-black-front-side-300.webp",
+   "alt": "010-vegas-xl-table-260-rattan-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_vegas_table_xl_260_darkgrey_front_sideAnthracite.webp",
+   "thumb": "/assets/images/products/2025/02/004_vegas_table_xl_260_darkgrey_front_sideAnthracite-300.webp",
+   "alt": "004_vegas_table_xl_260_darkgrey_front_sideAnthracite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007-vegas-xl-table-260-rattan-brown-front-sidechocolate.webp",
+   "thumb": "/assets/images/products/2025/02/007-vegas-xl-table-260-rattan-brown-front-sidechocolate-300.webp",
+   "alt": "007-vegas-xl-table-260-rattan-brown-front-sidechocolate.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_vegas_table_xl_260_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/007_vegas_table_xl_260_taupe_front_side-300.webp",
+   "alt": "007_vegas_table_xl_260_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/016-vegas-xl-table-260-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/016-vegas-xl-table-260-white-front-side-300.webp",
+   "alt": "016-vegas-xl-table-260-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010-vegas-xl-table-260-rattan-darkgrey-front-sideAnthraciteR.webp",
+   "thumb": "/assets/images/products/2025/02/010-vegas-xl-table-260-rattan-darkgrey-front-sideAnthraciteR-300.webp",
+   "alt": "010-vegas-xl-table-260-rattan-darkgrey-front-sideAnthraciteR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegas_ext_table.webp",
+   "thumb": "/assets/images/products/2025/02/Vegas_ext_table-300x300.png-300.webp",
+   "alt": "Vegas_ext_table.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegus_lifestyle.webp",
+   "thumb": "/assets/images/products/2025/02/Vegus_lifestyle-300.webp",
+   "alt": "Vegus_lifestyle.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Vegas Extendable Table 260-300 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

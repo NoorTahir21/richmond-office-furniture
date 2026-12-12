@@ -1,0 +1,19 @@
+{
+ "handle": "pinboards",
+ "title": "Pinboards",
+ "url": "/product-category/other/pinboards/",
+ "kind": "category",
+ "body_html": "",
+ "count": 2,
+ "image": "/assets/images/products/2026/01/pinboard-150x150-1-1.webp",
+ "parent": {
+  "handle": "other",
+  "title": "Other",
+  "url": "/product-category/other/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Pinboards - Richmond Office Furniture",
+  "description": "Shop Pinboards at Richmond Office Furniture. Browse a wide range of Pinboards for all your office needs. Quality, style, and great prices."
+ }
+}

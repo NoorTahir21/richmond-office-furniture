@@ -1,0 +1,19 @@
+{
+ "handle": "boardroom-tables",
+ "title": "Boardroom Tables",
+ "url": "/product-category/tables/boardroom-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 5,
+ "image": "/assets/images/products/2026/01/boardroom-tables-150x150-1.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Boardroom Tables - Richmond Office Furniture",
+  "description": "Shop Boardroom Tables at Richmond Office Furniture. Browse a wide range of Boardroom Tables for all your office needs. Quality, style, and great prices."
+ }
+}

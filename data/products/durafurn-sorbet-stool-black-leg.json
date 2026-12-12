@@ -1,0 +1,273 @@
+{
+ "id": 61793,
+ "handle": "durafurn-sorbet-stool-black-leg",
+ "title": "Durafurn Sorbet Stool Black Leg",
+ "type": "variable",
+ "body_html": "<p>Manufactured in Europe using a solid European beech wood frame sourced in Germany and quality foam and vinyl these stools are designed for commercial use making them ideal for your dining environment.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Made in Europe</li>\n<li>Brand: Durafurn</li>\n<li>Solid European beech wood frame</li>\n<li>High quality foam &amp; vinyl</li>\n<li>SWL:150kg</li>\n<li>3-year warranty</li>\n<li>Stocked in (upholstery): Anthracite, Black &amp; Taupe Vinyl &#8211; Anthracite, Light Grey &amp; Navy Woven Fabric &#8211; Tan, Mocha &amp; Charcoal Premium Vinyl &#8211; Avocado &amp; Denim Velvet.</li>\n<li>Stocked in (timber stain): Black &#8211; Trojan Oak</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 1140H x 570W 600D x 780 Seat Height</li>\n<li>Extensive selection of frame &amp; upholstery choices available for custom orders</li>\n<li>Supplied unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-34195",
+ "price_min": 549.0,
+ "price_max": 604.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Fabric",
+    "Anthracite Vinyl",
+    "Avocado Velvet",
+    "Black Vinyl",
+    "Charcoal Fabric",
+    "Denim Velvet",
+    "Light Grey Fabric",
+    "Mocha Fabric",
+    "Navy Fabric",
+    "Tan Fabric",
+    "Taupe Fabric",
+    "Taupe Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61833,
+   "title": "Anthracite Vinyl",
+   "options": [
+    "Anthracite Vinyl"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34196",
+   "image": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61834,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34198",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Blackvinyl-7-1.webp",
+   "available": true
+  },
+  {
+   "id": 61835,
+   "title": "Taupe Vinyl",
+   "options": [
+    "Taupe Vinyl"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34200",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Taupevinyl-4-1.webp",
+   "available": true
+  },
+  {
+   "id": 61836,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34202",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Light-GreyWovenFab-5-1_1.webp",
+   "available": true
+  },
+  {
+   "id": 61837,
+   "title": "Anthracite Fabric",
+   "options": [
+    "Anthracite Fabric"
+   ],
+   "price": 570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34204",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Anthracite-Wovenfabric-5-1.webp",
+   "available": true
+  },
+  {
+   "id": 61838,
+   "title": "Navy Fabric",
+   "options": [
+    "Navy Fabric"
+   ],
+   "price": 570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34206",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Navywovenfabric-5-1.webp",
+   "available": true
+  },
+  {
+   "id": 61839,
+   "title": "Taupe Fabric",
+   "options": [
+    "Taupe Fabric"
+   ],
+   "price": 570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34208",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Taupe-Wovenfabric-8-1.webp",
+   "available": true
+  },
+  {
+   "id": 61840,
+   "title": "Tan Fabric",
+   "options": [
+    "Tan Fabric"
+   ],
+   "price": 604.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34210",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Tanpremvinyl-1-1.webp",
+   "available": true
+  },
+  {
+   "id": 61841,
+   "title": "Mocha Fabric",
+   "options": [
+    "Mocha Fabric"
+   ],
+   "price": 604.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34212",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Mochapremiumvinyl-1-1.webp",
+   "available": true
+  },
+  {
+   "id": 61842,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 604.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34214",
+   "image": "/assets/images/products/2025/02/Sorbet-Stool-Black-Charcoallpremvinyl-7-1.webp",
+   "available": true
+  },
+  {
+   "id": 61843,
+   "title": "Denim Velvet",
+   "options": [
+    "Denim Velvet"
+   ],
+   "price": 570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34216",
+   "image": "/assets/images/products/2025/02/FL-106-13528-536_05_e77f5126-e92f-4654-8a81-6c384d6af256.webp",
+   "available": true
+  },
+  {
+   "id": 61844,
+   "title": "Avocado Velvet",
+   "options": [
+    "Avocado Velvet"
+   ],
+   "price": 570.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34218",
+   "image": "/assets/images/products/2025/02/FL-106-13528-534_05_c5fea0db-55ec-42ea-8d0a-9e811c985fa7.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-2-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-3-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-4-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-5-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-6-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-7-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-8-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-9-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-10-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-11-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-stool-black-leg-12-300x300.png-300.webp",
+   "alt": "durafurn sorbet stool black leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Sorbet Stool Black Leg - Hospitality Furniture Melbourne",
+  "description": "The Durafurn Sorbet Stool Black Leg is manufactured in Europe using a solid European beech wood frame sourced in Germany and quality foam & vinyl these stools a"
+ }
+}

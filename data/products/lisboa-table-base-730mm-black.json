@@ -1,0 +1,71 @@
+{
+ "id": 38401,
+ "handle": "lisboa-table-base-730mm-black",
+ "title": "Lisboa Table Base 730mm Black",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colour: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 500 mm</p>\n<p>Height: 730 mm</p>\n<p>Depth: 500 mm</p>\n<p>Weight: 8.7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Metal spiders 500 x 500 x 20mm</p>\n<p>Column SQ60mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to SQ800mm or D900mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43747",
+ "price_min": 116.0,
+ "price_max": 116.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_c523fab5-ebfb-4bfb-be26-b88fab10c4ae.webp",
+   "thumb": "/assets/images/products/2025/02/1_c523fab5-ebfb-4bfb-be26-b88fab10c4ae-300.webp",
+   "alt": "1_c523fab5-ebfb-4bfb-be26-b88fab10c4ae.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_3c2c7716-dd5f-4e12-b213-55653012f9d3.webp",
+   "thumb": "/assets/images/products/2025/02/2_3c2c7716-dd5f-4e12-b213-55653012f9d3-300.webp",
+   "alt": "2_3c2c7716-dd5f-4e12-b213-55653012f9d3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_6bde0402-6b08-4113-8519-405365f17bca.webp",
+   "thumb": "/assets/images/products/2025/02/3_6bde0402-6b08-4113-8519-405365f17bca-300.webp",
+   "alt": "3_6bde0402-6b08-4113-8519-405365f17bca.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_8c28f8b7-2f78-455e-adaa-d65c01095342.webp",
+   "thumb": "/assets/images/products/2025/02/4_8c28f8b7-2f78-455e-adaa-d65c01095342-300.webp",
+   "alt": "4_8c28f8b7-2f78-455e-adaa-d65c01095342.jpg"
+  }
+ ],
+ "dimensions": "500 × 730 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lisboa Table Base 730mm Black | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

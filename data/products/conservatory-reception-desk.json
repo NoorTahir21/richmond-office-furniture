@@ -1,0 +1,138 @@
+{
+ "id": 38982,
+ "handle": "conservatory-reception-desk",
+ "title": "Conservatory Reception Desk",
+ "type": "variable",
+ "body_html": "<p>The Conservatory reception unit offers executive style designed to impress any guest. Conservatory comes with a counter body in glass white with feature gloss teak panel and aluminium strips. It&#8217;s curved design adds elegance and flair to any office area.</p>\n<p>Sizes:</p>\n<p>1800W x 1145D x 1150mmH</p>\n<p>2200W x 1145D x 1150mmH</p>",
+ "short_description": "",
+ "vendor": "General Office Products",
+ "vendor_handle": "gop",
+ "tags": [],
+ "collections": [
+  "desks",
+  "modular-reception-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "modular-reception-desks",
+   "title": "Modular Reception Desks",
+   "url": "/product-category/desks/modular-reception-desks/"
+  }
+ ],
+ "sku": "ROF00-44265",
+ "price_min": 3700.0,
+ "price_max": 4150.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1800W x 1145D x 1150mmH",
+    "2200W x 1145D x 1150mmH"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39010,
+   "title": "1800W x 1145D x 1150mmH",
+   "options": [
+    "1800W x 1145D x 1150mmH"
+   ],
+   "price": 3700.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44266",
+   "image": "/assets/images/products/2025/02/Conservatory_4.webp",
+   "available": true
+  },
+  {
+   "id": 39011,
+   "title": "2200W x 1145D x 1150mmH",
+   "options": [
+    "2200W x 1145D x 1150mmH"
+   ],
+   "price": 4150.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44268",
+   "image": "/assets/images/products/2025/02/Conservatory_1.webp",
+   "available": true
+  },
+  {
+   "id": 39012,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44270",
+   "image": "/assets/images/products/2025/02/Conservatory_3.webp",
+   "available": true
+  },
+  {
+   "id": 39013,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44272",
+   "image": "/assets/images/products/2025/02/Conservatory_2.webp",
+   "available": true
+  },
+  {
+   "id": 39014,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44274",
+   "image": "/assets/images/products/2025/02/Conservatory_top.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Conservatory_4.webp",
+   "thumb": "/assets/images/products/2025/02/Conservatory_4-300.webp",
+   "alt": "Conservatory_4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Conservatory_1.webp",
+   "thumb": "/assets/images/products/2025/02/Conservatory_1-300.webp",
+   "alt": "Conservatory_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Conservatory_3.webp",
+   "thumb": "/assets/images/products/2025/02/Conservatory_3-300.webp",
+   "alt": "Conservatory_3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Conservatory_2.webp",
+   "thumb": "/assets/images/products/2025/02/Conservatory_2-300.webp",
+   "alt": "Conservatory_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Conservatory_top.webp",
+   "thumb": "/assets/images/products/2025/02/Conservatory_top-300.webp",
+   "alt": "Conservatory_top.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Conservatory Reception Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

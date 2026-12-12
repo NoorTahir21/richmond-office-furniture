@@ -1,0 +1,261 @@
+{
+ "id": 32329,
+ "handle": "pixel-sled-base-chair",
+ "title": "Pixel Sled Base Chair",
+ "type": "variable",
+ "body_html": "<p>The Rapidline Pixel Sled Base Chair features quality fabric with ribbed stitching detail, paired with a sleek powdercoated frame. The handy linking mechanism enables Pixel chairs to be connected in a straight line, keeping them in position without scattering.</p>\n<p>Backed by a 5 year warranty.</p>\n<p>Product Features</p>\n<p>**ASSEMBLED** Pixel Sled Base Breakout &amp; Visitor Chair<br>\n525mm W x 510mm D x 790mm H ( Overall )<br>\nAvailable In Amber Or French Navy PU Leather &amp; Light Grey Fabric Upholstery With Ribbed Stitching Detail<br>\nSled Base Finished In Black P/C<br>\nSled Base Underframe Also Has Linking Abilities<br>\nSeat Width: 450mm<br>\nSeat Depth: 420mm<br>\nBack Height: 380mm<br>\nBack Width: 450mm – 370mm<br>\nSeat Height: 440mm<br>\n120 Kg Weight Rating<br>\nMartindale Test: 70,000 Cycles<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/pixel-sled-base-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_pixel_range.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-1131",
+ "price_min": 159.0,
+ "price_max": 159.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Seat Colour",
+   "values": [
+    "Almond PU",
+    "Amber PU",
+    "French Navy PU",
+    "Light Grey Fabric",
+    "Olive Fabric"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black P/C",
+    "White P/C"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79260,
+   "title": "Almond PU / Black P/C",
+   "options": [
+    "Almond PU",
+    "Black P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED ALM/BL",
+   "image": "/assets/images/products/2025/02/pixel-sled-black-frame-almond-pu.webp",
+   "available": true
+  },
+  {
+   "id": 79261,
+   "title": "Almond PU / White P/C",
+   "options": [
+    "Almond PU",
+    "White P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED ALM/WS",
+   "image": "/assets/images/products/2025/02/pixel-sled-white-frame-almond-pu.webp",
+   "available": true
+  },
+  {
+   "id": 79262,
+   "title": "Olive Fabric / Black P/C",
+   "options": [
+    "Olive Fabric",
+    "Black P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED OL/BL",
+   "image": "/assets/images/products/2025/02/pixel-sled-black-frame-olive.webp",
+   "available": true
+  },
+  {
+   "id": 79263,
+   "title": "Olive Fabric / White P/C",
+   "options": [
+    "Olive Fabric",
+    "White P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED OL/WS",
+   "image": "/assets/images/products/2025/02/pixel-sled-white-frame-olive.webp",
+   "available": true
+  },
+  {
+   "id": 32354,
+   "title": "Amber PU / Black P/C",
+   "options": [
+    "Amber PU",
+    "Black P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED AMB/BL",
+   "image": "/assets/images/products/2025/02/pixel-sled-base-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32356,
+   "title": "Amber PU / White P/C",
+   "options": [
+    "Amber PU",
+    "White P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED AMB/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pixsled_amb_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32361,
+   "title": "French Navy PU / Black P/C",
+   "options": [
+    "French Navy PU",
+    "Black P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED FN/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pixsled_fn_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32363,
+   "title": "French Navy PU / White P/C",
+   "options": [
+    "French Navy PU",
+    "White P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED FN/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pixsled_fn_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32365,
+   "title": "Light Grey Fabric / Black P/C",
+   "options": [
+    "Light Grey Fabric",
+    "Black P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED LI/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pixsled_li_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32367,
+   "title": "Light Grey Fabric / White P/C",
+   "options": [
+    "Light Grey Fabric",
+    "White P/C"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "PIXSLED LI/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pixsled_li_ws-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-2-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-3-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-4-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-5-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-6-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-7-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-8-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-9-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-sled-base-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-sled-base-chair-10-300x300.png-300.webp",
+   "alt": "pixel sled base chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "120 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Pixel Sled Base Chair - office Chairs Melbourne",
+  "description": "Pixel Sled Base Chair features quality fabric with ribbed stitching detail. The handy linking mechanism enables Pixel chairs to be connected in a straight line."
+ }
+}

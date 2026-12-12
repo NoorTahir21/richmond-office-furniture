@@ -1,0 +1,126 @@
+{
+ "id": 61387,
+ "handle": "marco-stool-black-vinyl-seat-back",
+ "title": "Marco Stool Black Vinyl Seat & Back",
+ "type": "variable",
+ "body_html": "<p><strong>Dimensions</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Width: 520 mm<br data-mce-fragment=\"1\">Height: 1070 mm<br data-mce-fragment=\"1\">Depth: 530 mm<br data-mce-fragment=\"1\">Seat Height: 770 mm<br data-mce-fragment=\"1\">Foot Rail Height: 300 mm<br data-mce-fragment=\"1\">Weight: 8.67 kg</p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Mild Steel</p>\n<p>Colours: Black</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Other Information</strong></p>\n<p>Black vinyl colour VBK01</p>\n<p>Commercial vinyl rub tested 100000</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Tube 20mm dia x 1.8mm guage</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-33813",
+ "price_min": 238.0,
+ "price_max": 238.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61422,
+   "title": "Default Title",
+   "options": [
+    "Default Title"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33814",
+   "image": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61423,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33816",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVinyl2.webp",
+   "available": true
+  },
+  {
+   "id": 61424,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33818",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVinyl3.webp",
+   "available": true
+  },
+  {
+   "id": 61425,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33820",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVinyl4.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-300x300.png-300.webp",
+   "alt": "marco stool black vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-2-300x300.png-300.webp",
+   "alt": "marco stool black vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-3-300x300.png-300.webp",
+   "alt": "marco stool black vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-stool-black-vinyl-seat-back-4-300x300.png-300.webp",
+   "alt": "marco stool black vinyl seat & back"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Vinyl Stool Melbourne – Commercial, 100k Rub Tested",
+  "description": "The Marco Vinyl Stool is $238.00. Highly durable with commercial 100,000 rub tested vinyl seat/back and mild steel frame. Backed by a 12-month warranty. Fast delivery. In stock."
+ }
+}

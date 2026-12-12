@@ -1,0 +1,97 @@
+{
+ "id": 68284,
+ "handle": "arc-twin-table-base-800mm-x-500mm-black",
+ "title": "Arc Twin Table Base 800mm x 500mm Black",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black matt &amp; White Matt</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 800 mm</p>\n<p>Height: 730 mm</p>\n<p>Depth: 500 mm</p>\n<p>Weight: 24.7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Metal spider 800 x 400 x 20mm</p>\n<p>Columns RD63mm</p>\n<p>Base plate with large radius corners</p>\n<p>Adjustable foot glides to 6mm</p>\n<p>Suggested top dimensions &#8211; up to 1400 x 800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-41695",
+ "price_min": 180.0,
+ "price_max": 180.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80954,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "BTAR8050BK",
+   "image": "/assets/images/products/2025/02/BTAR8050BK.webp",
+   "available": true
+  },
+  {
+   "id": 80955,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "BTAR8050WH",
+   "image": "/assets/images/products/2025/02/arc-twin-base-white.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BTAR8050BK.webp",
+   "thumb": "/assets/images/products/2025/02/BTAR8050BK-300.webp",
+   "alt": "BTAR8050BK.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/arc-twin-base-white.webp",
+   "thumb": "/assets/images/products/2025/02/arc-twin-base-white-300.webp",
+   "alt": "arc twin table base 800mm x 500mm black"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTAR8050BK03-150x150.png.webp",
+   "thumb": "/assets/images/products/2025/02/BTAR8050BK03-300x300.png-300.webp",
+   "alt": "BTAR8050BK03.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTAR8050BK01.webp",
+   "thumb": "/assets/images/products/2025/02/BTAR8050BK01-300x300.png-300.webp",
+   "alt": "BTAR8050BK01.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Arc Twin Table Base 800mm x 500mm Black | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "id": 38828,
+ "handle": "bora-arm-chair",
+ "title": "Bora Arm Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Origin: Italy</p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 585 mm</p>\n<p>Height: 860 mm</p>\n<p>Depth: 590 mm</p>\n<p>Seat Height: 460 mm</p>\n<p>Arm Height: 650 mm</p>\n<p>Weight: 4.4 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Full injection mold</p>\n<p>Factory tested to 110kg</p>\n<p>Non slip rubber feet</p>\n<p>UV stabilised</p>\n<p>Reinforced with fibreglass</p>\n<p>Stackable 8 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-44147",
+ "price_min": 134.0,
+ "price_max": 134.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Agave",
+    "Anthracite",
+    "Blue",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38888,
+   "title": "Agave",
+   "options": [
+    "Agave"
+   ],
+   "price": 134.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44148",
+   "image": "/assets/images/products/2025/02/Boraarmagave.webp",
+   "available": true
+  },
+  {
+   "id": 38889,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 134.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44150",
+   "image": "/assets/images/products/2025/02/Boraarmanthracite.webp",
+   "available": true
+  },
+  {
+   "id": 38890,
+   "title": "Blue",
+   "options": [
+    "Blue"
+   ],
+   "price": 134.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44152",
+   "image": "/assets/images/products/2025/02/Boraarmblue.webp",
+   "available": true
+  },
+  {
+   "id": 38891,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 134.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44154",
+   "image": "/assets/images/products/2025/02/Boraarmwhite.webp",
+   "available": true
+  },
+  {
+   "id": 38892,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 134.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44156",
+   "image": "/assets/images/products/2025/02/borataupe.webp",
+   "available": true
+  },
+  {
+   "id": 38893,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44158",
+   "image": "/assets/images/products/2025/02/Borastack.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Boraarmagave.webp",
+   "thumb": "/assets/images/products/2025/02/Boraarmagave-300.webp",
+   "alt": "Boraarmagave.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boraarmanthracite.webp",
+   "thumb": "/assets/images/products/2025/02/Boraarmanthracite-300.webp",
+   "alt": "Boraarmanthracite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boraarmblue.webp",
+   "thumb": "/assets/images/products/2025/02/Boraarmblue-300x300.png-300.webp",
+   "alt": "Boraarmblue.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boraarmwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boraarmwhite-300x300.png-300.webp",
+   "alt": "Boraarmwhite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/borataupe.webp",
+   "thumb": "/assets/images/products/2025/02/borataupe-300x300.png-300.webp",
+   "alt": "borataupe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Borastack.webp",
+   "thumb": "/assets/images/products/2025/02/Borastack-300.webp",
+   "alt": "Borastack.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Bora Arm Chair – Durable & Comfortable Melbourne",
+  "description": "Bora Arm Chair $134 – UV-stabilised, stackable with non-slip rubber feet. Reinforced with fiberglass. Fast delivery Australia-wide, 24-month warranty, in stock."
+ }
+}

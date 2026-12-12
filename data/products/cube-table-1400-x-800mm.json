@@ -1,0 +1,82 @@
+{
+ "id": 59122,
+ "handle": "cube-table-1400-x-800mm",
+ "title": "Cube Table 1400 X 800MM",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Aluminium with polyproplene top<br>\nColours: Anthracite, White<br>\nOrigin: Italy<br>\nWarranty: 24 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 1400 mm<br>\nHeight: 750 mm<br>\nDepth: 800 mm<br>\nWeight: 16.9 kg</p>\n<p><strong>Other Information</strong><br>\nManufactured by Nardi, Italy<br>\nSturdy, functional outdoor bar table<br>\nPowdercoat aluminium legs<br>\nAdjustable foot glides<br>\nSupplied in KD form<br>\nOther colours available via indent<br>\nCatas tested</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-30087",
+ "price_min": 560.0,
+ "price_max": 560.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74302,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 560.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30087",
+   "image": "/assets/images/products/2025/02/ktacu14080an_tn.webp",
+   "available": true
+  },
+  {
+   "id": 74303,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 560.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30087",
+   "image": "/assets/images/products/2025/02/ktacu14080wh_tn.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/ktacu14080an_tn.webp",
+   "thumb": "/assets/images/products/2025/02/ktacu14080an_tn-300x300.png-300.webp",
+   "alt": "cube table 1400 x 800mm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cube Table 1400 X 800MM | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

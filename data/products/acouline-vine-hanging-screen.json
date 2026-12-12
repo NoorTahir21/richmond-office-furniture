@@ -1,0 +1,860 @@
+{
+ "id": 88439,
+ "handle": "acouline-vine-hanging-screen",
+ "title": "Acouline Vine Hanging Screen",
+ "type": "variable",
+ "body_html": "<p>Acouline Vine Hanging Screens introduce privacy, texture, and acoustic comfort to open-plan environments through a series of suspended vertical forms. Available in a range of precision cut patterns, they help soften sound movement while allowing light and sightlines to pass through. The result is a lightweight architectural feature that brings rhythm, colour, and greater focus to shared workspaces.</p>\n<p><strong>Product Features</strong></p>\n<p>Australian Made<br>\nAcouline Hanging Screens – Vine<br>\nPattern: Vine<br>\nHeight: 2400mm or 2700mm<br>\nThickness: 12mm or 24mm<br>\nWidth: 1200mm<br>\nNRC: 0.85<br>\nComposition: 100% Polyester [PET]<br>\nFire Rating: Group 1 (AS 5637.1) – Tested to AS ISO 9705-2003 (R2016)<br>\n10 Year Warranty<br>\n*Hanging hardware sold separately*<br>\nSee AH-CGSAD12SL, AH-CGSAD24SL, AH-STASAD12SL or AH-STASAD24SL</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "acoustic-screens",
+  "acoustics",
+  "other"
+ ],
+ "categories": [
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "acoustics",
+   "title": "Acoustics",
+   "url": "/product-category/other/acoustics/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  }
+ ],
+ "sku": "AP-VINHS",
+ "price_min": 698.0,
+ "price_max": 890.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size (mm)",
+   "values": [
+    "2400mm x 1200mm",
+    "2700mm x 1200mm"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Char 040",
+    "Clay 370",
+    "Coal 070",
+    "Drift 130",
+    "Ember 120",
+    "Fern 420",
+    "Flint 030",
+    "Frost 380",
+    "Lake 170",
+    "Mist 500",
+    "Moss 090",
+    "Reed 320",
+    "Sream 240",
+    "Truffle 080"
+   ]
+  },
+  {
+   "name": "Thickness",
+   "values": [
+    "12mm",
+    "24mm"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 88440,
+   "title": "2400mm x 1200mm / Char 040 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Char 040",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-040",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-char.webp",
+   "available": true
+  },
+  {
+   "id": 88441,
+   "title": "2400mm x 1200mm / Char 040 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Char 040",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-040",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-char.webp",
+   "available": true
+  },
+  {
+   "id": 88442,
+   "title": "2400mm x 1200mm / Clay 370 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Clay 370",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-370",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-clay.webp",
+   "available": true
+  },
+  {
+   "id": 88443,
+   "title": "2400mm x 1200mm / Clay 370 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Clay 370",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-370",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-clay.webp",
+   "available": true
+  },
+  {
+   "id": 88444,
+   "title": "2400mm x 1200mm / Coal 070 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Coal 070",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-070",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-coal.webp",
+   "available": true
+  },
+  {
+   "id": 88445,
+   "title": "2400mm x 1200mm / Coal 070 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Coal 070",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-070",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-coal.webp",
+   "available": true
+  },
+  {
+   "id": 88446,
+   "title": "2400mm x 1200mm / Drift 130 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Drift 130",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-130",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-drift.webp",
+   "available": true
+  },
+  {
+   "id": 88447,
+   "title": "2400mm x 1200mm / Drift 130 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Drift 130",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-130",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-drift.webp",
+   "available": true
+  },
+  {
+   "id": 88448,
+   "title": "2400mm x 1200mm / Ember 120 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Ember 120",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-120",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-ember.webp",
+   "available": true
+  },
+  {
+   "id": 88449,
+   "title": "2400mm x 1200mm / Ember 120 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Ember 120",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-120",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-ember.webp",
+   "available": true
+  },
+  {
+   "id": 88450,
+   "title": "2400mm x 1200mm / Fern 420 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Fern 420",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-420",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-fern.webp",
+   "available": true
+  },
+  {
+   "id": 88451,
+   "title": "2400mm x 1200mm / Fern 420 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Fern 420",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-420",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-fern.webp",
+   "available": true
+  },
+  {
+   "id": 88452,
+   "title": "2400mm x 1200mm / Flint 030 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Flint 030",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-030",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-flint.webp",
+   "available": true
+  },
+  {
+   "id": 88453,
+   "title": "2400mm x 1200mm / Flint 030 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Flint 030",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-030",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-flint.webp",
+   "available": true
+  },
+  {
+   "id": 88454,
+   "title": "2400mm x 1200mm / Frost 380 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Frost 380",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-380",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost.webp",
+   "available": true
+  },
+  {
+   "id": 88455,
+   "title": "2400mm x 1200mm / Frost 380 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Frost 380",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-380",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost.webp",
+   "available": true
+  },
+  {
+   "id": 88456,
+   "title": "2400mm x 1200mm / Lake 170 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Lake 170",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-170",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-lake.webp",
+   "available": true
+  },
+  {
+   "id": 88457,
+   "title": "2400mm x 1200mm / Lake 170 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Lake 170",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-170",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-lake.webp",
+   "available": true
+  },
+  {
+   "id": 88458,
+   "title": "2400mm x 1200mm / Mist 500 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Mist 500",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-500",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost.webp",
+   "available": true
+  },
+  {
+   "id": 88459,
+   "title": "2400mm x 1200mm / Mist 500 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Mist 500",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-500",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-mist.webp",
+   "available": true
+  },
+  {
+   "id": 88460,
+   "title": "2400mm x 1200mm / Moss 090 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Moss 090",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-090",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-moss.webp",
+   "available": true
+  },
+  {
+   "id": 88461,
+   "title": "2400mm x 1200mm / Moss 090 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Moss 090",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-090",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-moss.webp",
+   "available": true
+  },
+  {
+   "id": 88462,
+   "title": "2400mm x 1200mm / Reed 320 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Reed 320",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-320",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-reed.webp",
+   "available": true
+  },
+  {
+   "id": 88463,
+   "title": "2400mm x 1200mm / Reed 320 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Reed 320",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-320",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-reed.webp",
+   "available": true
+  },
+  {
+   "id": 88464,
+   "title": "2400mm x 1200mm / Sream 240 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Sream 240",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-240",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-stream.webp",
+   "available": true
+  },
+  {
+   "id": 88465,
+   "title": "2400mm x 1200mm / Sream 240 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Sream 240",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-240",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-stream.webp",
+   "available": true
+  },
+  {
+   "id": 88466,
+   "title": "2400mm x 1200mm / Truffle 080 / 12mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Truffle 080",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2412-080",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-mist.webp",
+   "available": true
+  },
+  {
+   "id": 88467,
+   "title": "2400mm x 1200mm / Truffle 080 / 24mm",
+   "options": [
+    "2400mm x 1200mm",
+    "Truffle 080",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2412-080",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-truffle.webp",
+   "available": true
+  },
+  {
+   "id": 88468,
+   "title": "2700mm x 1200mm / Char 040 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Char 040",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-040",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-char.webp",
+   "available": true
+  },
+  {
+   "id": 88469,
+   "title": "2700mm x 1200mm / Char 040 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Char 040",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-040",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-char.webp",
+   "available": true
+  },
+  {
+   "id": 88470,
+   "title": "2700mm x 1200mm / Clay 370 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Clay 370",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-370",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-clay.webp",
+   "available": true
+  },
+  {
+   "id": 88471,
+   "title": "2700mm x 1200mm / Clay 370 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Clay 370",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-370",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-clay.webp",
+   "available": true
+  },
+  {
+   "id": 88472,
+   "title": "2700mm x 1200mm / Coal 070 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Coal 070",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-070",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-coal.webp",
+   "available": true
+  },
+  {
+   "id": 88473,
+   "title": "2700mm x 1200mm / Coal 070 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Coal 070",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-070",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-coal.webp",
+   "available": true
+  },
+  {
+   "id": 88474,
+   "title": "2700mm x 1200mm / Drift 130 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Drift 130",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-130",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-drift.webp",
+   "available": true
+  },
+  {
+   "id": 88475,
+   "title": "2700mm x 1200mm / Drift 130 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Drift 130",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-130",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-drift.webp",
+   "available": true
+  },
+  {
+   "id": 88476,
+   "title": "2700mm x 1200mm / Ember 120 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Ember 120",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-120",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-ember.webp",
+   "available": true
+  },
+  {
+   "id": 88477,
+   "title": "2700mm x 1200mm / Ember 120 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Ember 120",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-120",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-ember.webp",
+   "available": true
+  },
+  {
+   "id": 88478,
+   "title": "2700mm x 1200mm / Fern 420 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Fern 420",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-420",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-fern.webp",
+   "available": true
+  },
+  {
+   "id": 88479,
+   "title": "2700mm x 1200mm / Fern 420 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Fern 420",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-420",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-fern.webp",
+   "available": true
+  },
+  {
+   "id": 88480,
+   "title": "2700mm x 1200mm / Flint 030 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Flint 030",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-030",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-flint.webp",
+   "available": true
+  },
+  {
+   "id": 88481,
+   "title": "2700mm x 1200mm / Flint 030 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Flint 030",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-030",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-flint.webp",
+   "available": true
+  },
+  {
+   "id": 88482,
+   "title": "2700mm x 1200mm / Frost 380 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Frost 380",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-380",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost.webp",
+   "available": true
+  },
+  {
+   "id": 88483,
+   "title": "2700mm x 1200mm / Frost 380 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Frost 380",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-380",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost.webp",
+   "available": true
+  },
+  {
+   "id": 88484,
+   "title": "2700mm x 1200mm / Lake 170 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Lake 170",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-170",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-lake.webp",
+   "available": true
+  },
+  {
+   "id": 88485,
+   "title": "2700mm x 1200mm / Lake 170 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Lake 170",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-170",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-lake.webp",
+   "available": true
+  },
+  {
+   "id": 88486,
+   "title": "2700mm x 1200mm / Mist 500 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Mist 500",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-500",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-mist.webp",
+   "available": true
+  },
+  {
+   "id": 88487,
+   "title": "2700mm x 1200mm / Mist 500 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Mist 500",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-500",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-mist.webp",
+   "available": true
+  },
+  {
+   "id": 88488,
+   "title": "2700mm x 1200mm / Moss 090 / 12mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Moss 090",
+    "12mm"
+   ],
+   "price": 698.0,
+   "compare_at_price": null,
+   "sku": "AP-12VINHS2712-090",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-moss.webp",
+   "available": true
+  },
+  {
+   "id": 88489,
+   "title": "2700mm x 1200mm / Moss 090 / 24mm",
+   "options": [
+    "2700mm x 1200mm",
+    "Moss 090",
+    "24mm"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "AP-24VINHS2712-090",
+   "image": "/assets/images/products/2026/11/acouline-vine-hanging-screen-moss.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-stream.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-stream-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-char.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-char-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-clay.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-clay-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-coal.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-coal-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-drift.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-drift-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-ember.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-ember-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-fern.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-fern-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-flint.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-flint-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-frost-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-lake.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-lake-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-mist.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-mist-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-moss.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-moss-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-reed.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-reed-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-stream.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-stream-300.webp",
+   "alt": "vine hanging screen"
+  },
+  {
+   "src": "/assets/images/products/2026/11/acouline-vine-hanging-screen-truffle.webp",
+   "thumb": "/assets/images/products/2026/11/acouline-vine-hanging-screen-truffle-300.webp",
+   "alt": "vine hanging screen"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Acouline Vine Hanging Screen",
+  "description": "Acouline Vine Hanging Screens introduce privacy & acoustics to open-plan areas. Suspended vertical lightweight feature that brings colour to workspaces"
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "id": 61089,
+ "handle": "deluxe-rapid-span-straight-desks",
+ "title": "Deluxe Rapid Span Straight Desks",
+ "type": "variable",
+ "body_html": "<p><strong style=\"font-size: 0.875rem\">Description</strong></p>\n<p class=\"p1\">Deluxe Rapid Span is a 750mm Deep desk top in Natural Oak finish. Tops match with Deluxe Infinity Storage.</p>\n<p class=\"p1\">The Span range of desking can be configured in back to back desk layouts and pods of workstations as well as stand alone desks.</p>\n<p class=\"p1\"><strong>Product Features</strong></p>\n<ul>\n<li>Sturdy powdercoated frame and legs</li>\n<li>Comes with metal perforated modesty panel</li>\n<li>Range of sizes to choose from to suit your space</li>\n<li>E0 Melamine top</li>\n<li>Scalloped edge for cable access</li>\n<li>750mm Deep top for more workspace</li>\n<li>Adjustable feet</li>\n<li>Use with Deluxe Infinity storage. See Similar or Matching items tab below</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_deluxe_rapid_span_desk_assembly_instructions_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/deluxe-rapid-span-desk/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "office-desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-33449",
+ "price_min": 251.0,
+ "price_max": 291.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mm",
+    "1500mm",
+    "1800mm"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Silver",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61113,
+   "title": "1200mm / Oak / White",
+   "options": [
+    "1200mm",
+    "Oak",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33450",
+   "image": "/assets/images/products/2025/02/RSD1275M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61114,
+   "title": "1200mm / Oak / Silver",
+   "options": [
+    "1200mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33452",
+   "image": "/assets/images/products/2025/02/RSD1275M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61115,
+   "title": "1200mm / Oak / Black",
+   "options": [
+    "1200mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33454",
+   "image": "/assets/images/products/2025/02/RSD1275M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61116,
+   "title": "1200mm / White / White",
+   "options": [
+    "1200mm",
+    "White",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33456",
+   "image": "/assets/images/products/2025/02/RSD1575M-WNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61118,
+   "title": "1200mm / White / Silver",
+   "options": [
+    "1200mm",
+    "White",
+    "Silver"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33458",
+   "image": "/assets/images/products/2025/02/RSD1875M-SNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61119,
+   "title": "1200mm / White / Black",
+   "options": [
+    "1200mm",
+    "White",
+    "Black"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33460",
+   "image": "/assets/images/products/2025/02/RSD1875M-BNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61120,
+   "title": "1500mm / Oak / White",
+   "options": [
+    "1500mm",
+    "Oak",
+    "White"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33462",
+   "image": "/assets/images/products/2025/02/RSD1275M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61121,
+   "title": "1500mm / Oak / Silver",
+   "options": [
+    "1500mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33464",
+   "image": "/assets/images/products/2025/02/RSD1275M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61122,
+   "title": "1500mm / Oak / Black",
+   "options": [
+    "1500mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33466",
+   "image": "/assets/images/products/2025/02/RSD1275M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61123,
+   "title": "1500mm / White / White",
+   "options": [
+    "1500mm",
+    "White",
+    "White"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33468",
+   "image": "/assets/images/products/2025/02/RSD1575M-WNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61124,
+   "title": "1500mm / White / Silver",
+   "options": [
+    "1500mm",
+    "White",
+    "Silver"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33470",
+   "image": "/assets/images/products/2025/02/RSD1875M-SNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61125,
+   "title": "1500mm / White / Black",
+   "options": [
+    "1500mm",
+    "White",
+    "Black"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33472",
+   "image": "/assets/images/products/2025/02/RSD1875M-BNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61126,
+   "title": "1800mm / Oak / White",
+   "options": [
+    "1800mm",
+    "Oak",
+    "White"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33474",
+   "image": "/assets/images/products/2025/02/RSD1275M-WNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61127,
+   "title": "1800mm / Oak / Silver",
+   "options": [
+    "1800mm",
+    "Oak",
+    "Silver"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33476",
+   "image": "/assets/images/products/2025/02/RSD1275M-SNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61128,
+   "title": "1800mm / Oak / Black",
+   "options": [
+    "1800mm",
+    "Oak",
+    "Black"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33478",
+   "image": "/assets/images/products/2025/02/RSD1275M-BNO-1000x851-1.webp",
+   "available": true
+  },
+  {
+   "id": 61129,
+   "title": "1800mm / White / White",
+   "options": [
+    "1800mm",
+    "White",
+    "White"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33480",
+   "image": "/assets/images/products/2025/02/RSD1575M-WNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61130,
+   "title": "1800mm / White / Silver",
+   "options": [
+    "1800mm",
+    "White",
+    "Silver"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33482",
+   "image": "/assets/images/products/2025/02/RSD1875M-SNW-1000x765-1.webp",
+   "available": true
+  },
+  {
+   "id": 61131,
+   "title": "1800mm / White / Black",
+   "options": [
+    "1800mm",
+    "White",
+    "Black"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33484",
+   "image": "/assets/images/products/2025/02/RSD1875M-BNW-1000x765-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RSD1275M-WNO-1000x851-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1275M-WNO-1000x851-1-300.webp",
+   "alt": "RSD1275M-WNO-1000×851-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1275M-SNO-1000x851-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1275M-SNO-1000x851-1-300.webp",
+   "alt": "RSD1275M-SNO-1000×851-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1275M-BNO-1000x851-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1275M-BNO-1000x851-1-300.webp",
+   "alt": "RSD1275M-BNO-1000×851-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1575M-WNW-1000x765-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1575M-WNW-1000x765-1-300.webp",
+   "alt": "RSD1575M-WNW-1000×765-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1875M-SNW-1000x765-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1875M-SNW-1000x765-1-300.webp",
+   "alt": "RSD1875M-SNW-1000×765-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1875M-BNW-1000x765-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1875M-BNW-1000x765-1-300.webp",
+   "alt": "RSD1875M-BNW-1000×765-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe Rapid Span Straight Desks | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

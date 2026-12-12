@@ -1,0 +1,71 @@
+{
+ "id": 38399,
+ "handle": "lisboa-bar-base-600mm-black",
+ "title": "Lisboa Bar Base 600mm Black",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 420 mm</p>\n<p>Height: 1050 mm</p>\n<p>Depth: 420 mm</p>\n<p>Weight: 9.2 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Metal spider 500 x 500 x 20mm</p>\n<p>Column SQ60mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to D700mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43731",
+ "price_min": 119.0,
+ "price_max": 119.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_2a569625-b045-4f81-a8e4-38d321fb5df5.webp",
+   "thumb": "/assets/images/products/2025/02/1_2a569625-b045-4f81-a8e4-38d321fb5df5-300.webp",
+   "alt": "1_2a569625-b045-4f81-a8e4-38d321fb5df5.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_0d73f8ff-a3b4-48ab-927e-a3ac7ea54cb1.webp",
+   "thumb": "/assets/images/products/2025/02/2_0d73f8ff-a3b4-48ab-927e-a3ac7ea54cb1-300.webp",
+   "alt": "2_0d73f8ff-a3b4-48ab-927e-a3ac7ea54cb1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_51e54060-e56e-4696-91af-a263175e851e.webp",
+   "thumb": "/assets/images/products/2025/02/3_51e54060-e56e-4696-91af-a263175e851e-300.webp",
+   "alt": "3_51e54060-e56e-4696-91af-a263175e851e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_2a72be44-dea6-4639-8b6b-00fb0298589e.webp",
+   "thumb": "/assets/images/products/2025/02/4_2a72be44-dea6-4639-8b6b-00fb0298589e-300.webp",
+   "alt": "4_2a72be44-dea6-4639-8b6b-00fb0298589e.jpg"
+  }
+ ],
+ "dimensions": "420 × 1050 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lisboa Bar Base 600mm Black | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

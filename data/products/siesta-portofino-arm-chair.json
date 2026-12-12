@@ -1,0 +1,1016 @@
+{
+ "id": 78696,
+ "handle": "siesta-portofino-arm-chair",
+ "title": "Siesta Portofino Armchair",
+ "type": "variable",
+ "body_html": "<p>The Siesta Portofino Armchair is a low-maintenance option for indoor and outdoor settings. Offering a stackable design, UV stability, and modern rope-look aesthetics, it combines style and durability.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with fibre glass<br>\nUV stabilised (will not fade)<br>\nSeat height 430mm<br>\nOverall dimensions: 800h x 580d x 580w<br>\nUnit weight: 5.5kg<br>\nCATAS tested<br>\n5 year warranty<br>\nSWL: 150kg<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nAvailable in other colours<br>\nStackable<br>\nSupplied assembled<br>\nRegistered Design (No. 202416481)</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "outdoor-chairs",
+  "stacking-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 257.0,
+ "price_max": 380.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Black/Olive Green",
+    "Black/Taupe",
+    "Dark Grey",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White",
+    "White/Black",
+    "White/Marsala",
+    "White/Olive Green",
+    "White/Taupe"
+   ]
+  },
+  {
+   "name": "Add Cushions",
+   "values": [
+    "Beige Cushions",
+    "Black Cushions",
+    "Dark Grey Cushions",
+    "Light Brown Cushions",
+    "No Cushions"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78786,
+   "title": "White/Olive Green / No Cushions",
+   "options": [
+    "White/Olive Green",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-572",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-white-olive-green.webp",
+   "available": true
+  },
+  {
+   "id": 78782,
+   "title": "White/Olive Green / Beige Cushions",
+   "options": [
+    "White/Olive Green",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-624",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_olive_green_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78783,
+   "title": "White/Olive Green / Black Cushions",
+   "options": [
+    "White/Olive Green",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-628",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_olivegreen_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78784,
+   "title": "White/Olive Green / Dark Grey Cushions",
+   "options": [
+    "White/Olive Green",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-626",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_olivegreen_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78785,
+   "title": "White/Olive Green / Light Brown Cushions",
+   "options": [
+    "White/Olive Green",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-630",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_olivegreen_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78791,
+   "title": "White/Taupe / No Cushions",
+   "options": [
+    "White/Taupe",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-566",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-white-taupe.webp",
+   "available": true
+  },
+  {
+   "id": 78787,
+   "title": "White/Taupe / Beige Cushions",
+   "options": [
+    "White/Taupe",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-600",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_taupe_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78788,
+   "title": "White/Taupe / Black Cushions",
+   "options": [
+    "White/Taupe",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-604",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_taupe_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78789,
+   "title": "White/Taupe / Dark Grey Cushions",
+   "options": [
+    "White/Taupe",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-602",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_taupe_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78790,
+   "title": "White/Taupe / Light Brown Cushions",
+   "options": [
+    "White/Taupe",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-606",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_taupe_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78736,
+   "title": "Black / No Cushions",
+   "options": [
+    "Black",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-116",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-black.webp",
+   "available": true
+  },
+  {
+   "id": 78732,
+   "title": "Black / Beige Cushions",
+   "options": [
+    "Black",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-294",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78733,
+   "title": "Black / Black Cushions",
+   "options": [
+    "Black",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-118",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78734,
+   "title": "Black / Dark Grey Cushions",
+   "options": [
+    "Black",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-424",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78735,
+   "title": "Black / Light Brown Cushions",
+   "options": [
+    "Black",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-350",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78741,
+   "title": "Black/Olive Green / No Cushions",
+   "options": [
+    "Black/Olive Green",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-576",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-black-olive.webp",
+   "available": true
+  },
+  {
+   "id": 78737,
+   "title": "Black/Olive Green / Beige Cushions",
+   "options": [
+    "Black/Olive Green",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-640",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_olive_green_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78738,
+   "title": "Black/Olive Green / Black Cushions",
+   "options": [
+    "Black/Olive Green",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-644",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_olive_green_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78739,
+   "title": "Black/Olive Green / Dark Grey Cushions",
+   "options": [
+    "Black/Olive Green",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-642",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_olive_green_darkgrey_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78740,
+   "title": "Black/Olive Green / Light Brown Cushions",
+   "options": [
+    "Black/Olive Green",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-646",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-black-olive.webp",
+   "available": true
+  },
+  {
+   "id": 78746,
+   "title": "Black/Taupe / No Cushions",
+   "options": [
+    "Black/Taupe",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-574",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-black-taupe.webp",
+   "available": true
+  },
+  {
+   "id": 78742,
+   "title": "Black/Taupe / Beige Cushions",
+   "options": [
+    "Black/Taupe",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-632",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_taupe_beige_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78743,
+   "title": "Black/Taupe / Black Cushions",
+   "options": [
+    "Black/Taupe",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-636",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-black-taupe.webp",
+   "available": true
+  },
+  {
+   "id": 78744,
+   "title": "Black/Taupe / Dark Grey Cushions",
+   "options": [
+    "Black/Taupe",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-634",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_taupe_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78745,
+   "title": "Black/Taupe / Light Brown Cushions",
+   "options": [
+    "Black/Taupe",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-638",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_taupe_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78751,
+   "title": "Dark Grey / No Cushions",
+   "options": [
+    "Dark Grey",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-158",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-dark-grey.webp",
+   "available": true
+  },
+  {
+   "id": 78747,
+   "title": "Dark Grey / Beige Cushions",
+   "options": [
+    "Dark Grey",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-322",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_darkgrey_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78748,
+   "title": "Dark Grey / Black Cushions",
+   "options": [
+    "Dark Grey",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-360",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_darkgrey_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78749,
+   "title": "Dark Grey / Dark Grey Cushions",
+   "options": [
+    "Dark Grey",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-362",
+   "image": "/assets/images/products/2026/01/siesta-portofino-armchair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78750,
+   "title": "Dark Grey / Light Brown Cushions",
+   "options": [
+    "Dark Grey",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-422",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_darkgrey_brown_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78756,
+   "title": "Marsala / No Cushions",
+   "options": [
+    "Marsala",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-532",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-marsala.webp",
+   "available": true
+  },
+  {
+   "id": 78752,
+   "title": "Marsala / Beige Cushions",
+   "options": [
+    "Marsala",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-656",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_marsala_beige_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78753,
+   "title": "Marsala / Black Cushions",
+   "options": [
+    "Marsala",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-660",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_marsala_black_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78754,
+   "title": "Marsala / Dark Grey Cushions",
+   "options": [
+    "Marsala",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-658",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_marsala_darkgrey_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78755,
+   "title": "Marsala / Light Brown Cushions",
+   "options": [
+    "Marsala",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-662",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_marsala_brown_front_side-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78761,
+   "title": "Olive Green / No Cushions",
+   "options": [
+    "Olive Green",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-196",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-olive-green.webp",
+   "available": true
+  },
+  {
+   "id": 78757,
+   "title": "Olive Green / Beige Cushions",
+   "options": [
+    "Olive Green",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-648",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_olive_green_beige_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78758,
+   "title": "Olive Green / Black Cushions",
+   "options": [
+    "Olive Green",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-652",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_black_olive_green_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78759,
+   "title": "Olive Green / Dark Grey Cushions",
+   "options": [
+    "Olive Green",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-650",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_olive_green_darkgrey_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78760,
+   "title": "Olive Green / Light Brown Cushions",
+   "options": [
+    "Olive Green",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-654",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_olive_green_brown_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 78766,
+   "title": "Taupe / No Cushions",
+   "options": [
+    "Taupe",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-228",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-taupe.webp",
+   "available": true
+  },
+  {
+   "id": 78762,
+   "title": "Taupe / Beige Cushions",
+   "options": [
+    "Taupe",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-230",
+   "image": "/assets/images/products/2026/01/siesta-portofino-armchair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78763,
+   "title": "Taupe / Black Cushions",
+   "options": [
+    "Taupe",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-430",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_taupe_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78764,
+   "title": "Taupe / Dark Grey Cushions",
+   "options": [
+    "Taupe",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-432",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_taupe_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78765,
+   "title": "Taupe / Light Brown Cushions",
+   "options": [
+    "Taupe",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-354",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_taupe_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78771,
+   "title": "White / No Cushions",
+   "options": [
+    "White",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-254",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-white.webp",
+   "available": true
+  },
+  {
+   "id": 78767,
+   "title": "White / Beige Cushions",
+   "options": [
+    "White",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-300",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78768,
+   "title": "White / Black Cushions",
+   "options": [
+    "White",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-428",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78769,
+   "title": "White / Dark Grey Cushions",
+   "options": [
+    "White",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-260",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78770,
+   "title": "White / Light Brown Cushions",
+   "options": [
+    "White",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-292",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78776,
+   "title": "White/Black / No Cushions",
+   "options": [
+    "White/Black",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-570",
+   "image": "/assets/images/products/2026/01/portofino-arm-chair-white-black.webp",
+   "available": true
+  },
+  {
+   "id": 78772,
+   "title": "White/Black / Beige Cushions",
+   "options": [
+    "White/Black",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-616",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_black_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78773,
+   "title": "White/Black / Black Cushions",
+   "options": [
+    "White/Black",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-620",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_black_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78774,
+   "title": "White/Black / Dark Grey Cushions",
+   "options": [
+    "White/Black",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-618",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_black_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78775,
+   "title": "White/Black / Light Brown Cushions",
+   "options": [
+    "White/Black",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-622",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_black_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78781,
+   "title": "White/Marsala / No Cushions",
+   "options": [
+    "White/Marsala",
+    "No Cushions"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-568",
+   "image": "/assets/images/products/2026/01/siesta-portofino-armchair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78777,
+   "title": "White/Marsala / Beige Cushions",
+   "options": [
+    "White/Marsala",
+    "Beige Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-608",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_marsala_beige_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78778,
+   "title": "White/Marsala / Black Cushions",
+   "options": [
+    "White/Marsala",
+    "Black Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-612",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_marsala_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78779,
+   "title": "White/Marsala / Dark Grey Cushions",
+   "options": [
+    "White/Marsala",
+    "Dark Grey Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-610",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_marsala_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78780,
+   "title": "White/Marsala / Light Brown Cushions",
+   "options": [
+    "White/Marsala",
+    "Light Brown Cushions"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13980-614",
+   "image": "/assets/images/products/2026/01/portofino_backrest_c_white_marsala_brown_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-armchair-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-armchair-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/69-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/69-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/70-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/70-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/71-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/71-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/72-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/72-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/73-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/73-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/74-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/74-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/75-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/75-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/76-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/76-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/77-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/77-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/78-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/78-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/79-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/79-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/80-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/80-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/81-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/81-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/82-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/82-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/83-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/83-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/84-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/84-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/85-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/85-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/86-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/86-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/87-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/87-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/88-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/88-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/89-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/89-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/90-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/90-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/91-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/91-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/92-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/92-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/93-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/93-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/94-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/94-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/95-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/95-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/96-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/96-300x300.png-300.webp",
+   "alt": "siesta portofino armchair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Portofino Armchair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Portofino Armchair is for indoor & outdoor settings. Offering a stackable design, UV stability, & modern rope look, it combines style & durability."
+ }
+}

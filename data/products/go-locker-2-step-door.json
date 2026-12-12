@@ -1,0 +1,94 @@
+{
+ "id": 39041,
+ "handle": "go-locker-2-step-door",
+ "title": "GO Locker 2 Step Door",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>GO step locker allows for 2 hanging compartments in the one unit, saving valuable space. Locking doors with door stiffeners and fully riveted construction.</p>\n<p><strong>Product Features</strong></p>\n<div>\n<ul>\n<li>Comes Assembled</li>\n<li>Allows Full Hanging Space to Each Compartment</li>\n<li>Riveted Construction</li>\n<li>Full Length Door Stiffeners</li>\n<li>Cam Lock With 2 Keys</li>\n<li>Coat Rail in Each Compartment</li>\n<li>1830H x 380W x 455D</li>\n<li>Warranty 10 Years</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/go-step-door-locker-380mm-wide/?print-products=pdf\" title=\"GO Step Door Locker - 380mm Wide\">Download Brochure</a></p>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "metal-lockers",
+  "other",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44321",
+ "price_min": 267.0,
+ "price_max": 267.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GO_STEP_LOCKER_f758b34c-2781-45c9-a95e-d9ff512d54d2.webp",
+   "thumb": "/assets/images/products/2025/02/GO_STEP_LOCKER_f758b34c-2781-45c9-a95e-d9ff512d54d2-300.webp",
+   "alt": "GO_STEP_LOCKER_f758b34c-2781-45c9-a95e-d9ff512d54d2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GO_STEP_LOCKER_2.webp",
+   "thumb": "/assets/images/products/2025/02/GO_STEP_LOCKER_2-300.webp",
+   "alt": "GO_STEP_LOCKER_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GO_STEP_LOCKER_3.webp",
+   "thumb": "/assets/images/products/2025/02/GO_STEP_LOCKER_3-300.webp",
+   "alt": "GO_STEP_LOCKER_3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GO_STEP_LOCKER_4.webp",
+   "thumb": "/assets/images/products/2025/02/GO_STEP_LOCKER_4-300.webp",
+   "alt": "GO_STEP_LOCKER_4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GO_STEP_LOCKER_5.webp",
+   "thumb": "/assets/images/products/2025/02/GO_STEP_LOCKER_5-300.webp",
+   "alt": "GO_STEP_LOCKER_5.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Locker 2 Step Door | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

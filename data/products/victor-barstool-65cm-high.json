@@ -1,0 +1,146 @@
+{
+ "id": 65988,
+ "handle": "victor-barstool-65cm-high",
+ "title": "Victor Barstool 65cm High",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p><span data-mce-fragment=\"1\">Victor barstool 65cm high is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</span></p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Suitable for indoor or outdoor use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: W440 x D500 x H960 Seat Height 650</li>\n<li>Unit Weight: 4.2kg</li>\n<li>SWL: 135Kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-37333",
+ "price_min": 244.0,
+ "price_max": 244.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66021,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37334",
+   "image": "/assets/images/products/2025/02/004-victor-bar-65-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66022,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37336",
+   "image": "/assets/images/products/2025/02/014-victor-bar-65-olive-green-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66023,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37338",
+   "image": "/assets/images/products/2025/02/009-victor-bar-65-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66024,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37340",
+   "image": "/assets/images/products/2025/02/019-victor-bar-65-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66025,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37342",
+   "image": "/assets/images/products/2025/02/024-victor-bar-75-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/004-victor-bar-65-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/004-victor-bar-65-black-front-side-300.webp",
+   "alt": "004-victor-bar-65-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014-victor-bar-65-olive-green-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/014-victor-bar-65-olive-green-front-side-300.webp",
+   "alt": "014-victor-bar-65-olive-green-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009-victor-bar-65-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/009-victor-bar-65-darkgrey-front-side-300.webp",
+   "alt": "009-victor-bar-65-darkgrey-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019-victor-bar-65-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/019-victor-bar-65-taupe-front-side-300.webp",
+   "alt": "019-victor-bar-65-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024-victor-bar-75-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/024-victor-bar-75-white-front-side-300.webp",
+   "alt": "024-victor-bar-75-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/783-victor-bar-65-2500x1800-1.webp",
+   "thumb": "/assets/images/products/2025/02/783-victor-bar-65-2500x1800-1-300.webp",
+   "alt": "783-victor-bar-65-2500×1800-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Victor Barstool 65cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

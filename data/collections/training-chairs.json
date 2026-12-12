@@ -1,0 +1,19 @@
+{
+ "handle": "training-chairs",
+ "title": "Training Chairs",
+ "url": "/product-category/chairs/training-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 27,
+ "image": "/assets/images/products/2026/01/training-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Training Chairs - Richmond Office Furniture",
+  "description": "Shop Training Chairs at Richmond Office Furniture. Browse a wide range of Training Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

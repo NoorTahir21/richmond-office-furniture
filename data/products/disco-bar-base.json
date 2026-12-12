@@ -1,0 +1,186 @@
+{
+ "id": 60823,
+ "handle": "disco-bar-base",
+ "title": "Disco Bar Base",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">The Disco Bar Base offers a sleek and durable foundation for commercial bar and bistro settings, with adjustable feet ensuring stability on any surface. With a 2-year warranty and compatibility with tabletops ranging from 600mm round to 800mm square, it provides both reliability and versatility for creating inviting hospitality environments.</span></p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Cast Iron Table Base</li>\n<li>Dimensions: 1050H x 450D / 600D</li>\n<li>Unit weight: 28kg</li>\n<li>Stocked In: Black &#8211; White &#8211; Black With Gold Flec &#8211; White With Gold Flec</li>\n<li>2-year warranty</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n<li>Suitable for tops up to 12kg / 600 Round to 800 Square</li>\n<li>Adjustable feet</li>\n<li>Supplied unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-33213",
+ "price_min": 168.0,
+ "price_max": 231.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Disc Base Size",
+   "values": [
+    "450DIA",
+    "600DIA"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Two Tone - Black/Gold",
+    "Two Tone - White/Gold",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 60865,
+   "title": "450DIA / Black",
+   "options": [
+    "450DIA",
+    "Black"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33214",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-450.webp",
+   "available": true
+  },
+  {
+   "id": 60866,
+   "title": "450DIA / White",
+   "options": [
+    "450DIA",
+    "White"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33216",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-450.webp",
+   "available": true
+  },
+  {
+   "id": 60867,
+   "title": "450DIA / Two Tone - Black/Gold",
+   "options": [
+    "450DIA",
+    "Two Tone - Black/Gold"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33218",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-with-Gold-Flec-450.webp",
+   "available": true
+  },
+  {
+   "id": 60868,
+   "title": "450DIA / Two Tone - White/Gold",
+   "options": [
+    "450DIA",
+    "Two Tone - White/Gold"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33220",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-with-Gold-Flec-450.webp",
+   "available": true
+  },
+  {
+   "id": 60869,
+   "title": "600DIA / Black",
+   "options": [
+    "600DIA",
+    "Black"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33222",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-450.webp",
+   "available": true
+  },
+  {
+   "id": 60870,
+   "title": "600DIA / White",
+   "options": [
+    "600DIA",
+    "White"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33224",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-450.webp",
+   "available": true
+  },
+  {
+   "id": 60871,
+   "title": "600DIA / Two Tone - Black/Gold",
+   "options": [
+    "600DIA",
+    "Two Tone - Black/Gold"
+   ],
+   "price": 231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33226",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-with-Gold-Flec-450.webp",
+   "available": true
+  },
+  {
+   "id": 60872,
+   "title": "600DIA / Two Tone - White/Gold",
+   "options": [
+    "600DIA",
+    "Two Tone - White/Gold"
+   ],
+   "price": 231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33228",
+   "image": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-with-Gold-Flec-450.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-450.webp",
+   "thumb": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-450-300.webp",
+   "alt": "Disco-Bar-Table-Base-Black-450.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-450.webp",
+   "thumb": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-450-300.webp",
+   "alt": "Disco-Bar-Table-Base-White-450.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-with-Gold-Flec-450.webp",
+   "thumb": "/assets/images/products/2025/02/Disco-Bar-Table-Base-Black-with-Gold-Flec-450-300.webp",
+   "alt": "Disco-Bar-Table-Base-Black-with-Gold-Flec-450.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-with-Gold-Flec-450.webp",
+   "thumb": "/assets/images/products/2025/02/Disco-Bar-Table-Base-White-with-Gold-Flec-450-300.webp",
+   "alt": "Disco-Bar-Table-Base-White-with-Gold-Flec-450.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Disco Bar Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

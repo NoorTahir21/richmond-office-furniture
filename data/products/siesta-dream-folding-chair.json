@@ -1,0 +1,180 @@
+{
+ "id": 66065,
+ "handle": "siesta-dream-folding-chair",
+ "title": "Siesta Dream Folding Chair",
+ "type": "variable",
+ "body_html": "<p>Dream folding chair is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Designed by Frederic Boonen</li>\n<li>Folds flat for stacking and ease of storage</li>\n<li>Suitable for indoor or outdoor use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions:Open: W480 x D520 x H820 Seat Height 450Flat: W480 x D110 x H940</li>\n<li>Unit Weight: 5.5kg</li>\n<li>SWL: 150Kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "event-conference-chairs",
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-37417",
+ "price_min": 125.0,
+ "price_max": 125.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66114,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37418",
+   "image": "/assets/images/products/2025/02/029-dream-folding-chair-white-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66115,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37420",
+   "image": "/assets/images/products/2025/02/024-dream-folding-chair-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66116,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37422",
+   "image": "/assets/images/products/2025/02/019-dream-folding-chair-red-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66117,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37424",
+   "image": "/assets/images/products/2025/02/014-dream-folding-chair-olive-green-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66118,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37426",
+   "image": "/assets/images/products/2025/02/009-dream-folding-chair-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66119,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37428",
+   "image": "/assets/images/products/2025/02/004-dream-folding-chair-black-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/029-dream-folding-chair-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/029-dream-folding-chair-white-front-side-300.webp",
+   "alt": "029-dream-folding-chair-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024-dream-folding-chair-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/024-dream-folding-chair-taupe-front-side-300.webp",
+   "alt": "024-dream-folding-chair-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019-dream-folding-chair-red-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/019-dream-folding-chair-red-front-side-300.webp",
+   "alt": "019-dream-folding-chair-red-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014-dream-folding-chair-olive-green-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/014-dream-folding-chair-olive-green-front-side-300.webp",
+   "alt": "014-dream-folding-chair-olive-green-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009-dream-folding-chair-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/009-dream-folding-chair-darkgrey-front-side-300.webp",
+   "alt": "009-dream-folding-chair-darkgrey-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004-dream-folding-chair-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/004-dream-folding-chair-black-front-side-300.webp",
+   "alt": "004-dream-folding-chair-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/781-dream-folding-chair-2500x1800-1.webp",
+   "thumb": "/assets/images/products/2025/02/781-dream-folding-chair-2500x1800-1-300.webp",
+   "alt": "781-dream-folding-chair-2500×1800-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/dream-folding-chair-siesta-exclusive.webp",
+   "thumb": "/assets/images/products/2025/02/dream-folding-chair-siesta-exclusive-300.webp",
+   "alt": "dream-folding-chair-siesta-exclusive.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/dream-folding-chair-siesta-exclusive_1.webp",
+   "thumb": "/assets/images/products/2025/02/dream-folding-chair-siesta-exclusive_1-300.webp",
+   "alt": "dream-folding-chair-siesta-exclusive_1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Dream Folding Chair - Hospitality Furniture Melbourne",
+  "description": "The Siesta Dream Folding Chair is UV stabilised, weather-resistant, and folds flat for storage. Perfect for indoor or outdoor use."
+ }
+}

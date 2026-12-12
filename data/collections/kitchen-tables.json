@@ -1,0 +1,19 @@
+{
+ "handle": "kitchen-tables",
+ "title": "Kitchen Tables",
+ "url": "/product-category/tables/kitchen-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 7,
+ "image": "/assets/images/products/2026/01/kitchen-table-150x150-1.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Kitchen Tables - Richmond Office Furniture",
+  "description": "Shop Kitchen Tables at Richmond Office Furniture. Browse a wide range of Kitchen Tables for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "handle": "hospitality-furniture",
+ "title": "Hospitality Furniture",
+ "url": "/product-category/hospitality-furniture/",
+ "kind": "category",
+ "body_html": "Browse our hospitality furniture collection, featuring indoor and outdoor seating, tables, and accessories to create welcoming spaces in restaurants, cafes, and hotels.",
+ "count": 541,
+ "image": "/assets/images/products/2026/01/untitled-design-2026-01-07t173030.886.webp",
+ "parent": null,
+ "children": [
+  "gaming-stools",
+  "indoor-chairs",
+  "indoor-stools",
+  "outdoor-furniture-sets",
+  "outdoor-settings",
+  "outdoor-stools",
+  "sun-lounges",
+  "table-bases",
+  "table-tops",
+  "tables-with-tops"
+ ],
+ "seo": {
+  "title": "Hospitality Furniture - Richmond Office Furniture",
+  "description": "Shop high-quality furniture for hospitality spaces. From indoor chairs to outdoor stools, discover versatile furniture for every setting."
+ }
+}

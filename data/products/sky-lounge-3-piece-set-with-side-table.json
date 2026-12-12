@@ -1,0 +1,194 @@
+{
+ "id": 60546,
+ "handle": "sky-lounge-3-piece-set-with-side-table",
+ "title": "Sky Lounge 3 Piece Set with Side Table",
+ "type": "variable",
+ "body_html": "<p>Immerse yourself in luxury with the Sky Lounge 3 Piece Set featuring 2 Sky Lounges and 1 Sky Side Table. Crafted in Europe by Siesta, the lounges boast high-quality polypropylene reinforced with fibre glass, ensuring durability and style.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5-year warranty<br>\nStocked In: Anthracite – Black – Mango – Red – Taupe – White<br>\nSupplied unassembled<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nPackage Includes 3 x Sky Lounges and 1 x Sky Lounge Table<br>\nSKY LOUNGE</p>\n<p>SWL:150kg<br>\nDimensions: 830H x 600D x 710W x 380 Seat Height<br>\nUnit weight: 5.2kg<br>\nReplaceable Feet<br>\nSKY SIDE TABLE</p>\n<p>Dimensions: 400H x 500D x 600W<br>\nUnit weight: 4.5kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32679",
+ "price_min": 669.0,
+ "price_max": 669.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Mango",
+    "red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73723,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 669.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32679",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73724,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 669.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32679",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_stack-1.webp",
+   "available": true
+  },
+  {
+   "id": 73725,
+   "title": "Mango",
+   "options": [
+    "Mango"
+   ],
+   "price": 669.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32679",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_yellow_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73726,
+   "title": "red",
+   "options": [
+    "red"
+   ],
+   "price": 669.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32679",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_red_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 73727,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 669.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32679",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 73728,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 669.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32679",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_white_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/756-sky-lounge-sky-side-table.webp",
+   "thumb": "/assets/images/products/2025/02/756-sky-lounge-sky-side-table-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/688_sky_lounge_sky_side_table.webp",
+   "thumb": "/assets/images/products/2025/02/688_sky_lounge_sky_side_table-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_darkgrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_darkgrey_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_red_front_side-1.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_red_front_side-1-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_taupe_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_yellow_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_yellow_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_stack-2.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_stack-2-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_stack-1.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_stack-1-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/650_sky_side_table.webp",
+   "thumb": "/assets/images/products/2025/02/650_sky_side_table-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene_outdoor_sky_side_table_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene_outdoor_sky_side_table_black_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_white_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene_outdoor_sky_side_table_darkgrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene_outdoor_sky_side_table_darkgrey_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene_outdoor_sky_side_table_red_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene_outdoor_sky_side_table_red_front_side-300.webp",
+   "alt": "sky lounge 3 piece set with side table"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Lounge 3 Piece Set with Side Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

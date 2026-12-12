@@ -1,0 +1,268 @@
+{
+ "id": 49012,
+ "handle": "semifreddo-stool-with-black-metal-750h-legs",
+ "title": "Semifreddo Stool with Black Metal 750h Legs",
+ "type": "variable",
+ "body_html": "<p>Elevate your space with the Semifreddo Stool by Durafurn, crafted in Europe for unparalleled quality. Featuring sleek black metal legs with gold fleck tips and premium foam and vinyl upholstery, this stool offers both style and durability. With customizable options, a 150kg weight capacity, and a 3-year warranty.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Made in Europe</li>\n<li>Brand: Durafurn</li>\n<li>38mm steel tube with tapered leg</li>\n<li>Matt black powder coat with stainless steel, gold flec foot ring</li>\n<li>High quality foam &amp; vinyl</li>\n<li>SWL:150kg</li>\n<li>3-year warranty</li>\n<li>Stocked in (upholstery): Anthracite, Black &amp; Taupe Vinyl &#8211; Anthracite, Light Grey &amp; Navy Woven Fabric &#8211; Tan, Mocha &amp; Charcoal Premium Vinyl &#8211; Avocado &amp; Denim Velvet</li>\n<li>Stocked in (leg frame): Black Metal Legs with gold tips and footrail</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 1140H x 520W 580D x 780 Seat Height</li>\n<li>Extensive selection of frame &amp; upholstery choices available for custom orders</li>\n<li>Supplied unassembled</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-14753",
+ "price_min": 475.0,
+ "price_max": 530.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Fabric",
+    "Anthracite Vinyl",
+    "Avocado Velvet",
+    "Black Vinyl",
+    "Charcoal Fabric",
+    "Denim Velvet",
+    "Light Grey Fabric",
+    "Mocha Fabric",
+    "Navy Fabric",
+    "Tan Fabric",
+    "Taupe Fabric",
+    "Taupe Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 49020,
+   "title": "Taupe Vinyl",
+   "options": [
+    "Taupe Vinyl"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14754",
+   "image": "/assets/images/products/2025/02/FL-106-13798-228_05_f55c6ec4-e9c4-4d5a-ae6b-970f46a69f8b.webp",
+   "available": true
+  },
+  {
+   "id": 49021,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14756",
+   "image": "/assets/images/products/2025/02/FL-106-13798-116_05_90480e80-6e72-4215-be2a-835bdbc4ba3d.webp",
+   "available": true
+  },
+  {
+   "id": 49022,
+   "title": "Anthracite Vinyl",
+   "options": [
+    "Anthracite Vinyl"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14758",
+   "image": "/assets/images/products/2025/02/FL-106-13798-102_05.webp",
+   "available": true
+  },
+  {
+   "id": 49023,
+   "title": "Denim Velvet",
+   "options": [
+    "Denim Velvet"
+   ],
+   "price": 498.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14760",
+   "image": "/assets/images/products/2025/02/FL-106-13798-536_05_a0ce7899-adca-4047-843e-a6734a45a80c.webp",
+   "available": true
+  },
+  {
+   "id": 49024,
+   "title": "Avocado Velvet",
+   "options": [
+    "Avocado Velvet"
+   ],
+   "price": 498.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14762",
+   "image": "/assets/images/products/2025/02/FL-106-13798-534_05_3cd35f9f-00bd-477c-a66d-64492cf40cd1.webp",
+   "available": true
+  },
+  {
+   "id": 49025,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 498.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14764",
+   "image": "/assets/images/products/2025/02/FL-106-13798-176_05_d1203cf4-27b9-4725-956a-d6f5be8ea4f6.webp",
+   "available": true
+  },
+  {
+   "id": 49026,
+   "title": "Taupe Fabric",
+   "options": [
+    "Taupe Fabric"
+   ],
+   "price": 498.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14766",
+   "image": "/assets/images/products/2025/02/FL-106-13798-536_05_a0ce7899-adca-4047-843e-a6734a45a80c.webp",
+   "available": true
+  },
+  {
+   "id": 49027,
+   "title": "Navy Fabric",
+   "options": [
+    "Navy Fabric"
+   ],
+   "price": 498.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14768",
+   "image": "/assets/images/products/2025/02/FL-106-13798-424_05.webp",
+   "available": true
+  },
+  {
+   "id": 49028,
+   "title": "Anthracite Fabric",
+   "options": [
+    "Anthracite Fabric"
+   ],
+   "price": 498.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14770",
+   "image": "/assets/images/products/2025/02/FL-106-13798-422_05_75b0233d-6337-4ed2-92cf-97cd1a05b7f0.webp",
+   "available": true
+  },
+  {
+   "id": 49029,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 530.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14772",
+   "image": "/assets/images/products/2025/02/FL-106-13798-420_05_b8de2e16-8d5e-45be-aa21-80ce530e3dde.webp",
+   "available": true
+  },
+  {
+   "id": 49030,
+   "title": "Mocha Fabric",
+   "options": [
+    "Mocha Fabric"
+   ],
+   "price": 530.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14774",
+   "image": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 49031,
+   "title": "Tan Fabric",
+   "options": [
+    "Tan Fabric"
+   ],
+   "price": 530.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14776",
+   "image": "/assets/images/products/2025/02/FL-106-13798-416_05_254eb33f-5b4d-4d56-bd3e-57b70d1db10d-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-2-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-3-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-4-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-5-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/387-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/387-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-6-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-7-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-8-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-9-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/semifreddo-stool-with-black-metal-750h-legs-10-300x300.png-300.webp",
+   "alt": "semifreddo stool with black metal 750h legs"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Semifreddo Stool with Black Metal 750h Legs | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "bar-stools",
+ "title": "Bar Stools",
+ "url": "/product-category/chairs/bar-stools/",
+ "kind": "category",
+ "body_html": "",
+ "count": 70,
+ "image": "/assets/images/products/2026/01/bar-stools-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Bar Stools - Richmond Office Furniture",
+  "description": "Shop Bar Stools at Richmond Office Furniture. Browse a wide range of Bar Stools for all your office needs. Quality, style, and great prices."
+ }
+}

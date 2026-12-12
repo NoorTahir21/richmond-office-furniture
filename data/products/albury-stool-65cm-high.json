@@ -1,0 +1,344 @@
+{
+ "id": 37943,
+ "handle": "albury-stool-65cm-high",
+ "title": "Albury Stool 65cm High",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss?</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 1020 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 660 mm</p>\n<p>Foot Rail Height: 200 mm</p>\n<p>Weight: 10.3 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Reinforced welds top cross bars</p>\n<p>Foot rail in polished stainless steel</p>\n<p>Frame carton supplied with 2 frames per carton &#8211; 1 with footrail attached &amp; 1 without footrail attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-43331",
+ "price_min": 326.0,
+ "price_max": 345.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37988,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 330.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43332",
+   "image": "/assets/images/products/2025/02/albury-stool-65cm-high-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37989,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 330.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43334",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKGSL.webp",
+   "available": true
+  },
+  {
+   "id": 37990,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 330.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43336",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKGDE.webp",
+   "available": true
+  },
+  {
+   "id": 37991,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 330.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43338",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKGNY.webp",
+   "available": true
+  },
+  {
+   "id": 37992,
+   "title": "Eastwood Donkey",
+   "options": [
+    "Eastwood Donkey"
+   ],
+   "price": 329.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43340",
+   "image": "/assets/images/products/2025/02/Alburystool65donkey.webp",
+   "available": true
+  },
+  {
+   "id": 37993,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43342",
+   "image": "/assets/images/products/2025/02/Alburystool65tan.webp",
+   "available": true
+  },
+  {
+   "id": 37994,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43344",
+   "image": "/assets/images/products/2025/02/Alburystool65slate.webp",
+   "available": true
+  },
+  {
+   "id": 37995,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43346",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKVBK.webp",
+   "available": true
+  },
+  {
+   "id": 37996,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43348",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKVCC.webp",
+   "available": true
+  },
+  {
+   "id": 37997,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43350",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKVBL.webp",
+   "available": true
+  },
+  {
+   "id": 37998,
+   "title": "Pelle Java",
+   "options": [
+    "Pelle Java"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43352",
+   "image": "/assets/images/products/2025/02/KSTALSI65MEBKVBL.webp",
+   "available": true
+  },
+  {
+   "id": 37999,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 345.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43354",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyBlackMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38000,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43356",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyBlackMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38001,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 345.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43358",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleSageBlackMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38002,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 345.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43360",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleTanBlackMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38003,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43362",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleTanBlackMetalLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-1-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-2-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-3-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-4-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-5-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-6-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-7-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-8-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-9-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-10-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-11-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-12-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-13-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-14-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-15-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-16-300x300.png-300.webp",
+   "alt": "albury stool 65cm high"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Stool 65cm High – Steel & Foam Comfort Melbourne",
+  "description": "Albury Stool 65cm High $326‑$345 – steel frame & foam seat with polished stainless foot rail. Fast delivery Australia‑wide, 12‑month warranty, in stock"
+ }
+}

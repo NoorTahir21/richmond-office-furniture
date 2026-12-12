@@ -1,0 +1,149 @@
+{
+ "id": 37693,
+ "handle": "luminous-promesh-mesh-operator-chair",
+ "title": "Luminous Promesh Operator Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Luminous executive mesh chair is the perfect chair for the busy executive. The Luminous has a modern stylish look with a mesh back and white arm rests and base.</p>\n<p>Suited to all tasks with a synchro mechanism to allow exact seat and back position setting and adjustable arms, with a generous size upholstered seat and breathable mesh back for ultimate executive comfort.</p>\n<p>Complies with accredited green and performance standards and backed by a 10 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_luminous_task.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_luminous_task_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/luminous-promesh-operator-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-43077",
+ "price_min": 379.0,
+ "price_max": 449.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Headrest option",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37709,
+   "title": "No / No Send in Box",
+   "options": [
+    "No",
+    "No Send in Box"
+   ],
+   "price": 379.0,
+   "compare_at_price": 394.0,
+   "sku": "ROF00-43078",
+   "image": "/assets/images/products/2025/02/luminous-promesh-operator-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37710,
+   "title": "No / Yes Pre Assemble",
+   "options": [
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 399.0,
+   "compare_at_price": 414.0,
+   "sku": "ROF00-43080",
+   "image": "/assets/images/products/2025/02/luminous-promesh-operator-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37711,
+   "title": "Yes / No Send in Box",
+   "options": [
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 429.0,
+   "compare_at_price": 446.0,
+   "sku": "ROF00-43082",
+   "image": "/assets/images/products/2025/02/D00225DH-headrest-with-hanger-606x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 37712,
+   "title": "Yes / Yes Pre Assemble",
+   "options": [
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 449.0,
+   "compare_at_price": 466.0,
+   "sku": "ROF00-43084",
+   "image": "/assets/images/products/2025/02/D00225DH-headrest-with-hanger-606x1000-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/luminous-promesh-operator-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/luminous-promesh-operator-chair-300x300.png-300.webp",
+   "alt": "luminous promesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/luminous-promesh-operator-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/luminous-promesh-operator-chair-2-300x300.png-300.webp",
+   "alt": "luminous promesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/luminous-promesh-operator-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/luminous-promesh-operator-chair-3-300x300.png-300.webp",
+   "alt": "luminous promesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/luminous-promesh-operator-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/luminous-promesh-operator-chair-4-300x300.png-300.webp",
+   "alt": "luminous promesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/luminous-promesh-operator-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/luminous-promesh-operator-chair-6-300x300.png-300.webp",
+   "alt": "luminous promesh operator chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Luminous Promesh Operator Chair - Office Chairs Melbourne",
+  "description": "The Luminous Promesh Operator Chair is the perfect chair for the busy executive. The Luminous chair boasts a modern, stylish look."
+ }
+}

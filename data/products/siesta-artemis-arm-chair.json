@@ -1,0 +1,194 @@
+{
+ "id": 67744,
+ "handle": "siesta-artemis-arm-chair",
+ "title": "Siesta Artemis Arm chair",
+ "type": "variable",
+ "body_html": "<p>The Artemis arm chair by Siesta is no ordinary plastic chair. Artemis arm chair is built to last in commercial venues, indoor or outdoor.</p>\n<p><strong>Features</strong></p>\n<p>Stackable 4 to 6 high</p>\n<p>Suitable for indoor and outdoor commercial use</p>\n<p>Made of UV stabilised polypropylene reinforced with glass fibre</p>\n<p>Dimensions: 565W x 580D x 830H x 450 Seat Height</p>\n<p>Arm Height: 675H</p>\n<p>Unit Weight: 5kg, SWL: 150kg</p>\n<p>Supplied assembled</p>\n<p>Weather resistant, UV Stabilised, Glass fibre reinforced</p>\n<p>Stocked In: Anthracite, Black, White, Chocolate, Taupe</p>\n<p>Replaceable feet</p>\n<p>CATAS Tested</p>\n<p>Matching Products: Ares Chair, Ares Barstool</p>\n<p>Made in Europe</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41087",
+ "price_min": 154.0,
+ "price_max": 154.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Chocolate",
+    "Silver Grey",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76714,
+   "title": "Silver Grey",
+   "options": [
+    "Silver Grey"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41087",
+   "image": "/assets/images/products/2025/02/artemis-arm-chair-silver-grey.webp",
+   "available": true
+  },
+  {
+   "id": 67761,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41088",
+   "image": "/assets/images/products/2025/02/014_artemis_darkgrey_front_side7bS2j3.webp",
+   "available": true
+  },
+  {
+   "id": 67762,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41090",
+   "image": "/assets/images/products/2025/02/004_artemis_black_front_sidelDsGlu.webp",
+   "available": true
+  },
+  {
+   "id": 67763,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41092",
+   "image": "/assets/images/products/2025/02/009_artemis_brown_front_sidecNgd87.webp",
+   "available": true
+  },
+  {
+   "id": 67764,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41094",
+   "image": "/assets/images/products/2025/02/019_artemis_dovegrey_front_sidekPhdHP.webp",
+   "available": true
+  },
+  {
+   "id": 67765,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 154.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41096",
+   "image": "/assets/images/products/2025/02/029_artemis_white_front_sideIWc5O8.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/014_artemis_darkgrey_front_side7bS2j3.webp",
+   "thumb": "/assets/images/products/2025/02/014_artemis_darkgrey_front_side7bS2j3-300x300.png-300.webp",
+   "alt": "014_artemis_darkgrey_front_side7bS2j3.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/015_artemis_darkgrey_sidewVklVr-510x647-1.webp",
+   "thumb": "/assets/images/products/2025/02/015_artemis_darkgrey_sidewVklVr-510x647-1-300x300.png-300.webp",
+   "alt": "015_artemis_darkgrey_sidewVklVr-510×647-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/012_artemis_darkgrey_back_sideh1h6Zg-510x647-1.webp",
+   "thumb": "/assets/images/products/2025/02/012_artemis_darkgrey_back_sideh1h6Zg-510x647-1-300x300.png-300.webp",
+   "alt": "012_artemis_darkgrey_back_sideh1h6Zg-510×647-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_artemis_black_front_sidelDsGlu.webp",
+   "thumb": "/assets/images/products/2025/02/004_artemis_black_front_sidelDsGlu-300x300.png-300.webp",
+   "alt": "004_artemis_black_front_sidelDsGlu.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_artemis_brown_front_sidecNgd87.webp",
+   "thumb": "/assets/images/products/2025/02/009_artemis_brown_front_sidecNgd87-300x300.png-300.webp",
+   "alt": "009_artemis_brown_front_sidecNgd87.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_artemis_dovegrey_front_sidekPhdHP.webp",
+   "thumb": "/assets/images/products/2025/02/019_artemis_dovegrey_front_sidekPhdHP-300x300.png-300.webp",
+   "alt": "019_artemis_dovegrey_front_sidekPhdHP.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/029_artemis_white_front_sideIWc5O8.webp",
+   "thumb": "/assets/images/products/2025/02/029_artemis_white_front_sideIWc5O8-300x300.png-300.webp",
+   "alt": "029_artemis_white_front_sideIWc5O8.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Artemis-Armchair-Dimensionsq9Gn4s-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/Artemis-Armchair-Dimensionsq9Gn4s-510x383-1-300.webp",
+   "alt": "Artemis-Armchair-Dimensionsq9Gn4s-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/031_artemis_stackJS1HvL-510x647-1.webp",
+   "thumb": "/assets/images/products/2025/02/031_artemis_stackJS1HvL-510x647-1-300x300.png-300.webp",
+   "alt": "031_artemis_stackJS1HvL-510×647-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/artemisimg.webp",
+   "thumb": "/assets/images/products/2025/02/artemisimg-300.webp",
+   "alt": "artemisimg.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/320_artemis_ares80BMFKQQ-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/320_artemis_ares80BMFKQQ-510x383-1-300.webp",
+   "alt": "320_artemis_ares80BMFKQQ-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/331_artemis_ares140P31lEP-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/331_artemis_ares140P31lEP-510x383-1-300.webp",
+   "alt": "331_artemis_ares140P31lEP-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/artemis-arm-chair-silver-grey.webp",
+   "thumb": "/assets/images/products/2025/02/artemis-arm-chair-silver-grey-300x300.webp-300.webp",
+   "alt": "artemis arm chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Artemis Arm chair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Artemis Armchair is no ordinary plastic chair. It's strength is due to the entire chair being one-piece injection moulded polypropylene."
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": 85801,
+ "handle": "taurus-stool",
+ "title": "Taurus Stool",
+ "type": "simple",
+ "body_html": "<p>The Taurus Stool has a wrap around polypropylene seat shell and chrome frame make this stool ideal for kitchens and break out areas.</p>\n<p>Ideal for use with the Rapidline high bar table and backed by a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>**ASSEMBLED** Indoor Hospitality Stool With Footrest Bar – Black<br>\nChrome 4 Leg Underframe<br>\n1 Piece Polypropylene Shell – 1050mm Overall Height<br>\n110 Kg Weight Rating<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "breakout-seating",
+  "chairs",
+  "lab-chairs-stools",
+  "school-chairs",
+  "stacking-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "lab-chairs-stools",
+   "title": "Lab Chairs & Stools",
+   "url": "/product-category/chairs/lab-chairs-stools/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  }
+ ],
+ "sku": "TAURUS STOOL BLACK",
+ "price_min": 146.0,
+ "price_max": 146.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/08/taurus-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/taurus-stool-300x300.png-300.webp",
+   "alt": "taurus stool"
+  },
+  {
+   "src": "/assets/images/products/2026/08/taurus-stool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/taurus-stool-2-300x300.png-300.webp",
+   "alt": "taurus stool"
+  },
+  {
+   "src": "/assets/images/products/2026/08/taurus-stool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/taurus-stool-3-300x300.png-300.webp",
+   "alt": "taurus stool"
+  },
+  {
+   "src": "/assets/images/products/2026/08/taurus-stool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/taurus-stool-4-300x300.png-300.webp",
+   "alt": "taurus stool"
+  },
+  {
+   "src": "/assets/images/products/2026/08/taurus-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/taurus-stool-5-300x300.png-300.webp",
+   "alt": "taurus stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "7.8 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Taurus Stool - Office Chairs Melbourne",
+  "description": "The Taurus Stool has a wrap around polypropylene seat shell and chrome frame make this stool ideal for kitchens and break out areas."
+ }
+}

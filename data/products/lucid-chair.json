@@ -1,0 +1,174 @@
+{
+ "id": 63473,
+ "handle": "lucid-chair",
+ "title": "Lucid Chair",
+ "type": "variable",
+ "body_html": "<p>Lucid chair is a v<span data-mce-fragment=\"1\">ersatile meeting or break out chair with textured polypropylene seat and back. Choose between timber or black leg frame and backed by a 3 year warranty.</span></p>\n<p><strong>Features</strong></p>\n<ul>\n<li class=\"p1\">Concealed Feet Buttons</li>\n<li class=\"p1\">Polypropylene Chair</li>\n<li class=\"p1\">Textured Seat and back</li>\n<li class=\"p1\">Mix and Match seats and bases</li>\n<li class=\"p1\">Black or White seats with Black or Timber legs</li>\n<li>Overall size &#8211; 500mm W x 500mm D x 795mm H</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-35887",
+ "price_min": 143.0,
+ "price_max": 163.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Timber Leg Colour",
+   "values": [
+    "Black",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63492,
+   "title": "White / Natural",
+   "options": [
+    "White",
+    "Natural"
+   ],
+   "price": 163.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35888",
+   "image": "/assets/images/products/2025/02/Lucidwhitenatural-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 63493,
+   "title": "White / Black",
+   "options": [
+    "White",
+    "Black"
+   ],
+   "price": 143.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35890",
+   "image": "/assets/images/products/2025/02/Lucidblackwhite-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 63494,
+   "title": "Black / Natural",
+   "options": [
+    "Black",
+    "Natural"
+   ],
+   "price": 163.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35892",
+   "image": "/assets/images/products/2025/02/Lucidblacknatural-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 63495,
+   "title": "Black / Black",
+   "options": [
+    "Black",
+    "Black"
+   ],
+   "price": 143.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35894",
+   "image": "/assets/images/products/2025/02/Lucidblack-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-3-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-4-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-5-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-6-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-7-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-8-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-9-300x300.png-300.webp",
+   "alt": "lucid chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lucid-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lucid-chair-10-300x300.png-300.webp",
+   "alt": "lucid chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Lucid Chair - Visitor Chairs Melbourne",
+  "description": "The Lucid Chair is a versatile meeting or break out chair, featuring a textured polypropylene seat and back. Choose between timber or black legs."
+ }
+}

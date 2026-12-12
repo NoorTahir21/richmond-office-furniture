@@ -1,0 +1,143 @@
+{
+ "id": 66951,
+ "handle": "durafurn-florence-barstools",
+ "title": "Durafurn Florence Barstools",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Florence barstool is manufactured using a solid European beech wood frame sourced in Germany. It is a stool designed to withstand commercial use.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat: Quality foam and vinyl (Chocolate and Black)</li>\n<li>Frame: Quality stain finish solid European Beech</li>\n<li>Dimensions: 440W x 440D x 1100H x 780 Seat Height</li>\n<li>Unit Weight: 10kg</li>\n<li>SWL: 120kg</li>\n<li>Chair frame comes assembled &#8211; seat is to be installed with screws supplied<br>\n(Chair can be supplied assembled at extra cost)</li>\n<li>Stocked In: Chocolate, Natural</li>\n<li>Matching Products: Florence Chair &#8211; Vinyl Seat</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40347",
+ "price_min": 328.0,
+ "price_max": 328.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Chocolate",
+    "Natural"
+   ]
+  },
+  {
+   "name": "Seat Pad",
+   "values": [
+    "Black",
+    "Chocolate"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66974,
+   "title": "Natural / Black",
+   "options": [
+    "Natural",
+    "Black"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40348",
+   "image": "/assets/images/products/2025/02/durafurn-florence-barstools-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 66975,
+   "title": "Natural / Chocolate",
+   "options": [
+    "Natural",
+    "Chocolate"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40350",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Natural-Vinyl-Seat-Choc-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66976,
+   "title": "Chocolate / Black",
+   "options": [
+    "Chocolate",
+    "Black"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40352",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Chocolate-Vinyl-Seat-Choc-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66977,
+   "title": "Chocolate / Chocolate",
+   "options": [
+    "Chocolate",
+    "Chocolate"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40354",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Chocolate-Vinyl-Seat-Choc-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-florence-barstools-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-florence-barstools-300x300.png-300.webp",
+   "alt": "durafurn florence barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-florence-barstools-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-florence-barstools-2-300x300.png-300.webp",
+   "alt": "durafurn florence barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-florence-barstools-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-florence-barstools-3-300x300.png-300.webp",
+   "alt": "durafurn florence barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-florence-barstools-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-florence-barstools-4-300x300.png-300.webp",
+   "alt": "durafurn florence barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-florence-barstools-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-florence-barstools-5-300x300.png-300.webp",
+   "alt": "durafurn florence barstools"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Florence Barstoosl",
+  "description": "The Durafurn Florence barstool. Features a commercial-grade vinyl seat and solid European beech frame. Available in Chocolate/Black. Fast delivery. In stock."
+ }
+}

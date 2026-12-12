@@ -1,0 +1,337 @@
+{
+ "id": 77110,
+ "handle": "casa-executive-desk-cabinet",
+ "title": "Casa Executive Desk & Cabinet",
+ "type": "variable",
+ "body_html": "<p>Casa executive desk &amp; cabinet is a substantial desk and side cabinet combination that offers generous space and smart organisation solutions. Customize your setup with left or right hand configurations, choice of leg style and color, and integrated cable management. Lockable drawers and cupboards secure your important items, making this desk as practical as it is impressive.</p>\n<p>Product Features</p>\n<p>Casa Executive Desk With Side Cabinet<br>\n2000mm W x 1800mm x 600mm – 748mm H<br>\nDesk: 1800mm x 800mm D x 748mm H<br>\nSide Cabinet: 1800mm W x 600mm D x 620mm H<br>\n* Desk Available In Left Or Right Hand Side Configurations *<br>\nTable Top Thickness: 43mm<br>\nModesty Panel Height: 350mm<br>\nShark Nose Edge Profile To Table Top<br>\nNatural Oak Worksurface With Natural White Profiles + In Desk Cable Tidy Box With Brush Trip Dualway Lid<br>\n2 x Lockable Drawers Fitted With Cyberlock 4 Digit Combination Lock And Soft Close Runners<br>\n1 x Swing Door Cupboard With Adjustable Shelf With Soft Close Hinges<br>\n1 x Open Shelf Compartment With 1 Adjustable Shelf<br>\nNatural Oak Carcass With Natural White Drawer And Door Fronts<br>\nChoice Of End Leg Style And Colour – Choose From Loop, Profile Or Eternity Legs All Finished In Either White Or Black P/C<br>\n2mm Gauge Steel Construction<br>\n5 Year Warranty<br>\n* Note: Right Hand Configuration Means, When The User Is Sitting At The Desk, The Cabinet Is To Their Right Hand Side *</p>",
+ "short_description": "<p>Casa executive desk &amp; cabinet is a substantial desk and side cabinet combination that offers generous space and smart organisation solutions.</p>",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "l-shaped-desks",
+  "manager-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "manager-desks",
+   "title": "Manager Desks",
+   "url": "/product-category/desks/manager-desks/"
+  }
+ ],
+ "sku": "CASADESKMS",
+ "price_min": 1186.0,
+ "price_max": 1199.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Type",
+   "values": [
+    "Eternity Splay Leg",
+    "Loop Leg",
+    "Profile Leg"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Configuration",
+   "values": [
+    "Left Hand Side Cabinet Return",
+    "Right Hand Side Cabinet Return"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77138,
+   "title": "Eternity Splay Leg / Black / Left Hand Side Cabinet Return",
+   "options": [
+    "Eternity Splay Leg",
+    "Black",
+    "Left Hand Side Cabinet Return"
+   ],
+   "price": 1186.0,
+   "compare_at_price": null,
+   "sku": "CE-LEF218 NO/BL-NOW",
+   "image": "/assets/images/products/2025/09/ce-lef218-no_bl-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77139,
+   "title": "Eternity Splay Leg / Black / Right Hand Side Cabinet Return",
+   "options": [
+    "Eternity Splay Leg",
+    "Black",
+    "Right Hand Side Cabinet Return"
+   ],
+   "price": 1186.0,
+   "compare_at_price": null,
+   "sku": "CE-RIG218 NO/BL-NOW",
+   "image": "/assets/images/products/2025/09/ce-rig218-no_bl-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77140,
+   "title": "Eternity Splay Leg / White / Left Hand Side Cabinet Return",
+   "options": [
+    "Eternity Splay Leg",
+    "White",
+    "Left Hand Side Cabinet Return"
+   ],
+   "price": 1186.0,
+   "compare_at_price": null,
+   "sku": "CE-LEF218 NO/WS-NOW",
+   "image": "/assets/images/products/2025/09/ce-lef218-no_ws-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77141,
+   "title": "Eternity Splay Leg / White / Right Hand Side Cabinet Return",
+   "options": [
+    "Eternity Splay Leg",
+    "White",
+    "Right Hand Side Cabinet Return"
+   ],
+   "price": 1186.0,
+   "compare_at_price": null,
+   "sku": "CE-RIG218 NO/WS-NOW",
+   "image": "/assets/images/products/2025/09/ce-rig218-no_ws-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77142,
+   "title": "Loop Leg / Black / Left Hand Side Cabinet Return",
+   "options": [
+    "Loop Leg",
+    "Black",
+    "Left Hand Side Cabinet Return"
+   ],
+   "price": 1199.0,
+   "compare_at_price": null,
+   "sku": "CL-LEF218 NO/BL-NOW",
+   "image": "/assets/images/products/2025/09/cl-lef218-no_bl-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77143,
+   "title": "Loop Leg / Black / Right Hand Side Cabinet Return",
+   "options": [
+    "Loop Leg",
+    "Black",
+    "Right Hand Side Cabinet Return"
+   ],
+   "price": 1199.0,
+   "compare_at_price": null,
+   "sku": "CL-RIG218 NO/BL-NOW",
+   "image": "/assets/images/products/2025/09/cl-rig218-no_bl-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77144,
+   "title": "Loop Leg / White / Left Hand Side Cabinet Return",
+   "options": [
+    "Loop Leg",
+    "White",
+    "Left Hand Side Cabinet Return"
+   ],
+   "price": 1199.0,
+   "compare_at_price": null,
+   "sku": "CL-LEF218 NO/WS-NOW",
+   "image": "/assets/images/products/2025/09/cl-lef218-no_ws-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77145,
+   "title": "Loop Leg / White / Right Hand Side Cabinet Return",
+   "options": [
+    "Loop Leg",
+    "White",
+    "Right Hand Side Cabinet Return"
+   ],
+   "price": 1199.0,
+   "compare_at_price": null,
+   "sku": "CL-RIG218 NO/WS-NOW",
+   "image": "/assets/images/products/2025/09/cl-rig218-no_ws-now-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77146,
+   "title": "Profile Leg / Black / Left Hand Side Cabinet Return",
+   "options": [
+    "Profile Leg",
+    "Black",
+    "Left Hand Side Cabinet Return"
+   ],
+   "price": 1188.0,
+   "compare_at_price": null,
+   "sku": "CP-LEF218 NO/BL-NOW",
+   "image": "/assets/images/products/2025/09/cp-lef218-no_bl-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77147,
+   "title": "Profile Leg / Black / Right Hand Side Cabinet Return",
+   "options": [
+    "Profile Leg",
+    "Black",
+    "Right Hand Side Cabinet Return"
+   ],
+   "price": 1188.0,
+   "compare_at_price": null,
+   "sku": "CP-RIG218 NO/BL-NOW",
+   "image": "/assets/images/products/2025/09/cp-rig218-no_bl-now-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77148,
+   "title": "Profile Leg / White / Left Hand Side Cabinet Return",
+   "options": [
+    "Profile Leg",
+    "White",
+    "Left Hand Side Cabinet Return"
+   ],
+   "price": 1188.0,
+   "compare_at_price": null,
+   "sku": "CP-LEF218 NO/WS-NOW",
+   "image": "/assets/images/products/2025/09/cp-lef218-no_ws-now-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77149,
+   "title": "Profile Leg / White / Right Hand Side Cabinet Return",
+   "options": [
+    "Profile Leg",
+    "White",
+    "Right Hand Side Cabinet Return"
+   ],
+   "price": 1188.0,
+   "compare_at_price": null,
+   "sku": "CP-RIG218 NO/WS-NOW",
+   "image": "/assets/images/products/2025/09/cp-rig218-no_ws-now-2-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/09/ce-rig218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-rig218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cp-rig218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cp-rig218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cp-rig218-no_ws-now-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cp-rig218-no_ws-now-2-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cp-rig218-no_bl-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cp-rig218-no_bl-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cp-lef218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cp-lef218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cp-lef218-no_ws-now-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cp-lef218-no_ws-now-2-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cp-lef218-no_bl-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cp-lef218-no_bl-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cl-lef218-no_bl-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cl-lef218-no_bl-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cl-lef218-no_ws-now-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cl-lef218-no_ws-now-2-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cl-lef218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cl-lef218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cl-rig218-no_bl-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cl-rig218-no_bl-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cl-rig218-no_ws-now-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cl-rig218-no_ws-now-2-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/cl-rig218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/cl-rig218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/ce-rig218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-rig218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/ce-rig218-no_ws-now-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-rig218-no_ws-now-2-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/ce-rig218-no_bl-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-rig218-no_bl-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/ce-lef218-no_ws-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-lef218-no_ws-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/ce-lef218-no_ws-now-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-lef218-no_ws-now-2-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  },
+  {
+   "src": "/assets/images/products/2025/09/ce-lef218-no_bl-now-scaled.webp",
+   "thumb": "/assets/images/products/2025/09/ce-lef218-no_bl-now-scaled-300.webp",
+   "alt": "casa executive desk & cabinet"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "152 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Casa Executive Desk & Cabinet",
+  "description": "Casa executive desk & cabinet is a substantial desk and side cabinet combination that offers generous space and smart organisation solutions."
+ }
+}

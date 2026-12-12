@@ -1,0 +1,272 @@
+{
+ "id": 64857,
+ "handle": "albury-chair-brass-tip-black-leg",
+ "title": "Albury Chair Brass Tip Black Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black brass caps</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Weight: 9.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam seat</p>\n<p>Taper legs top D40mm, bottom D20mm</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-38157",
+ "price_min": 295.0,
+ "price_max": 314.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64891,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38158",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64892,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38160",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 64893,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38162",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64894,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38164",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-denim.webp",
+   "available": true
+  },
+  {
+   "id": 64895,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 307.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38166",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-eastwood-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64898,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 307.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38172",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-eastwood-tan.webp",
+   "available": true
+  },
+  {
+   "id": 64899,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38174",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64900,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38176",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64901,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38178",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-blue-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64903,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 314.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38182",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64905,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 314.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38186",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 64906,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 314.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38188",
+   "image": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-black-vinyl-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-blue-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-blue-vinyl-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-charcoal-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-charcoal-vinyl-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-eastwood-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-eastwood-slate-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-eastwood-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-eastwood-tan-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-denim.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-denim-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-gravity-steel-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-navy-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-black-brass-tip-frame-pelle-tan-300x300.png-300.webp",
+   "alt": "albury chair brass tip black leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Chair Brass Tip Black Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

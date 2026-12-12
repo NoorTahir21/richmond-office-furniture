@@ -1,0 +1,19 @@
+{
+ "handle": "technology",
+ "title": "Technology",
+ "url": "/product-category/accessories/technology/",
+ "kind": "category",
+ "body_html": "",
+ "count": 2,
+ "image": "/assets/images/products/2026/01/technology-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Technology - Richmond Office Furniture",
+  "description": "Shop Technology at Richmond Office Furniture. Browse a wide range of Technology for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,551 @@
+{
+ "id": 64317,
+ "handle": "eternity-high-bar-table",
+ "title": "Eternity High Bar Table",
+ "type": "variable",
+ "body_html": "<p>The Eternity high bar allows bar height sitting for informal meetings and break out areas, with a stylish Eternity leg support and adjustable feet.</p>\n<p>Backed by a 3 year warranty</p>\n<p><strong>Product Feature</strong></p>\n<p>Eternity High Bar Table<br>\n1050mm H<br>\n60mm x 30mm Splayed Leg Underframe In Powder Coat<br>\nDual Cross Bar For Added Stability 25mm T<br>\nE0 Enviroboard Melamine Worksurface<br>\nAdjustable Levelling Feet<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/eternity-high-bar-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_eternity_high_bar_table_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "kitchen-tables",
+  "meeting-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "kitchen-tables",
+   "title": "Kitchen Tables",
+   "url": "/product-category/tables/kitchen-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "HIGHBARETERNITY",
+ "price_min": 280.0,
+ "price_max": 945.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500mmW x 750mmD x 1050mmH",
+    "1800mmW x 750mmD x 1050mmH",
+    "1800mmW x 900mmD x 1050mmH",
+    "2100mmW x 750mmD x 1050mmH",
+    "3000mmW x 750mmD x 1050mmH",
+    "3600mmW x 750mmD x 1050mmH",
+    "3600mmW x 900mmD x 1050mmH",
+    "4200mmW x 750mmD x 1050mmH"
+   ]
+  },
+  {
+   "name": "Colour Option",
+   "values": [
+    "Natural Oak Top & Black Satin Base",
+    "Natural Oak Yop & White Satin Base",
+    "Natural White Top & Black Satin Base",
+    "Natural White Top & White Satin Base"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78964,
+   "title": "1500mmW x 750mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "1500mmW x 750mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1575 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-oak-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 78965,
+   "title": "1500mmW x 750mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "1500mmW x 750mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1575 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_no_ws.webp",
+   "available": true
+  },
+  {
+   "id": 78966,
+   "title": "1500mmW x 750mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "1500mmW x 750mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1575 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 78967,
+   "title": "1500mmW x 750mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "1500mmW x 750mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1575 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-white.webp",
+   "available": true
+  },
+  {
+   "id": 78968,
+   "title": "1800mmW x 750mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "1800mmW x 750mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1875 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-oak-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 78969,
+   "title": "1800mmW x 750mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "1800mmW x 750mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1875 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_no_ws.webp",
+   "available": true
+  },
+  {
+   "id": 78970,
+   "title": "1800mmW x 750mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "1800mmW x 750mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1875 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 78971,
+   "title": "1800mmW x 750mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "1800mmW x 750mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT1875 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-white.webp",
+   "available": true
+  },
+  {
+   "id": 78972,
+   "title": "1800mmW x 900mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "1800mmW x 900mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT189 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-oak-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 78973,
+   "title": "1800mmW x 900mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "1800mmW x 900mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT189 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_no_ws.webp",
+   "available": true
+  },
+  {
+   "id": 78974,
+   "title": "1800mmW x 900mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "1800mmW x 900mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT189 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 78975,
+   "title": "1800mmW x 900mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "1800mmW x 900mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT189 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-white.webp",
+   "available": true
+  },
+  {
+   "id": 78976,
+   "title": "2100mmW x 750mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "2100mmW x 750mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT2175 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_no_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78977,
+   "title": "2100mmW x 750mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "2100mmW x 750mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT2175 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78978,
+   "title": "2100mmW x 750mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "2100mmW x 750mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT2175 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78979,
+   "title": "2100mmW x 750mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "2100mmW x 750mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT2175 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78980,
+   "title": "3000mmW x 750mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "3000mmW x 750mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3075 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_no_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78981,
+   "title": "3000mmW x 750mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "3000mmW x 750mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3075 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78982,
+   "title": "3000mmW x 750mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "3000mmW x 750mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3075 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78983,
+   "title": "3000mmW x 750mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "3000mmW x 750mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3075 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78984,
+   "title": "3600mmW x 750mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "3600mmW x 750mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3675 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78985,
+   "title": "3600mmW x 750mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "3600mmW x 750mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3675 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78986,
+   "title": "3600mmW x 750mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "3600mmW x 750mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3675 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78987,
+   "title": "3600mmW x 750mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "3600mmW x 750mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3675 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78988,
+   "title": "3600mmW x 900mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "3600mmW x 900mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3690 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78989,
+   "title": "3600mmW x 900mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "3600mmW x 900mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3690 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78990,
+   "title": "3600mmW x 900mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "3600mmW x 900mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3690 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78991,
+   "title": "3600mmW x 900mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "3600mmW x 900mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT3690 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78992,
+   "title": "4200mmW x 750mmD x 1050mmH / Natural Oak Top & Black Satin Base",
+   "options": [
+    "4200mmW x 750mmD x 1050mmH",
+    "Natural Oak Top & Black Satin Base"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT4275 NO/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78993,
+   "title": "4200mmW x 750mmD x 1050mmH / Natural Oak Yop & White Satin Base",
+   "options": [
+    "4200mmW x 750mmD x 1050mmH",
+    "Natural Oak Yop & White Satin Base"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT4275 NO/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2.webp",
+   "available": true
+  },
+  {
+   "id": 78994,
+   "title": "4200mmW x 750mmD x 1050mmH / Natural White Top & Black Satin Base",
+   "options": [
+    "4200mmW x 750mmD x 1050mmH",
+    "Natural White Top & Black Satin Base"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT4275 NW/BL",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2.webp",
+   "available": true
+  },
+  {
+   "id": 78995,
+   "title": "4200mmW x 750mmD x 1050mmH / Natural White Top & White Satin Base",
+   "options": [
+    "4200mmW x 750mmD x 1050mmH",
+    "Natural White Top & White Satin Base"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "D-EHBT4275 NW/WS",
+   "image": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_no_bl_2.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_no_bl_2-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity-high-bar-table-oak-top-black.webp",
+   "thumb": "/assets/images/products/2025/02/eternity-high-bar-table-oak-top-black-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-black.webp",
+   "thumb": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-black-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-white.webp",
+   "thumb": "/assets/images/products/2025/02/eternity-high-bar-table-white-top-white-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_no_ws.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_no_ws-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_nw_ws.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt2175_nw_ws-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_no_bl_2.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_no_bl_2-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt3075_nw_bl_2-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_bl_2.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_bl_2-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_no_ws_2-300.webp",
+   "alt": "eternity high bar table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2.webp",
+   "thumb": "/assets/images/products/2025/02/eternity_long_high_bar_table_d_ehbt4275_nw_ws_2-300.webp",
+   "alt": "eternity high bar table"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity High Bar Table | Melbourne - Richmond Office Furniture",
+  "description": "The Eternity high bar allows bar height sitting for informal meetings and break out areas, with a stylish Eternity leg support and adjustable feet."
+ }
+}

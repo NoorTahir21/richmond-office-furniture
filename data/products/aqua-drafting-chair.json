@@ -1,0 +1,199 @@
+{
+ "id": 60921,
+ "handle": "aqua-drafting-chair",
+ "title": "Aqua Drafting Chair",
+ "type": "variable",
+ "body_html": "<h2><strong>Features</strong></h2>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable back height (ratchet)</li>\n<li>Adjustable seat and back angle</li>\n<li>Optional adjustable arms</li>\n<li>Optional drafting kit</li>\n<li>Available in high and low back</li>\n<li>Moulded seat and back foam</li>\n<li>Java seat</li>\n<li>3 lever ergonomic mechanism</li>\n<li>600mm black nylon base</li>\n<li>Available in Metro black only</li>\n<li>AFRDI tested to level 6</li>\n<li>Minor assembly required</li>\n<li>Suitable for indoor use only</li>\n<li>7 year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "drafting-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "drafting-chairs",
+   "title": "Drafting Chairs",
+   "url": "/product-category/chairs/drafting-chairs/"
+  }
+ ],
+ "sku": "ROF00-33311",
+ "price_min": 310.0,
+ "price_max": 402.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  },
+  {
+   "name": "Adjustable Arms",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 60966,
+   "title": "Low / No / No Send in Box",
+   "options": [
+    "Low",
+    "No",
+    "No Send in Box"
+   ],
+   "price": 310.0,
+   "compare_at_price": 335.0,
+   "sku": "ROF00-33312",
+   "image": "/assets/images/products/2025/02/aqua-drafting-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 60967,
+   "title": "Low / No / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 335.0,
+   "compare_at_price": 360.0,
+   "sku": "ROF00-33314",
+   "image": "/assets/images/products/2025/02/aqua-drafting-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 60968,
+   "title": "Low / Yes / No Send in Box",
+   "options": [
+    "Low",
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 355.0,
+   "compare_at_price": 382.0,
+   "sku": "ROF00-33316",
+   "image": "/assets/images/products/2025/02/AQUA-LCD-MB.webp",
+   "available": true
+  },
+  {
+   "id": 60969,
+   "title": "Low / Yes / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 380.0,
+   "compare_at_price": 407.0,
+   "sku": "ROF00-33318",
+   "image": "/assets/images/products/2025/02/AQUA-LCD-MB.webp",
+   "available": true
+  },
+  {
+   "id": 60970,
+   "title": "High / No / No Send in Box",
+   "options": [
+    "High",
+    "No",
+    "No Send in Box"
+   ],
+   "price": 335.0,
+   "compare_at_price": 360.0,
+   "sku": "ROF00-33320",
+   "image": "/assets/images/products/2025/02/AQUA-HD-MB.webp",
+   "available": true
+  },
+  {
+   "id": 60971,
+   "title": "High / No / Yes Pre Assemble",
+   "options": [
+    "High",
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 360.0,
+   "compare_at_price": 385.0,
+   "sku": "ROF00-33322",
+   "image": "/assets/images/products/2025/02/AQUA-HD-MB.webp",
+   "available": true
+  },
+  {
+   "id": 60972,
+   "title": "High / Yes / No Send in Box",
+   "options": [
+    "High",
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 377.0,
+   "compare_at_price": 406.0,
+   "sku": "ROF00-33324",
+   "image": "/assets/images/products/2025/02/AQUA-HCD-MB.webp",
+   "available": true
+  },
+  {
+   "id": 60973,
+   "title": "High / Yes / Yes Pre Assemble",
+   "options": [
+    "High",
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 402.0,
+   "compare_at_price": 431.0,
+   "sku": "ROF00-33326",
+   "image": "/assets/images/products/2025/02/AQUA-HCD-MB.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/aqua-drafting-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/aqua-drafting-chair-300x300.png-300.webp",
+   "alt": "aqua drafting chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/aqua-drafting-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/aqua-drafting-chair-2-300x300.png-300.webp",
+   "alt": "aqua drafting chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/aqua-drafting-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/aqua-drafting-chair-3-300x300.png-300.webp",
+   "alt": "aqua drafting chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/aqua-drafting-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/aqua-drafting-chair-4-300x300.png-300.webp",
+   "alt": "aqua drafting chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Aqua Drafting Chair – Adjustable & Comfortable Melbourne",
+  "description": "Aqua Drafting Chair $320 – $440 – ergonomic design with adjustable height and foot ring. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

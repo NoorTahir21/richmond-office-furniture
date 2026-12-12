@@ -1,0 +1,400 @@
+{
+ "id": 32508,
+ "handle": "drum-base-high-bar-table",
+ "title": "Drum Base High Bar Table",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>Rapidline&#8217;s Drum Base Round High Bar Tables are the perfect blend of elegance and versatility. Featuring a chip resistant powdercoated base and adjustable leveling feet for stability on any surface.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Drum Base Round High Bar Table</p>\n<p>Choose From Table Top 900mm Dia or 1200mm Dia</p>\n<p>1050mm H Overall</p>\n<p>25mm T Beech Table Top</p>\n<p>Drum Base Finished In Black P/C</p>\n<p>Underframe Dimensions: 450mm Dia Or 600mm Dia x 1025mm H</p>\n<p>Adjustable Leveling Feet</p>\n<p>E0 Enviroboard</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/drum-base-high-bar-table/?print-products=pdf\" title=\"Spec Sheets\">Spec Sheets</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_drum_base_assembly.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-1417",
+ "price_min": 502.0,
+ "price_max": 609.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "600mm Dia x 1050mm H",
+    "900mm Dia x 1050mm H"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Black",
+    "Cherry",
+    "Natural Oak",
+    "Natural White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black P/C",
+    "White P/C"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32517,
+   "title": "600mm Dia x 1050mm H / Beech / Black P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Beech",
+    "Black P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1418",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_b_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32518,
+   "title": "600mm Dia x 1050mm H / Beech / White P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Beech",
+    "White P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1420",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_b_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32519,
+   "title": "600mm Dia x 1050mm H / Black / Black P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Black",
+    "Black P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1422",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_blk_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32520,
+   "title": "600mm Dia x 1050mm H / Black / White P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Black",
+    "White P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1424",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_blk_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32521,
+   "title": "600mm Dia x 1050mm H / Cherry / Black P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Cherry",
+    "Black P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1426",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_c_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32522,
+   "title": "600mm Dia x 1050mm H / Cherry / White P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Cherry",
+    "White P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1428",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_c_ws-887x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 32523,
+   "title": "600mm Dia x 1050mm H / Natural Oak / Black P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Natural Oak",
+    "Black P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1430",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_no_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32524,
+   "title": "600mm Dia x 1050mm H / Natural Oak / White P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Natural Oak",
+    "White P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1432",
+   "image": "/assets/images/products/2024/08/prod_images_db_hbt900_nw_bl-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32525,
+   "title": "600mm Dia x 1050mm H / Natural White / Black P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Natural White",
+    "Black P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1434",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_nw_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32526,
+   "title": "600mm Dia x 1050mm H / Natural White / White P/C",
+   "options": [
+    "600mm Dia x 1050mm H",
+    "Natural White",
+    "White P/C"
+   ],
+   "price": 502.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1436",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_nw_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32527,
+   "title": "900mm Dia x 1050mm H / Beech / Black P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Beech",
+    "Black P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1438",
+   "image": "/assets/images/products/2024/08/prod_images_db_hbt900_b_bl-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32528,
+   "title": "900mm Dia x 1050mm H / Beech / White P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Beech",
+    "White P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1440",
+   "image": "/assets/images/products/2024/08/prod_images_db_hbt900_c_ws-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32529,
+   "title": "900mm Dia x 1050mm H / Black / Black P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Black",
+    "Black P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1442",
+   "image": "/assets/images/products/2024/12/prod_images_db_hbt900_blk_bl-100x100_1024x1024-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 32530,
+   "title": "900mm Dia x 1050mm H / Black / White P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Black",
+    "White P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1444",
+   "image": "/assets/images/products/2024/12/prod_images_db_hbt900_blk_ws-100x100_1024x1024-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 32531,
+   "title": "900mm Dia x 1050mm H / Cherry / Black P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Cherry",
+    "Black P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1446",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_c_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32532,
+   "title": "900mm Dia x 1050mm H / Cherry / White P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Cherry",
+    "White P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1448",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_c_ws-887x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 32533,
+   "title": "900mm Dia x 1050mm H / Natural Oak / Black P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Natural Oak",
+    "Black P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1450",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_b_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32534,
+   "title": "900mm Dia x 1050mm H / Natural Oak / White P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Natural Oak",
+    "White P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1452",
+   "image": "/assets/images/products/2025/02/prod_images_db_hbt600_b_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32535,
+   "title": "900mm Dia x 1050mm H / Natural White / Black P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Natural White",
+    "Black P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1454",
+   "image": "/assets/images/products/2024/08/prod_images_db_hbt900_no_bl-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32536,
+   "title": "900mm Dia x 1050mm H / Natural White / White P/C",
+   "options": [
+    "900mm Dia x 1050mm H",
+    "Natural White",
+    "White P/C"
+   ],
+   "price": 609.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1456",
+   "image": "/assets/images/products/2024/08/prod_images_db_hbt900_no_ws-100x100-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_b_bl.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_b_bl-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_b_bl"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_nw_ws.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_nw_ws-300.webp",
+   "alt": "prod_images_db_hbt600_nw_ws"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_blk_ws.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_blk_ws-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_blk_ws"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_nw_bl.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_nw_bl-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_nw_bl"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_blk_bl.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_blk_bl-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_blk_bl"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_no_ws.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_no_ws-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_no_ws"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_b_ws.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_b_ws-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_b_ws"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_no_bl.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_no_bl-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_no_bl"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_c_ws-887x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_c_ws-887x1024-1-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_c_ws-887×1024"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_db_hbt600_c_bl.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_db_hbt600_c_bl-300x300.webp-300.webp",
+   "alt": "prod_images_db_hbt600_c_bl"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Drum Base High Bar Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,632 @@
+{
+ "id": 63304,
+ "handle": "eternity-boardroom-table",
+ "title": "Eternity Boardroom Table",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Eternity boardroom table range comes in 5 sizes and matches with the Eternity Workstation range.</p>\n<p>Mix and match your top colours with your base colours.</p>\n<p><a href=\"https://rapidline.com.au/product/eternity-meeting-boardroom-table-rectangle/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_eternity_meeting_1575_1875_189_2412_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "boardroom-tables",
+  "meeting-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "boardroom-tables",
+   "title": "Boardroom Tables",
+   "url": "/product-category/tables/boardroom-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-35747",
+ "price_min": 325.0,
+ "price_max": 812.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 750mm",
+    "1800 x 750mm",
+    "1800 X 900MM",
+    "2400 x 1200mm",
+    "3200 x 1200MM"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63365,
+   "title": "1500 x 750mm / White / Natural Oak",
+   "options": [
+    "1500 x 750mm",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35748",
+   "image": "/assets/images/products/2025/02/EMT189-NO-WS-1000x786_1.webp",
+   "available": true
+  },
+  {
+   "id": 63366,
+   "title": "1500 x 750mm / White / White",
+   "options": [
+    "1500 x 750mm",
+    "White",
+    "White"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35750",
+   "image": "/assets/images/products/2025/02/Eternitytablewhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63367,
+   "title": "1500 x 750mm / White / Beech",
+   "options": [
+    "1500 x 750mm",
+    "White",
+    "Beech"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35752",
+   "image": "/assets/images/products/2025/02/EMT189-B-WS-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63368,
+   "title": "1500 x 750mm / Black / Natural Oak",
+   "options": [
+    "1500 x 750mm",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35754",
+   "image": "/assets/images/products/2025/02/EMT189-NO-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63369,
+   "title": "1500 x 750mm / Black / White",
+   "options": [
+    "1500 x 750mm",
+    "Black",
+    "White"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35756",
+   "image": "/assets/images/products/2025/02/EMT189-NW-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63370,
+   "title": "1500 x 750mm / Black / Beech",
+   "options": [
+    "1500 x 750mm",
+    "Black",
+    "Beech"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35758",
+   "image": "/assets/images/products/2025/02/EMT189-B-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63371,
+   "title": "1800 x 750mm / White / Natural Oak",
+   "options": [
+    "1800 x 750mm",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35760",
+   "image": "/assets/images/products/2025/02/EMT189-NO-WS-1000x786_1.webp",
+   "available": true
+  },
+  {
+   "id": 63372,
+   "title": "1800 x 750mm / White / White",
+   "options": [
+    "1800 x 750mm",
+    "White",
+    "White"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35762",
+   "image": "/assets/images/products/2025/02/Eternitytablewhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63373,
+   "title": "1800 x 750mm / White / Beech",
+   "options": [
+    "1800 x 750mm",
+    "White",
+    "Beech"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35764",
+   "image": "/assets/images/products/2025/02/EMT189-B-WS-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63374,
+   "title": "1800 x 750mm / Black / Natural Oak",
+   "options": [
+    "1800 x 750mm",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35766",
+   "image": "/assets/images/products/2025/02/EMT189-NO-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63375,
+   "title": "1800 x 750mm / Black / White",
+   "options": [
+    "1800 x 750mm",
+    "Black",
+    "White"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35768",
+   "image": "/assets/images/products/2025/02/EMT189-NW-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63376,
+   "title": "1800 x 750mm / Black / Beech",
+   "options": [
+    "1800 x 750mm",
+    "Black",
+    "Beech"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35770",
+   "image": "/assets/images/products/2025/02/EMT189-B-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63377,
+   "title": "1800 X 900MM / White / Natural Oak",
+   "options": [
+    "1800 X 900MM",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35772",
+   "image": "/assets/images/products/2025/02/EMT189-NO-WS-1000x786_1.webp",
+   "available": true
+  },
+  {
+   "id": 63378,
+   "title": "1800 X 900MM / White / White",
+   "options": [
+    "1800 X 900MM",
+    "White",
+    "White"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35774",
+   "image": "/assets/images/products/2025/02/Eternitytablewhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63379,
+   "title": "1800 X 900MM / White / Beech",
+   "options": [
+    "1800 X 900MM",
+    "White",
+    "Beech"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35776",
+   "image": "/assets/images/products/2025/02/EMT189-B-WS-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63380,
+   "title": "1800 X 900MM / Black / Natural Oak",
+   "options": [
+    "1800 X 900MM",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35778",
+   "image": "/assets/images/products/2025/02/EMT189-NO-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63381,
+   "title": "1800 X 900MM / Black / White",
+   "options": [
+    "1800 X 900MM",
+    "Black",
+    "White"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35780",
+   "image": "/assets/images/products/2025/02/EMT189-NW-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63382,
+   "title": "1800 X 900MM / Black / Beech",
+   "options": [
+    "1800 X 900MM",
+    "Black",
+    "Beech"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35782",
+   "image": "/assets/images/products/2025/02/EMT189-B-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63383,
+   "title": "2400 x 1200mm / White / Natural Oak",
+   "options": [
+    "2400 x 1200mm",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35784",
+   "image": "/assets/images/products/2025/02/EMT189-NO-WS-1000x786_1.webp",
+   "available": true
+  },
+  {
+   "id": 63384,
+   "title": "2400 x 1200mm / White / White",
+   "options": [
+    "2400 x 1200mm",
+    "White",
+    "White"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35786",
+   "image": "/assets/images/products/2025/02/Eternitytablewhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63385,
+   "title": "2400 x 1200mm / White / Beech",
+   "options": [
+    "2400 x 1200mm",
+    "White",
+    "Beech"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35788",
+   "image": "/assets/images/products/2025/02/EMT189-B-WS-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63386,
+   "title": "2400 x 1200mm / Black / Natural Oak",
+   "options": [
+    "2400 x 1200mm",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35790",
+   "image": "/assets/images/products/2025/02/EMT189-NO-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63387,
+   "title": "2400 x 1200mm / Black / White",
+   "options": [
+    "2400 x 1200mm",
+    "Black",
+    "White"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35792",
+   "image": "/assets/images/products/2025/02/EMT189-NW-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63388,
+   "title": "2400 x 1200mm / Black / Beech",
+   "options": [
+    "2400 x 1200mm",
+    "Black",
+    "Beech"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35794",
+   "image": "/assets/images/products/2025/02/EMT189-B-BL-1000x786-1.webp",
+   "available": true
+  },
+  {
+   "id": 63389,
+   "title": "3200 x 1200MM / White / Natural Oak",
+   "options": [
+    "3200 x 1200MM",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 812.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35796",
+   "image": "/assets/images/products/2025/02/Eternityboardroomtableoak.webp",
+   "available": true
+  },
+  {
+   "id": 63390,
+   "title": "3200 x 1200MM / White / White",
+   "options": [
+    "3200 x 1200MM",
+    "White",
+    "White"
+   ],
+   "price": 812.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35798",
+   "image": "/assets/images/products/2025/02/Eternityboardroomtablewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63391,
+   "title": "3200 x 1200MM / White / Beech",
+   "options": [
+    "3200 x 1200MM",
+    "White",
+    "Beech"
+   ],
+   "price": 812.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35800",
+   "image": "/assets/images/products/2025/02/Eternityboardroomtablebeech.webp",
+   "available": true
+  },
+  {
+   "id": 63392,
+   "title": "3200 x 1200MM / Black / Natural Oak",
+   "options": [
+    "3200 x 1200MM",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 812.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35802",
+   "image": "/assets/images/products/2025/02/Eternityboardroomtableblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63393,
+   "title": "3200 x 1200MM / Black / White",
+   "options": [
+    "3200 x 1200MM",
+    "Black",
+    "White"
+   ],
+   "price": 812.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35804",
+   "image": "/assets/images/products/2025/02/Eternityboardroomtableblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63394,
+   "title": "3200 x 1200MM / Black / Beech",
+   "options": [
+    "3200 x 1200MM",
+    "Black",
+    "Beech"
+   ],
+   "price": 812.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35806",
+   "image": "/assets/images/products/2025/02/Eternityboardroomtableblackbeech.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtableoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtableoak-300.webp",
+   "alt": "Eternityboardroomtableoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtableblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtableblackoak-300.webp",
+   "alt": "Eternityboardroomtableblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtablewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtablewhite-300.webp",
+   "alt": "Eternityboardroomtablewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtableblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtableblackwhite-300.webp",
+   "alt": "Eternityboardroomtableblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtablebeech.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtablebeech-300.webp",
+   "alt": "Eternityboardroomtablebeech.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtableblackbeech.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtableblackbeech-300.webp",
+   "alt": "Eternityboardroomtableblackbeech.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytableblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytableblackoak-300.webp",
+   "alt": "Eternitytableblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytablewhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytablewhitewhite-300.webp",
+   "alt": "Eternitytablewhitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytableblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytableblackwhite-300.webp",
+   "alt": "Eternitytableblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytablebeech.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytablebeech-300.webp",
+   "alt": "Eternitytablebeech.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytableblackbeech.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytableblackbeech-300.webp",
+   "alt": "Eternitytableblackbeech.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtablewhiteoakset.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtablewhiteoakset-300.webp",
+   "alt": "Eternityboardroomtablewhiteoakset.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytableblackoakset.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytableblackoakset-300.webp",
+   "alt": "Eternitytableblackoakset.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtablewhiteset.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtablewhiteset-300.webp",
+   "alt": "Eternityboardroomtablewhiteset.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityboardroomtableblackwhiteset.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityboardroomtableblackwhiteset-300.webp",
+   "alt": "Eternityboardroomtableblackwhiteset.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytablesetwhite2.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytablesetwhite2-300.webp",
+   "alt": "Eternitytablesetwhite2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytablesetwhite3.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytablesetwhite3-300.webp",
+   "alt": "Eternitytablesetwhite3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytablesetwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytablesetwhite-300.webp",
+   "alt": "Eternitytablesetwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitytableblackoakset_c10ebdce-5829-4014-9bbb-aa478dc9353f.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitytableblackoakset_c10ebdce-5829-4014-9bbb-aa478dc9353f-300.webp",
+   "alt": "Eternitytableblackoakset_c10ebdce-5829-4014-9bbb-aa478dc9353f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eternitytablewhiteoakset.webp",
+   "thumb": "/assets/images/products/2025/02/eternitytablewhiteoakset-300.webp",
+   "alt": "eternitytablewhiteoakset.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-G-BL-1000x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-G-BL-1000x786-1-300.webp",
+   "alt": "EMT189-G-BL-1000×786-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-G-WS-1000x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-G-WS-1000x786-1-300.webp",
+   "alt": "EMT189-G-WS-1000×786-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-B-BL-1000x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-B-BL-1000x786-1-300.webp",
+   "alt": "EMT189-B-BL-1000×786-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-B-WS-1000x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-B-WS-1000x786-1-300.webp",
+   "alt": "EMT189-B-WS-1000×786-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-NO-BL-1000x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-NO-BL-1000x786-1-300.webp",
+   "alt": "EMT189-NO-BL-1000×786-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-NO-WS-1000x786_1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-NO-WS-1000x786_1-300.webp",
+   "alt": "EMT189-NO-WS-1000x786_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EMT189-NW-BL-1000x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/EMT189-NW-BL-1000x786-1-300.webp",
+   "alt": "EMT189-NW-BL-1000×786-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Boardroom Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

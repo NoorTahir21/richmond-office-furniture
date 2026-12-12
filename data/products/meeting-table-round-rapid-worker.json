@@ -1,0 +1,145 @@
+{
+ "id": 39968,
+ "handle": "meeting-table-round-rapid-worker",
+ "title": "Meeting Table Round Rapid Worker",
+ "type": "variable",
+ "body_html": "<p>The Rapid Worker round table is a robust work horse with a 25mm top and sturdy ironstone cross base with either Beech or Cherry top. Available in 2 sizes, 900mm round top &amp; 1200mm round top x 730mmH</p>\n<p>Rapid Worker Round Meeting Table<br>\nIronstone 18mm T Underbase<br>\n730mm H<br>\nE0 Rated Melamine Board<br>\n25mm T Work Top<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-round-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_worker_round_table_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "kitchen-tables",
+  "meeting-tables",
+  "office-tables",
+  "round-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "kitchen-tables",
+   "title": "Kitchen Tables",
+   "url": "/product-category/tables/kitchen-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-45289",
+ "price_min": 189.0,
+ "price_max": 208.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Size",
+   "values": [
+    "1200 Round",
+    "900 Round"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Beech Top",
+    "Cherry Top"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 85642,
+   "title": "1200 Round / Cherry Top",
+   "options": [
+    "1200 Round",
+    "Cherry Top"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "CRM12 C/I",
+   "image": "/assets/images/products/2025/02/CRM12-C-1024x824-1.webp",
+   "available": true
+  },
+  {
+   "id": 85643,
+   "title": "900 Round / Cherry Top",
+   "options": [
+    "900 Round",
+    "Cherry Top"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "CRM9 C/I",
+   "image": "/assets/images/products/2025/02/CRM12-C-1024x824-1.webp",
+   "available": true
+  },
+  {
+   "id": 39995,
+   "title": "900 Round / Beech Top",
+   "options": [
+    "900 Round",
+    "Beech Top"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45292",
+   "image": "/assets/images/products/2025/02/Round_Table_CRM12_BI.webp",
+   "available": true
+  },
+  {
+   "id": 39997,
+   "title": "1200 Round / Beech Top",
+   "options": [
+    "1200 Round",
+    "Beech Top"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45296",
+   "image": "/assets/images/products/2025/02/Round_Table_CRM12_BI.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Round_Table_CRM12_BI.webp",
+   "thumb": "/assets/images/products/2025/02/Round_Table_CRM12_BI-300.webp",
+   "alt": "Round_Table_CRM12_BI.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRM12-C-1024x824-1.webp",
+   "thumb": "/assets/images/products/2025/02/CRM12-C-1024x824-1-300.webp",
+   "alt": "CRM12-C-1024×824-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Round_Table_CRM12_BI.webp",
+   "thumb": "/assets/images/products/2025/02/Round_Table_CRM12_BI-300.webp",
+   "alt": "Round_Table_CRM12_BI.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Meeting Table Round Rapid Worker - Meeting Table Melbourne",
+  "description": "Rapid Worker round table is a robust table with a 25mm top in Beech or Cherry. Available in 2 sizes, 900mm round top & 1200mm round top x 730mmH"
+ }
+}

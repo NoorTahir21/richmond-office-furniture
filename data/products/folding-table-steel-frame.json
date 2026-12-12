@@ -1,0 +1,263 @@
+{
+ "id": 39862,
+ "handle": "folding-table-steel-frame",
+ "title": "Folding Table Steel Frame",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Use the steel frame folding table in heavy duty situations. The strong 30mm steel frame with folding mechanism will stand heavy wear.</p>\n<p>3 sizes and a choice of colours available, backed by a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>30mm Strong Frame</li>\n<li>Suitable for Heavy Duty Use</li>\n<li>Folding Leg Mechanism</li>\n<li>E1 rated melamine board</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/steel-frame-folding-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_steel_frame_folding_table_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<div></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "folding-tables",
+  "meeting-tables",
+  "office-tables",
+  "tables",
+  "training-tables",
+  "trestle-tables"
+ ],
+ "categories": [
+  {
+   "handle": "folding-tables",
+   "title": "Folding Tables",
+   "url": "/product-category/tables/folding-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "training-tables",
+   "title": "Training Tables",
+   "url": "/product-category/tables/training-tables/"
+  },
+  {
+   "handle": "trestle-tables",
+   "title": "Trestle Tables",
+   "url": "/product-category/tables/trestle-tables/"
+  }
+ ],
+ "sku": "ROF00-45145",
+ "price_min": 239.0,
+ "price_max": 279.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "Cherry",
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 750mm",
+    "1800 x 750mm",
+    "1800 X 900MM"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39877,
+   "title": "Natural Oak / 1500 x 750mm",
+   "options": [
+    "Natural Oak",
+    "1500 x 750mm"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45146",
+   "image": "/assets/images/products/2025/02/FFT1875-NO.webp",
+   "available": true
+  },
+  {
+   "id": 39878,
+   "title": "Natural Oak / 1800 x 750mm",
+   "options": [
+    "Natural Oak",
+    "1800 x 750mm"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45148",
+   "image": "/assets/images/products/2025/02/FFT1875-NO.webp",
+   "available": true
+  },
+  {
+   "id": 39879,
+   "title": "Natural Oak / 1800 X 900MM",
+   "options": [
+    "Natural Oak",
+    "1800 X 900MM"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45150",
+   "image": "/assets/images/products/2025/02/FFT1875-NO.webp",
+   "available": true
+  },
+  {
+   "id": 39880,
+   "title": "White / 1500 x 750mm",
+   "options": [
+    "White",
+    "1500 x 750mm"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45152",
+   "image": "/assets/images/products/2025/02/Folding_Table_-_White_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39881,
+   "title": "White / 1800 x 750mm",
+   "options": [
+    "White",
+    "1800 x 750mm"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45154",
+   "image": "/assets/images/products/2025/02/Folding_Table_-_White_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39882,
+   "title": "White / 1800 X 900MM",
+   "options": [
+    "White",
+    "1800 X 900MM"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45156",
+   "image": "/assets/images/products/2025/02/Folding_Table_-_White_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39883,
+   "title": "Beech / 1500 x 750mm",
+   "options": [
+    "Beech",
+    "1500 x 750mm"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45158",
+   "image": "/assets/images/products/2025/02/Folding_Table.webp",
+   "available": true
+  },
+  {
+   "id": 39884,
+   "title": "Beech / 1800 x 750mm",
+   "options": [
+    "Beech",
+    "1800 x 750mm"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45160",
+   "image": "/assets/images/products/2025/02/Folding_Table.webp",
+   "available": true
+  },
+  {
+   "id": 39885,
+   "title": "Beech / 1800 X 900MM",
+   "options": [
+    "Beech",
+    "1800 X 900MM"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45162",
+   "image": "/assets/images/products/2025/02/Folding_Table.webp",
+   "available": true
+  },
+  {
+   "id": 39886,
+   "title": "Cherry / 1500 x 750mm",
+   "options": [
+    "Cherry",
+    "1500 x 750mm"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45164",
+   "image": "/assets/images/products/2025/02/Folding_Table_-_Cherry_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39887,
+   "title": "Cherry / 1800 x 750mm",
+   "options": [
+    "Cherry",
+    "1800 x 750mm"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45166",
+   "image": "/assets/images/products/2025/02/Folding_Table_-_Cherry_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39888,
+   "title": "Cherry / 1800 X 900MM",
+   "options": [
+    "Cherry",
+    "1800 X 900MM"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45168",
+   "image": "/assets/images/products/2025/02/Folding_Table_-_Cherry_Top.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/FFT1875-NO.webp",
+   "thumb": "/assets/images/products/2025/02/FFT1875-NO-300.webp",
+   "alt": "FFT1875-NO.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Folding_Table.webp",
+   "thumb": "/assets/images/products/2025/02/Folding_Table-300.webp",
+   "alt": "Folding_Table.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Folding_Table_-_White_Top.webp",
+   "thumb": "/assets/images/products/2025/02/Folding_Table_-_White_Top-300.webp",
+   "alt": "Folding_Table_-_White_Top.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Folding_Table_-_Cherry_Top.webp",
+   "thumb": "/assets/images/products/2025/02/Folding_Table_-_Cherry_Top-300.webp",
+   "alt": "Folding_Table_-_Cherry_Top.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Folding Table Steel Frame | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

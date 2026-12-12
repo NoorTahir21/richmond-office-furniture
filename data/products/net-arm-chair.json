@@ -1,0 +1,384 @@
+{
+ "id": 38887,
+ "handle": "net-arm-chair",
+ "title": "Net Arm Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Origin: Italy</p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 605 mm</p>\n<p>Height: 800 mm</p>\n<p>Depth: 585 mm</p>\n<p>Seat Height: 465 mm</p>\n<p>Arm Height: 680 mm</p>\n<p>Weight: 4.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Full injection mold</p>\n<p>Factory tested to 110kg</p>\n<p>Non slip rubber feet</p>\n<p>UV stabilised</p>\n<p>Reinforced with fibreglass</p>\n<p>Stackable 8 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-44179",
+ "price_min": 167.0,
+ "price_max": 226.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Chair Colour",
+   "values": [
+    "Anthracite",
+    "Mint Green",
+    "Mustard",
+    "Taupe",
+    "White"
+   ]
+  },
+  {
+   "name": "Seat Pad",
+   "values": [
+    "Denim Seat Pad",
+    "Grey Seat Pad",
+    "No Seat Pad"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38940,
+   "title": "White / No Seat Pad",
+   "options": [
+    "White",
+    "No Seat Pad"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44180",
+   "image": "/assets/images/products/2025/02/9_b7c39975-2998-4047-a5cd-0520f9dc598e.webp",
+   "available": true
+  },
+  {
+   "id": 38941,
+   "title": "White / Grey Seat Pad",
+   "options": [
+    "White",
+    "Grey Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44182",
+   "image": "/assets/images/products/2025/02/Netwhitegrey.webp",
+   "available": true
+  },
+  {
+   "id": 38942,
+   "title": "White / Denim Seat Pad",
+   "options": [
+    "White",
+    "Denim Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44184",
+   "image": "/assets/images/products/2025/02/Netwhitedenim.webp",
+   "available": true
+  },
+  {
+   "id": 38943,
+   "title": "Anthracite / No Seat Pad",
+   "options": [
+    "Anthracite",
+    "No Seat Pad"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44186",
+   "image": "/assets/images/products/2025/02/1_58592fab-8e87-43a3-850a-f2492e225121.webp",
+   "available": true
+  },
+  {
+   "id": 38944,
+   "title": "Anthracite / Grey Seat Pad",
+   "options": [
+    "Anthracite",
+    "Grey Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44188",
+   "image": "/assets/images/products/2025/02/Netanthracitegrey.webp",
+   "available": true
+  },
+  {
+   "id": 38945,
+   "title": "Anthracite / Denim Seat Pad",
+   "options": [
+    "Anthracite",
+    "Denim Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44190",
+   "image": "/assets/images/products/2025/02/Netanthracitedenim.webp",
+   "available": true
+  },
+  {
+   "id": 38946,
+   "title": "Mustard / No Seat Pad",
+   "options": [
+    "Mustard",
+    "No Seat Pad"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44192",
+   "image": "/assets/images/products/2025/02/Netmustard.webp",
+   "available": true
+  },
+  {
+   "id": 38947,
+   "title": "Mustard / Grey Seat Pad",
+   "options": [
+    "Mustard",
+    "Grey Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44194",
+   "image": "/assets/images/products/2025/02/Netmustardgrey.webp",
+   "available": true
+  },
+  {
+   "id": 38948,
+   "title": "Mustard / Denim Seat Pad",
+   "options": [
+    "Mustard",
+    "Denim Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44196",
+   "image": "/assets/images/products/2025/02/Netmustarddenim.webp",
+   "available": true
+  },
+  {
+   "id": 38949,
+   "title": "Taupe / No Seat Pad",
+   "options": [
+    "Taupe",
+    "No Seat Pad"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44198",
+   "image": "/assets/images/products/2025/02/11_f86053ca-0d95-421f-a8b0-aec3c418eea1.webp",
+   "available": true
+  },
+  {
+   "id": 38950,
+   "title": "Taupe / Grey Seat Pad",
+   "options": [
+    "Taupe",
+    "Grey Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44200",
+   "image": "/assets/images/products/2025/02/Nettaupegrey.webp",
+   "available": true
+  },
+  {
+   "id": 38951,
+   "title": "Taupe / Denim Seat Pad",
+   "options": [
+    "Taupe",
+    "Denim Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44202",
+   "image": "/assets/images/products/2025/02/Nettaupetaupe.webp",
+   "available": true
+  },
+  {
+   "id": 38952,
+   "title": "Mint Green / No Seat Pad",
+   "options": [
+    "Mint Green",
+    "No Seat Pad"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44204",
+   "image": "/assets/images/products/2025/02/17_7e507c23-9ee8-492e-b7d7-5a1edf586f9e.webp",
+   "available": true
+  },
+  {
+   "id": 38953,
+   "title": "Mint Green / Grey Seat Pad",
+   "options": [
+    "Mint Green",
+    "Grey Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44206",
+   "image": "/assets/images/products/2025/02/Netmintgrey.webp",
+   "available": true
+  },
+  {
+   "id": 38954,
+   "title": "Mint Green / Denim Seat Pad",
+   "options": [
+    "Mint Green",
+    "Denim Seat Pad"
+   ],
+   "price": 226.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44208",
+   "image": "/assets/images/products/2025/02/Netmintdenim.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/17_7e507c23-9ee8-492e-b7d7-5a1edf586f9e.webp",
+   "thumb": "/assets/images/products/2025/02/17_7e507c23-9ee8-492e-b7d7-5a1edf586f9e-300.webp",
+   "alt": "17_7e507c23-9ee8-492e-b7d7-5a1edf586f9e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netmintgrey.webp",
+   "thumb": "/assets/images/products/2025/02/Netmintgrey-300.webp",
+   "alt": "Netmintgrey.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netmintdenim.webp",
+   "thumb": "/assets/images/products/2025/02/Netmintdenim-300x300.png-300.webp",
+   "alt": "Netmintdenim.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/9_b7c39975-2998-4047-a5cd-0520f9dc598e.webp",
+   "thumb": "/assets/images/products/2025/02/9_b7c39975-2998-4047-a5cd-0520f9dc598e-300.webp",
+   "alt": "9_b7c39975-2998-4047-a5cd-0520f9dc598e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netwhitegrey.webp",
+   "thumb": "/assets/images/products/2025/02/Netwhitegrey-300.webp",
+   "alt": "Netwhitegrey.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netwhitedenim.webp",
+   "thumb": "/assets/images/products/2025/02/Netwhitedenim-300.webp",
+   "alt": "Netwhitedenim.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1_58592fab-8e87-43a3-850a-f2492e225121.webp",
+   "thumb": "/assets/images/products/2025/02/1_58592fab-8e87-43a3-850a-f2492e225121-300.webp",
+   "alt": "1_58592fab-8e87-43a3-850a-f2492e225121.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netanthracitegrey.webp",
+   "thumb": "/assets/images/products/2025/02/Netanthracitegrey-300.webp",
+   "alt": "Netanthracitegrey.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netanthracitedenim.webp",
+   "thumb": "/assets/images/products/2025/02/Netanthracitedenim-300.webp",
+   "alt": "Netanthracitedenim.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netmustard.webp",
+   "thumb": "/assets/images/products/2025/02/Netmustard-300x300.png-300.webp",
+   "alt": "Netmustard.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netmustardgrey.webp",
+   "thumb": "/assets/images/products/2025/02/Netmustardgrey-300.webp",
+   "alt": "Netmustardgrey.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netmustarddenim.webp",
+   "thumb": "/assets/images/products/2025/02/Netmustarddenim-300.webp",
+   "alt": "Netmustarddenim.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/11_f86053ca-0d95-421f-a8b0-aec3c418eea1.webp",
+   "thumb": "/assets/images/products/2025/02/11_f86053ca-0d95-421f-a8b0-aec3c418eea1-300.webp",
+   "alt": "11_f86053ca-0d95-421f-a8b0-aec3c418eea1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Nettaupegrey.webp",
+   "thumb": "/assets/images/products/2025/02/Nettaupegrey-300x300.png-300.webp",
+   "alt": "Nettaupegrey.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Nettaupetaupe.webp",
+   "thumb": "/assets/images/products/2025/02/Nettaupetaupe-300x300.png-300.webp",
+   "alt": "Nettaupetaupe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_6403b804-8f6e-45e4-91f0-4f37304fc498.webp",
+   "thumb": "/assets/images/products/2025/02/2_6403b804-8f6e-45e4-91f0-4f37304fc498-300.webp",
+   "alt": "2_6403b804-8f6e-45e4-91f0-4f37304fc498.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_989acb5d-1ff3-452e-88d4-7bf8707afc6d.webp",
+   "thumb": "/assets/images/products/2025/02/4_989acb5d-1ff3-452e-88d4-7bf8707afc6d-300.webp",
+   "alt": "4_989acb5d-1ff3-452e-88d4-7bf8707afc6d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/10_e00765d3-2b1c-4e60-8f0e-676bd8e0ea21.webp",
+   "thumb": "/assets/images/products/2025/02/10_e00765d3-2b1c-4e60-8f0e-676bd8e0ea21-300.webp",
+   "alt": "10_e00765d3-2b1c-4e60-8f0e-676bd8e0ea21.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/12_648569fa-b4b8-40cb-b4da-22ca95869b67.webp",
+   "thumb": "/assets/images/products/2025/02/12_648569fa-b4b8-40cb-b4da-22ca95869b67-300.webp",
+   "alt": "12_648569fa-b4b8-40cb-b4da-22ca95869b67.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/13_52de8b4e-ccf8-46a6-89f0-751a1a60d3d1.webp",
+   "thumb": "/assets/images/products/2025/02/13_52de8b4e-ccf8-46a6-89f0-751a1a60d3d1-300.webp",
+   "alt": "13_52de8b4e-ccf8-46a6-89f0-751a1a60d3d1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/14_623e0830-e703-4b89-8586-02d4e09d8679.webp",
+   "thumb": "/assets/images/products/2025/02/14_623e0830-e703-4b89-8586-02d4e09d8679-300.webp",
+   "alt": "14_623e0830-e703-4b89-8586-02d4e09d8679.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/15_0ad7a29e-5384-41c1-ac43-d0810e8bd339.webp",
+   "thumb": "/assets/images/products/2025/02/15_0ad7a29e-5384-41c1-ac43-d0810e8bd339-300.webp",
+   "alt": "15_0ad7a29e-5384-41c1-ac43-d0810e8bd339.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/18_b8debba1-45fe-42c2-846f-1d579e351ae3.webp",
+   "thumb": "/assets/images/products/2025/02/18_b8debba1-45fe-42c2-846f-1d579e351ae3-300.webp",
+   "alt": "18_b8debba1-45fe-42c2-846f-1d579e351ae3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/20_d0c32faa-dad4-41c8-a547-6ab9503b8f1e.webp",
+   "thumb": "/assets/images/products/2025/02/20_d0c32faa-dad4-41c8-a547-6ab9503b8f1e-300.webp",
+   "alt": "20_d0c32faa-dad4-41c8-a547-6ab9503b8f1e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5_a44e9d4d-f3fc-4184-b8cc-0f5aca9f75ce.webp",
+   "thumb": "/assets/images/products/2025/02/5_a44e9d4d-f3fc-4184-b8cc-0f5aca9f75ce-300.webp",
+   "alt": "5_a44e9d4d-f3fc-4184-b8cc-0f5aca9f75ce.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Net Arm Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

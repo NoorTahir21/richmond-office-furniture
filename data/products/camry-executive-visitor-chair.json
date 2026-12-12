@@ -1,0 +1,99 @@
+{
+ "id": 36982,
+ "handle": "camry-executive-visitor-chair",
+ "title": "Camry Executive Visitor Chair",
+ "type": "variable",
+ "body_html": "<p><strong><u>Camry VC Features</u></strong></p>\n<ul>\n<li>Chrome frame</li>\n<li>High density foam</li>\n<li>Available in black PU only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 120kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-42417",
+ "price_min": 279.0,
+ "price_max": 304.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Assembly option",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 72813,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 279.0,
+   "compare_at_price": 300.0,
+   "sku": "ROF00-42417",
+   "image": "/assets/images/products/2025/02/CAMRY-VC.webp",
+   "available": true
+  },
+  {
+   "id": 72814,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 304.0,
+   "compare_at_price": 325.0,
+   "sku": "ROF00-42417",
+   "image": "/assets/images/products/2025/02/CAMRY-VC.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CAMRY-VC.webp",
+   "thumb": "/assets/images/products/2025/02/CAMRY-VC-300.webp",
+   "alt": "CAMRY-VC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CAMRY-VC_with_dimension.webp",
+   "thumb": "/assets/images/products/2025/02/CAMRY-VC_with_dimension-300.webp",
+   "alt": "CAMRY-VC_with_dimension.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Camry Executive Visitor Chair – Stylish & Durable Melbourne",
+  "description": "Camry Executive Visitor Chair $300-$320 – chrome frame with high-density foam seat. 5-year warranty, fast delivery Australia-wide, in stock."
+ }
+}

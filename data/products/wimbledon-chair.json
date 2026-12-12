@@ -1,0 +1,192 @@
+{
+ "id": 39125,
+ "handle": "wimbledon-chair",
+ "title": "Wimbledon Chair",
+ "type": "variable",
+ "body_html": "<p>Very versatile chair with black plastic perforated back and waterfall seat and chrome steel rod sled base. The chair stacks and links and has options for a fabric seat or back pad, tablet arm and can be moved with a trolley.</p>\n<p>Bifma tested and backed by a 3 year warranty</p>\n<div>\n<div>\n<p><a href=\"https://cdn.shopify.com/s/files/1/1794/5349/files/ProductSpec-Wimbledon_Chair-update2017_0.pdf?10348044761970060303\" rel=\"noopener\" target=\"_blank\">Download Spec Sheet</a></p>\n</div>\n<div><a href=\"https://cdn.shopify.com/s/files/1/1794/5349/files/wimbledon_chair_ANSI_BIFMA_X5.1-2002_Stacking_Chair_LTS-110Z_080909_1.pdf?5225472945361298506\" rel=\"noopener\" target=\"_blank\">Download ANSI/BIFMA Certificate</a></div>\n<p>&nbsp;</p>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-44385",
+ "price_min": 100.0,
+ "price_max": 218.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Opional Arms",
+   "values": [
+    "Add Arms",
+    "Add Tablet Arm",
+    "No Arms"
+   ]
+  },
+  {
+   "name": "Seat &amp; Back Pads",
+   "values": [
+    "No Pads",
+    "With Pads"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39150,
+   "title": "No Arms / No Pads",
+   "options": [
+    "No Arms",
+    "No Pads"
+   ],
+   "price": 100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44386",
+   "image": "/assets/images/products/2025/07/wimbledon-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39151,
+   "title": "No Arms / With Pads",
+   "options": [
+    "No Arms",
+    "With Pads"
+   ],
+   "price": 157.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44388",
+   "image": "/assets/images/products/2025/02/Wimbeldon-With-Seat-Back-Pad-667x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 39152,
+   "title": "Add Arms / No Pads",
+   "options": [
+    "Add Arms",
+    "No Pads"
+   ],
+   "price": 138.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44390",
+   "image": "/assets/images/products/2025/02/Wimbeldon-With-Arms_1.webp",
+   "available": true
+  },
+  {
+   "id": 39153,
+   "title": "Add Arms / With Pads",
+   "options": [
+    "Add Arms",
+    "With Pads"
+   ],
+   "price": 194.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44392",
+   "image": "/assets/images/products/2025/02/Wimbletonupholsteredwitharms.webp",
+   "available": true
+  },
+  {
+   "id": 39154,
+   "title": "Add Tablet Arm / No Pads",
+   "options": [
+    "Add Tablet Arm",
+    "No Pads"
+   ],
+   "price": 162.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44394",
+   "image": "/assets/images/products/2025/02/WIMBELDON-NO-ARM-WITH-TABLET-ARM-1-854x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 39155,
+   "title": "Add Tablet Arm / With Pads",
+   "options": [
+    "Add Tablet Arm",
+    "With Pads"
+   ],
+   "price": 218.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44396",
+   "image": "/assets/images/products/2025/02/Wimbletonupholsteredwithtabletarm.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-6-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/wimbledon-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/wimbledon-chair-7-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Wimbledon Chair - Stacking Chairs Melbourne",
+  "description": "The Wimbledon chair stacks & links, has a black plastic perforated back & seat, chrome steel rod sled base, options for a fabric seat or back pad & tablet arm."
+ }
+}

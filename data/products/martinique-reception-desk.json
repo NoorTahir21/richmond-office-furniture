@@ -1,0 +1,66 @@
+{
+ "id": 38984,
+ "handle": "martinique-reception-desk",
+ "title": "Martinique Reception Desk",
+ "type": "simple",
+ "body_html": "<p>Waved design gives style and elegance to any reception area. Counter body in gloss white with feature gloss teak panel and Aluminium strips. Gloss teak desktop, jade white stone hob and stainless steel kick plate.</p>\n<p><strong>Features:</strong></p>\n<ul>\n<li>Gloss jade white 2 pack finish</li>\n<li>Gloss teak melamine inlay panel</li>\n<li>Aluminium trim lines</li>\n<li>Stainless steel kick plate</li>\n<li>Gloss teak melamine desk top</li>\n<li>Jade white stone hob supported on chrome pillars</li>\n<li>Size: 3360W x 1120D x 1150mmH</li>\n</ul>",
+ "short_description": "",
+ "vendor": "General Office Products",
+ "vendor_handle": "gop",
+ "tags": [],
+ "collections": [
+  "desks",
+  "modular-reception-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "modular-reception-desks",
+   "title": "Modular Reception Desks",
+   "url": "/product-category/desks/modular-reception-desks/"
+  }
+ ],
+ "sku": "ROF00-44287",
+ "price_min": 5675.0,
+ "price_max": 5675.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Martinique_2.webp",
+   "thumb": "/assets/images/products/2025/02/Martinique_2-300.webp",
+   "alt": "Martinique_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Martinique_1-H.webp",
+   "thumb": "/assets/images/products/2025/02/Martinique_1-H-300.webp",
+   "alt": "Martinique_1-H.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Martinique.webp",
+   "thumb": "/assets/images/products/2025/02/Martinique-300.webp",
+   "alt": "Martinique.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Martinique Reception Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

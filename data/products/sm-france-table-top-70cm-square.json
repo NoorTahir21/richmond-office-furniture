@@ -1,0 +1,231 @@
+{
+ "id": 67873,
+ "handle": "sm-france-table-top-70cm-square",
+ "title": "SM France Table Top 70cm Square",
+ "type": "variable",
+ "body_html": "<p><span class=\"\" id=\"result_box\" lang=\"en\"><span class=\"\">These table tops are manufactured in France by SM France, using the renown resin moulding process. Available in a select range of sizes and finishes, these tops are durable, weatherproof, inexpensive and attractive.</span></span></p>\n<p><span class=\"\" id=\"result_box\" lang=\"en\"><span class=\"\">SM France table tops are made of wood, glues and papers;</span></span>the technique of molding and lamination by hot pressing gives the product qualities unmatched to date, especially in terms of weather resistance.</p>\n<h3>Features</h3>\n<ul>\n<li>5 year structural<a class=\"pum-trigger\" href=\"https://furnlink.com.au/table-tops/sm-france-table-tops/sm-france-maracaibo-table-top/#popmake-37520\">warranty</a></li>\n<li>Stocked in 10 finishes: Black, White, Arizona, Boston, Marble, Maracaibo, Concrete, Rustic Kansas, Stratos &amp; Wenge</li>\n<li>Available Sizes (mm): 600R, 700R, 800R, 600x600SQ, 700x700SQ, 800x800SQ, 1200x800RCT</li>\n<li>Edge Profile and Thickness: 25mm</li>\n<li>Made in France</li>\n<li>Moulded table top with a jointless, high impact and wear resistant surface also resistant to heat &amp; burns from cigarettes. Hygienic &amp; easy to clean</li>\n<li>Suitable for indoor &amp; outdoor commercial use</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-41235",
+ "price_min": 199.0,
+ "price_max": 199.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Arizona",
+    "Black",
+    "Boston New",
+    "City",
+    "Ex Works",
+    "Marble",
+    "Rustic",
+    "Stratos",
+    "Wenge",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76710,
+   "title": "Ex Works",
+   "options": [
+    "Ex Works"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41235",
+   "image": "/assets/images/products/2025/02/sm-france-table-top-ex-works-square.webp",
+   "available": true
+  },
+  {
+   "id": 67901,
+   "title": "Rustic",
+   "options": [
+    "Rustic"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41236",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-rustic-kansas_fbbb9b0e-c6ab-4aa7-835c-0dfa85a9e0a9.webp",
+   "available": true
+  },
+  {
+   "id": 67903,
+   "title": "Boston New",
+   "options": [
+    "Boston New"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41240",
+   "image": "/assets/images/products/2025/02/520-NEW-BOSTON_763d7ed9-1a92-493f-8dbe-00e38bab638d.webp",
+   "available": true
+  },
+  {
+   "id": 67905,
+   "title": "Arizona",
+   "options": [
+    "Arizona"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41244",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-arizona_4a62e16e-9890-465f-822b-440b26279801.webp",
+   "available": true
+  },
+  {
+   "id": 67907,
+   "title": "Wenge",
+   "options": [
+    "Wenge"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41248",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-wenge_513904d9-a0fa-41cf-adb5-bdb3b29ce059.webp",
+   "available": true
+  },
+  {
+   "id": 67909,
+   "title": "Stratos",
+   "options": [
+    "Stratos"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41252",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-stratos_7b4749f0-b3d5-4a47-a827-d8fb975d7ef2.webp",
+   "available": true
+  },
+  {
+   "id": 67911,
+   "title": "Marble",
+   "options": [
+    "Marble"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41256",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-marble_00024cd6-5212-41a6-9446-eaa6ca40a38f.webp",
+   "available": true
+  },
+  {
+   "id": 67914,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41260",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-black_376257d0-7eae-4ab5-a06d-5ebf70f6a36d.webp",
+   "available": true
+  },
+  {
+   "id": 67916,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41264",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-white_c886aeca-2e72-4996-89e0-5888149772f6.webp",
+   "available": true
+  },
+  {
+   "id": 67918,
+   "title": "City",
+   "options": [
+    "City"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41268",
+   "image": "/assets/images/products/2025/02/sm-france-square-table-top-city_68452ef5-6649-45eb-8a20-1bf82d704f75-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-marble_00024cd6-5212-41a6-9446-eaa6ca40a38f.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-marble_00024cd6-5212-41a6-9446-eaa6ca40a38f-300.webp",
+   "alt": "sm-france-square-table-top-marble_00024cd6-5212-41a6-9446-eaa6ca40a38f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-rustic-kansas_fbbb9b0e-c6ab-4aa7-835c-0dfa85a9e0a9.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-rustic-kansas_fbbb9b0e-c6ab-4aa7-835c-0dfa85a9e0a9-300.webp",
+   "alt": "sm-france-square-table-top-rustic-kansas_fbbb9b0e-c6ab-4aa7-835c-0dfa85a9e0a9.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-arizona_4a62e16e-9890-465f-822b-440b26279801.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-arizona_4a62e16e-9890-465f-822b-440b26279801-300.webp",
+   "alt": "sm-france-square-table-top-arizona_4a62e16e-9890-465f-822b-440b26279801.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-wenge_513904d9-a0fa-41cf-adb5-bdb3b29ce059.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-wenge_513904d9-a0fa-41cf-adb5-bdb3b29ce059-300.webp",
+   "alt": "sm-france-square-table-top-wenge_513904d9-a0fa-41cf-adb5-bdb3b29ce059.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-stratos_7b4749f0-b3d5-4a47-a827-d8fb975d7ef2.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-stratos_7b4749f0-b3d5-4a47-a827-d8fb975d7ef2-300.webp",
+   "alt": "sm-france-square-table-top-stratos_7b4749f0-b3d5-4a47-a827-d8fb975d7ef2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-black_376257d0-7eae-4ab5-a06d-5ebf70f6a36d.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-black_376257d0-7eae-4ab5-a06d-5ebf70f6a36d-300.webp",
+   "alt": "sm-france-square-table-top-black_376257d0-7eae-4ab5-a06d-5ebf70f6a36d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-white_c886aeca-2e72-4996-89e0-5888149772f6.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-white_c886aeca-2e72-4996-89e0-5888149772f6-300.webp",
+   "alt": "sm-france-square-table-top-white_c886aeca-2e72-4996-89e0-5888149772f6.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-square-table-top-city_68452ef5-6649-45eb-8a20-1bf82d704f75-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-square-table-top-city_68452ef5-6649-45eb-8a20-1bf82d704f75-300x300.png-300.webp",
+   "alt": "sm-france-square-table-top-city_68452ef5-6649-45eb-8a20-1bf82d704f75.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/520-NEW-BOSTON_763d7ed9-1a92-493f-8dbe-00e38bab638d.webp",
+   "thumb": "/assets/images/products/2025/02/520-NEW-BOSTON_763d7ed9-1a92-493f-8dbe-00e38bab638d-300.webp",
+   "alt": "520-NEW-BOSTON_763d7ed9-1a92-493f-8dbe-00e38bab638d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sm-france-table-top-ex-works-square.webp",
+   "thumb": "/assets/images/products/2025/02/sm-france-table-top-ex-works-square-300x300.webp-300.webp",
+   "alt": "sm france table top 60cm square"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop SM France Table Top 70cm Square | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

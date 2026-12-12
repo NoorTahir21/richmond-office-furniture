@@ -1,0 +1,263 @@
+{
+ "id": 62631,
+ "handle": "bronte-tub-chair-birch-metal-leg",
+ "title": "Bronte Tub Chair Birch Metal Leg",
+ "type": "variable",
+ "body_html": "<p class=\"pdethd\" data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Birch veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 650 mm<br data-mce-fragment=\"1\">Height: 880 mm<br data-mce-fragment=\"1\">Depth: 650 mm<br data-mce-fragment=\"1\">Seat Height: 470 mm<br data-mce-fragment=\"1\">Arm Height: 600 mm<br data-mce-fragment=\"1\">Weight: 12.1 kg</p>\n<p class=\"pdethd\" data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Metal frame shell with molded foam<br data-mce-fragment=\"1\">Commercial grade vinyl rub tested 100000<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34997",
+ "price_min": 352.0,
+ "price_max": 438.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Charcoal Vinyl",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62673,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34998",
+   "image": "/assets/images/products/2025/02/BronteTubChairGravitySlateBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62674,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35000",
+   "image": "/assets/images/products/2025/02/BronteTubChairGravityNavyBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62675,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35002",
+   "image": "/assets/images/products/2025/02/BronteTubChairGravitySteelBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62676,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35004",
+   "image": "/assets/images/products/2025/02/BronteTubChairGravityDenimBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62677,
+   "title": "gravity-teal",
+   "options": [
+    "gravity-teal"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35006",
+   "image": "/assets/images/products/2025/02/BronteTubChairGravityCloudBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62678,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35008",
+   "image": "/assets/images/products/2025/02/BronteTubChairBlackVinylBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62679,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35010",
+   "image": "/assets/images/products/2025/02/BronteTubChairCharcoalVinylBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62680,
+   "title": "pelle-java",
+   "options": [
+    "pelle-java"
+   ],
+   "price": 438.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35012",
+   "image": "/assets/images/products/2025/02/BronteTubCharPelleJaveBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62681,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35014",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleNavyBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62682,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35016",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62683,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35018",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62684,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35020",
+   "image": "/assets/images/products/2025/02/KTUBRMEBEGTE.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairGravitySlateBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairGravitySlateBirchMetalLeg-300.webp",
+   "alt": "BronteTubChairGravitySlateBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairGravityNavyBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairGravityNavyBirchMetalLeg-300.webp",
+   "alt": "BronteTubChairGravityNavyBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairGravitySteelBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairGravitySteelBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairGravitySteelBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairGravityDenimBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairGravityDenimBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairGravityDenimBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairGravityCloudBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairGravityCloudBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairGravityCloudBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairBlackVinylBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairBlackVinylBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairBlackVinylBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairCharcoalVinylBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairCharcoalVinylBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairCharcoalVinylBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubCharPelleJaveBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubCharPelleJaveBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubCharPelleJaveBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleNavyBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleNavyBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleNavyBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleOnyxBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleOnyxBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleOnyxBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleSageBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleSageBirchMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleSageBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRMEBEGTE.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRMEBEGTE-300x300.png-300.webp",
+   "alt": "KTUBRMEBEGTE.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bronte Tub Chair Birch Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

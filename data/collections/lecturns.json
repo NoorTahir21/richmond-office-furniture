@@ -1,0 +1,19 @@
+{
+ "handle": "lecturns",
+ "title": "Lecturns",
+ "url": "/product-category/other/lecturns/",
+ "kind": "category",
+ "body_html": "",
+ "count": 1,
+ "image": "/assets/images/products/2026/01/lecturns-150x150-1.webp",
+ "parent": {
+  "handle": "other",
+  "title": "Other",
+  "url": "/product-category/other/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Lecturns - Richmond Office Furniture",
+  "description": "Shop Lecturns at Richmond Office Furniture. Browse a wide range of Lecturns for all your office needs. Quality, style, and great prices."
+ }
+}

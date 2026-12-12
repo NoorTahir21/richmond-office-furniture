@@ -1,0 +1,71 @@
+{
+ "id": 38402,
+ "handle": "accra-twin-table-base",
+ "title": "Accra Twin Table Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Cast Iron</p>\n<p>Colours: Black textured</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 800 mm</p>\n<p>Height: 730 mm</p>\n<p>Depth: 550 mm</p>\n<p>Weight: 16.7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Cast iron spiders 460 x 460 x 7mm</p>\n<p>Column D76mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to 1400 x 800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43755",
+ "price_min": 138.0,
+ "price_max": 138.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_43489821-8e3d-4260-a103-fb1e8657da8c.webp",
+   "thumb": "/assets/images/products/2025/02/1_43489821-8e3d-4260-a103-fb1e8657da8c-300.webp",
+   "alt": "1_43489821-8e3d-4260-a103-fb1e8657da8c.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_b5ed2912-3f4e-4c09-bb7d-d9f029d2c73f.webp",
+   "thumb": "/assets/images/products/2025/02/2_b5ed2912-3f4e-4c09-bb7d-d9f029d2c73f-300.webp",
+   "alt": "2_b5ed2912-3f4e-4c09-bb7d-d9f029d2c73f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_9c16bf1b-9a9f-4460-8293-3025ac6698ce.webp",
+   "thumb": "/assets/images/products/2025/02/3_9c16bf1b-9a9f-4460-8293-3025ac6698ce-300.webp",
+   "alt": "3_9c16bf1b-9a9f-4460-8293-3025ac6698ce.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_e04f8126-6518-4087-9430-37c4e20c494b.webp",
+   "thumb": "/assets/images/products/2025/02/4_e04f8126-6518-4087-9430-37c4e20c494b-300.webp",
+   "alt": "4_e04f8126-6518-4087-9430-37c4e20c494b.jpg"
+  }
+ ],
+ "dimensions": "800 × 730 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Accra Twin Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

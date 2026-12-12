@@ -1,0 +1,140 @@
+{
+ "id": 81054,
+ "handle": "bordeaux-table-180x80",
+ "title": "Bordeaux Table 180×80",
+ "type": "variable",
+ "body_html": "<p>The Bordeaux Table 180 x 80 is a versatile commercial-grade table range offering durability, modern styling and broad market appeal for both indoor and outdoor applications.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn®<br>\nPowder coated aluminium frame<br>\nSleek, sophisticated polished finish<br>\n3 year warranty<br>\nSuitable for indoor &amp; outdoor commercial application</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "",
+ "price_min": 1160.0,
+ "price_max": 1160.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Dark Grey",
+    "Olive Green",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81061,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "FL-172-14190-116",
+   "image": "/assets/images/products/2026/02/bordeauxtable-large-black-frontside-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81062,
+   "title": "Dark Grey",
+   "options": [
+    "Dark Grey"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "FL-172-14190-158",
+   "image": "/assets/images/products/2026/02/bordeauxtable-large-darkgrey-frontside-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81063,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "FL-172-14190-664",
+   "image": "/assets/images/products/2026/02/bordeauxtable-large-olivegreen-frontside-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81064,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 1160.0,
+   "compare_at_price": null,
+   "sku": "FL-172-14190-254",
+   "image": "/assets/images/products/2026/02/bordeauxtable-large-white-frontside-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/bordeauxtable-large-white-frontside-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/bordeauxtable-large-white-frontside-300.webp",
+   "alt": "bordeaux table 180x80"
+  },
+  {
+   "src": "/assets/images/products/2026/02/bordeauxtable-large-black-frontside-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/bordeauxtable-large-black-frontside-300.webp",
+   "alt": "bordeaux table 180x80"
+  },
+  {
+   "src": "/assets/images/products/2026/02/bordeauxtable-large-darkgrey-frontside-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/bordeauxtable-large-darkgrey-frontside-300x300.webp-300.webp",
+   "alt": "bordeaux table 180x80"
+  },
+  {
+   "src": "/assets/images/products/2026/02/bordeauxtable-large-olivegreen-frontside-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/bordeauxtable-large-olivegreen-frontside-300x300.webp-300.webp",
+   "alt": "bordeaux table 180x80"
+  },
+  {
+   "src": "/assets/images/products/2026/02/bordeauxtable-large-white-frontside-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/02/bordeauxtable-large-white-frontside-300.webp",
+   "alt": "bordeaux table 180x80"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Bordeaux Table 180x80 | Hospitality Furniture Melbourne",
+  "description": "The Bordeaux Table 180 x 80 is a versatile commercial-grade table offering durability & broad market appeal for both indoor & outdoor applications."
+ }
+}

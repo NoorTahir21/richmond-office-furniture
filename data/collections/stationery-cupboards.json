@@ -1,0 +1,19 @@
+{
+ "handle": "stationery-cupboards",
+ "title": "Stationery Cupboards",
+ "url": "/product-category/storage/stationery-cupboards/",
+ "kind": "category",
+ "body_html": "",
+ "count": 9,
+ "image": "/assets/images/products/2026/01/stationary-cupboards-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Stationery Cupboards - Richmond Office Furniture",
+  "description": "Shop Stationery Cupboards at Richmond Office Furniture. Browse a wide range of Stationery Cupboards for all your office needs. Quality, style, and great prices."
+ }
+}

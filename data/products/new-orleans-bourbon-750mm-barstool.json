@@ -1,0 +1,471 @@
+{
+ "id": 80640,
+ "handle": "new-orleans-bourbon-750mm-barstool",
+ "title": "New Orleans Bourbon 750mm Barstool",
+ "type": "variable",
+ "body_html": "<p>The New Orleans Bourbon 750mm Barstool by Durafurn offers premium and luxurious seating, combining welded steel legs, high-density foam, and elegant finishes for unmatched style and durability. Backed by a 12-year warranty, it’s the perfect choice for those who demand quality and sophistication.</p>\n<p><strong>Features</strong></p>\n<p>Welded Aluminium Legs with stainless steel foot rest in polished finish<br>\nRealistic, Textured Wood Look or Durable Powder Coat Finishes<br>\nHigh Density Commercial Foam<br>\n12 Year Warranty<br>\nSuitable for indoor commercial application<br>\nSupplied unassembled<br>\nSWL: 150kg<br>\nDimensions: 1173mm H x 580mm W x 625mm D</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "",
+ "price_min": 367.0,
+ "price_max": 380.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame",
+   "values": [
+    "Black Round Legs",
+    "Oak Round Legs",
+    "Wenge Round Legs"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Stone Vinyl",
+    "Black Vinyl",
+    "Nougat Vinyl",
+    "Tan Fabric",
+    "Mocha Fabric",
+    "Charcoal Fabric",
+    "Anthracite Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80643,
+   "title": "Black Round Legs / Stone Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-103",
+   "image": "/assets/images/products/2026/02/fl-162-14140-103_bourbonstool-stone-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80644,
+   "title": "Black Round Legs / Black Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-134",
+   "image": "/assets/images/products/2026/02/fl-162-14140-134_bourbonstool-black-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80645,
+   "title": "Black Round Legs / Nougat Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-228",
+   "image": "/assets/images/products/2026/02/fl-162-14140-228_bourbonstool-nougat-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80646,
+   "title": "Black Round Legs / Tan Fabric",
+   "options": [
+    "Black Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-416",
+   "image": "/assets/images/products/2026/02/fl-162-14140-416_bourbonstool-tan-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80647,
+   "title": "Black Round Legs / Mocha Fabric",
+   "options": [
+    "Black Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-418",
+   "image": "/assets/images/products/2026/02/fl-162-14140-418_bourbonstool-mocha-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80648,
+   "title": "Black Round Legs / Charcoal Fabric",
+   "options": [
+    "Black Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-420",
+   "image": "/assets/images/products/2026/02/fl-162-14140-420_bourbonstool-charcoal-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80649,
+   "title": "Black Round Legs / Anthracite Fabric",
+   "options": [
+    "Black Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14140-102",
+   "image": "/assets/images/products/2026/02/fl-162-14140-102_bourbonstool-anthracitefabric-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80650,
+   "title": "Oak Round Legs / Stone Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-103",
+   "image": "/assets/images/products/2026/02/fl-162-14136-103_bourbonstool-stone-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80651,
+   "title": "Oak Round Legs / Black Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-134",
+   "image": "/assets/images/products/2026/02/fl-162-14136-134_bourbonstool-black-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80652,
+   "title": "Oak Round Legs / Nougat Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-228",
+   "image": "/assets/images/products/2026/02/fl-162-14136-228_bourbonstool-nougat-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80653,
+   "title": "Oak Round Legs / Tan Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-416",
+   "image": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 80654,
+   "title": "Oak Round Legs / Mocha Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-418",
+   "image": "/assets/images/products/2026/02/fl-162-14136-418_bourbonstool-mocha-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80655,
+   "title": "Oak Round Legs / Charcoal Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-420",
+   "image": "/assets/images/products/2026/02/fl-162-14136-420_bourbonstool-charcoal-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80656,
+   "title": "Oak Round Legs / Anthracite Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14136-102",
+   "image": "/assets/images/products/2026/02/fl-162-14136-102_bourbonstool-anthracitefabric-naturallegs.webp",
+   "available": true
+  },
+  {
+   "id": 80657,
+   "title": "Wenge Round Legs / Stone Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-103",
+   "image": "/assets/images/products/2026/02/fl-162-14138-103_bourbonstool-stone-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80658,
+   "title": "Wenge Round Legs / Black Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-134",
+   "image": "/assets/images/products/2026/02/fl-162-14138-134_bourbonstool-black-wengelegs-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80659,
+   "title": "Wenge Round Legs / Nougat Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-228",
+   "image": "/assets/images/products/2026/02/fl-162-14138-228_bourbonstool-nougat-wengelegs-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80660,
+   "title": "Wenge Round Legs / Tan Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-416",
+   "image": "/assets/images/products/2026/02/fl-162-14138-416_bourbonstool-tan-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80661,
+   "title": "Wenge Round Legs / Mocha Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-418",
+   "image": "/assets/images/products/2026/02/fl-162-14138-418_bourbonstool-mocha-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80662,
+   "title": "Wenge Round Legs / Charcoal Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-420",
+   "image": "/assets/images/products/2026/02/fl-162-14138-420_bourbonstool-charcoal-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80663,
+   "title": "Wenge Round Legs / Anthracite Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14138-102",
+   "image": "/assets/images/products/2026/02/fl-162-14138-102_bourbonstool-anthracitefabric-wengelegs-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-2-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-3-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-4-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-5-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-6-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-7-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-8-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-9-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-10-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-11-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-12-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-13-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-14-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-15-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-16-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-17-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-18-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-18-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-19-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-19-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-20-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-20-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-21-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-21-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-22-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-22-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-23-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-23-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  },
+  {
+   "src": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-24-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/new-orleans-bourbon-750mm-barstool-24-300x300.png-300.webp",
+   "alt": "new orleans bourbon 750mm barstool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "New Orleans Bourbon 750mm Barstool | Hospitality Furniture Melb",
+  "description": "The New Orleans Bourbon 750mm Barstool offers premium & luxurious seating, elegant finishes for unmatched style & durability. Offering quality & sophistication."
+ }
+}

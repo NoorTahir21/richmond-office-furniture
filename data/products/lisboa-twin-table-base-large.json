@@ -1,0 +1,61 @@
+{
+ "id": 37162,
+ "handle": "lisboa-twin-table-base-large",
+ "title": "Lisboa Twin Table Base Large",
+ "type": "simple",
+ "body_html": "<p>??<strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 1400 mm</p>\n<p>Height: 730 mm</p>\n<p>Depth: 700 mm</p>\n<p>Weight: 12.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Metal spider 1400 x 500 x 20mm</p>\n<p>Columns SQ60mm</p>\n<p>Cross brace 40 x 20mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to 1800 x 800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-42577",
+ "price_min": 230.0,
+ "price_max": 230.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BTLI140BK.webp",
+   "thumb": "/assets/images/products/2025/02/BTLI140BK-300.webp",
+   "alt": "BTLI140BK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTLI140BK02.webp",
+   "thumb": "/assets/images/products/2025/02/BTLI140BK02-300.webp",
+   "alt": "BTLI140BK02.jpg"
+  }
+ ],
+ "dimensions": "1400 × 730 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lisboa Twin Table Base Large | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

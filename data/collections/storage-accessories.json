@@ -1,0 +1,19 @@
+{
+ "handle": "storage-accessories",
+ "title": "Storage Accessories",
+ "url": "/product-category/accessories/storage-accessories/",
+ "kind": "category",
+ "body_html": "",
+ "count": 4,
+ "image": "/assets/images/products/2026/01/storage-accessories-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Storage Accessories - Richmond Office Furniture",
+  "description": "Shop Storage Accessories at Richmond Office Furniture. Browse a wide range of Storage Accessories for all your office needs. Quality, style, and great prices."
+ }
+}

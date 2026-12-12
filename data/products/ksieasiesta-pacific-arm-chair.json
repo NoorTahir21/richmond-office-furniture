@@ -1,0 +1,153 @@
+{
+ "id": 64200,
+ "handle": "ksieasiesta-pacific-arm-chair",
+ "title": "Siesta Pacific Arm Chair",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Siesta Pacific Armchair with Batyline fabric from Serge Ferrari is made from a weather-proof, UV-protected resin reinforced by glass fiber that stands up to our Australian summer showers and strong sun, making this armchair the ideal, worry-free addition to your outdoor seating area. This versatile armchair pairs perfectly with our Pacific Sunlounger ,as well as a wide range of other outdoor tables. For domestic or commercial use.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe by Siesta</li>\n<li data-mce-fragment=\"1\">High quality polypropylene reinforced with fibre glass</li>\n<li data-mce-fragment=\"1\">UV stabilised (Fade Resistant)</li>\n<li data-mce-fragment=\"1\">Seat height 440mm</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 900h x 620d x 570w</li>\n<li data-mce-fragment=\"1\">Stackable to 4 high</li>\n<li data-mce-fragment=\"1\">Unit weight: 5.2kg</li>\n<li data-mce-fragment=\"1\">CATAS tested</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">High quality Batyline Duo fabric by Serge Ferrari</li>\n<li data-mce-fragment=\"1\">Multi-filament, high-tenacity polyester yarn</li>\n<li data-mce-fragment=\"1\">Solution-dyed protective sheath</li>\n<li data-mce-fragment=\"1\">Biaxiale tensioning for extreme resistance</li>\n<li data-mce-fragment=\"1\">Extreme tear resistance</li>\n<li data-mce-fragment=\"1\">Comfortable</li>\n<li data-mce-fragment=\"1\">UV protected</li>\n<li data-mce-fragment=\"1\">Weather protected</li>\n<li data-mce-fragment=\"1\">Quick drying</li>\n<li data-mce-fragment=\"1\">Hygienic &#8211; mould resistant treatment</li>\n<li data-mce-fragment=\"1\">stain resistant</li>\n<li data-mce-fragment=\"1\">Fabric can be replaced</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; outdoor commercial application</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-36897",
+ "price_min": 180.0,
+ "price_max": 180.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite/Black",
+    "Black/Black",
+    "Taupe/Taupe",
+    "White/White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64212,
+   "title": "Anthracite/Black",
+   "options": [
+    "Anthracite/Black"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36898",
+   "image": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 64213,
+   "title": "Taupe/Taupe",
+   "options": [
+    "Taupe/Taupe"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36900",
+   "image": "/assets/images/products/2025/02/pacific-armchair-taupe-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 64214,
+   "title": "White/White",
+   "options": [
+    "White/White"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36902",
+   "image": "/assets/images/products/2025/02/pacific-armchair-white-white-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 64215,
+   "title": "Black/Black",
+   "options": [
+    "Black/Black"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36904",
+   "image": "/assets/images/products/2025/02/pacific-armchair-black-black-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-front-side-300.webp",
+   "alt": "pacific-armchair-darkgrey-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-taupe-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-taupe-taupe-front-side-300.webp",
+   "alt": "pacific-armchair-taupe-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-white-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-white-white-front-side-300.webp",
+   "alt": "pacific-armchair-white-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-black-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-black-black-front-side-300.webp",
+   "alt": "pacific-armchair-black-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-side.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-side-300.webp",
+   "alt": "pacific-armchair-darkgrey-black-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-front.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-front-300.webp",
+   "alt": "pacific-armchair-darkgrey-black-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-back-side.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-back-side-300.webp",
+   "alt": "pacific-armchair-darkgrey-black-back-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-back.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-darkgrey-black-back-300.webp",
+   "alt": "pacific-armchair-darkgrey-black-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-stack.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-stack-300.webp",
+   "alt": "pacific-armchair-stack.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-armchair-setting.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-armchair-setting-300.webp",
+   "alt": "pacific-armchair-setting.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Pacific Arm Chair - Hospitality Furniture Melbourne",
+  "description": "The Siesta Pacific Armchair with Batyline fabric, made from a weather-proof UV-protected resin reinforced by glass fibre, stands up to our Australian weather"
+ }
+}

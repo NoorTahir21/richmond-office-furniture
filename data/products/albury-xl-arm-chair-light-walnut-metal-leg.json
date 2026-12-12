@@ -1,0 +1,275 @@
+{
+ "id": 64359,
+ "handle": "albury-xl-arm-chair-light-walnut-metal-leg",
+ "title": "Albury XL Arm Chair Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Light walnut veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 660 mm<br data-mce-fragment=\"1\">Height: 930 mm<br data-mce-fragment=\"1\">Depth: 720 mm<br data-mce-fragment=\"1\">Seat Height: 500 mm<br data-mce-fragment=\"1\">Arm Height: 670 mm<br data-mce-fragment=\"1\">Weight: 14.8 kg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">Moulded foam<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-37083",
+ "price_min": 401.0,
+ "price_max": 428.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64413,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 428.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37084",
+   "image": "/assets/images/products/2025/02/Alburyxllightwalnutnavy.webp",
+   "available": true
+  },
+  {
+   "id": 64415,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 428.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37088",
+   "image": "/assets/images/products/2025/02/Alburyxllightwalnutsage.webp",
+   "available": true
+  },
+  {
+   "id": 64417,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 428.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37092",
+   "image": "/assets/images/products/2025/02/AlburyXLarmchairPelleTanLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64418,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37094",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnuttan_d9feea5b-7b7f-489b-8ba5-41d8ef76ab48.webp",
+   "available": true
+  },
+  {
+   "id": 64420,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37098",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnutdarkgrey.webp",
+   "available": true
+  },
+  {
+   "id": 64421,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37100",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnutdenim.webp",
+   "available": true
+  },
+  {
+   "id": 64422,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37102",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnutnavy.webp",
+   "available": true
+  },
+  {
+   "id": 64423,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37104",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnutslate.webp",
+   "available": true
+  },
+  {
+   "id": 64424,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37106",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnutsteel.webp",
+   "available": true
+  },
+  {
+   "id": 64425,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 401.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37108",
+   "image": "/assets/images/products/2025/02/AlburyXLwalnutblack.webp",
+   "available": true
+  },
+  {
+   "id": 64426,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 401.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37110",
+   "image": "/assets/images/products/2025/02/AlburyXLlightwalnutcharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 64427,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 401.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37112",
+   "image": "/assets/images/products/2025/02/AlburyXLlightwalnutblue.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Alburyxllightwalnutnavy.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyxllightwalnutnavy-300x300.png-300.webp",
+   "alt": "Alburyxllightwalnutnavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyxllightwalnutsage.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyxllightwalnutsage-300x300.png-300.webp",
+   "alt": "Alburyxllightwalnutsage.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyxllightwalnutjava.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyxllightwalnutjava-300x300.png-300.webp",
+   "alt": "Alburyxllightwalnutjava.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLarmchairPelleTanLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLarmchairPelleTanLightWalnutMetalLeg-300x300.png-300.webp",
+   "alt": "AlburyXLarmchairPelleTanLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnuttan_d9feea5b-7b7f-489b-8ba5-41d8ef76ab48.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnuttan_d9feea5b-7b7f-489b-8ba5-41d8ef76ab48-300x300.png-300.webp",
+   "alt": "AlburyXLwalnuttan_d9feea5b-7b7f-489b-8ba5-41d8ef76ab48.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnutdarkgrey.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnutdarkgrey-300x300.png-300.webp",
+   "alt": "AlburyXLwalnutdarkgrey.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnutdenim.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnutdenim-300x300.png-300.webp",
+   "alt": "AlburyXLwalnutdenim.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnutnavy.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnutnavy-300x300.png-300.webp",
+   "alt": "AlburyXLwalnutnavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnutslate.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnutslate-300x300.png-300.webp",
+   "alt": "AlburyXLwalnutslate.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnutsteel.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnutsteel-300x300.png-300.webp",
+   "alt": "AlburyXLwalnutsteel.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLwalnutblack.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLwalnutblack-300x300.png-300.webp",
+   "alt": "AlburyXLwalnutblack.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLlightwalnutcharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLlightwalnutcharcoal-300x300.png-300.webp",
+   "alt": "AlburyXLlightwalnutcharcoal.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLlightwalnutblue.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLlightwalnutblue-300x300.png-300.webp",
+   "alt": "AlburyXLlightwalnutblue.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury XL Arm Chair Light Walnut Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

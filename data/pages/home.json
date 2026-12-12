@@ -1,0 +1,308 @@
+{
+ "handle": "home",
+ "title": "Home",
+ "seo_title": "Richmond Office Furniture | Quality Office Furniture Melbourne",
+ "sections": [
+  {
+   "type": "hero",
+   "settings": {
+    "image": "/assets/images/site/hero-office-scene.webp",
+    "heading": "Office Furniture Made Easy<br> Australia Wide",
+    "button": {
+     "label": "All collection",
+     "url": "/shop/"
+    },
+    "overlay": 0.5
+   }
+  },
+  {
+   "type": "usp-bar",
+   "blocks": [
+    {
+     "icon": "/assets/images/site/usp-local-support.webp",
+     "text": "Local Support",
+     "mobile_text": "Support 24/7"
+    },
+    {
+     "icon": "/assets/images/site/usp-best-price.webp",
+     "text": "Best Price Guarantee"
+    },
+    {
+     "icon": "/assets/images/site/usp-warranty.webp",
+     "text": "Australian Warranty"
+    },
+    {
+     "icon": "/assets/images/site/usp-secure-checkout.webp",
+     "text": "Secure Online Checkout"
+    }
+   ]
+  },
+  {
+   "type": "product-slider",
+   "settings": {
+    "heading": "Best Selling",
+    "products": [
+     "albury-arm-chair-sled-base",
+     "razor-executive-mesh-chair",
+     "rapidline-lab-chair",
+     "durafurn-ottoman-rectangle-set-of-2",
+     "space-tub",
+     "cardinal-arm-chair",
+     "albury-chair-light-oak-timber-leg",
+     "pu300-high-back-pu-chair",
+     "magnum-leather-executive-chair",
+     "kali-rectangle-ottoman",
+     "laboratory-stool",
+     "captain-leather-executive-chair",
+     "sorbet-stool-black-metal-750h-legs",
+     "eco70bm-drafting-chair",
+     "eco70ch-high-back-ergo-operator-chair",
+     "boston-executive-office-chair"
+    ],
+    "per_slide": 8,
+    "note": "Original shows a random selection of Chairs on each load; recreation uses the top 16 Chairs by popularity."
+   }
+  },
+  {
+   "type": "collection-slider",
+   "settings": {
+    "heading": "Shop By Category"
+   },
+   "blocks": [
+    {
+     "collection": "accessories",
+     "title": "Accessories",
+     "url": "/product-category/accessories/",
+     "count": 37,
+     "image": "/assets/images/site/home-category-accessories.webp"
+    },
+    {
+     "collection": "lockers-2",
+     "title": "Lockers",
+     "url": "/product-category/lockers-2/",
+     "count": 5,
+     "image": "/assets/images/site/home-category-lockers.webp"
+    },
+    {
+     "collection": "office-furniture",
+     "title": "Office Furniture",
+     "url": "/product-category/office-furniture/",
+     "count": 3,
+     "image": "/assets/images/site/home-category-office-furniture.webp"
+    },
+    {
+     "collection": "other",
+     "title": "Other",
+     "url": "/product-category/other/",
+     "count": 44,
+     "image": "/assets/images/site/home-category-other.webp"
+    },
+    {
+     "collection": "sofas-lounges",
+     "title": "Sofas & Lounges",
+     "url": "/product-category/sofas-lounges/",
+     "count": 44,
+     "image": "/assets/images/site/home-category-sofas-lounges.webp"
+    },
+    {
+     "collection": "chairs",
+     "title": "Chairs",
+     "url": "/product-category/chairs/",
+     "count": 325,
+     "image": "/assets/images/site/home-category-chairs.webp"
+    },
+    {
+     "collection": "desks",
+     "title": "Desks",
+     "url": "/product-category/desks/",
+     "count": 65,
+     "image": "/assets/images/site/home-category-desks.webp"
+    },
+    {
+     "collection": "workstations",
+     "title": "Workstations",
+     "url": "/product-category/workstations/",
+     "count": 48,
+     "image": "/assets/images/site/home-category-workstations.webp"
+    },
+    {
+     "collection": "tables",
+     "title": "Tables",
+     "url": "/product-category/tables/",
+     "count": 96,
+     "image": "/assets/images/site/home-category-tables.webp"
+    },
+    {
+     "collection": "storage",
+     "title": "Storage",
+     "url": "/product-category/storage/",
+     "count": 54,
+     "image": "/assets/images/site/home-category-storage.webp"
+    },
+    {
+     "collection": "hospitality-furniture",
+     "title": "Hospitality Furniture",
+     "url": "/product-category/hospitality-furniture/",
+     "count": 541,
+     "image": "/assets/images/site/home-category-hospitality-furniture.webp"
+    }
+   ]
+  },
+  {
+   "type": "industry-banners",
+   "settings": {
+    "heading": "Shop by Industry"
+   },
+   "blocks": [
+    {
+     "title": "Hospitality",
+     "url": "/product-category/hospitality-furniture/",
+     "image": "/assets/images/site/industry-hospitality.webp",
+     "size": "tall",
+     "note": "Original links to /product-category/hospitalityfurniture/ (404)"
+    },
+    {
+     "title": "Government",
+     "url": "/product-category/workstations/",
+     "image": "/assets/images/site/industry-government.webp"
+    },
+    {
+     "title": "Education",
+     "url": "/product-category/storage/",
+     "image": "/assets/images/site/industry-education.webp"
+    }
+   ]
+  },
+  {
+   "type": "image-with-text",
+   "settings": {
+    "image": "/assets/images/site/about-adam.webp",
+    "image_alt": "Adam, founder of Richmond Office Furniture",
+    "heading": "About Us",
+    "paragraphs": [
+     "Richmond Office Furniture has been at the forefront of redefining work environments across Australia. Our journey, propelled by the vast 45-year expertise of our founder, Adam, spans a spectrum of workspace solutions that cater to every need and budget.",
+     "At Richmond Office Furniture, we take pride in our ability to offer an extensive range of office furniture and fit-outs. Whether you’re seeking top-tier designs that showcase the best of global trends or looking for standard, budget-friendly options, we have something for every client. Our diverse collection ensures that we can accommodate both the desire for luxury and the necessity for affordability."
+    ],
+    "button": {
+     "label": "Read More",
+     "url": "/about-us/"
+    }
+   }
+  },
+  {
+   "type": "cta-banner",
+   "settings": {
+    "image": "/assets/images/site/cta-project-management.webp",
+    "overlay": 0.34,
+    "heading": "Planning on a new office fitout?",
+    "text": "Please get in touch so we can schedule a time to visit your office space. We would love to assess your furniture needs and help you find the best solution for your team.",
+    "button": {
+     "label": "Contact Now",
+     "url": "/contact-us/"
+    }
+   }
+  },
+  {
+   "type": "brochures",
+   "settings": {
+    "kicker": "DOWNLOAD OUR COMMERCIAL FURNITURE CATALOGUES",
+    "heading": "Our Furniture Brochures"
+   },
+   "blocks": [
+    {
+     "title": "Acoustic Catalogue",
+     "image": "/assets/images/site/brochure-acoustic.webp",
+     "file": "/assets/brochures/2026-March-Acoustic-Catalogue-Email-size.pdf"
+    },
+    {
+     "title": "Rapidline Vol 22 Catalogue",
+     "image": "/assets/images/site/brochure-rapidline-vol-22.webp",
+     "file": "/assets/brochures/2026-Vol-22.-HighRes.pdf"
+    },
+    {
+     "title": "Hospitality Product Catalogue",
+     "image": "/assets/images/site/brochure-hospitality.webp",
+     "file": "/assets/brochures/Hospitality-Product-Catalogue.pdf"
+    },
+    {
+     "title": "Australian Made Furniture",
+     "image": "/assets/images/site/brochure-australian-made.webp",
+     "file": "/assets/brochures/DDK_VOLUME_2_Unpriced_Catalogue_Issue_1_Email_Version.pdf"
+    }
+   ]
+  },
+  {
+   "type": "reviews",
+   "settings": {
+    "heading": "Customer Feedback!",
+    "subheading": "Discover Why Richmond Office Furniture is trusted for office fitouts"
+   },
+   "blocks": [
+    {
+     "name": "Travis Parkes",
+     "date": "19. March, 2025",
+     "rating": 5,
+     "text": "A great and reliable company, fast to respond to communications, quick to follow up on request or orders. They have been extremely responsive to unforeseen issues with orders, always very friendly, helpful and, have competitive pricing. I have always recommended them to my friends and clients.",
+     "avatar": "/assets/images/site/review-travis-parkes.webp"
+    },
+    {
+     "name": "Preetha S",
+     "date": "24. January, 2025",
+     "rating": 5,
+     "text": "Setting up my home office was made so much easier thanks to Richmond Office Furniture. Adam was incredibly friendly, responsive, and went above and beyond to meet my quick turnaround time. The prices were very competitive, and the quality of service was outstanding. I highly recommend Richmond Office Furniture to anyone looking for reliable and professional office solutions.",
+     "avatar": "/assets/images/site/review-preetha-s.webp"
+    },
+    {
+     "name": "Ciane Gallenti-Guilfoyle",
+     "date": "14. November, 2023",
+     "rating": 5,
+     "text": "Our experience with Richmond Office Furniture was absolutely exceptional. Their dedicated team, especially Adam, not only found and sourced the perfect matches for our office, but their after-hours installation was seamlessly executed, leaving us with a stunning and functional workspace. The fully customed top-quality furniture and outstanding service exceeded our expectations. They are our first choice for any future office needs.",
+     "avatar": "/assets/images/site/review-ciane-gallenti-guilfoyle.webp"
+    },
+    {
+     "name": "Steve Scott",
+     "date": "1. June, 2023",
+     "rating": 5,
+     "text": "Great",
+     "avatar": "/assets/images/site/review-steve-scott.webp"
+    },
+    {
+     "name": "Jayme Markus",
+     "date": "8. September, 2022",
+     "rating": 5,
+     "text": "Outstanding service and brilliant product. I was in a bind needing a new office chair for my home office and Adam from ROF went above to get the chair to me in quick time, No assembly required and the quality of the chair is top-tier.",
+     "avatar": "/assets/images/site/review-jayme-markus.webp"
+    },
+    {
+     "name": "Ash",
+     "date": "1. July, 2021",
+     "rating": 5,
+     "text": "Amazingly fast delivery! Placed order for an office chair yesterday afternoon and received the next morning before 9.30 completely assembled.",
+     "avatar": "/assets/images/site/review-ash.webp"
+    },
+    {
+     "name": "Robin W",
+     "date": "30. July, 2020",
+     "rating": 5,
+     "text": "Competitive price and fast delivery. Their customer service is exceptional. I only purchased 1 item from them but was treated like a VIP.",
+     "avatar": "/assets/images/site/review-robin-w.webp"
+    },
+    {
+     "name": "Andrew Bryant",
+     "date": "2. July, 2018",
+     "rating": 5,
+     "text": "I've known Adam for many years now and he's always been a professional, honest, and down to earth person to deal with.",
+     "avatar": "/assets/images/site/review-andrew-bryant.webp"
+    }
+   ]
+  },
+  {
+   "type": "enquiry-form",
+   "settings": {
+    "heading": "Explore Our Collection of Premium Office Furniture",
+    "text": "Unlock the potential of your office with an obligation-free fit-out quote from Richmond Office Furniture. Transform your space into a hub of productivity and style, effortlessly.",
+    "image": "/assets/images/site/enquiry-rhodes-shelving.webp"
+   }
+  }
+ ]
+}

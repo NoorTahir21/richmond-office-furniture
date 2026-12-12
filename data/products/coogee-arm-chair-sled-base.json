@@ -1,0 +1,147 @@
+{
+ "id": 37942,
+ "handle": "coogee-arm-chair-sled-base",
+ "title": "Coogee Arm Chair Sled Base",
+ "type": "variable",
+ "body_html": "<p>&nbsp;</p>\n<div></div>\n<div>\n<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 630 mm</p>\n<p>Height: 800 mm</p>\n<p>Depth: 580 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Arm Height: 670 mm</p>\n<p>Weight: 11.2 kg</p>\n</div>\n<div></div>\n<div>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Detailed stitch line pattern in face of back</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Steel rod D12mm with fitted plastic foot caps</p>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "tub-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  }
+ ],
+ "sku": "ROF00-43323",
+ "price_min": 316.0,
+ "price_max": 316.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37968,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43324",
+   "image": "/assets/images/products/2025/02/KACCOSLBKGDE.webp",
+   "available": true
+  },
+  {
+   "id": 37969,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43326",
+   "image": "/assets/images/products/2025/02/KACCOSLBKGSL.webp",
+   "available": true
+  },
+  {
+   "id": 37970,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43328",
+   "image": "/assets/images/products/2025/02/KACCOSLBKGNY.webp",
+   "available": true
+  },
+  {
+   "id": 37971,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43330",
+   "image": "/assets/images/products/2025/02/KACCOSLBKGST.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KACCOSLBKGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOSLBKGDE-300.webp",
+   "alt": "KACCOSLBKGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACCOSLBKGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOSLBKGSL-300.webp",
+   "alt": "KACCOSLBKGSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACCOSLBKGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOSLBKGNY-300x300.png-300.webp",
+   "alt": "KACCOSLBKGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACCOSLBKGST.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOSLBKGST-300x300.png-300.webp",
+   "alt": "KACCOSLBKGST.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Coogee Arm Chair Sled Base – Durable & Stylish Melbourne",
+  "description": "Coogee Arm Chair Sled Base $316 – high-density foam with commercial-grade fabric and steel rod frame. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

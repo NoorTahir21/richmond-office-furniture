@@ -1,0 +1,137 @@
+{
+ "id": 66169,
+ "handle": "go-locker-2-door",
+ "title": "GO Locker 2 Door",
+ "type": "variable",
+ "body_html": "<p>GO locker two door are built to last with a fully riveted construction and full length stiffeners fitted to every door for additional security. The 2 door locker is fitted with coat hook to each compartment and is backed by a 10 year warranty.</p>\n<p><strong>The lockers come fully assembled.</strong></p>\n<p>GLA305/2 &#8211; 305mm Width &#8211; White or Silver Grey</p>\n<p>GLA380/2 &#8211; 380mm Width &#8211; Silver Grey</p>\n<p><a href=\"https://rapidline.com.au/product/go-steel-2-door-locker/?print-products=pdf\" title=\"GO Steel 2 Door Locker\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "metal-lockers",
+  "other",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-39607",
+ "price_min": 216.0,
+ "price_max": 230.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1800H x 305W x 455mmD",
+    "1800H x 380W x 455mmD"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Silver Grey",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66181,
+   "title": "1800H x 305W x 455mmD / White",
+   "options": [
+    "1800H x 305W x 455mmD",
+    "White"
+   ],
+   "price": 216.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39608",
+   "image": "/assets/images/products/2025/02/GoLocker2doorwhite.webp",
+   "available": true
+  },
+  {
+   "id": 66182,
+   "title": "1800H x 305W x 455mmD / Silver Grey",
+   "options": [
+    "1800H x 305W x 455mmD",
+    "Silver Grey"
+   ],
+   "price": 216.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39610",
+   "image": "/assets/images/products/2025/02/GoLocker2doorsilver.webp",
+   "available": true
+  },
+  {
+   "id": 66183,
+   "title": "1800H x 380W x 455mmD / Silver Grey",
+   "options": [
+    "1800H x 380W x 455mmD",
+    "Silver Grey"
+   ],
+   "price": 230.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39612",
+   "image": "/assets/images/products/2025/02/GoLocker2doorsilver.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GoLocker2doorwhite.webp",
+   "thumb": "/assets/images/products/2025/02/GoLocker2doorwhite-300.webp",
+   "alt": "GoLocker2doorwhite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GoLocker2doorsilver.webp",
+   "thumb": "/assets/images/products/2025/02/GoLocker2doorsilver-300.webp",
+   "alt": "GoLocker2doorsilver.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GL305-2-SG-OPEN-683x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GL305-2-SG-OPEN-683x1024-1-300.webp",
+   "alt": "GL305-2-SG-OPEN-683×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GL305-2-SG-hooks-1024x902-1.webp",
+   "thumb": "/assets/images/products/2025/02/GL305-2-SG-hooks-1024x902-1-300.webp",
+   "alt": "GL305-2-SG-hooks-1024×902-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Locker 2 Door | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

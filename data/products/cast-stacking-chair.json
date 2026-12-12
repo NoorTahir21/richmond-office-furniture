@@ -1,0 +1,180 @@
+{
+ "id": 77655,
+ "handle": "cast-stacking-chair",
+ "title": "Cast Stacking Chair",
+ "type": "variable",
+ "body_html": "<p>Looking for a chair that&#8217;s both comfortable and dependable? The Cast stacking chair boasts a 150kg weight rating and UV stabilization, making it perfect for any environment. Choose from black or white and enjoy a 3-year warranty – sit back and relax!</p>\n<p>Product Features</p>\n<p>Cast Stacking Chair<br>\n500mm W x 640mm D x 830mm H<br>\nSeat Height: 450mm<br>\nUV Stabilised<br>\n150 Kg Weight Rating<br>\nColour: Black Or White<br>\n3 Year Warranty</p>\n<h4 class=\"elementor-heading-title elementor-size-default\"><a href=\"https://rapidline.com.au/wp-content/uploads/videos_cast_chair_360_lowres.mp4\">360 View:</a></h4>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "outdoor-chairs",
+  "school-chairs",
+  "stacking-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  }
+ ],
+ "sku": "CASTCHAIR450MS",
+ "price_min": 85.0,
+ "price_max": 85.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77670,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 85.0,
+   "compare_at_price": 89.0,
+   "sku": "CAST-450CH BL",
+   "image": "/assets/images/products/2025/07/cast-stacking-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 77671,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 85.0,
+   "compare_at_price": 89.0,
+   "sku": "CAST-450CH WH",
+   "image": "/assets/images/products/2025/12/cast-450ch-wh-2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-6-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-7-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-8-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-9-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-10-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-11-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-12-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-13-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-14-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-15-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-16-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/cast-stacking-chair-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/cast-stacking-chair-17-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Cast Stacking Chair - Stacking Chairs Melbourne",
+  "description": "The Cast Stacking Chair is both comfortable and dependable, boasts a 150kg weight rating and UV stabilization. Choose from black or white, sit back and relax!"
+ }
+}

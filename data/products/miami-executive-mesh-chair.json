@@ -1,0 +1,209 @@
+{
+ "id": 52308,
+ "handle": "miami-executive-mesh-chair",
+ "title": "Miami Executive Mesh Chair",
+ "type": "variable",
+ "body_html": "<h3><strong>Features</strong></h3>\n<p><strong>.</strong>Adjustable seat height<br>\n. Adjustable seat and back angle<br>\n. Adjustable seat depth (seat slider)<br>\n. Active Lumbar<br>\n. Adjustable arms<br>\n. Auto weight tensioning<br>\n. Optional adjustable headrest<br>\n. Synchron mechanism with 3 locking positions<br>\n. 650mm black nylon 5 star base<br>\n. Available in black only<br>\n. Minor assembly required<br>\n. Suitable for indoor use only<br>\n. 4 year warranty<br>\n. Weight limit is 120kg</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-20491",
+ "price_min": 322.0,
+ "price_max": 375.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 52346,
+   "title": "Low / No Send in Box",
+   "options": [
+    "Low",
+    "No Send in Box"
+   ],
+   "price": 322.0,
+   "compare_at_price": 346.0,
+   "sku": "ROF00-20492",
+   "image": "/assets/images/products/2025/02/MIAMI-L.webp",
+   "available": true
+  },
+  {
+   "id": 52347,
+   "title": "Low / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "Yes Pre Assemble"
+   ],
+   "price": 347.0,
+   "compare_at_price": 371.0,
+   "sku": "ROF00-20494",
+   "image": "/assets/images/products/2025/02/MIAMI-L.webp",
+   "available": true
+  },
+  {
+   "id": 52348,
+   "title": "High / No Send in Box",
+   "options": [
+    "High",
+    "No Send in Box"
+   ],
+   "price": 350.0,
+   "compare_at_price": 377.0,
+   "sku": "ROF00-20496",
+   "image": "/assets/images/products/2025/02/MIAMI-H.webp",
+   "available": true
+  },
+  {
+   "id": 52349,
+   "title": "High / Yes Pre Assemble",
+   "options": [
+    "High",
+    "Yes Pre Assemble"
+   ],
+   "price": 375.0,
+   "compare_at_price": 402.0,
+   "sku": "ROF00-20498",
+   "image": "/assets/images/products/2025/02/MIAMI-H.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/economic-chairs-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/economic-chairs-3-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-3-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/177-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/177-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-4-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-5-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-6-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-7-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-8-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/184-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/184-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-10-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-11-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-12-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-13-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-14-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-15-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-16-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/miami-executive-mesh-chair-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/miami-executive-mesh-chair-17-300x300.png-300.webp",
+   "alt": "miami executive mesh chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Executive Mesh Chair Melbourne – Seat Slider, Auto Tension",
+  "description": "The Miami Mesh Chair is $346.00–$427.00. Features active lumbar, auto tension, seat slider, and synchro mechanism. Backed by a 4-year warranty. Fast delivery. In stock."
+ }
+}

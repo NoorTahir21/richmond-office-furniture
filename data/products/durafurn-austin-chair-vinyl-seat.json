@@ -1,0 +1,104 @@
+{
+ "id": 81079,
+ "handle": "durafurn-austin-chair-vinyl-seat",
+ "title": "Durafurn Austin Chair – Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Austin Chair with Vinyl Seat combines sleek design and durability, featuring a steel frame with a wood finish and a black PU vinyl seat, perfect for high-traffic commercial spaces like pubs and cafes. With a 3-year commercial warranty and versatile styling, this chair offers comfort, easy maintenance, and long-lasting strength for any hospitality setting.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nOverall size: W50xD55xH45/84cm<br>\nSteel Leg with wood finish<br>\nPly Back &amp; Uph Seat<br>\n3 Year commercial Warranty<br>\nSWL: 150kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 222.0,
+ "price_max": 222.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Back Rest",
+   "values": [
+    "Natural Back Rest",
+    "Wenge Back Rest"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81082,
+   "title": "Natural Back Rest",
+   "options": [
+    "Natural Back Rest"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-13948-564",
+   "image": "/assets/images/products/2026/02/natural-back-rest.webp",
+   "available": true
+  },
+  {
+   "id": 81083,
+   "title": "Wenge Back Rest",
+   "options": [
+    "Wenge Back Rest"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-13948-246",
+   "image": "/assets/images/products/2026/02/wenge-back-rest.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/natural-back-rest.webp",
+   "thumb": "/assets/images/products/2026/02/natural-back-rest-300x300.webp-300.webp",
+   "alt": "durafurn austin chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2026/02/natural-back-rest.webp",
+   "thumb": "/assets/images/products/2026/02/natural-back-rest-300x300.webp-300.webp",
+   "alt": "durafurn austin chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2026/02/wenge-back-rest.webp",
+   "thumb": "/assets/images/products/2026/02/wenge-back-rest-300x300.webp-300.webp",
+   "alt": "durafurn austin chair vinyl seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Austin Chair - Vinyl Seat | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Austin Chair with Vinyl Seat, features a steel frame with a wood finish. This chair offers long-lasting strength for any hospitality setting."
+ }
+}

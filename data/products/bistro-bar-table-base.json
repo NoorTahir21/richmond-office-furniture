@@ -1,0 +1,94 @@
+{
+ "id": 38543,
+ "handle": "bistro-bar-table-base",
+ "title": "Bistro Bar Table Base",
+ "type": "simple",
+ "body_html": "<p>The Bistro Bar Table Base by Durafurn combines durability and elegance, featuring cast iron top plates and bases for stability in indoor commercial settings. With adjustable feet and a sleek black finish, it offers easy assembly and stylish support for tabletops up to 700x700mm square, making it an ideal choice for bars, restaurants, and cafes.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Top Plates: Cast iron top plates with 8 fastening points</li>\n<li>Poles: 60DIA Iron poles</li>\n<li>Bases: Cast Iron bases</li>\n<li>Stock In: Black finish</li>\n<li>4 x adjustable Feet</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Replaceable feet</li>\n<li>Standard height: 720H</li>\n<li>Unit Weight: 11kg</li>\n<li>Maximum Suitable Table Top Size: 800x800mm square &#8211; 15kg</li>\n<li>Made in China</li>\n</ul>\n<div></div>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "hospitality-furniture",
+  "table-bases",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-43949",
+ "price_min": 210.0,
+ "price_max": 210.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Amount",
+   "values": [
+    "Set of 2",
+    "Set of 3"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Bistro-BAR-Table-Base-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bistro-BAR-Table-Base-510x510-1-300.webp",
+   "alt": "Bistro-BAR-Table-Base-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_dd67277e-8863-4a19-9a56-c3af00b230ff.webp",
+   "thumb": "/assets/images/products/2025/02/2_dd67277e-8863-4a19-9a56-c3af00b230ff-300.webp",
+   "alt": "2_dd67277e-8863-4a19-9a56-c3af00b230ff.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_9c177ba5-e7af-4c27-a7c1-0d432fc40ff2.webp",
+   "thumb": "/assets/images/products/2025/02/3_9c177ba5-e7af-4c27-a7c1-0d432fc40ff2-300.webp",
+   "alt": "3_9c177ba5-e7af-4c27-a7c1-0d432fc40ff2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_e46ff503-8c94-45f3-8d27-641753d8101e.webp",
+   "thumb": "/assets/images/products/2025/02/4_e46ff503-8c94-45f3-8d27-641753d8101e-300.webp",
+   "alt": "4_e46ff503-8c94-45f3-8d27-641753d8101e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bistro-Table-Square-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bistro-Table-Square-510x510-1-300.webp",
+   "alt": "Bistro-Table-Square-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bistro-Table-Round-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Bistro-Table-Round-510x510-1-300.webp",
+   "alt": "Bistro-Table-Round-510×510-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bistro Bar Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "id": 86103,
+ "handle": "durafurn-austin-barstool-ply-seat",
+ "title": "Durafurn Austin Barstool – Ply Seat",
+ "type": "variable",
+ "body_html": "<p>The Austin Barstool from Durafurn effortlessly blends contemporary style with commercial-grade durability, making it an ideal choice for furniture resellers and drop-shippers targeting the hospitality industry. Featuring a sturdy steel frame with a sleek wood finish, this barstool offers a modern look that fits seamlessly into any bar, cafe, or resort setting. Its ergonomic design, with a comfortable ply back and upholstered seat, ensures your customers can enjoy both style and comfort for hours, whether they&#8217;re seated at a bar, high-top table, or counter.</p>\n<p>Measuring at a perfect height of 75/110cm with an overall size of W50xD55xH75/110cm, the Austin Barstool suits a variety of spaces, from intimate cocktail bars to bustling resort lounges. Its durable construction is designed to withstand the wear and tear of daily commercial use, making it an ideal investment for businesses that demand both style and longevity. Plus, with a 3-year commercial warranty, your customers can trust in its lasting performance and exceptional quality.</p>\n<p>Whether outfitting a pub, resort, or upscale café, the Austin Barstool is a versatile addition that complements any modern or industrial interior. The black upholstered seat provides a sophisticated touch, while the plywood backrest adds a natural element to its overall design. Plus, with a range of customisation options, you can offer your clients a barstool that aligns with their unique aesthetic and functional needs.</p>\n<p>Built for indoor commercial use and engineered for longevity, the Austin Barstool is not only a practical seating solution but also a statement piece. Resellers and drop-shippers will appreciate the ease with which this product can fit into various environments, offering their clients a high-quality, customisable seating option for their business.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nOverall size: W500xD555xH1100<br>\nSeat Height: 750mm<br>\nSteel Leg with wood finish<br>\nPly Back &amp; Seat<br>\n3 Year commercial Warranty<br>\nSWL: 150kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "",
+ "price_min": 256.0,
+ "price_max": 256.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Natural",
+    "Wenge"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 86107,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-13950-564",
+   "image": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 86108,
+   "title": "Wenge",
+   "options": [
+    "Wenge"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-13950-246",
+   "image": "/assets/images/products/2026/09/austin-barstool-ply-seat-wenge-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-300x300.png-300.webp",
+   "alt": "durafurn austin barstool ply seat"
+  },
+  {
+   "src": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-2-300x300.png-300.webp",
+   "alt": "durafurn austin barstool ply seat"
+  },
+  {
+   "src": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/09/durafurn-austin-barstool-–-ply-seat-3-300x300.png-300.webp",
+   "alt": "durafurn austin barstool ply seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Austin Barstool - Ply Seat - Hospitality Furniture Melbourne",
+  "description": "The Durafurn Austin Barstool combines sleek steel legs with a wood finish and a comfortable, wenge ply seat. An ideal choice for the hospitality industry."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": 68026,
+ "handle": "cube-bar-table",
+ "title": "Cube Bar Table",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Aluminium with polyproplene top<br>\nColours: Anthracite<br>\nOrigin: Italy<br>\nWarranty: 24 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 800 mm<br>\nHeight: 1070 mm<br>\nDepth: 800 mm<br>\nWeight: 15.5 kg</p>\n<p><strong>Other Information</strong><br>\nManufactured by Nardi, Italy<br>\nSturdy, functional outdoor bar table<br>\nPowdercoat aluminium legs<br>\nAdjustable foot glides<br>\nSupplied in KD form<br>\nOther colours available via indent<br>\nCatas tested</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-41427",
+ "price_min": 534.0,
+ "price_max": 534.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68052,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 534.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41428",
+   "image": "/assets/images/products/2025/02/KBTCU80AN.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KBTCU80AN.webp",
+   "thumb": "/assets/images/products/2025/02/KBTCU80AN-300.webp",
+   "alt": "KBTCU80AN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KBTCU80AN02.webp",
+   "thumb": "/assets/images/products/2025/02/KBTCU80AN02-300.webp",
+   "alt": "KBTCU80AN02.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cube Bar Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": 38450,
+ "handle": "accra-table-base",
+ "title": "Accra Table Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Cast Iron</p>\n<p>Colours: Black textured</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 470 mm</p>\n<p>Height: 730 mm</p>\n<p>Depth: 470 mm</p>\n<p>Weight: 11.9 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Cast iron spider 460 x 460 x 7mm</p>\n<p>Column D76mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to SQ800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43771",
+ "price_min": 111.0,
+ "price_max": 111.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_8c14b6c8-d33d-4fe8-a1cf-6f9512f2dbdb.webp",
+   "thumb": "/assets/images/products/2025/02/1_8c14b6c8-d33d-4fe8-a1cf-6f9512f2dbdb-300.webp",
+   "alt": "1_8c14b6c8-d33d-4fe8-a1cf-6f9512f2dbdb.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_6c180aee-0f7a-4d03-863e-76cd9cf5bc58.webp",
+   "thumb": "/assets/images/products/2025/02/2_6c180aee-0f7a-4d03-863e-76cd9cf5bc58-300.webp",
+   "alt": "2_6c180aee-0f7a-4d03-863e-76cd9cf5bc58.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_ce5bf351-54ac-4cf9-b817-8c4ea93ad035.webp",
+   "thumb": "/assets/images/products/2025/02/3_ce5bf351-54ac-4cf9-b817-8c4ea93ad035-300.webp",
+   "alt": "3_ce5bf351-54ac-4cf9-b817-8c4ea93ad035.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_72f40ab7-40e6-495d-82d1-e3a6f2951c6b.webp",
+   "thumb": "/assets/images/products/2025/02/4_72f40ab7-40e6-495d-82d1-e3a6f2951c6b-300.webp",
+   "alt": "4_72f40ab7-40e6-495d-82d1-e3a6f2951c6b.jpg"
+  }
+ ],
+ "dimensions": "470 × 730 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Accra Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

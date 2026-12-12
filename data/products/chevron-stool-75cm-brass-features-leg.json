@@ -1,0 +1,123 @@
+{
+ "id": 68554,
+ "handle": "chevron-stool-75cm-brass-features-leg",
+ "title": "Chevron Stool 75cm Brass Features Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colour: Black brass caps</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 560 mm</p>\n<p>Height: 1140 mm</p>\n<p>Depth: 600 mm</p>\n<p>Seat Height: 750 mm</p>\n<p>Foot Rail Height: 310 mm</p>\n<p>Weight: 12.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Reinforced welds top cross bars</p>\n<p>Foot rail in stainless steel brass electroplate</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-41943",
+ "price_min": 390.0,
+ "price_max": 420.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Basalt & Black Vinyl",
+    "Eastwood Tan",
+    "Regis Charcoal",
+    "Regis Navy"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81851,
+   "title": "Basalt & Black Vinyl",
+   "options": [
+    "Basalt & Black Vinyl"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41943",
+   "image": "/assets/images/products/2025/02/chevronstoolbasalt-.webp",
+   "available": true
+  },
+  {
+   "id": 81852,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41943",
+   "image": "/assets/images/products/2025/02/kstch75mebkbrfta.webp",
+   "available": true
+  },
+  {
+   "id": 68580,
+   "title": "Regis Charcoal",
+   "options": [
+    "Regis Charcoal"
+   ],
+   "price": 390.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41944",
+   "image": "/assets/images/products/2025/02/Chevronstoolbrasscharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 68581,
+   "title": "Regis Navy",
+   "options": [
+    "Regis Navy"
+   ],
+   "price": 390.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41946",
+   "image": "/assets/images/products/2025/02/Chevronstoolbrassnavy.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Chevronstoolbrasscharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/Chevronstoolbrasscharcoal-300.webp",
+   "alt": "Chevronstoolbrasscharcoal.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Chevronstoolbrassnavy.webp",
+   "thumb": "/assets/images/products/2025/02/Chevronstoolbrassnavy-300.webp",
+   "alt": "Chevronstoolbrassnavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kstch75mebkbrfta.webp",
+   "thumb": "/assets/images/products/2025/02/kstch75mebkbrfta-300x300.png-300.webp",
+   "alt": "chevron stool 75cm brass features leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/chevronstoolbasalt-.webp",
+   "thumb": "/assets/images/products/2025/02/chevronstoolbasalt--300.webp",
+   "alt": "chevron stool 75cm brass features leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chevron Stool 75cm Brass Features Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

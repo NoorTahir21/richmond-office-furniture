@@ -1,0 +1,1041 @@
+{
+ "id": 85228,
+ "handle": "rapid-worker-corner-workstation",
+ "title": "Rapid Worker Corner Workstation",
+ "type": "variable",
+ "body_html": "<p>Rapid Worker Corner Workstation offers a generous working space to help you through your workday. Made from durable E1 Enviroboard melamine material, this desk offers amazing longevity and sturdiness, backed by a 5 year warranty. The Rapid Worker Corner Workstation includes a cable entry hole, generous leg space and many size options. With a huge selection of sizes and plenty of handy optional extras, you can easily create the optimal workstation!</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Reversable Corner Workstation &#8211; Right Hand or Left Hand set up</li>\n<li>Durable 25mm E1 grade melamine top</li>\n<li>18mm Ironstone base</li>\n<li>Side bolts for additional rigidity</li>\n<li>Cable entry hole</li>\n<li>Generous leg space</li>\n<li>Quality Beech, Natural Oak, or Natural White finishes paired with Ironstone Grey base</li>\n<li>Height: 730mm</li>\n<li>Range of width and depth sizes available</li>\n<li>5 year warranty</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "l-shaped-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "RAPIDWORKERCWS",
+ "price_min": 349.0,
+ "price_max": 429.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mm W x 1200mm W x 600mm D",
+    "1200mm W x 1500mm W x 600mm D",
+    "1200mm W x 1800mm W x 600mm D",
+    "1200mm W x 2100mm W x 600mm D",
+    "1500mm W x 1500mm W x 600mm D",
+    "1800mm W x 1500mm W x 600mm D",
+    "1800mm W x 1800m W x 750mm D",
+    "1800mm W x 1800mm W x 600mm D",
+    "2100mm W x 1500mm W x 600mm D",
+    "2100mm W x 1800mm W x 600mm D",
+    "2100mm W x 2100mm W x 600mm D"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Beech & Ironstone",
+    "Natural Oak & Ironstone",
+    "Natural White & Ironstone"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 85229,
+   "title": "1200mm W x 1200mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1200mm W x 1200mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1212 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1212-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85230,
+   "title": "1200mm W x 1200mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1200mm W x 1200mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1212 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1212-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85231,
+   "title": "1200mm W x 1200mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1200mm W x 1200mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1212 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1212-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85232,
+   "title": "1200mm W x 1500mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1200mm W x 1500mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 358.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1215 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1215-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85233,
+   "title": "1200mm W x 1500mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1200mm W x 1500mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 358.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1215 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1215-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85234,
+   "title": "1200mm W x 1500mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1200mm W x 1500mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 358.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1215 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1215-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85235,
+   "title": "1200mm W x 1800mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1200mm W x 1800mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1218 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1218-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85236,
+   "title": "1200mm W x 1800mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1200mm W x 1800mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1218 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1218-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85237,
+   "title": "1200mm W x 1800mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1200mm W x 1800mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1218 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1218-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85238,
+   "title": "1200mm W x 2100mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1200mm W x 2100mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 389.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1221 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1221-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85239,
+   "title": "1200mm W x 2100mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1200mm W x 2100mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 389.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1221 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1221-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85240,
+   "title": "1200mm W x 2100mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1200mm W x 2100mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 389.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1221 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1221-nw_i-1.webp",
+   "available": true
+  },
+  {
+   "id": 85241,
+   "title": "1500mm W x 1500mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1500mm W x 1500mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1515 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1515-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85242,
+   "title": "1500mm W x 1500mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1500mm W x 1500mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1515 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1515-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85243,
+   "title": "1500mm W x 1500mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1500mm W x 1500mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1515 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1515-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85244,
+   "title": "1800mm W x 1500mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1800mm W x 1500mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 376.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1815 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1518-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85245,
+   "title": "1800mm W x 1500mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1800mm W x 1500mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 376.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1815 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1815-no_i-3.webp",
+   "available": true
+  },
+  {
+   "id": 85246,
+   "title": "1800mm W x 1500mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1800mm W x 1500mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 376.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1815 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1815-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85247,
+   "title": "1800mm W x 1800m W x 750mm D / Beech & Ironstone",
+   "options": [
+    "1800mm W x 1800m W x 750mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "CCW1875 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1818-b_i-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 85250,
+   "title": "1800mm W x 1800mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "1800mm W x 1800mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1818 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1818-b_i-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 85251,
+   "title": "1800mm W x 1800mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "1800mm W x 1800mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1818 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws1818-no_i-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 85252,
+   "title": "1800mm W x 1800mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "1800mm W x 1800mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "RWCWS1818 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws1818-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85253,
+   "title": "2100mm W x 1500mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "2100mm W x 1500mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2115 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1518-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85254,
+   "title": "2100mm W x 1500mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "2100mm W x 1500mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2115 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws2115-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85255,
+   "title": "2100mm W x 1500mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "2100mm W x 1500mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2115 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws2115-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85256,
+   "title": "2100mm W x 1800mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "2100mm W x 1800mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 407.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2118 B/I",
+   "image": "/assets/images/products/2026/07/rwcws1821-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85257,
+   "title": "2100mm W x 1800mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "2100mm W x 1800mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 407.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2118 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws2118-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85258,
+   "title": "2100mm W x 1800mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "2100mm W x 1800mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 407.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2118 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws2118-nw_i.webp",
+   "available": true
+  },
+  {
+   "id": 85259,
+   "title": "2100mm W x 2100mm W x 600mm D / Beech & Ironstone",
+   "options": [
+    "2100mm W x 2100mm W x 600mm D",
+    "Beech & Ironstone"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2121 B/I",
+   "image": "/assets/images/products/2026/07/rwcws2121-b_i.webp",
+   "available": true
+  },
+  {
+   "id": 85260,
+   "title": "2100mm W x 2100mm W x 600mm D / Natural Oak & Ironstone",
+   "options": [
+    "2100mm W x 2100mm W x 600mm D",
+    "Natural Oak & Ironstone"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2121 NO/I",
+   "image": "/assets/images/products/2026/07/rwcws2121-no_i.webp",
+   "available": true
+  },
+  {
+   "id": 85261,
+   "title": "2100mm W x 2100mm W x 600mm D / Natural White & Ironstone",
+   "options": [
+    "2100mm W x 2100mm W x 600mm D",
+    "Natural White & Ironstone"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "RWCWS2121 NW/I",
+   "image": "/assets/images/products/2026/07/rwcws2121-nw_i-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/07/ccw1875-no_i-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/ccw1875-no_i-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i-3-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-3-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i-2-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-2-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-nw_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-nw_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-nw_i-3-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-nw_i-3-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-no_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-no_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-nw_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-nw_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2121-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2121-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2118-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2118-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-no_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-no_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-no_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-no_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-no_i-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-no_i-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-nw_i-hutch-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-nw_i-hutch-3-300x300.png-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-nw_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-nw_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1821-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1821-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws2115-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws2115-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-no_i-chob18n-no_i-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-no_i-chob18n-no_i-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-b_i-2-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-b_i-2-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-b_i-chob18n-b_i-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-b_i-chob18n-b_i-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1818-b_i-cdkp3d-b_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1818-b_i-cdkp3d-b_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-no_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-no_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515.1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515.1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515.3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515.3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515.4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515.4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515.5.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515.5-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515.6.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515.6-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515.8.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515.8-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1518-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1518-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1815-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1815-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-no_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-no_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1515-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1515-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-nw_i-5.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-nw_i-5-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-no_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-no_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-no_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-no_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-no_i-5.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-no_i-5-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-nw_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-nw_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1221-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1221-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1218-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1218-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1212-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1212-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1212-nw_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1212-nw_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-no_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-no_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-nw_i-2.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-nw_i-2-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-nw_i-3.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-nw_i-3-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1215-nw_i-4.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1215-nw_i-4-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1212-nw_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1212-nw_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1212-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1212-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1212-no_i-1.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1212-no_i-1-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/rwcws1212-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/rwcws1212-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/ccw1875-no_i-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/ccw1875-no_i-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/ccw1875-b_i-scaled.webp",
+   "thumb": "/assets/images/products/2026/07/ccw1875-b_i-scaled-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/ccw96-nw_i-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/07/ccw96-nw_i-300x300.png-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/ccw96-no_i.webp",
+   "thumb": "/assets/images/products/2026/07/ccw96-no_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/07/ccw96-b_i.webp",
+   "thumb": "/assets/images/products/2026/07/ccw96-b_i-300.webp",
+   "alt": "rapid worker corner workstation"
+  }
+ ],
+ "dimensions": "1800 × 1800 × 730 mm",
+ "weight": "90 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Rapid Worker Corner Workstation - Corner Desks Melbourne",
+  "description": "Rapid Worker Corner Workstation offers a generous working space to help you through your workday. Backed by a 5 year warranty."
+ }
+}

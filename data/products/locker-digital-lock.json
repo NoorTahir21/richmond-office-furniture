@@ -1,0 +1,85 @@
+{
+ "id": 66173,
+ "handle": "locker-digital-lock",
+ "title": "Locker Digital Lock",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Forget about lost keys and fit a digital lock to steel or melamine lockers. With public or private lock programming via a digital keypad.</p>\n<p>Digital keypad with code lock, backed by a 1 year warranty. (Batteries not include).</p>\n<p><a href=\"https://rapidline.com.au/product/rapidline-digital-lock/?print-products=pdf\" title=\"Rapidline Digital Lock\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "melamine-laminate-lockers",
+  "metal-lockers",
+  "other",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "melamine-laminate-lockers",
+   "title": "Melamine & Laminate Lockers",
+   "url": "/product-category/other/melamine-laminate-lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-39615",
+ "price_min": 69.0,
+ "price_max": 69.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Digital-Lock-copy.webp",
+   "thumb": "/assets/images/products/2025/02/Digital-Lock-copy-300.webp",
+   "alt": "Digital-Lock-copy.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GUUB-1024x819-1.webp",
+   "thumb": "/assets/images/products/2025/02/GUUB-1024x819-1-300.webp",
+   "alt": "GUUB-1024×819-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Locker Digital Lock | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

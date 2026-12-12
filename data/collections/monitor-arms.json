@@ -1,0 +1,19 @@
+{
+ "handle": "monitor-arms",
+ "title": "Monitor Arms",
+ "url": "/product-category/desks/monitor-arms/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/monitor-arms-2-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Monitor Arms - Richmond Office Furniture",
+  "description": "Shop Monitor Arms at Richmond Office Furniture. Browse a wide range of Monitor Arms for all your office needs. Quality, style, and great prices."
+ }
+}

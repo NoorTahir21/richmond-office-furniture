@@ -1,0 +1,179 @@
+{
+ "id": 39372,
+ "handle": "go-lateral-filing-cabinets",
+ "title": "GO Lateral Filing Cabinets",
+ "type": "variable",
+ "body_html": "<div>\n<p><strong>Product Features</strong></p>\n</div>\n<div>\n<p>Go Lateral filing cabinets allow 2 rows of Foolscap files per drawer and fit seamlessly into a workstation layout.</p>\n<p>With a riveted construction, anti tilt locking, heavy duty ball bearing runners and backed by a 10 year warranty</p>\n<p><a href=\"https://rapidline.com.au/product/go-lateral-filing-cabinet/?print-products=pdf\" title=\"GO Lateral Filing Cabinet\">Download Brochure</a></p>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "filing-cabinets",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "filing-cabinets",
+   "title": "Filing Cabinets",
+   "url": "/product-category/storage/filing-cabinets/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44635",
+ "price_min": 592.0,
+ "price_max": 890.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "2 Drawer",
+    "3 Drawer",
+    "4 Drawer"
+   ]
+  },
+  {
+   "name": "Color",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39404,
+   "title": "2 Drawer / White",
+   "options": [
+    "2 Drawer",
+    "White"
+   ],
+   "price": 592.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44636",
+   "image": "/assets/images/products/2025/02/GLF2-WC-4.webp",
+   "available": true
+  },
+  {
+   "id": 39405,
+   "title": "3 Drawer / White",
+   "options": [
+    "3 Drawer",
+    "White"
+   ],
+   "price": 741.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44638",
+   "image": "/assets/images/products/2025/02/GLF3-WC-1-680x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39406,
+   "title": "4 Drawer / White",
+   "options": [
+    "4 Drawer",
+    "White"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44640",
+   "image": "/assets/images/products/2025/02/GLF4-WC-1-680x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39407,
+   "title": "2 Drawer / Black",
+   "options": [
+    "2 Drawer",
+    "Black"
+   ],
+   "price": 592.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44642",
+   "image": "/assets/images/products/2025/02/GLF2-BL-5-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39408,
+   "title": "3 Drawer / Black",
+   "options": [
+    "3 Drawer",
+    "Black"
+   ],
+   "price": 741.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44644",
+   "image": "/assets/images/products/2025/02/GLF3-BL-2-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39409,
+   "title": "4 Drawer / Black",
+   "options": [
+    "4 Drawer",
+    "Black"
+   ],
+   "price": 890.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44646",
+   "image": "/assets/images/products/2025/02/GLF4-BL-1-1024x1024-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GLF2-WC-4.webp",
+   "thumb": "/assets/images/products/2025/02/GLF2-WC-4-300.webp",
+   "alt": "GLF2-WC-4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF3-WC-1-680x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GLF3-WC-1-680x1024-1-300.webp",
+   "alt": "GLF3-WC-1-680×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF4-WC-1-680x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GLF4-WC-1-680x1024-1-300.webp",
+   "alt": "GLF4-WC-1-680×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF2-WC-OPEN-copy-1024x683-1.webp",
+   "thumb": "/assets/images/products/2025/02/GLF2-WC-OPEN-copy-1024x683-1-300.webp",
+   "alt": "GLF2-WC-OPEN-copy-1024×683-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF2-BL-5-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GLF2-BL-5-1024x1024-1-300x300.png-300.webp",
+   "alt": "GLF2-BL-5-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF3-BL-2-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GLF3-BL-2-1024x1024-1-300x300.png-300.webp",
+   "alt": "GLF3-BL-2-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF4-BL-1-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GLF4-BL-1-1024x1024-1-300x300.png-300.webp",
+   "alt": "GLF4-BL-1-1024×1024-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GLF3-BL-3-1024x1024-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/GLF3-BL-3-1024x1024-1-300x300.png-300.webp",
+   "alt": "GLF3-BL-3-1024×1024-1.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Lateral Filing Cabinets | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

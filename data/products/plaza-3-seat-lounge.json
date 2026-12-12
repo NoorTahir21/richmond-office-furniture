@@ -1,0 +1,72 @@
+{
+ "id": 68280,
+ "handle": "plaza-3-seat-lounge",
+ "title": "Plaza 3 Seat Lounge",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Plaza 3 seat lounge is made of solid wood frame with stainless steel legs &amp; metal spring seat support giving a quality made lounge for your reception area.</p>\n<p><strong>Plaza Features</strong></p>\n<ul>\n<li>Solid hardwood frame</li>\n<li>Stainless steel feet</li>\n<li>Zig zag steel spring</li>\n<li>Webbed base</li>\n<li>Pocket spring seat</li>\n<li>Loose cushions upholstered both sides</li>\n<li>Suitable for indoor use only</li>\n<li>Available in single, double or triple seat options</li>\n<li>Available in black PU only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 130kg per seat</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "3-seater-lounges",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "3-seater-lounges",
+   "title": "3 Seater Lounges",
+   "url": "/product-category/sofas-lounges/3-seater-lounges/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-41671",
+ "price_min": 1190.0,
+ "price_max": 1190.0,
+ "compare_at_price": 1281.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PL-3S_196e7b87-7955-435e-a1de-074062bf3fb5.webp",
+   "thumb": "/assets/images/products/2025/02/PL-3S_196e7b87-7955-435e-a1de-074062bf3fb5-300.webp",
+   "alt": "PL-3S_196e7b87-7955-435e-a1de-074062bf3fb5.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PL-Group_eb9a6565-9df0-4e13-be63-8e849ba13043.webp",
+   "thumb": "/assets/images/products/2025/02/PL-Group_eb9a6565-9df0-4e13-be63-8e849ba13043-300.webp",
+   "alt": "PL-Group_eb9a6565-9df0-4e13-be63-8e849ba13043.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PL-3S_with_dimension_e2863fbf-73d5-42f5-95e5-8f19cd5711c8.webp",
+   "thumb": "/assets/images/products/2025/02/PL-3S_with_dimension_e2863fbf-73d5-42f5-95e5-8f19cd5711c8-300.webp",
+   "alt": "PL-3S_with_dimension_e2863fbf-73d5-42f5-95e5-8f19cd5711c8.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Plaza 3 Seat Lounge | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

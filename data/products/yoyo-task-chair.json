@@ -1,0 +1,105 @@
+{
+ "id": 62228,
+ "handle": "yoyo-task-chair",
+ "title": "Yoyo Task Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The YOYO chair has a moulded foam seat and back and nylon base with castors which ensure user comfort and easy mobility.</p>\n<p>Its innovative design and clear simple style make it the perfect addition to the modern office environment.</p>\n<p>Back by a 10-year warranty.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li class=\"p1\">Height adjustable swivel chair</li>\n<li class=\"p1\">Backrest &amp; Seat Made With Molded Foam</li>\n<li class=\"p1\">Dark Grey Fabric Finish</li>\n<li class=\"p1\">Wire-Control Height Adjustable Mechanism</li>\n<li class=\"p1\">Black Nylon 5 Star Base With Top Grip treads</li>\n<li class=\"p1\">Castors</li>\n<li>Curved, ratchet backrest</li>\n<li>Greenguard Gold &amp; BIFMA Certified</li>\n<li>Overall size: 600mm W x 600mm D x 730-820mm H</li>\n<li>Weight rating of 110kgs</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_yoyo_chair.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_yoyo_range_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/yoyo-task-chair/?print-products=pdf\" title=\"Spec Sheets\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "lab-chairs-stools",
+  "school-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "lab-chairs-stools",
+   "title": "Lab Chairs & Stools",
+   "url": "/product-category/chairs/lab-chairs-stools/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-34613",
+ "price_min": 265.0,
+ "price_max": 285.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62265,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 265.0,
+   "compare_at_price": 275.0,
+   "sku": "ROF00-34614",
+   "image": "/assets/images/products/2025/02/yoyo-task-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62266,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 285.0,
+   "compare_at_price": 295.0,
+   "sku": "ROF00-34616",
+   "image": "/assets/images/products/2025/02/yoyo-task-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/yoyo-task-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/yoyo-task-chair-300x300.png-300.webp",
+   "alt": "yoyo task chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/school-chair--800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/school-chair--300x300.png-300.webp",
+   "alt": "yoyo task chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Yoyo Task Chair - Office Chairs Melbourne",
+  "description": "The YOYO Task chair has a moulded foam seat and back and nylon base with castors which ensure user comfort and easy mobility."
+ }
+}

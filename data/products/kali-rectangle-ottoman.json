@@ -1,0 +1,114 @@
+{
+ "id": 79100,
+ "handle": "kali-rectangle-ottoman",
+ "title": "Kali Rectangle Ottoman",
+ "type": "variable",
+ "body_html": "<p>The Kali Rectangular Ottoman is the perfect addition for any space craving comfort and versatility. Available in your choice of two sophisticated fabrics, this ottoman offers a generous size and adjustable leveling feet for stability on any surface. Rest your feet, add an extra seat, or use it as a stylish centerpiece – the possibilities are endless! Plus, enjoy peace of mind with a 5-year warranty.</p>\n<p>Product Fewatures</p>\n<p>Kali Rectangular Ottoman – Charcoal 457<br>\n900mm W x 450mm D x 450mm H<br>\nChoice Of Charcoal 457 Or Stone 102 Fabric Upholstery<br>\n150mm Radius Corners<br>\nAdjustable Leveling Feet<br>\nFabric Details –<br>\nComposition: 97% Polyester, 3% Nylon<br>\nColour Fastness To Wash(Discoloration): =4.0<br>\nColour Fastness To Wash(Staining): =3-4<br>\nColour Fastness To Light: =4.0<br>\nColour Fastness To Rubbing: Dry=4.0 Wet=3-4<br>\nPilling: 4.0@(5000rubs)<br>\nMartindale Test: &gt;40000rubs<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ottomans",
+  "ottomans-sofas-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ottomans",
+   "title": "Ottomans",
+   "url": "/product-category/chairs/ottomans/"
+  },
+  {
+   "handle": "ottomans-sofas-lounges",
+   "title": "Ottomans",
+   "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "KALIRECTMS",
+ "price_min": 290.0,
+ "price_max": 290.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Charcoal Fabric",
+    "Stone Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79111,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "KALI9045 C457",
+   "image": "/assets/images/products/2026/01/kali-ottoman-rectangle-charcoal-angle.webp",
+   "available": true
+  },
+  {
+   "id": 79112,
+   "title": "Stone Fabric",
+   "options": [
+    "Stone Fabric"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "KALI9045 ST102",
+   "image": "/assets/images/products/2025/02/kali-rectangle-ottoman-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/kali-rectangle-ottoman-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-rectangle-ottoman-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-rectangle-ottoman-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-rectangle-ottoman-2-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-rectangle-ottoman-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-rectangle-ottoman-3-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-rectangle-ottoman-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-rectangle-ottoman-4-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kali-rectangle-ottoman-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/kali-rectangle-ottoman-5-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Kali Rectangle Ottoman - Office Furniture Melbourne",
+  "description": "The Kali Rectangular Ottoman is the perfect addition for any space craving comfort and versatility. Available in your choice of two sophisticated fabrics."
+ }
+}

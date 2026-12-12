@@ -1,0 +1,290 @@
+{
+ "id": 64908,
+ "handle": "albury-arm-chair-brass-tip-black-leg",
+ "title": "Albury Arm Chair Brass Tip Black Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black brass caps</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 570 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 490 mm</p>\n<p>Arm Height: 680 mm</p>\n<p>Weight: 11 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam seat</p>\n<p>Taper legs top D40mm, bottom D20mm</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-38221",
+ "price_min": 321.0,
+ "price_max": 347.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64958,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38222",
+   "image": "/assets/images/products/2025/02/KACALMEBKBRGST.webp",
+   "available": true
+  },
+  {
+   "id": 64959,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38224",
+   "image": "/assets/images/products/2025/02/KACALMEBKBRGSL.webp",
+   "available": true
+  },
+  {
+   "id": 64960,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38226",
+   "image": "/assets/images/products/2025/02/KACALMEBKBRGDE.webp",
+   "available": true
+  },
+  {
+   "id": 64961,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 326.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38228",
+   "image": "/assets/images/products/2025/02/KACALMEBKBRGNY.webp",
+   "available": true
+  },
+  {
+   "id": 64963,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38232",
+   "image": "/assets/images/products/2025/02/KACALMEBKBRFSL.webp",
+   "available": true
+  },
+  {
+   "id": 64965,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38236",
+   "image": "/assets/images/products/2025/02/Alburyarmchairbrasstiptan.webp",
+   "available": true
+  },
+  {
+   "id": 64966,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 321.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38238",
+   "image": "/assets/images/products/2025/02/KACALMEBKBRVBK.webp",
+   "available": true
+  },
+  {
+   "id": 81882,
+   "title": "Tan Vinyl",
+   "options": [
+    "Tan Vinyl"
+   ],
+   "price": 321.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38221",
+   "image": "/assets/images/products/2025/02/albury-armchair-tan-vinyl-brass-tip-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64967,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 321.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38240",
+   "image": "/assets/images/products/2025/02/Alburyarmchairbrasstipcharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 64968,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 321.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38242",
+   "image": "/assets/images/products/2025/02/Alburyarmchairbrasstipblue.webp",
+   "available": true
+  },
+  {
+   "id": 64969,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 347.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38244",
+   "image": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleSage.webp",
+   "available": true
+  },
+  {
+   "id": 64970,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 347.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38246",
+   "image": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleNavy.webp",
+   "available": true
+  },
+  {
+   "id": 64973,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 347.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38252",
+   "image": "/assets/images/products/2025/02/AlburyArmChairPelleTanBrassTipLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KACALMEBKBRGST.webp",
+   "thumb": "/assets/images/products/2025/02/KACALMEBKBRGST-300.webp",
+   "alt": "KACALMEBKBRGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-armchair-tan-vinyl-brass-tip-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-armchair-tan-vinyl-brass-tip-300.webp",
+   "alt": "albury arm chair brass tip black leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleOnyx.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleOnyx-300x300.png-300.webp",
+   "alt": "AlburyArmBrassTipBlackLegPelleOnyx.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALMEBKBRGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KACALMEBKBRGDE-300x300.png-300.webp",
+   "alt": "KACALMEBKBRGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALMEBKBRGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KACALMEBKBRGNY-300x300.png-300.webp",
+   "alt": "KACALMEBKBRGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALMEBKBRFSL.webp",
+   "thumb": "/assets/images/products/2025/02/KACALMEBKBRFSL-300x300.png-300.webp",
+   "alt": "KACALMEBKBRFSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyarmchairbrasstiptan.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyarmchairbrasstiptan-300x300.png-300.webp",
+   "alt": "Alburyarmchairbrasstiptan.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALMEBKBRVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KACALMEBKBRVBK-300.webp",
+   "alt": "KACALMEBKBRVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyarmchairbrasstipcharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyarmchairbrasstipcharcoal-300x300.png-300.webp",
+   "alt": "Alburyarmchairbrasstipcharcoal.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyarmchairbrasstipblue.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyarmchairbrasstipblue-300x300.png-300.webp",
+   "alt": "Alburyarmchairbrasstipblue.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleJava.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleJava-300x300.png-300.webp",
+   "alt": "AlburyArmBrassTipBlackLegPelleJava.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleNavy.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleNavy-300x300.png-300.webp",
+   "alt": "AlburyArmBrassTipBlackLegPelleNavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleSage.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmBrassTipBlackLegPelleSage-300x300.png-300.webp",
+   "alt": "AlburyArmBrassTipBlackLegPelleSage.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmChairPelleTanBrassTipLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmChairPelleTanBrassTipLeg-300x300.png-300.webp",
+   "alt": "AlburyArmChairPelleTanBrassTipLeg.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Arm Chair Brass Tip Black Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

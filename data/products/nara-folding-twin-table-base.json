@@ -1,0 +1,56 @@
+{
+ "id": 68341,
+ "handle": "nara-folding-twin-table-base",
+ "title": "Nara Folding Twin Table Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Aluminium powdercoated<br>\nColours: Anthracite<br>\nOrigin: CHINA<br>\nWarranty: 12 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 950 mm<br>\nHeight: 720 mm<br>\nDepth: 500 mm<br>\nWeight: 6.4 kg</p>\n<p><strong>Other Information</strong><br>\nCast aluminium spiders<br>\nAdjustable foot glides<br>\nCounterweights not applicable<br>\nSuggested top dimensions 1200mm x 800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-41749",
+ "price_min": 254.0,
+ "price_max": 254.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BTNAFO2WAN.webp",
+   "thumb": "/assets/images/products/2025/02/BTNAFO2WAN-300.webp",
+   "alt": "BTNAFO2WAN.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Nara Folding Twin Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

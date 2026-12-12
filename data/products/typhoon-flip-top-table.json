@@ -1,0 +1,182 @@
+{
+ "id": 37530,
+ "handle": "typhoon-flip-top-table",
+ "title": "Typhoon Flip Top Table",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Typhoon is a high quality flip top table is easy and safe to operate with a 2 hand handle mechanism to prevent accidental operation and locking castors.</p>\n<p>With a black frame and polished aluminium feet, backed by a 5 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/typhoon-flip-top-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_typhoon_flip_top_assembly_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "flip-top-tables",
+  "meeting-tables",
+  "mobile-tables",
+  "office-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "flip-top-tables",
+   "title": "Flip Top Tables",
+   "url": "/product-category/tables/flip-top-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "mobile-tables",
+   "title": "Mobile Tables",
+   "url": "/product-category/tables/mobile-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-42915",
+ "price_min": 496.0,
+ "price_max": 521.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 750mm",
+    "1800 x 750mm"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37539,
+   "title": "1500 x 750mm / Natural Oak",
+   "options": [
+    "1500 x 750mm",
+    "Natural Oak"
+   ],
+   "price": 496.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42916",
+   "image": "/assets/images/products/2025/02/TFT1875-NO-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 37540,
+   "title": "1500 x 750mm / White",
+   "options": [
+    "1500 x 750mm",
+    "White"
+   ],
+   "price": 496.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42918",
+   "image": "/assets/images/products/2025/02/TFT-W-1024x591-1.webp",
+   "available": true
+  },
+  {
+   "id": 37541,
+   "title": "1500 x 750mm / Beech",
+   "options": [
+    "1500 x 750mm",
+    "Beech"
+   ],
+   "price": 496.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42920",
+   "image": "/assets/images/products/2025/02/TFT-B-1024x591-1.webp",
+   "available": true
+  },
+  {
+   "id": 37542,
+   "title": "1800 x 750mm / Natural Oak",
+   "options": [
+    "1800 x 750mm",
+    "Natural Oak"
+   ],
+   "price": 521.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42922",
+   "image": "/assets/images/products/2025/02/TFT1875-NO-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 37543,
+   "title": "1800 x 750mm / White",
+   "options": [
+    "1800 x 750mm",
+    "White"
+   ],
+   "price": 521.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42924",
+   "image": "/assets/images/products/2025/02/TFT-W-1024x591-1.webp",
+   "available": true
+  },
+  {
+   "id": 37544,
+   "title": "1800 x 750mm / Beech",
+   "options": [
+    "1800 x 750mm",
+    "Beech"
+   ],
+   "price": 521.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42926",
+   "image": "/assets/images/products/2025/02/TFT-B-1024x591-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/TFT1875-NO-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/TFT1875-NO-1024x740-1-300.webp",
+   "alt": "TFT1875-NO-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TFT-W-1024x591-1.webp",
+   "thumb": "/assets/images/products/2025/02/TFT-W-1024x591-1-300.webp",
+   "alt": "TFT-W-1024×591-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TFT-B-1024x591-1.webp",
+   "thumb": "/assets/images/products/2025/02/TFT-B-1024x591-1-300.webp",
+   "alt": "TFT-B-1024×591-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TFT-B-2-1024x706-1.webp",
+   "thumb": "/assets/images/products/2025/02/TFT-B-2-1024x706-1-300.webp",
+   "alt": "TFT-B-2-1024×706-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TFT-B-3-1024x814-1.webp",
+   "thumb": "/assets/images/products/2025/02/TFT-B-3-1024x814-1-300.webp",
+   "alt": "TFT-B-3-1024×814-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Typhoon Flip Top Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

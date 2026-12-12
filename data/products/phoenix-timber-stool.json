@@ -1,0 +1,134 @@
+{
+ "id": 37403,
+ "handle": "phoenix-timber-stool",
+ "title": "Phoenix Timber Stool",
+ "type": "variable",
+ "body_html": "<p class=\"pdethd\"><span data-mce-fragment=\"1\">The Phoenix timber stool are modern in design and packed with comfort. They are made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Amercian oak</p>\n<p>Colours: Natural, Light walnut, Light Oak, Black</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 1130 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 750 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 8.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Seat thickness 15mm, back thickness 13mm</p>\n<p>Alum. footrail protector</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-42841",
+ "price_min": 416.0,
+ "price_max": 416.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77529,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42841",
+   "image": "/assets/images/products/2025/02/phoenix-timber-stool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 77527,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42841",
+   "image": "/assets/images/products/2025/12/phoenix-stool-light-oak-frame.webp",
+   "available": true
+  },
+  {
+   "id": 77528,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42841",
+   "image": "/assets/images/products/2025/12/phoenix-stool-light-walnut-frame.webp",
+   "available": true
+  },
+  {
+   "id": 77526,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42841",
+   "image": "/assets/images/products/2025/12/phoenix-stool-black-frame.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/phoenix-timber-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-timber-stool-300x300.png-300.webp",
+   "alt": "phoenix timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-timber-stool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-timber-stool-2-300x300.png-300.webp",
+   "alt": "phoenix timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-timber-stool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-timber-stool-3-300x300.png-300.webp",
+   "alt": "phoenix timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-timber-stool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-timber-stool-4-300x300.png-300.webp",
+   "alt": "phoenix timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-timber-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-timber-stool-5-300x300.png-300.webp",
+   "alt": "phoenix timber stool"
+  }
+ ],
+ "dimensions": "520 × 1130 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Phoenix Timber Stool | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

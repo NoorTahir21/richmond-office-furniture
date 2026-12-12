@@ -1,0 +1,130 @@
+{
+ "id": 60461,
+ "handle": "3-seat-california-tub-chair-with-cushion-and-miami-coffee-table",
+ "title": "3 Seat California Tub Chair with Cushion and Miami Coffee Table",
+ "type": "variable",
+ "body_html": "<p>Transform your outdoor space with our 3 Seat California Tub Chair and Miami coffee table package. Crafted in Europe by Siesta, these chairs boast sophistication and durability with UV-stabilized polypropylene reinforced with fibre glass, ensuring resistance to unravelling and rust. CATAS tested and backed by a 5-year warranty; they are perfect for indoor and outdoor commercial use.</p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5-year warranty<br>\nStocked In: Anthracite – Chocolate – White<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nPackage Includes 3 x California Armchairs with Seat Cushions and 1 x Miami Lounge Table<br>\nCALIFORNIA ARMCHAIR</p>\n<p>SWL:150kg<br>\nDimensions: 900H x 590D x 630W x 420 Seat Height<br>\nUnit weight: 10kg<br>\nReplaceable Feet<br>\nSupplied unassembled<br>\nSEAT CUSHION</p>\n<p>Stocked In: Beige<br>\nDimensions: 50H x 500D x 470W<br>\nUnit weight: 0.48kg<br>\nFabric: 100% Polyester<br>\nFoam: 100% Polyester Fibres<br>\n3 month warranty<br>\nSuitable for indoor &amp; shaded outdoor commercial application<br>\nMIAMI LOUNGE TABLE</p>\n<p>Dimensions: 450H x 530D x 920W<br>\nUnit weight: 4.6kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32525",
+ "price_min": 1050.0,
+ "price_max": 1050.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75291,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32525",
+   "image": "/assets/images/products/2025/02/california-tub-chair-cushion-darkgrey-front-side-1-1.webp",
+   "available": true
+  },
+  {
+   "id": 75292,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32525",
+   "image": "/assets/images/products/2025/02/california-tub-chair-cushion-brown-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75293,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32525",
+   "image": "/assets/images/products/2025/02/california-tub-chair-cushion-white-front-side-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/california-tub-chair-cushion-darkgrey-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/california-tub-chair-cushion-darkgrey-front-side-1-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/california-tub-chair-cushion-darkgrey-front-side-1-1.webp",
+   "thumb": "/assets/images/products/2025/02/california-tub-chair-cushion-darkgrey-front-side-1-1-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-darkgrey-front-side-3.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-darkgrey-front-side-3-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/california-tub-chair-cushion-brown-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/california-tub-chair-cushion-brown-front-side-1-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-brown-front-side-3.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-brown-front-side-3-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/california-tub-chair-cushion-white-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/california-tub-chair-cushion-white-front-side-1-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-white-front-side-3.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-miami-tequila-lounge-table-white-front-side-3-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/california-tub-chair-cushion-1.webp",
+   "thumb": "/assets/images/products/2025/02/california-tub-chair-cushion-1-300.webp",
+   "alt": "3 seat california tub chair with cushion and tequila coffee table"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop 3 Seat California Tub Chair with Cushion and Miami Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

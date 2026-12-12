@@ -1,0 +1,169 @@
+{
+ "id": 62172,
+ "handle": "eternity-coffee-table-900mm-round",
+ "title": "Eternity Coffee Table 900mm Round",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Description</strong></p>\n<p data-mce-fragment=\"1\">The eternity coffee table has a sleek and seamless design. The Table features a powdercoat Eternity frame in black or White Satin, promoting style and durability.</p>\n<p data-mce-fragment=\"1\">Comes in 3 different tops, including circle, square and rectangle, with five finishes to choose from.</p>\n<p data-mce-fragment=\"1\">Round and square tops come with a set of four legs, and the rectangular top comes with a full underframe with double support rails.</p>\n<p data-mce-fragment=\"1\">Backed by a 5-year warranty.</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">E0 Enviroboard Melamine Table Top</li>\n<li data-mce-fragment=\"1\">2mm Steel Gauge Leg Set</li>\n<li data-mce-fragment=\"1\">Adjustable Levelling Feet</li>\n<li data-mce-fragment=\"1\">5 Year Warranty</li>\n<li data-mce-fragment=\"1\">ECT600 &amp; ECT 900 Tops come in a Natural White, Natural Oak, Cherry &amp; Beech</li>\n<li data-mce-fragment=\"1\">ECT99 Tops come in Natural White &amp; Natural Oak</li>\n<li data-mce-fragment=\"1\">ECT126 Tops come in Natural White, Natural Oak, Cherry, Beech &amp; Grey</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/eternity-round-coffee-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_ect600_and_ect900_assembly_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-34553",
+ "price_min": 238.0,
+ "price_max": 238.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62203,
+   "title": "Oak / White",
+   "options": [
+    "Oak",
+    "White"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34554",
+   "image": "/assets/images/products/2025/02/EternityCT900whiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 62204,
+   "title": "Oak / Black",
+   "options": [
+    "Oak",
+    "Black"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34556",
+   "image": "/assets/images/products/2025/02/EternityCT900blackoak.webp",
+   "available": true
+  },
+  {
+   "id": 62205,
+   "title": "White / White",
+   "options": [
+    "White",
+    "White"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34558",
+   "image": "/assets/images/products/2025/02/EternityCT900whitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 62206,
+   "title": "White / Black",
+   "options": [
+    "White",
+    "Black"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34560",
+   "image": "/assets/images/products/2025/02/EternityCT900blackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 62207,
+   "title": "Beech / White",
+   "options": [
+    "Beech",
+    "White"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34562",
+   "image": "/assets/images/products/2025/02/EternityCT900whitebeech.webp",
+   "available": true
+  },
+  {
+   "id": 62208,
+   "title": "Beech / Black",
+   "options": [
+    "Beech",
+    "Black"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34564",
+   "image": "/assets/images/products/2025/02/EternityCT900blackbeech.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/EternityCT900whiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/EternityCT900whiteoak-300.webp",
+   "alt": "EternityCT900whiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EternityCT900blackoak.webp",
+   "thumb": "/assets/images/products/2025/02/EternityCT900blackoak-300.webp",
+   "alt": "EternityCT900blackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EternityCT900whitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/EternityCT900whitewhite-300.webp",
+   "alt": "EternityCT900whitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EternityCT900blackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/EternityCT900blackwhite-300.webp",
+   "alt": "EternityCT900blackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EternityCT900whitebeech.webp",
+   "thumb": "/assets/images/products/2025/02/EternityCT900whitebeech-300.webp",
+   "alt": "EternityCT900whitebeech.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/EternityCT900blackbeech.webp",
+   "thumb": "/assets/images/products/2025/02/EternityCT900blackbeech-300.webp",
+   "alt": "EternityCT900blackbeech.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Coffee Table 900mm Round | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

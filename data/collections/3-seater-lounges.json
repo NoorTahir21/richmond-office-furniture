@@ -1,0 +1,19 @@
+{
+ "handle": "3-seater-lounges",
+ "title": "3 Seater Lounges",
+ "url": "/product-category/sofas-lounges/3-seater-lounges/",
+ "kind": "category",
+ "body_html": "",
+ "count": 8,
+ "image": "/assets/images/products/2026/01/3-seater-lounges-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "3 Seater Lounges - Richmond Office Furniture",
+  "description": "Shop 3 Seater Lounges at Richmond Office Furniture. Browse a wide range of 3 Seater Lounges for all your office needs. Quality, style, and great prices."
+ }
+}

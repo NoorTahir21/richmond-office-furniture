@@ -1,0 +1,184 @@
+{
+ "id": 66843,
+ "handle": "ocean-side-table",
+ "title": "Ocean Side Table",
+ "type": "variable",
+ "body_html": "<p>The Ocean Side Table is an injection moulded resin table, the non-metalic frame will never unravel, rust or decay. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. The Ocean Side Table is designed for outdoor use, UV stable and weather proof, it will not fade or go brittle in Australia&#8217;s harsh outdoor conditions. Strong yet lightweight, this table will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this table is as charming as it is functional. Very easy to clean, just hose it down.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor and outdoor/commercial use</li>\n<li>Dimensions: 450W x 450D x 460H</li>\n<li>Unit Weight: 3kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, UV Stabilised</li>\n<li>Stocked In: Anthracite, Black, Silver Grey, Taupe and White</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "side-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "side-tables",
+   "title": "Side Tables",
+   "url": "/product-category/tables/side-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40243",
+ "price_min": 109.0,
+ "price_max": 109.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Silver Grey",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66866,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40244",
+   "image": "/assets/images/products/2025/02/03_ocean_darkgrey_front_side8-C7b5.webp",
+   "available": true
+  },
+  {
+   "id": 66867,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40246",
+   "image": "/assets/images/products/2025/02/01_ocean_black_front_sideDEDEU7.webp",
+   "available": true
+  },
+  {
+   "id": 66868,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40248",
+   "image": "/assets/images/products/2025/02/005_ocean_side_table_dovegrey_front_side9yn4Nh.webp",
+   "available": true
+  },
+  {
+   "id": 66869,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40250",
+   "image": "/assets/images/products/2025/02/05_ocean_white_front_side5lxrY0.webp",
+   "available": true
+  },
+  {
+   "id": 66870,
+   "title": "Silver Grey",
+   "options": [
+    "Silver Grey"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40252",
+   "image": "/assets/images/products/2025/02/007_ocean_side_table_silvergrey_front_side7Ip35j.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/03_ocean_darkgrey_front_side8-C7b5.webp",
+   "thumb": "/assets/images/products/2025/02/03_ocean_darkgrey_front_side8-C7b5-300.webp",
+   "alt": "03_ocean_darkgrey_front_side8-C7b5.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/01_ocean_black_front_sideDEDEU7.webp",
+   "thumb": "/assets/images/products/2025/02/01_ocean_black_front_sideDEDEU7-300.webp",
+   "alt": "01_ocean_black_front_sideDEDEU7.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_ocean_side_table_dovegrey_front_side9yn4Nh.webp",
+   "thumb": "/assets/images/products/2025/02/005_ocean_side_table_dovegrey_front_side9yn4Nh-300x300.png-300.webp",
+   "alt": "005_ocean_side_table_dovegrey_front_side9yn4Nh.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/05_ocean_white_front_side5lxrY0.webp",
+   "thumb": "/assets/images/products/2025/02/05_ocean_white_front_side5lxrY0-300x300.png-300.webp",
+   "alt": "05_ocean_white_front_side5lxrY0.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_ocean_side_table_silvergrey_front_side7Ip35j.webp",
+   "thumb": "/assets/images/products/2025/02/007_ocean_side_table_silvergrey_front_side7Ip35j-300x300.png-300.webp",
+   "alt": "007_ocean_side_table_silvergrey_front_side7Ip35j.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Capture4BtlWE.webp",
+   "thumb": "/assets/images/products/2025/02/Capture4BtlWE-300.webp",
+   "alt": "Capture4BtlWE.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/353_pacific_oceanlC04K2.webp",
+   "thumb": "/assets/images/products/2025/02/353_pacific_oceanlC04K2-300.webp",
+   "alt": "353_pacific_oceanlC04K2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/358_pacific_oceanvnfwuK.webp",
+   "thumb": "/assets/images/products/2025/02/358_pacific_oceanvnfwuK-300.webp",
+   "alt": "358_pacific_oceanvnfwuK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/365_artemis_oceanO7QP6I.webp",
+   "thumb": "/assets/images/products/2025/02/365_artemis_oceanO7QP6I-300.webp",
+   "alt": "365_artemis_oceanO7QP6I.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/385_artemis_xl_ocean_side_table5ghBV9.webp",
+   "thumb": "/assets/images/products/2025/02/385_artemis_xl_ocean_side_table5ghBV9-300.webp",
+   "alt": "385_artemis_xl_ocean_side_table5ghBV9.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ocean Side Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

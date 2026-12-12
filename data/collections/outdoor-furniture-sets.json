@@ -1,0 +1,19 @@
+{
+ "handle": "outdoor-furniture-sets",
+ "title": "Outdoor Furniture Sets",
+ "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/",
+ "kind": "category",
+ "body_html": "",
+ "count": 40,
+ "image": "/assets/images/products/2026/01/outdoor-furniture-sets-150x150-1.webp",
+ "parent": {
+  "handle": "hospitality-furniture",
+  "title": "Hospitality Furniture",
+  "url": "/product-category/hospitality-furniture/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Outdoor Furniture Sets - Richmond Office Furniture",
+  "description": "Shop Outdoor Furniture Sets at Richmond Office Furniture. Browse a wide range of Outdoor Furniture Sets for all your office needs. Quality, style, and great prices."
+ }
+}

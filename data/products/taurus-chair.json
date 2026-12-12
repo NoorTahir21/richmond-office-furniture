@@ -1,0 +1,83 @@
+{
+ "id": 85798,
+ "handle": "taurus-chair",
+ "title": "Taurus Chair",
+ "type": "simple",
+ "body_html": "<p>Taurus Chair has a wrap around polypropylene seat shell and chrome frame makes this chair ideal for eating break out areas.</p>\n<p>The Taurus chair is stackable and comes with a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>**ASSEMBLED** Indoor Hospitality Chair – Black<br>\nChrome 4 Leg Underframe<br>\n1 Piece Polypropylene Shell<br>\n110 Kg Weight Rating<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "TAURUS BLACK",
+ "price_min": 119.0,
+ "price_max": 119.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/taurus-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/taurus-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/taurus-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/taurus-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/taurus-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/taurus-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Taurus Chair - Office Chairs Melboune",
+  "description": "Taurus Chair has a wrap around polypropylene seat shell & chrome frame makes this chair ideal for eating break out areas. Stackable, 3 year warranty"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": 58434,
+ "handle": "standing-desk-anti-fatigue-mat",
+ "title": "Standing Desk Anti-Fatigue Mat",
+ "type": "simple",
+ "body_html": "<p>Use the Rapid Refresh Mat in the standing position with any height adjustable workstation for ultimate comfort and leg support.</p>\n<p>Backed by a 10-year warranty.</p>\n<p data-mce-fragment=\"1\"><strong>Product Features</strong></p>\n<p>Anti-Fatigue Mat? Black<br>\n990mm W x 500mm D x 19mm H<br>\nUse with all Rapidline Height Adjustable Solutions when Standing<br>\n10 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/standing-desk-anti-fatigue-mat/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "office-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  }
+ ],
+ "sku": "ROF00-28847",
+ "price_min": 119.0,
+ "price_max": 119.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/mc_images_rrm_bl-100x100-1.webp",
+   "thumb": "/assets/images/products/2025/02/mc_images_rrm_bl-100x100-1-300.webp",
+   "alt": "standing desk anti fatigue mat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_rrm_bl_2-100x100-1.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_rrm_bl_2-100x100-1-300.webp",
+   "alt": "standing desk anti fatigue mat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Standing Desk Anti-Fatigue Mat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

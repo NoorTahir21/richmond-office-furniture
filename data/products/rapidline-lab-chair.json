@@ -1,0 +1,108 @@
+{
+ "id": 61475,
+ "handle": "rapidline-lab-chair",
+ "title": "Rapidline Lab Chair",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Lab chair comes with a moulded polyurethane seat pan and back rest, contoured waterfall seat and infinite tilt lock for complete sitting adjustment.</p>\n<p data-mce-fragment=\"1\">Backed by a 5 year warranty</p>\n<p data-mce-fragment=\"1\"><strong>Product Features</strong></p>\n<ul>\n<li>Moulded Polyurethane Seat Pan and Back Rest</li>\n<li>Contoured Waterfall Seat</li>\n<li>Back Height Adjustment</li>\n<li>Seat Tilt With Infinite Lock</li>\n<li>Back Tilt With Infinite Lock</li>\n<li>Gas Height Adjustment</li>\n<li>Star Black Nylon Base With Castors that lock when in use</li>\n<li>110kg Weight Rating</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_lab_ch-scaled.jpg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_lab_ch_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapidline-lab-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p data-mce-fragment=\"1\">",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "lab-chairs-stools",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "lab-chairs-stools",
+   "title": "Lab Chairs & Stools",
+   "url": "/product-category/chairs/lab-chairs-stools/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-33875",
+ "price_min": 197.0,
+ "price_max": 217.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembly"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61490,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 197.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33876",
+   "image": "/assets/images/products/2025/02/LabChairangle-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61491,
+   "title": "Yes Pre Assembly",
+   "options": [
+    "Yes Pre Assembly"
+   ],
+   "price": 217.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33878",
+   "image": "/assets/images/products/2025/02/LabChairfront-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/LabChairangle-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/LabChairangle-300.webp",
+   "alt": "LabChairangle.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LabChairfront-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/LabChairfront-300.webp",
+   "alt": "LabChairfront.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LabChairside-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/LabChairside-300.webp",
+   "alt": "LabChairside.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LabChairback-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/LabChairback-300.webp",
+   "alt": "LabChairback.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LabChairmeasurements.webp",
+   "thumb": "/assets/images/products/2025/02/LabChairmeasurements-300.webp",
+   "alt": "LabChairmeasurements.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Rapidline Lab Chair - Office Chairs Melbourne",
+  "description": "The Rapidline Lab Chair features a moulded polyurethane seat pan and back rest, contoured waterfall seat and infinite tilt lock for flexible seat adjustment."
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": 67668,
+ "handle": "rialto-chair-vinyl-seat-back",
+ "title": "Rialto Chair Vinyl Seat & Back",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: American oak<br>\nColours: Light oak stain, Light Walnut, Black<br>\nOrigin: Vietnam<br>\nWarranty: 12 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 450 mm<br>\nHeight: 760 mm<br>\nDepth: 530 mm<br>\nSeat Height: 470 mm<br>\nWeight: 6 kg</p>\n<p><strong>Other Information</strong><br>\nLight oak timber colour THU-11<br>\nBlack vinyl colour VBK01<br>\nContemporary design<br>\nHighly durable<br>\nCommercial vinyl rub tested 100,000<br>\nFoot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41029",
+ "price_min": 260.0,
+ "price_max": 260.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78101,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 260.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41029",
+   "image": "/assets/images/products/2025/02/rialto-chair-natural-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78099,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 260.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41029",
+   "image": "/assets/images/products/2025/02/rialto-chair-light-oak-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78100,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 260.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41029",
+   "image": "/assets/images/products/2025/02/rialto-chair-light-walnut-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78098,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 260.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41029",
+   "image": "/assets/images/products/2025/02/rialto-chair-black-frame-black-vinyl-seat-back.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/rialto-chair-natural-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-chair-natural-frame-black-vinyl-seat-back-300.webp",
+   "alt": "rialto chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-chair-light-walnut-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-chair-light-walnut-frame-black-vinyl-seat-back-300.webp",
+   "alt": "rialto chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-chair-light-oak-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-chair-light-oak-frame-black-vinyl-seat-back-300x300.png-300.webp",
+   "alt": "rialto chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-chair-black-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-chair-black-frame-black-vinyl-seat-back-300.webp",
+   "alt": "rialto chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-chair-natural-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-chair-natural-frame-black-vinyl-seat-back-300.webp",
+   "alt": "rialto chair vinyl seat & back"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rialto Chair Vinyl Seat & Back | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

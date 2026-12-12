@@ -1,0 +1,103 @@
+{
+ "id": 39084,
+ "handle": "space-tub",
+ "title": "Space Tub",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Compact tub chair enabling it to be used on reception or as a visitor or meeting chair. With concealed feet and upholstered in cleanable black PU.</p>\n<p>Backed by a 3 year warranty.</p>\n<div><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_space_tub-scaled.jpg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></div>\n<div></div>\n<div><a href=\"https://rapidline.com.au/product/space-tub-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "breakout-seating",
+  "chairs",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges",
+  "tub-chairs",
+  "tub-chairs-sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  },
+  {
+   "handle": "tub-chairs-sofas-lounges",
+   "title": "Tub Chairs",
+   "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-44357",
+ "price_min": 345.0,
+ "price_max": 345.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Space_Tub_1_Seater_dafac8f8-6b88-42a6-ada0-0efdb7dd768c.webp",
+   "thumb": "/assets/images/products/2025/02/Space_Tub_1_Seater_dafac8f8-6b88-42a6-ada0-0efdb7dd768c-300.webp",
+   "alt": "Space_Tub_1_Seater_dafac8f8-6b88-42a6-ada0-0efdb7dd768c.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Space-Tub-1-Seater-1-e1488851627226-824x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/Space-Tub-1-Seater-1-e1488851627226-824x1000-1-300.webp",
+   "alt": "Space-Tub-1-Seater-1-e1488851627226-824×1000-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Space Tub - Lounge Chairs Melbourne",
+  "description": "The Space Tub is compact enabling it’s use as a reception or as a visitor or meeting chair. With concealed feet and upholstered in cleanable black PU."
+ }
+}

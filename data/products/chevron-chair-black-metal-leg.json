@@ -1,0 +1,128 @@
+{
+ "id": 68593,
+ "handle": "chevron-chair-black-metal-leg",
+ "title": "Chevron Chair Black Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 560 mm</p>\n<p>Height: 850 mm</p>\n<p>Depth: 600 mm</p>\n<p>Seat Height: 460 mm</p>\n<p>Weight: 10.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Warwick mystere heavy commercial velvet</p>\n<p>Martindale (iso12947) 150,000 cycles</p>\n<p>High density foam</p>\n<p>Taper legs top D50mm, bottom D25mm</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41967",
+ "price_min": 284.0,
+ "price_max": 312.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Basalt & Black Vinyl",
+    "Eastwood Tan",
+    "Regis Charcoal",
+    "Regis Navy"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78198,
+   "title": "Basalt & Black Vinyl",
+   "options": [
+    "Basalt & Black Vinyl"
+   ],
+   "price": 312.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41967",
+   "image": "/assets/images/products/2025/02/chevron-chair-black-frame-basalt-black-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 78199,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 312.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41967",
+   "image": "/assets/images/products/2025/02/chevron-chair-black-frame-eastwood-tan.webp",
+   "available": true
+  },
+  {
+   "id": 68607,
+   "title": "Regis Charcoal",
+   "options": [
+    "Regis Charcoal"
+   ],
+   "price": 284.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41968",
+   "image": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-charcoal.webp",
+   "available": true
+  },
+  {
+   "id": 68608,
+   "title": "Regis Navy",
+   "options": [
+    "Regis Navy"
+   ],
+   "price": 284.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41970",
+   "image": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-navy.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-navy.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-navy-300.webp",
+   "alt": "chevron chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/chevron-chair-black-frame-basalt-black-vinyl-seat.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-chair-black-frame-basalt-black-vinyl-seat-300.webp",
+   "alt": "chevron chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/chevron-chair-black-frame-eastwood-tan.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-chair-black-frame-eastwood-tan-300x300.png-300.webp",
+   "alt": "chevron chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-charcoal.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-charcoal-300x300.png-300.webp",
+   "alt": "chevron chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-navy.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-chair-black-frame-regis-navy-300.webp",
+   "alt": "chevron chair black metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chevron Chair Black Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

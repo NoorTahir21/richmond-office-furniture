@@ -1,0 +1,93 @@
+{
+ "id": 66950,
+ "handle": "durafurn-vienna-barstool-timber-seat",
+ "title": "Durafurn Vienna Barstool Timber Seat",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Vienna barstool timber seat is manufactured using a solid European beech wood frame sourced in Germany. It is a chair designed to withstand commercial use.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat: Stain finish solid European beech</li>\n<li>Frame: Quality stain finish solid European beech</li>\n<li>Dimensions: 390W x 420D x 1070H x 760 Seat Height</li>\n<li>Unit Weight: 6kg</li>\n<li>SWL: 120kg</li>\n<li>Chair frame comes assembled &#8211; seat is to be installed with screws supplied<br>\n(Chair can be supplied assembled at extra cost)</li>\n<li>Stocked In: Chocolate, Natural</li>\n<li>Matching Products: Vienna chair &#8211; Timber Seat</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40343",
+ "price_min": 280.0,
+ "price_max": 280.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Chocolate",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66967,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40344",
+   "image": "/assets/images/products/2025/02/durafurn-vienna-barstool-timber-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 66968,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40346",
+   "image": "/assets/images/products/2025/02/Vienna-Barstool-Timber-Chocolate-Brown-Stain-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-vienna-barstool-timber-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-vienna-barstool-timber-seat-300x300.png-300.webp",
+   "alt": "durafurn vienna barstool timber seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-vienna-barstool-timber-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-vienna-barstool-timber-seat-2-300x300.png-300.webp",
+   "alt": "durafurn vienna barstool timber seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Vienna Barstool Timber Seat - Hospitality Furn Melbourne",
+  "description": "The Durafurn Vienna Barstool Timber Seat is manufactured using a solid European beech wood frame sourced in Germany. Perfect for commercial use."
+ }
+}

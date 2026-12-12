@@ -1,0 +1,72 @@
+{
+ "id": 68741,
+ "handle": "office-locker-6-door",
+ "title": "Office Locker 6 Door",
+ "type": "simple",
+ "body_html": "<p><b>Description</b></p>\n<p>Keep personal documents secure with an Office Locker. With 6 lockable compartments per unit, each with a mail slot and an adjustable shelf. Perfect for personal storage in hot desking office.</p>\n<p>Name holder fitted to each door. The White China finish will blend into most office environments and is backed by a 10 year warranty.</p>\n<p>Overall size: 1375mm H x 800mm W x 486mm D</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Space Efficient Storage System with 6 Lockers Per Unit</li>\n<li>6 Lockable Individual Compartments</li>\n<li>With Mail / Document Slot and?djustable Shelf</li>\n<li>Name Tag Holder Fitted To Each Door</li>\n<li>White China Powdercoated Finish</li>\n<li>4 Digit Combination Lock Fitted To Each Door With Both Private &amp; Public Functions</li>\n<li>1 x Master Key Provided With Each Unit</li>\n<li>Comes Assembled</li>\n<li>Individual Locker size &#8211; 360mm W x 470mm D x 420mm H</li>\n<li>Four Easy Adjust Levelling Feet</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/go-office-locker-unit/?print-products=pdf\" title=\"GO Office Locker Unit\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-42129",
+ "price_min": 1056.0,
+ "price_max": 1056.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Officelockerside.webp",
+   "thumb": "/assets/images/products/2025/02/Officelockerside-300.webp",
+   "alt": "Officelockerside.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Officelockerinternal.webp",
+   "thumb": "/assets/images/products/2025/02/Officelockerinternal-300.webp",
+   "alt": "Officelockerinternal.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Officelocker.webp",
+   "thumb": "/assets/images/products/2025/02/Officelocker-300.webp",
+   "alt": "Officelocker.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Office Locker 6 Door | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

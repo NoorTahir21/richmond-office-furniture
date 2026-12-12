@@ -1,0 +1,860 @@
+{
+ "id": 63135,
+ "handle": "boost-electric-height-adjustable-corner-workstation",
+ "title": "Boost Electric Height Adjustable Corner Workstation",
+ "type": "variable",
+ "body_html": "<p>Boost Electric height Adjustable Corner Workstation Range offers a comprehensive array of configurations, including single, corner, and back-to-back workstations with screen division, meeting Australian height standards.</p>\n<p>Featuring standard LED digital controller, anti-collision, and anti-tilt mechanisms, supporting over 120kg.</p>\n<p>With low noise and easy assembly, it fulfills all height-adjustable workstation needs. Optional integrated cable management accessories simplify wiring.</p>\n<p>Includes a 10 year warranty.</p>\n<p><strong>Optional onsite assembly available for most metro areas, please contact us for assembly price.</strong></p>\n<p><strong>Product Features</strong></p>\n<p>Boost Plus Corner Workstation<br>\n620mm 1270mm H<br>\nE0 Rated 25mm T Table Top With Rigid Edging &amp; 80mm Dia Cable Entry With Cover<br>\nPowder Coated Underframe<br>\nOptional Fully Ducted Cable Tray With Punchout For Power &amp; Data To be Fitted To Either External Or Interal Of Frame<br>\nOptional 900mm H x 30mm T Pinnable Privacy Screen Finished In With Matching Black P/C Extrusion<br>\nDigital Control Panel With 3 PreSet Positions LED Display Panel Keypad Safety Lock &amp; Reminder Alarm Setting<br>\nAnti Collision &amp; AntiTilt Technology<br>\nColumn Size: 90mm x 60mm<br>\nHeight Range: 595mm1245mm ( Without Table Top )<br>\nLifting Capacity: 140 Kg<br>\nMax Speed: 38mm Per Second<br>\nAdjustable Leveling Feet<br>\nTriple Motor<br>\n10 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_boost_corner_workstation_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/boost-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "height-adjustable-workstation",
+  "l-shaped-desks",
+  "standing-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "standing-desks",
+   "title": "Standing Desks",
+   "url": "/product-category/desks/standing-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-35505",
+ "price_min": 1231.0,
+ "price_max": 1682.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 1500 x 750mm",
+    "1800 x 1500 x 750mm",
+    "1800 x 1800 x 750mm"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black Frame Oak Top",
+    "Black Frame White top",
+    "White Frame Oak Top",
+    "White Frame White Top"
+   ]
+  },
+  {
+   "name": "Optional Extras",
+   "values": [
+    "Add Cable Tray",
+    "Add Cable Tray & Screen",
+    "Add Screen",
+    "No Optional Extras"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63171,
+   "title": "1500 x 1500 x 750mm / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35506",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63172,
+   "title": "1500 x 1500 x 750mm / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35508",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoaktray.webp",
+   "available": true
+  },
+  {
+   "id": 63173,
+   "title": "1500 x 1500 x 750mm / White Frame Oak Top / Add Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35510",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63174,
+   "title": "1500 x 1500 x 750mm / White Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35512",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoaktrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63175,
+   "title": "1500 x 1500 x 750mm / White Frame White Top / No Optional Extras",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 1231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35514",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63176,
+   "title": "1500 x 1500 x 750mm / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35516",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitetray.webp",
+   "available": true
+  },
+  {
+   "id": 63177,
+   "title": "1500 x 1500 x 750mm / White Frame White Top / Add Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame White Top",
+    "Add Screen"
+   ],
+   "price": 1509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35518",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitescreen.webp",
+   "available": true
+  },
+  {
+   "id": 63178,
+   "title": "1500 x 1500 x 750mm / White Frame White Top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35520",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitetrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63179,
+   "title": "1500 x 1500 x 750mm / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35522",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63180,
+   "title": "1500 x 1500 x 750mm / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35524",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoaktray.webp",
+   "available": true
+  },
+  {
+   "id": 63181,
+   "title": "1500 x 1500 x 750mm / Black Frame Oak Top / Add Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35526",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63182,
+   "title": "1500 x 1500 x 750mm / Black Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35528",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoaktrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63183,
+   "title": "1500 x 1500 x 750mm / Black Frame White top / No Optional Extras",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 1231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35530",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63184,
+   "title": "1500 x 1500 x 750mm / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35532",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitetray.webp",
+   "available": true
+  },
+  {
+   "id": 63185,
+   "title": "1500 x 1500 x 750mm / Black Frame White top / Add Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame White top",
+    "Add Screen"
+   ],
+   "price": 1509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35534",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitescreen.webp",
+   "available": true
+  },
+  {
+   "id": 63186,
+   "title": "1500 x 1500 x 750mm / Black Frame White top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 1500 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1619.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35536",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitetrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63187,
+   "title": "1800 x 1500 x 750mm / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35538",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63188,
+   "title": "1800 x 1500 x 750mm / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35540",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoaktray.webp",
+   "available": true
+  },
+  {
+   "id": 63189,
+   "title": "1800 x 1500 x 750mm / White Frame Oak Top / Add Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35542",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63190,
+   "title": "1800 x 1500 x 750mm / White Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1675.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35544",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoaktrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63191,
+   "title": "1800 x 1500 x 750mm / White Frame White Top / No Optional Extras",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 1258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35546",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63192,
+   "title": "1800 x 1500 x 750mm / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 1414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35548",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitetray.webp",
+   "available": true
+  },
+  {
+   "id": 63193,
+   "title": "1800 x 1500 x 750mm / White Frame White Top / Add Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame White Top",
+    "Add Screen"
+   ],
+   "price": 1550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35550",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitescreen.webp",
+   "available": true
+  },
+  {
+   "id": 63194,
+   "title": "1800 x 1500 x 750mm / White Frame White Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1675.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35552",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitetrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63195,
+   "title": "1800 x 1500 x 750mm / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35554",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63196,
+   "title": "1800 x 1500 x 750mm / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35556",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoaktray.webp",
+   "available": true
+  },
+  {
+   "id": 63197,
+   "title": "1800 x 1500 x 750mm / Black Frame Oak Top / Add Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35558",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63198,
+   "title": "1800 x 1500 x 750mm / Black Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1675.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35560",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoaktrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63199,
+   "title": "1800 x 1500 x 750mm / Black Frame White top / No Optional Extras",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 1258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35562",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63200,
+   "title": "1800 x 1500 x 750mm / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 1414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35564",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitetray.webp",
+   "available": true
+  },
+  {
+   "id": 63201,
+   "title": "1800 x 1500 x 750mm / Black Frame White top / Add Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame White top",
+    "Add Screen"
+   ],
+   "price": 1550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35566",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitescreen.webp",
+   "available": true
+  },
+  {
+   "id": 63202,
+   "title": "1800 x 1500 x 750mm / Black Frame White top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1500 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1675.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35568",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitetrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63203,
+   "title": "1800 x 1800 x 750mm / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35570",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63204,
+   "title": "1800 x 1800 x 750mm / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35572",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoaktray.webp",
+   "available": true
+  },
+  {
+   "id": 63205,
+   "title": "1800 x 1800 x 750mm / White Frame Oak Top / Add Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1558.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35574",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63206,
+   "title": "1800 x 1800 x 750mm / White Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1682.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35576",
+   "image": "/assets/images/products/2025/02/Boostcornerwhiteoaktrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63207,
+   "title": "1800 x 1800 x 750mm / White Frame White Top / No Optional Extras",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35578",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63208,
+   "title": "1800 x 1800 x 750mm / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 1421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35580",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitetray.webp",
+   "available": true
+  },
+  {
+   "id": 63209,
+   "title": "1800 x 1800 x 750mm / White Frame White Top / Add Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame White Top",
+    "Add Screen"
+   ],
+   "price": 1558.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35582",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitescreen.webp",
+   "available": true
+  },
+  {
+   "id": 63210,
+   "title": "1800 x 1800 x 750mm / White Frame White Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1682.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35584",
+   "image": "/assets/images/products/2025/02/Boostcornerwhitewhitetrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63212,
+   "title": "1800 x 1800 x 750mm / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35586",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63213,
+   "title": "1800 x 1800 x 750mm / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 1421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35588",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoaktray.webp",
+   "available": true
+  },
+  {
+   "id": 63214,
+   "title": "1800 x 1800 x 750mm / Black Frame Oak Top / Add Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1558.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35590",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63215,
+   "title": "1800 x 1800 x 750mm / Black Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1682.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35592",
+   "image": "/assets/images/products/2025/02/Boostcornerblackoaktrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63216,
+   "title": "1800 x 1800 x 750mm / Black Frame White top / No Optional Extras",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35594",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63217,
+   "title": "1800 x 1800 x 750mm / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 1421.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35596",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitetray.webp",
+   "available": true
+  },
+  {
+   "id": 63218,
+   "title": "1800 x 1800 x 750mm / Black Frame White top / Add Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame White top",
+    "Add Screen"
+   ],
+   "price": 1558.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35598",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitescreen.webp",
+   "available": true
+  },
+  {
+   "id": 63219,
+   "title": "1800 x 1800 x 750mm / Black Frame White top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 1800 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1682.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35600",
+   "image": "/assets/images/products/2025/02/Boostcornerblackwhitetrayscreen.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhiteoak-300.webp",
+   "alt": "Boostcornerwhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhiteoaktray.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhiteoaktray-300.webp",
+   "alt": "Boostcornerwhiteoaktray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhiteoakscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhiteoakscreen-300.webp",
+   "alt": "Boostcornerwhiteoakscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhiteoaktrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhiteoaktrayscreen-300.webp",
+   "alt": "Boostcornerwhiteoaktrayscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhitewhite-300.webp",
+   "alt": "Boostcornerwhitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhitewhitetray.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhitewhitetray-300.webp",
+   "alt": "Boostcornerwhitewhitetray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhitewhitescreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhitewhitescreen-300.webp",
+   "alt": "Boostcornerwhitewhitescreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerwhitewhitetrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerwhitewhitetrayscreen-300.webp",
+   "alt": "Boostcornerwhitewhitetrayscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackoak-300.webp",
+   "alt": "Boostcornerblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackoaktray.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackoaktray-300.webp",
+   "alt": "Boostcornerblackoaktray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackoakscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackoakscreen-300.webp",
+   "alt": "Boostcornerblackoakscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackoaktrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackoaktrayscreen-300.webp",
+   "alt": "Boostcornerblackoaktrayscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackwhite-300.webp",
+   "alt": "Boostcornerblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackwhitetray.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackwhitetray-300.webp",
+   "alt": "Boostcornerblackwhitetray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackwhitescreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackwhitescreen-300.webp",
+   "alt": "Boostcornerblackwhitescreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boostcornerblackwhitetrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boostcornerblackwhitetrayscreen-300.webp",
+   "alt": "Boostcornerblackwhitetrayscreen.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Boost Electric Height Adjustable Corner Workstation - Height Adjustable Desks Melbourne",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

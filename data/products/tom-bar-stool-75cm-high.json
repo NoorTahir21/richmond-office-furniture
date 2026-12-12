@@ -1,0 +1,159 @@
+{
+ "id": 60983,
+ "handle": "tom-bar-stool-75cm-high",
+ "title": "Tom Bar Stool 75cm High",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Whether you?re outfitting a busy cafe or restaurant, or creating a stylish seating area in your breakout room, the Tom Bar Stool 75 is the perfect choice. Its durability, versatility, and style make it an excellent addition to any commercial space.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Made in Europe by Siesta</li>\n<li>High quality polypropylene reinforced with fibre glass</li>\n<li>UV stabilised</li>\n<li>Seat height 750mm</li>\n<li>Overall dimensions: 750h x 360d x 360w</li>\n<li>Unit weight: 4.0kg</li>\n<li>5 year warranty</li>\n<li>SWL: 150kg</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-33367",
+ "price_min": 158.0,
+ "price_max": 158.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61028,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33368",
+   "image": "/assets/images/products/2025/02/002_tom_bar_75_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61029,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33370",
+   "image": "/assets/images/products/2025/02/005_tom_bar_75_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61030,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33372",
+   "image": "/assets/images/products/2025/02/008_tom_bar_75_olive_green_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61031,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33374",
+   "image": "/assets/images/products/2025/02/011_tom_bar_75_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61032,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33376",
+   "image": "/assets/images/products/2025/02/014_tom_bar_75_white_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61033,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33378",
+   "image": "/assets/images/products/2025/02/019_tom_bar_75_marsala_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/002_tom_bar_75_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/002_tom_bar_75_black_front_side-300.webp",
+   "alt": "002_tom_bar_75_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_tom_bar_75_darkgrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/005_tom_bar_75_darkgrey_front_side-300.webp",
+   "alt": "005_tom_bar_75_darkgrey_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/008_tom_bar_75_olive_green_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/008_tom_bar_75_olive_green_front_side-300.webp",
+   "alt": "008_tom_bar_75_olive_green_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011_tom_bar_75_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/011_tom_bar_75_taupe_front_side-300.webp",
+   "alt": "011_tom_bar_75_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_tom_bar_75_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/014_tom_bar_75_white_front_side-300.webp",
+   "alt": "014_tom_bar_75_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_tom_bar_75_marsala_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/019_tom_bar_75_marsala_front_side-300.webp",
+   "alt": "019_tom_bar_75_marsala_front_side.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Tom Bar Stool 75cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

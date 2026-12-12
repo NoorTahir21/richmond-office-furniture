@@ -1,0 +1,152 @@
+{
+ "id": 38734,
+ "handle": "chunk-coffee-table-70cm-round",
+ "title": "Chunk Coffee Table 70cm Round",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Rubberwood</p>\n<p>Colours: Walnut stain, Light Oak, Natural</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months)</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 700 mm</p>\n<p>Height: 460 mm</p>\n<p>Depth: 700 mm</p>\n<p>Weight: 13.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Walnut colour THU-19</p>\n<p>Hand made &amp; crafted</p>\n<p>65 x 37mm solid legs</p>\n<p>Deep stain polyurethane process</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "hospitality-furniture",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-44019",
+ "price_min": 320.0,
+ "price_max": 320.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Light Oak",
+    "Natural",
+    "Walnut"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38759,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 320.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44024",
+   "image": "/assets/images/products/2025/02/TCCHU70NA01.webp",
+   "available": true
+  },
+  {
+   "id": 38757,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 320.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44020",
+   "image": "/assets/images/products/2025/02/TCCHU70LO-1.webp",
+   "available": true
+  },
+  {
+   "id": 38758,
+   "title": "Walnut",
+   "options": [
+    "Walnut"
+   ],
+   "price": 320.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44022",
+   "image": "/assets/images/products/2025/02/TCCHU70WA.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70NA01.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70NA01-300.webp",
+   "alt": "TCCHU70NA01.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1_18d161ee-2670-48fb-a973-c29e12a73fb4.webp",
+   "thumb": "/assets/images/products/2025/02/1_18d161ee-2670-48fb-a973-c29e12a73fb4-300.webp",
+   "alt": "1_18d161ee-2670-48fb-a973-c29e12a73fb4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70LO02.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70LO02-300.webp",
+   "alt": "TCCHU70LO02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70WA.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70WA-300.webp",
+   "alt": "TCCHU70WA.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_f686f047-c5d0-4d74-8a7c-87812083255e.webp",
+   "thumb": "/assets/images/products/2025/02/2_f686f047-c5d0-4d74-8a7c-87812083255e-300.webp",
+   "alt": "2_f686f047-c5d0-4d74-8a7c-87812083255e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70WA01.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70WA01-300.webp",
+   "alt": "TCCHU70WA01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70NA01.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70NA01-300.webp",
+   "alt": "TCCHU70NA01.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70NA02.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70NA02-300x300.png-300.webp",
+   "alt": "TCCHU70NA02.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70NA03.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70NA03-300x300.png-300.webp",
+   "alt": "TCCHU70NA03.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU70NA04.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU70NA04-300x300.png-300.webp",
+   "alt": "TCCHU70NA04.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chunk Coffee Table 70cm Round | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

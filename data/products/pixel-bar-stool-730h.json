@@ -1,0 +1,255 @@
+{
+ "id": 32358,
+ "handle": "pixel-bar-stool-730h",
+ "title": "Pixel Bar Stool 730H",
+ "type": "variable",
+ "body_html": "<p>The Rapidline Pixel High Stool is the perfect combination of comfort and durability. The sled base with foot rail ensures stability, and the ribbed stitching detail on quality commercial grade fabric adds a touch of elegance.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>Pixel High Stool<br>\n480mm W x 535mm D x 945mm H ( Overall )<br>\nAvailable In Amber Or French Navy PU Leather &amp; Light Grey Fabric Upholstery With Ribbed Stitching Detail<br>\nSled Base With Foot Rail Finished In Black Or White P/C<br>\nSeat Width: 440mm<br>\nSeat Depth: 390mm<br>\nBack Height: 240mm<br>\nBack Width: 440mm – 390mm<br>\nSeat Height: 730mm<br>\n110 Kg Weight Rating<br>\nMartindale Test: 70,000 Cycles<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/pixel-bar-stool/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_pixel_range.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<h3></h3>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "PIXBARSTMS",
+ "price_min": 185.0,
+ "price_max": 185.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Seat Colour",
+   "values": [
+    "Almond PU",
+    "Amber PU",
+    "French Navy PU",
+    "Light Grey Fabric",
+    "Olive Fabric"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black P/C",
+    "White P/C"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79017,
+   "title": "Almond PU / Black P/C",
+   "options": [
+    "Almond PU",
+    "Black P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 ALM/BL",
+   "image": "/assets/images/products/2025/02/pixel-bar-stool-730h-almond-black-frame.webp",
+   "available": true
+  },
+  {
+   "id": 79018,
+   "title": "Almond PU / White P/C",
+   "options": [
+    "Almond PU",
+    "White P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 ALM/WS",
+   "image": "/assets/images/products/2025/02/pixel-bar-stool-730h-almond-white-frame.webp",
+   "available": true
+  },
+  {
+   "id": 79019,
+   "title": "Olive Fabric / Black P/C",
+   "options": [
+    "Olive Fabric",
+    "Black P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 OL/BL",
+   "image": "/assets/images/products/2025/02/pixel-bar-stool-730h-olive-black-frame.webp",
+   "available": true
+  },
+  {
+   "id": 79020,
+   "title": "Olive Fabric / White P/C",
+   "options": [
+    "Olive Fabric",
+    "White P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 OL/WS",
+   "image": "/assets/images/products/2025/02/pixel-bar-stool-730h-olive-white-frame.webp",
+   "available": true
+  },
+  {
+   "id": 32369,
+   "title": "Amber PU / Black P/C",
+   "options": [
+    "Amber PU",
+    "Black P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 AMB/BL",
+   "image": "/assets/images/products/2025/02/pixel-bar-stool-730h-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32371,
+   "title": "Amber PU / White P/C",
+   "options": [
+    "Amber PU",
+    "White P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 AMB/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pixstool73_amb_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32373,
+   "title": "French Navy PU / Black P/C",
+   "options": [
+    "French Navy PU",
+    "Black P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 FN/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pixstool73_fn_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32375,
+   "title": "French Navy PU / White P/C",
+   "options": [
+    "French Navy PU",
+    "White P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 FN/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pixstool73_fn_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32377,
+   "title": "Light Grey Fabric / Black P/C",
+   "options": [
+    "Light Grey Fabric",
+    "Black P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 LI/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pixstool73_li_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32379,
+   "title": "Light Grey Fabric / White P/C",
+   "options": [
+    "Light Grey Fabric",
+    "White P/C"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL73 LI/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pixstool73_li_ws-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-2-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-3-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-4-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-5-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-6-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-7-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-8-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-9-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-bar-stool-730h-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-bar-stool-730h-10-300x300.png-300.webp",
+   "alt": "pixel bar stool 730h"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "110 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Pixel Bar Stool 730H - Bar Stools Melbourne",
+  "description": "Pixel High Stool is a perfect combination of comfort & durability. The sled base with foot rail gives stability & the ribbed stitching detail on commercial grade fabric adds a touch of elegance."
+ }
+}

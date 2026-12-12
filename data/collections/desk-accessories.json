@@ -1,0 +1,19 @@
+{
+ "handle": "desk-accessories",
+ "title": "Desk Accessories",
+ "url": "/product-category/accessories/desk-accessories/",
+ "kind": "category",
+ "body_html": "",
+ "count": 17,
+ "image": "/assets/images/products/2026/01/desk-accessories-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Desk Accessories - Richmond Office Furniture",
+  "description": "Shop Desk Accessories at Richmond Office Furniture. Browse a wide range of Desk Accessories for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "id": 86109,
+ "handle": "durafurn-austin-barstool-vinyl-seat",
+ "title": "Durafurn Austin Barstool – Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p>The Austin Barstool from Durafurn is the perfect blend of sleek, modern design and commercial durability, making it an essential piece for resellers and drop-shippers catering to bars, cafes, and restaurants. Featuring a sturdy steel leg with a stylish wood finish, this barstool adds a touch of sophistication to any space. Its black PU vinyl seat offers both comfort and easy maintenance, ensuring it stands up to the demands of busy commercial environments while maintaining a sleek, contemporary look.</p>\n<p>With overall dimensions of W50 x D55 x H75/110cm, the Austin Barstool is perfectly suited for high-top tables, bars, and counters, providing the ideal height for your customers to relax and socialise. The steel frame construction ensures long-lasting strength, while the elegant wood finish adds a natural touch that complements a variety of interior styles, from industrial to modern. Designed for indoor commercial use, this barstool is built to handle the daily wear and tear of busy hospitality settings.</p>\n<p>The Austin Barstool is not only stylish but also built for performance. With a 3-year commercial warranty, your customers can rely on its durability and longevity, making it a smart investment for any business. Whether it’s for a trendy pub, chic cafe, or upscale restaurant, this barstool brings both functionality and flair to any environment.</p>\n<p>Perfect for furniture resellers and drop-shippers looking to offer high-quality, versatile seating solutions, the Austin Barstool is sure to be a hit with clients looking to elevate their commercial spaces. Its sturdy design, stylish look, and reliable performance make it an excellent choice for hospitality venues of all types.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nOverall size: W500xD555xH1100<br>\nSeat Height: 750mm<br>\nSteel Leg with wood finish<br>\nPly Back &amp; Uph Seat<br>\n3 Year commercial Warranty<br>\nSWL: 150kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "",
+ "price_min": 278.0,
+ "price_max": 278.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Natural Backrest",
+    "Wenge Backrest"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 86112,
+   "title": "Natural Backrest",
+   "options": [
+    "Natural Backrest"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-13952-564",
+   "image": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 86113,
+   "title": "Wenge Backrest",
+   "options": [
+    "Wenge Backrest"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "Fl-100-13952-246",
+   "image": "/assets/images/products/2026/09/durafurn-austin-barstool-vinyl-seat-wenge-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-300x300.png-300.webp",
+   "alt": "durafurn austin barstool vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-2-300x300.png-300.webp",
+   "alt": "durafurn austin barstool vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/09/durafurn-austin-barstool-–-vinyl-seat-3-300x300.png-300.webp",
+   "alt": "durafurn austin barstool vinyl seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Austin Barstool - Vinyl Seat - Hospitality Furniture Melbourne",
+  "description": "The Durafurn Austin Barstool vinyl seat combines sleek steel legs with a wood finish, making it an ideal choice for bars, cafes, and restaurants."
+ }
+}

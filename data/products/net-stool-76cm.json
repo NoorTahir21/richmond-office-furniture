@@ -1,0 +1,95 @@
+{
+ "id": 59125,
+ "handle": "net-stool-76cm",
+ "title": "Net Stool 76cm",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Net stool 65cm high are sleek &amp; contemporary in design, featuring a matt finish in a range of coloured recyclable resin, great for commercial outdoor areas.</p>\n<p><strong>Product Details</strong><br>\nOrigin: Italy<br>\nWarranty: 24 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 490 mm<br>\nHeight: 1015 mm<br>\nDepth: 525 mm<br>\nSeat Height: 760 mm<br>\nWeight: 4.4 kg</p>\n<p><strong>Other Information</strong><br>\nManufactured by Nardi, Italy<br>\nFull injection mold<br>\nFactory tested to 100kg<br>\nNon slip rubber feet<br>\nUV stabilised<br>\nReinforced with fibreglass<br>\nStackable 4 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-30091",
+ "price_min": 194.0,
+ "price_max": 194.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "Mint Green",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74057,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 194.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30091",
+   "image": "/assets/images/products/2025/07/stne76wh_tn.webp",
+   "available": true
+  },
+  {
+   "id": 74055,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 194.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30091",
+   "image": "/assets/images/products/2025/07/stne76an_tn.webp",
+   "available": true
+  },
+  {
+   "id": 74056,
+   "title": "Mint Green",
+   "options": [
+    "Mint Green"
+   ],
+   "price": 194.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30091",
+   "image": "/assets/images/products/2025/07/stne76mg_tn.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/stne76an_tn.webp",
+   "thumb": "/assets/images/products/2025/07/stne76an_tn-300.webp",
+   "alt": "stne76an tn"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Net Stool 76cm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

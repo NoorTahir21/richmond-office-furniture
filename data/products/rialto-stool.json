@@ -1,0 +1,212 @@
+{
+ "id": 37383,
+ "handle": "rialto-stool",
+ "title": "Rialto Stool",
+ "type": "variable",
+ "body_html": "<p class=\"pdethd\"><strong>Description</strong></p>\n<p class=\"pdethd\">The Rialto stool are modern in design and packed with comfort. They are made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak. Both the chair and stool are recommended for indoor use and are not stackable.</p>\n<p class=\"pdethd\"><strong>Product Details</strong></p>\n<p>Frame: American oak</p>\n<p>Colours: Black, Light Walnut, Light Oak, Natural</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 1070 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 750 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 8.5 kg</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Seat thickness 15mm, back thickness 13mm</p>\n<p>Alum. footrail protector</p>\n<p>Foot glides attached</p>\n<div class=\"stk-techsheets-cont\">\n<div class=\"stk-techsheets\">\n<div class=\"stk-techsheet\"></div>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-42809",
+ "price_min": 416.0,
+ "price_max": 429.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  },
+  {
+   "name": "Vinyl Seat",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37426,
+   "title": "Black / No",
+   "options": [
+    "Black",
+    "No"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42810",
+   "image": "/assets/images/products/2025/02/rialto-stool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37427,
+   "title": "Black / Yes",
+   "options": [
+    "Black",
+    "Yes"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42812",
+   "image": "/assets/images/products/2025/02/KSTRIBKVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37428,
+   "title": "Light Walnut / No",
+   "options": [
+    "Light Walnut",
+    "No"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42814",
+   "image": "/assets/images/products/2025/02/KSTRILWVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37429,
+   "title": "Light Walnut / Yes",
+   "options": [
+    "Light Walnut",
+    "Yes"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42816",
+   "image": "/assets/images/products/2025/02/KSTRILWVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37430,
+   "title": "Light Oak / No",
+   "options": [
+    "Light Oak",
+    "No"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42818",
+   "image": "/assets/images/products/2025/02/KSTRILO-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37431,
+   "title": "Light Oak / Yes",
+   "options": [
+    "Light Oak",
+    "Yes"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42820",
+   "image": "/assets/images/products/2025/02/KSTRILOVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37432,
+   "title": "Natural / No",
+   "options": [
+    "Natural",
+    "No"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42822",
+   "image": "/assets/images/products/2025/02/KSTRINA01.webp",
+   "available": true
+  },
+  {
+   "id": 37433,
+   "title": "Natural / Yes",
+   "options": [
+    "Natural",
+    "Yes"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42824",
+   "image": "/assets/images/products/2025/02/KSTRINAVBK01.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-2-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-3-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-4-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-5-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-6-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-7-300x300.png-300.webp",
+   "alt": "rialto stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rialto-stool-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rialto-stool-8-300x300.png-300.webp",
+   "alt": "rialto stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rialto Stool | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

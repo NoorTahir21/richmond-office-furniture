@@ -1,0 +1,24 @@
+{
+ "handle": "accessories",
+ "title": "Accessories",
+ "url": "/product-category/accessories/",
+ "kind": "category",
+ "body_html": "<p data-end=\"455\" data-start=\"282\">Explore high-quality office accessories that elevate your workspace, including chair and desk accessories, planters, cable management, and more.</p>",
+ "count": 37,
+ "image": "/assets/images/products/2026/01/untitled-design-2026-01-07t171037.987.webp",
+ "parent": null,
+ "children": [
+  "chair-accessories",
+  "desk-accessories",
+  "office-planters",
+  "screen-accessories",
+  "soft-wiring-cable-management",
+  "storage-accessories",
+  "technology",
+  "trolleys"
+ ],
+ "seo": {
+  "title": "Accessories - Richmond Office Furniture",
+  "description": "Discover a wide range of office accessories, from chair accessories to desk accessories, to enhance your workspace. Shop now for premium quality."
+ }
+}

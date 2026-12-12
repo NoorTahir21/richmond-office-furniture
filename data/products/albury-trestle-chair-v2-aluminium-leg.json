@@ -1,0 +1,267 @@
+{
+ "id": 62590,
+ "handle": "albury-trestle-chair-v2-aluminium-leg",
+ "title": "Albury Trestle Chair V2 Aluminium Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Cast aluminium<br data-mce-fragment=\"1\">Colours:<span data-mce-fragment=\"1\">Polished aluminium</span><br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 500 mm<br data-mce-fragment=\"1\">Height: 820 mm<br data-mce-fragment=\"1\">Depth: 610 mm<br data-mce-fragment=\"1\">Seat Height: 490 mm<br data-mce-fragment=\"1\">Weight: 9.5 kg</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Warwick fabrics pelle/benito range<br data-mce-fragment=\"1\">100% polyester<br data-mce-fragment=\"1\">Martindale rub test : (ISO 12947-2) 100,000 cycles<br data-mce-fragment=\"1\">Fiaa care label #3<br data-mce-fragment=\"1\">Fire tested<br data-mce-fragment=\"1\">Fully welded metal shell frame with moulded foam seat<br data-mce-fragment=\"1\">Non return swivel mechanism<br data-mce-fragment=\"1\">Swivel top plate 165 x 165 x 5mm<br data-mce-fragment=\"1\">Plug in foot glides</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34933",
+ "price_min": 328.0,
+ "price_max": 347.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62605,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 347.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34934",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairPelleTanAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62606,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 347.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34936",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairPelleNavyAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62607,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 347.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34938",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairPelleSageAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62608,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34940",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairGravityNavyAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62609,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34942",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairGravitySlateAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62610,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34944",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairGravityDenimAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62611,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34946",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairGravitySteelAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62612,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 340.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34948",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairEastwoodSlateAluminiumlegs.webp",
+   "available": true
+  },
+  {
+   "id": 62613,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 340.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34950",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairEastwoodTanAluminiumlegs.webp",
+   "available": true
+  },
+  {
+   "id": 62614,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34952",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairBlackVinylAluminiumlegs.webp",
+   "available": true
+  },
+  {
+   "id": 62615,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34954",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairBlueVinylAluminiumLegs.webp",
+   "available": true
+  },
+  {
+   "id": 62616,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 328.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34956",
+   "image": "/assets/images/products/2025/02/AlburyTrestleChairCharcoalVinylAluminiumLegs.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairPelleTanAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairPelleTanAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairPelleTanAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairPelleNavyAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairPelleNavyAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairPelleNavyAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairPelleSageAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairPelleSageAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairPelleSageAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairGravityNavyAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairGravityNavyAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairGravityNavyAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairGravitySlateAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairGravitySlateAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairGravitySlateAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairGravityDenimAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairGravityDenimAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairGravityDenimAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairGravitySteelAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairGravitySteelAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairGravitySteelAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairEastwoodSlateAluminiumlegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairEastwoodSlateAluminiumlegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairEastwoodSlateAluminiumlegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairEastwoodTanAluminiumlegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairEastwoodTanAluminiumlegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairEastwoodTanAluminiumlegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairBlackVinylAluminiumlegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairBlackVinylAluminiumlegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairBlackVinylAluminiumlegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairBlueVinylAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairBlueVinylAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairBlueVinylAluminiumLegs.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyTrestleChairCharcoalVinylAluminiumLegs.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyTrestleChairCharcoalVinylAluminiumLegs-300x300.png-300.webp",
+   "alt": "AlburyTrestleChairCharcoalVinylAluminiumLegs.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Trestle Chair V2 Aluminium Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

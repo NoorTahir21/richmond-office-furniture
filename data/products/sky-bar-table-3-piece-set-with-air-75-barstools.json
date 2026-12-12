@@ -1,0 +1,128 @@
+{
+ "id": 60247,
+ "handle": "sky-bar-table-3-piece-set-with-air-75-barstools",
+ "title": "Sky Bar Table 3 Piece Set with Air 75 Barstools",
+ "type": "variable",
+ "body_html": "<h2>Description</h2>\n<p>Upgrade your entertainment space with the Sky Bar Table 3 Piece Set featuring 1x Sky Folding Bar Table 60 and 2x Air Barstools 75. Meticulously crafted in Europe by Siesta, the setting is made from high-quality polypropylene reinforced with fiberglass, ensuring both durability and style.</p>\n<p>PACKAGE INCLUDES:</p>\n<ul>\n<li><a href=\"https://furnlink.com.au/ranges/sky-folding-bar-table-60/\">Sky Folding Bar Table 60 by Siesta x 1</a></li>\n<li><a href=\"https://furnlink.com.au/ranges/air-barstool-75/\">Air Barstool?75 by Siesta x 2</a></li>\n<li>Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32133",
+ "price_min": 864.0,
+ "price_max": 864.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73750,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 864.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32133",
+   "image": "/assets/images/products/2025/07/698-air75-sky-folding-table-bar-60_430x-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 73751,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 864.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32133",
+   "image": "/assets/images/products/2025/07/698-air75-sky-folding-table-bar-60_430x-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 73752,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 864.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32133",
+   "image": "/assets/images/products/2025/07/699-air75-sky-folding-table-bar-60_430x-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 73753,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 864.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32133",
+   "image": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-white.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-white.webp",
+   "thumb": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-white-300x300.webp-300.webp",
+   "alt": "sky bar table 3 piece set with air 75 barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-white.webp",
+   "thumb": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-white-300x300.webp-300.webp",
+   "alt": "sky bar table 3 piece set with air 75 barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-taupe.webp",
+   "thumb": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-taupe-300.webp",
+   "alt": "sky bar table 3 piece set with air 75 barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-black.webp",
+   "thumb": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-black-300.webp",
+   "alt": "sky bar table 3 piece set with air 75 barstools"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/sky-bar-table-3-piece-set-with-air-75-barstools-anthracite-300.webp",
+   "alt": "sky bar table 3 piece set with air 75 barstools"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Bar Table 3 Piece Set with Air 75 Barstools | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": 51263,
+ "handle": "mia-event-chair-with-arms",
+ "title": "Mia Event Chair with Arms",
+ "type": "variable",
+ "body_html": "<h3><strong>Features</strong></h3>\n<ul>\n<li>Optional Arms</li>\n<li>Fully upholstered</li>\n<li>High Density foam</li>\n<li>Sled black frame</li>\n<li>Plywood shell</li>\n<li>Available in black PU only</li>\n<li>Minor assembly required</li>\n<li>Suitable for indoor use only</li>\n<li>4 year warranty</li>\n<li>Weight limit is 120kg</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-19283",
+ "price_min": 229.0,
+ "price_max": 250.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Assembly option",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 72824,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 229.0,
+   "compare_at_price": 269.0,
+   "sku": "ROF00-19283",
+   "image": "/assets/images/products/2025/02/mia-event-chair-with-arms-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 72825,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 250.0,
+   "compare_at_price": 289.0,
+   "sku": "ROF00-19283",
+   "image": "/assets/images/products/2025/02/mia-event-chair-with-arms-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/mia-event-chair-with-arms-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mia-event-chair-with-arms-300x300.png-300.webp",
+   "alt": "mia event chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mia-event-chair-with-arms-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mia-event-chair-with-arms-2-300x300.png-300.webp",
+   "alt": "mia event chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mia-event-chair-with-arms-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mia-event-chair-with-arms-3-300x300.png-300.webp",
+   "alt": "mia event chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mia-event-chair-with-arms-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mia-event-chair-with-arms-4-300x300.png-300.webp",
+   "alt": "mia event chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mia-event-chair-with-arms-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mia-event-chair-with-arms-5-300x300.png-300.webp",
+   "alt": "mia event chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Mia Arm Chair Melbourne – Sled Base, Upholstered, 4 Yr Wty",
+  "description": "The Mia Event Chair with Arms is $269.00–$289.00. Fully upholstered in Black PU with a sled base and arms. Backed by a 4-year warranty. Fast delivery. In stock."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "handle": "tables",
+ "title": "Tables",
+ "url": "/product-category/tables/",
+ "kind": "category",
+ "body_html": "Explore a range of office tables, including meeting tables, conference tables, side tables, and more, to enhance your office setup.",
+ "count": 96,
+ "image": "/assets/images/products/2026/01/untitled-design-2026-01-07t172625.153.webp",
+ "parent": null,
+ "children": [
+  "bar-tables",
+  "boardroom-tables",
+  "coffee-tables",
+  "drafting-tables",
+  "flip-top-tables",
+  "folding-tables",
+  "kitchen-tables",
+  "meeting-tables",
+  "mobile-tables",
+  "office-tables",
+  "outdoor-tables",
+  "round-tables",
+  "side-tables",
+  "training-tables",
+  "trestle-tables"
+ ],
+ "seo": {
+  "title": "Tables - Richmond Office Furniture",
+  "description": "Shop functional office tables for your workspace. From meeting tables to coffee tables, find the perfect fit for your office."
+ }
+}

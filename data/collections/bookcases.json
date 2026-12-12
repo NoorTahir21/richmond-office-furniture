@@ -1,0 +1,19 @@
+{
+ "handle": "bookcases",
+ "title": "Bookcases",
+ "url": "/product-category/storage/bookcases/",
+ "kind": "category",
+ "body_html": "",
+ "count": 8,
+ "image": "/assets/images/products/2026/01/bookcases-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Bookcases - Richmond Office Furniture",
+  "description": "Shop Bookcases at Richmond Office Furniture. Browse a wide range of Bookcases for all your office needs. Quality, style, and great prices."
+ }
+}

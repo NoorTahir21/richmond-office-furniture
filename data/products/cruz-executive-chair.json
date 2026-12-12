@@ -1,0 +1,152 @@
+{
+ "id": 36984,
+ "handle": "cruz-executive-chair",
+ "title": "Cruz Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong><u>Cruz</u><u> Features</u></strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable weight tension</li>\n<li>Chrome arms</li>\n<li>Knee tilt mechanism with 3 locking positions</li>\n<li>700mm Aluminium base</li>\n<li>Available in black PU only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 120kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  }
+ ],
+ "sku": "ROF00-42425",
+ "price_min": 279.0,
+ "price_max": 325.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "High",
+    "Low"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembly"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37006,
+   "title": "Low / No Send in Box",
+   "options": [
+    "Low",
+    "No Send in Box"
+   ],
+   "price": 279.0,
+   "compare_at_price": 300.0,
+   "sku": "ROF00-42426",
+   "image": "/assets/images/products/2025/02/CRUZ-L.webp",
+   "available": true
+  },
+  {
+   "id": 37007,
+   "title": "Low / Yes Pre Assembly",
+   "options": [
+    "Low",
+    "Yes Pre Assembly"
+   ],
+   "price": 304.0,
+   "compare_at_price": 325.0,
+   "sku": "ROF00-42428",
+   "image": "/assets/images/products/2025/02/CRUZ-L.webp",
+   "available": true
+  },
+  {
+   "id": 37008,
+   "title": "High / No Send in Box",
+   "options": [
+    "High",
+    "No Send in Box"
+   ],
+   "price": 300.0,
+   "compare_at_price": 323.0,
+   "sku": "ROF00-42430",
+   "image": "/assets/images/products/2025/02/CRUZ-H.webp",
+   "available": true
+  },
+  {
+   "id": 37009,
+   "title": "High / Yes Pre Assembly",
+   "options": [
+    "High",
+    "Yes Pre Assembly"
+   ],
+   "price": 325.0,
+   "compare_at_price": 348.0,
+   "sku": "ROF00-42432",
+   "image": "/assets/images/products/2025/02/CRUZ-H.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-H.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-H-300.webp",
+   "alt": "CRUZ-H.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-H_back_view.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-H_back_view-300.webp",
+   "alt": "CRUZ-H_back_view.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-H_side_view.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-H_side_view-300.webp",
+   "alt": "CRUZ-H_side_view.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-L.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-L-300.webp",
+   "alt": "CRUZ-L.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-L_back_view.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-L_back_view-300.webp",
+   "alt": "CRUZ-L_back_view.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-L_side_view.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-L_side_view-300.webp",
+   "alt": "CRUZ-L_side_view.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-H_With_dimension.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-H_With_dimension-300.webp",
+   "alt": "CRUZ-H_With_dimension.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CRUZ-L_With_dimension.webp",
+   "thumb": "/assets/images/products/2025/02/CRUZ-L_With_dimension-300.webp",
+   "alt": "CRUZ-L_With_dimension.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Cruz Executive Chair – Adjustable & Comfortable Melbourne",
+  "description": "Cruz Executive Chair $300-$373 – adjustable height, back angle, and tension with chrome arms. 5-year warranty, fast delivery Australia-wide, in stock."
+ }
+}

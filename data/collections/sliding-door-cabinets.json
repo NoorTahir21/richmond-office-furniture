@@ -1,0 +1,19 @@
+{
+ "handle": "sliding-door-cabinets",
+ "title": "Sliding Door Cabinets",
+ "url": "/product-category/storage/sliding-door-cabinets/",
+ "kind": "category",
+ "body_html": "",
+ "count": 6,
+ "image": "/assets/images/products/2026/01/sliding-door-cabinets-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Sliding Door Cabinets - Richmond Office Furniture",
+  "description": "Shop Sliding Door Cabinets at Richmond Office Furniture. Browse a wide range of Sliding Door Cabinets for all your office needs. Quality, style, and great prices."
+ }
+}

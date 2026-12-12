@@ -1,0 +1,80 @@
+{
+ "id": 78686,
+ "handle": "rose-visitor-chair",
+ "title": "Rose Visitor Chair",
+ "type": "simple",
+ "body_html": "<p>The Rose visitor chair makes a perfect visitor or breakout room chair, ideal for waiting rooms and hospitality areas. It comes in a black PU upholstery with matching arm pads, with soft padding in the seat and back for additional comfort, all with a strong chrome canterlever frame base.</p>\n<p>Soft padding<br>\nPolyurethane arm pads<br>\nChrome finish<br>\nFully welded frame<br>\nAvailable in black PU only<br>\nMinor assembly required<br>\nSuitable for indoor use only<br>\n3 year warranty<br>\nWeight limit is 110kg</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "rose",
+ "price_min": 159.0,
+ "price_max": 159.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/rose-visitor-chair.webp",
+   "thumb": "/assets/images/products/2026/01/rose-visitor-chair-300.webp",
+   "alt": "rose visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/rose-back-view.webp",
+   "thumb": "/assets/images/products/2026/01/rose-back-view-300.webp",
+   "alt": "rose visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/rose-visitor-chair.webp",
+   "thumb": "/assets/images/products/2026/01/rose-visitor-chair-300.webp",
+   "alt": "rose visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/rose-front-view.webp",
+   "thumb": "/assets/images/products/2026/01/rose-front-view-300.webp",
+   "alt": "rose visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/rose-side-view.webp",
+   "thumb": "/assets/images/products/2026/01/rose-side-view-300.webp",
+   "alt": "rose visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/rose-with-dimension.webp",
+   "thumb": "/assets/images/products/2026/01/rose-with-dimension-300.webp",
+   "alt": "rose visitor chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Rose visitor chair Office furniture Melbourne",
+  "description": "The Rose visitor chair makes a perfect visitor or breakout room chair, ideal for waiting rooms and hospitality areas. It comes in a black PU upholstery."
+ }
+}

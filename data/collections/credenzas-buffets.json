@@ -1,0 +1,19 @@
+{
+ "handle": "credenzas-buffets",
+ "title": "Credenzas/Buffets",
+ "url": "/product-category/storage/credenzas-buffets/",
+ "kind": "category",
+ "body_html": "",
+ "count": 5,
+ "image": "/assets/images/products/2026/01/credenzabuffets-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Credenzas/Buffets - Richmond Office Furniture",
+  "description": "Shop Credenzas/Buffets at Richmond Office Furniture. Browse a wide range of Credenzas/Buffets for all your office needs. Quality, style, and great prices."
+ }
+}

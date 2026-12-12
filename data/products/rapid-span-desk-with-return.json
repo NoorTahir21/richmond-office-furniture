@@ -1,0 +1,213 @@
+{
+ "id": 39743,
+ "handle": "rapid-span-desk-with-return",
+ "title": "Rapid Span Desk With Return",
+ "type": "variable",
+ "body_html": "<p>Rapid Span is a versatile desk system, allowing choice of colour, leg system and matching storage and tables.</p>\n<p>Use as a stand alone desk or create a workstation layout to suit your requirements.</p>\n<p>The desk and return allows ample work space, ideal for a stand alone desk, with an E1 top with cable tidy, perforated metal modesty and adjustable feet.</p>\n<p><strong>This desk is reversible, can be assembled as a left or right hand return.</strong></p>\n<p><strong>Features</strong></p>\n<p>E1 Enviroboard</p>\n<p>Metal Powdercoated Leg</p>\n<p>Cable Tidy in Leg</p>\n<p>Adjustable Feet</p>\n<p>Perforated Metal Modesty Panel</p>\n<p>Size: 1800 x 1800mm x 700D desk and 600D return</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_rapid_span_desk_and_return_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-desk-return/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "l-shaped-desks",
+  "office-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-44997",
+ "price_min": 448.0,
+ "price_max": 448.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Silver",
+    "White"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39755,
+   "title": "White / White",
+   "options": [
+    "White",
+    "White"
+   ],
+   "price": 448.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44998",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_RSDR1818_WW_faa8e064-2a04-4471-b7d6-483a83509f4f.webp",
+   "available": true
+  },
+  {
+   "id": 39756,
+   "title": "White / Beech",
+   "options": [
+    "White",
+    "Beech"
+   ],
+   "price": 448.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45000",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_Beech_Span_Leg_Silver_RSDR1818_B_3b250495-fb20-4f78-b556-1327a66e10c2.webp",
+   "available": true
+  },
+  {
+   "id": 39757,
+   "title": "Black / White",
+   "options": [
+    "Black",
+    "White"
+   ],
+   "price": 448.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45002",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_return_black_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39758,
+   "title": "Black / Beech",
+   "options": [
+    "Black",
+    "Beech"
+   ],
+   "price": 448.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45004",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_return_beech_top.webp",
+   "available": true
+  },
+  {
+   "id": 39759,
+   "title": "Silver / White",
+   "options": [
+    "Silver",
+    "White"
+   ],
+   "price": 448.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45006",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_Span_Leg_Silver_RSDR1818_W_8ef0b2a5-5886-4374-b5ad-314a2dfcb7c0.webp",
+   "available": true
+  },
+  {
+   "id": 39760,
+   "title": "Silver / Beech",
+   "options": [
+    "Silver",
+    "Beech"
+   ],
+   "price": 448.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45008",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_Beech_Setting_RSDR1818_SB_15a4fbda-a63c-40b2-a7df-bcd450099613.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_RSDR1818_WW_faa8e064-2a04-4471-b7d6-483a83509f4f.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_RSDR1818_WW_faa8e064-2a04-4471-b7d6-483a83509f4f-300.webp",
+   "alt": "Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_RSDR1818_WW_faa8e064-2a04-4471-b7d6-483a83509f4f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_Beech_Span_Leg_Silver_RSDR1818_B_3b250495-fb20-4f78-b556-1327a66e10c2.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_Beech_Span_Leg_Silver_RSDR1818_B_3b250495-fb20-4f78-b556-1327a66e10c2-300.webp",
+   "alt": "Rapid_Span_Desk_and_Return_1800_Desk_Beech_Span_Leg_Silver_RSDR1818_B_3b250495-fb20-4f78-b556-1327a66e10c2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_Beech_Setting_RSDR1818_SB_15a4fbda-a63c-40b2-a7df-bcd450099613.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_Beech_Setting_RSDR1818_SB_15a4fbda-a63c-40b2-a7df-bcd450099613-300.webp",
+   "alt": "Rapid_Span_Desk_and_Return_Beech_Setting_RSDR1818_SB_15a4fbda-a63c-40b2-a7df-bcd450099613.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_Span_Leg_Silver_RSDR1818_W_8ef0b2a5-5886-4374-b5ad-314a2dfcb7c0.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_Span_Leg_Silver_RSDR1818_W_8ef0b2a5-5886-4374-b5ad-314a2dfcb7c0-300.webp",
+   "alt": "Rapid_Span_Desk_and_Return_1800_Desk_White_Span_Leg_Silver_RSDR1818_W_8ef0b2a5-5886-4374-b5ad-314a2dfcb7c0.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_Setting_RSD1818_WW_8cc8465f-fb49-4ebb-84d5-02df6d2ad86b.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_Setting_RSD1818_WW_8cc8465f-fb49-4ebb-84d5-02df6d2ad86b-300.webp",
+   "alt": "Rapid_Span_Desk_and_Return_1800_Desk_White_White_Span_Leg_Setting_RSD1818_WW_8cc8465f-fb49-4ebb-84d5-02df6d2ad86b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_with_Return_White_Span_Leg_Silver_RSDR1818_SW.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_with_Return_White_Span_Leg_Silver_RSDR1818_SW-300.webp",
+   "alt": "Rapid_Span_Desk_with_Return_White_Span_Leg_Silver_RSDR1818_SW.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_span_desk_return_beech_top.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_span_desk_return_beech_top-300.webp",
+   "alt": "Rapid_span_desk_return_beech_top.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_span_desk_return_black_frame.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_span_desk_return_black_frame-300.webp",
+   "alt": "Rapid_span_desk_return_black_frame.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Desk-and-Return-1800-Desk-Beech-Span-Leg-Silver-RSDR1818-B-1-1024x795-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Desk-and-Return-1800-Desk-Beech-Span-Leg-Silver-RSDR1818-B-1-1024x795-1-300.webp",
+   "alt": "Rapid-Span-Desk-and-Return-1800-Desk-Beech-Span-Leg-Silver-RSDR1818-B-1-1024×795-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_Setting_d993578e-a119-46ab-8f54-bde2f475982e.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_and_Return_Setting_d993578e-a119-46ab-8f54-bde2f475982e-300.webp",
+   "alt": "Rapid_Span_Desk_and_Return_Setting_d993578e-a119-46ab-8f54-bde2f475982e.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rapid Span Desk With Return | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

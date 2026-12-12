@@ -1,0 +1,82 @@
+{
+ "id": 68904,
+ "handle": "industrial-stool-st008",
+ "title": "Industrial Stool ST008",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Industrial Stool ST008 is perfect for school science labs, research laboratories, educational &amp; hospital environments. Versatile and durable.</p>\n<p><strong>Industrial Stools Features</strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Optional glides or brake castors</li>\n<li>600mm Black nylon base</li>\n<li>Available in black only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 120kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "lab-chairs-stools"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "lab-chairs-stools",
+   "title": "Lab Chairs & Stools",
+   "url": "/product-category/chairs/lab-chairs-stools/"
+  }
+ ],
+ "sku": "ROF00-42255",
+ "price_min": 207.0,
+ "price_max": 232.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68919,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 207.0,
+   "compare_at_price": 219.0,
+   "sku": "ROF00-42256",
+   "image": "/assets/images/products/2025/02/ST008.webp",
+   "available": true
+  },
+  {
+   "id": 68920,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 232.0,
+   "compare_at_price": 244.0,
+   "sku": "ROF00-42258",
+   "image": "/assets/images/products/2025/02/ST008.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/ST008.webp",
+   "thumb": "/assets/images/products/2025/02/ST008-300.webp",
+   "alt": "ST008.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Industrial Stool ST008 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "id": 37531,
+ "handle": "rapid-flux-electric-desk-riser",
+ "title": "Rapid Flux Electric Desk Riser",
+ "type": "variable",
+ "body_html": "<p>Use the Rapid Flux electric desk riser on a conventional desk to allow sit and stand height adjustable operation. Easy to use up and down buttons, with cable management.</p>\n<p>With Quiet Height Adjustment with &lt;50DB Motor Noise, Quick Release Keyboard Tray and Quick Installation, with No Tools Required, The Rapid Flux is your quick and easy height adjustable solution to your existing desk.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_rf1.png\" title=\"Line Drawing plus measurements\">Line Drawing plus Measurements</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_rapid_flux_1_rf1_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapid-flux/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-accessories",
+  "desks",
+  "height-adjustable-workstation"
+ ],
+ "categories": [
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  }
+ ],
+ "sku": "ROF00-42927",
+ "price_min": 550.0,
+ "price_max": 599.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "880mm Wide",
+    "950mm Wide"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37551,
+   "title": "880mm Wide / Black",
+   "options": [
+    "880mm Wide",
+    "Black"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42928",
+   "image": "/assets/images/products/2025/02/RF1-BL-2-1024x689-1.webp",
+   "available": true
+  },
+  {
+   "id": 37552,
+   "title": "950mm Wide / Black",
+   "options": [
+    "950mm Wide",
+    "Black"
+   ],
+   "price": 599.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42930",
+   "image": "/assets/images/products/2025/02/RF1-BL-2-1024x689-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RF1-BL-2-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RF1-BL-2-1024x689-1-300.webp",
+   "alt": "RF1-BL-2-1024×689-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RF1-W-4-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RF1-W-4-1024x689-1-300.webp",
+   "alt": "RF1-W-4-1024×689-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RF1-BL-3-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RF1-BL-3-1024x689-1-300.webp",
+   "alt": "RF1-BL-3-1024×689-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RF1-W-3-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RF1-W-3-1024x689-1-300.webp",
+   "alt": "RF1-W-3-1024×689-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RF1-BL-4-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RF1-BL-4-1024x689-1-300.webp",
+   "alt": "RF1-BL-4-1024×689-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RF1-BL-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RF1-BL-1024x689-1-300.webp",
+   "alt": "RF1-BL-1024×689-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rapid Flux Electric Desk Riser | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

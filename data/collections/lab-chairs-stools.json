@@ -1,0 +1,19 @@
+{
+ "handle": "lab-chairs-stools",
+ "title": "Lab Chairs & Stools",
+ "url": "/product-category/chairs/lab-chairs-stools/",
+ "kind": "category",
+ "body_html": "",
+ "count": 16,
+ "image": "/assets/images/products/2026/01/lab-chairs-stools-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Lab Chairs & Stools - Richmond Office Furniture",
+  "description": "Shop Lab Chairs & Stools at Richmond Office Furniture. Browse a wide range of Lab Chairs & Stools for all your office needs. Quality, style, and great prices."
+ }
+}

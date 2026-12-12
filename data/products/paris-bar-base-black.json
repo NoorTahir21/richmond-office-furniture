@@ -1,0 +1,64 @@
+{
+ "id": 59319,
+ "handle": "paris-bar-base-black",
+ "title": "Paris Bar Base Black",
+ "type": "simple",
+ "body_html": "<h3><strong>Product Details</strong></h3>\n<p>Frame: Cast Iron<br data-mce-fragment=\"1\">Colours: Black gloss<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<h3>Dimensions</h3>\n<p>Width: 430 mm<br>\nHeight: 1080 mm<br>\nDepth: 430 mm<br>\nWeight: 23.2 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Cast iron spider 510 x 510 x 7mm<br>\nAdjustable foot glides<br>\nSuggested top dimensions &#8211; up to D700mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-30449",
+ "price_min": 170.0,
+ "price_max": 170.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/bbpabk_tn.webp",
+   "thumb": "/assets/images/products/2025/02/bbpabk_tn-300x300.png-300.webp",
+   "alt": "paris bar base black"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bbpabk03_tn.webp",
+   "thumb": "/assets/images/products/2025/02/bbpabk03_tn-300.webp",
+   "alt": "paris bar base black"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bbpabk02_tn.webp",
+   "thumb": "/assets/images/products/2025/02/bbpabk02_tn-300.webp",
+   "alt": "paris bar base black"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bbpabk01_tn.webp",
+   "thumb": "/assets/images/products/2025/02/bbpabk01_tn-300.webp",
+   "alt": "paris bar base black"
+  }
+ ],
+ "dimensions": "430 × 1080 mm",
+ "weight": "23.2 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Paris Bar Base Black | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": 80796,
+ "handle": "durafurn-atlanta-chair-narrow-backrest",
+ "title": "Durafurn Atlanta Chair – Narrow Backrest",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Atlanta Chair with Upholstered Backrest features a durable wood grain aluminium frame and an ergonomic upholstered backrest, making it a stylish and comfortable seating solution for commercial spaces. With a SWL of 150kg, stackable design, and 12-year warranty, this chair is ideal for high-traffic indoor environments.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWood Grain Alumnium Frame<br>\n2mm material thickness<br>\n12 Year Warranty<br>\nSWL: 150kg<br>\nSuitable for indoor commercial application<br>\nDimensions: 845mm H x 460mm W x 560mm D &#8211; SH 475mm<br>\nStackable to 5 high<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "stacking-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 280.0,
+ "price_max": 280.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Oak",
+    "Wenge"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Navy Vinyl",
+    "Taupe Vinyl",
+    "Grey Fabric",
+    "Dark Grey Fabric",
+    "Black Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80800,
+   "title": "Oak / Navy Vinyl",
+   "options": [
+    "Oak",
+    "Navy Vinyl"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14024-536",
+   "image": "/assets/images/products/2026/02/oak-leg-navy-vinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80801,
+   "title": "Oak / Taupe Vinyl",
+   "options": [
+    "Oak",
+    "Taupe Vinyl"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14024-228",
+   "image": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 80804,
+   "title": "Oak / Black Vinyl",
+   "options": [
+    "Oak",
+    "Black Vinyl"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14024-116",
+   "image": "/assets/images/products/2026/02/oak-leg-black-vinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80802,
+   "title": "Oak / Grey Fabric",
+   "options": [
+    "Oak",
+    "Grey Fabric"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14024-164",
+   "image": "/assets/images/products/2026/02/oak-leg-grey-fabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80803,
+   "title": "Oak / Dark Grey Fabric",
+   "options": [
+    "Oak",
+    "Dark Grey Fabric"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14024-158",
+   "image": "/assets/images/products/2026/02/oak-leg-dark-grey-fabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80805,
+   "title": "Wenge / Navy Vinyl",
+   "options": [
+    "Wenge",
+    "Navy Vinyl"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14025-536",
+   "image": "/assets/images/products/2026/02/wenge-navy-vinyl-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80806,
+   "title": "Wenge / Taupe Vinyl",
+   "options": [
+    "Wenge",
+    "Taupe Vinyl"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14025-228",
+   "image": "/assets/images/products/2026/02/wenge-taupe-vinyl-2-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80809,
+   "title": "Wenge / Black Vinyl",
+   "options": [
+    "Wenge",
+    "Black Vinyl"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14025-116",
+   "image": "/assets/images/products/2026/02/wenge-black-vinyl-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80807,
+   "title": "Wenge / Grey Fabric",
+   "options": [
+    "Wenge",
+    "Grey Fabric"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14025-164",
+   "image": "/assets/images/products/2026/02/wenge-grey-fabric-1.webp",
+   "available": true
+  },
+  {
+   "id": 80808,
+   "title": "Wenge / Dark Grey Fabric",
+   "options": [
+    "Wenge",
+    "Dark Grey Fabric"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14025-158",
+   "image": "/assets/images/products/2026/02/wenge-dark-grey-fabric-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-2-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-3-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-4-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-5-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-6-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-7-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-8-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-9-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-10-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-chair-–-narrow-backrest-11-300x300.png-300.webp",
+   "alt": "durafurn atlanta chair narrow backrest"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Atlanta Chair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Atlanta Chair - Narrow Backrest features a wood grain aluminium frame & an upholstered backrest, offering modern style & reliable strength."
+ }
+}

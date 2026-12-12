@@ -1,0 +1,116 @@
+{
+ "id": 66618,
+ "handle": "manhattan-banquet-round-table",
+ "title": "Manhattan Banquet Round Table",
+ "type": "variable",
+ "body_html": "<p>Pure polyethylene blow moulded top, shock proof and constructed to withstand heavy loads. Powder coated steel frame with welded joints, structured to optimise the weight resistance ratio. Features include plastic clips to hold the leg in position when folded and slip resistant fasteners for secure stacking together. Strong, yet light weight, the Manhattan is the perfect choice for function tables.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Top: High density durable polyethylene blow moulded top</li>\n<li>Frame: Heavy duty steel frame</li>\n<li>Dimensions: 1520DIA x 740H &amp;1800DIA x 740H</li>\n<li>Supplied assembled</li>\n<li>Easy folding leg system</li>\n<li>Stocked In: White with powder coated grey frame</li>\n<li>Replaceable feet</li>\n<li>Storage trolley available &#8211; holds 12 tables</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "folding-tables",
+  "hospitality-furniture",
+  "round-tables",
+  "tables",
+  "tables-with-tops",
+  "trestle-tables"
+ ],
+ "categories": [
+  {
+   "handle": "folding-tables",
+   "title": "Folding Tables",
+   "url": "/product-category/tables/folding-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  },
+  {
+   "handle": "trestle-tables",
+   "title": "Trestle Tables",
+   "url": "/product-category/tables/trestle-tables/"
+  }
+ ],
+ "sku": "ROF00-40019",
+ "price_min": 325.0,
+ "price_max": 457.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size/ Option",
+   "values": [
+    "1520mm Round",
+    "1800mm Round"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66627,
+   "title": "1520mm Round",
+   "options": [
+    "1520mm Round"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "FL-100-10694-254",
+   "image": "/assets/images/products/2025/02/Manhattan-Banquet-Table-Round-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66628,
+   "title": "1800mm Round",
+   "options": [
+    "1800mm Round"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "FL-100-10696-254",
+   "image": "/assets/images/products/2025/02/Manhattan-Banquet-Table-Round-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Manhattan-Banquet-Table-Round-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Manhattan-Banquet-Table-Round-510x510-1-300.webp",
+   "alt": "Manhattan-Banquet-Table-Round-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Manhattan-Banquet-Trolley.webp",
+   "thumb": "/assets/images/products/2025/02/Manhattan-Banquet-Trolley-300.webp",
+   "alt": "Manhattan-Banquet-Trolley.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Mahattan-Tables.webp",
+   "thumb": "/assets/images/products/2025/02/Mahattan-Tables-300.webp",
+   "alt": "Mahattan-Tables.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Manhattan Banquet Round Table | Melbourne - Richmond Office Furniture",
+  "description": "Manhattan Banquet Round Table, pure polyethylene blow moulded top, shock proof and constructed to withstand heavy loads. Powder coated steel frame with welded joints"
+ }
+}

@@ -1,0 +1,1148 @@
+{
+  "main": [
+    {
+      "title": "Chairs",
+      "url": "/product-category/chairs/",
+      "items": [
+        {
+          "title": "Ergonomic Chairs",
+          "url": "/product-category/chairs/ergonomic-chairs/",
+          "image": "/assets/images/site/menu/ergo-air-with-arms-150x150-1.webp"
+        },
+        {
+          "title": "Mesh Office Chairs",
+          "url": "/product-category/chairs/mesh-office-chairs/",
+          "image": "/assets/images/site/menu/oasis-mesh-chair-150x150-1.webp"
+        },
+        {
+          "title": "Task Chairs",
+          "url": "/product-category/chairs/task-chairs/",
+          "image": "/assets/images/site/menu/task-chairs-1-150x150-1.webp"
+        },
+        {
+          "title": "Executive Chairs",
+          "url": "/product-category/chairs/executive-chairs/",
+          "image": "/assets/images/site/menu/executive-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Leather Chairs",
+          "url": "/product-category/chairs/leather-chairs/",
+          "image": "/assets/images/site/menu/leather-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Heavy Duty Chairs",
+          "url": "/product-category/chairs/heavy-duty-chairs/",
+          "image": "/assets/images/site/menu/heavy-duty-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Meeting Chairs",
+          "url": "/product-category/chairs/meeting-chairs/",
+          "image": "/assets/images/site/menu/meeting-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Visitor Chairs",
+          "url": "/product-category/chairs/visitor-chairs/",
+          "image": "/assets/images/site/menu/visitor-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Stacking Chairs",
+          "url": "/product-category/chairs/stacking-chairs/",
+          "image": "/assets/images/site/menu/stacking-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Drafting Chairs",
+          "url": "/product-category/chairs/drafting-chairs/",
+          "image": "/assets/images/site/menu/drafting-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Event & Conference Chairs",
+          "url": "/product-category/chairs/event-conference-chairs/",
+          "image": "/assets/images/site/menu/event-conference-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Training Chairs",
+          "url": "/product-category/chairs/training-chairs/",
+          "image": "/assets/images/site/menu/training-chairs-150x150-1.webp"
+        },
+        {
+          "title": "School Chairs",
+          "url": "/product-category/chairs/school-chairs/",
+          "image": "/assets/images/site/menu/school-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Lab Chairs & Stools",
+          "url": "/product-category/chairs/lab-chairs-stools/",
+          "image": "/assets/images/site/menu/lab-chairs-stools-150x150-1.webp"
+        },
+        {
+          "title": "Breakout Seating",
+          "url": "/product-category/chairs/breakout-seating/",
+          "image": "/assets/images/site/menu/breakout-seating-150x150-1.webp"
+        },
+        {
+          "title": "Tub Chairs",
+          "url": "/product-category/chairs/tub-chairs/",
+          "image": "/assets/images/site/menu/tub-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Ottomans",
+          "url": "/product-category/chairs/ottomans/",
+          "image": "/assets/images/site/menu/ottomans-150x150-1.webp"
+        },
+        {
+          "title": "Bar Stools",
+          "url": "/product-category/chairs/bar-stools/",
+          "image": "/assets/images/site/menu/bar-stools-150x150-1.webp"
+        },
+        {
+          "title": "Outdoor Chairs",
+          "url": "/product-category/chairs/outdoor-chairs/",
+          "image": "/assets/images/site/menu/outdoor-chairs-150x150-1.webp"
+        }
+      ],
+      "mega_top": 18,
+      "mega_image": 56
+    },
+    {
+      "title": "Desks",
+      "url": "/product-category/desks/",
+      "items": [
+        {
+          "title": "Straight Desks",
+          "url": "/product-category/desks/straight-desks/",
+          "image": "/assets/images/site/menu/straight-desks-150x150-1.webp"
+        },
+        {
+          "title": "Corner Desks",
+          "url": "/product-category/desks/corner-desks/",
+          "image": "/assets/images/site/menu/d-illcws1p181875-no-wh.1-1024x817-1.webp"
+        },
+        {
+          "title": "L-Shaped Desks",
+          "url": "/product-category/desks/l-shaped-desks/",
+          "image": "/assets/images/site/menu/l-shape-desks-150x150-1.webp"
+        },
+        {
+          "title": "Standing Desks",
+          "url": "/product-category/desks/standing-desks/",
+          "image": "/assets/images/site/menu/standing-desks-150x150-1.webp"
+        },
+        {
+          "title": "Manager Desks",
+          "url": "/product-category/desks/manager-desks/",
+          "image": "/assets/images/site/menu/manager-desks-150x150-1.webp"
+        },
+        {
+          "title": "Office Pods",
+          "url": "/product-category/desks/office-pods/",
+          "image": "/assets/images/site/menu/acoustic-pods-150x150-1.webp"
+        },
+        {
+          "title": "Cable Management",
+          "url": "/product-category/desks/cable-management/",
+          "image": "/assets/images/site/menu/cable-management-150x150-1.webp"
+        },
+        {
+          "title": "Monitor Arms",
+          "url": "/product-category/desks/monitor-arms/",
+          "image": "/assets/images/site/menu/monitor-arms-2-150x150-1.webp"
+        },
+        {
+          "title": "Straight Reception Desks",
+          "url": "/product-category/desks/straight-reception-desks/",
+          "image": "/assets/images/site/menu/straight-reception-counters-150x150-1.webp"
+        },
+        {
+          "title": "L Shape Reception Desks",
+          "url": "/product-category/desks/l-shape-reception-desks/",
+          "image": "/assets/images/site/menu/l-shape-reception-desks-150x150-1.webp"
+        },
+        {
+          "title": "Modular Reception Desks",
+          "url": "/product-category/desks/modular-reception-desks/",
+          "image": "/assets/images/site/menu/modular-reception-desks-150x150-1.webp"
+        },
+        {
+          "title": "Office Desks",
+          "url": "/product-category/desks/office-desks/",
+          "image": "/assets/images/site/menu/office-desks-150x150-1.webp"
+        }
+      ],
+      "mega_top": 38,
+      "mega_image": 56
+    },
+    {
+      "title": "Workstations",
+      "url": "/product-category/workstations/",
+      "items": [
+        {
+          "title": "1 Person Workstation",
+          "url": "/product-category/workstations/1-person-workstation/",
+          "image": "/assets/images/site/menu/1-person-workstation-150x150-1.webp"
+        },
+        {
+          "title": "2 Person Workstation",
+          "url": "/product-category/workstations/2-person-workstation/",
+          "image": "/assets/images/site/menu/2-person-workstation-150x150-1.webp"
+        },
+        {
+          "title": "3 Person Workstation",
+          "url": "/product-category/workstations/3-person-workstation/",
+          "image": "/assets/images/site/menu/3-person-workstation-150x150-1.webp"
+        },
+        {
+          "title": "4 Person Workstation",
+          "url": "/product-category/workstations/4-person-workstation/",
+          "image": "/assets/images/site/menu/4-person-workstation-150x150-1.webp"
+        },
+        {
+          "title": "Corner Workstation",
+          "url": "/product-category/workstations/corner-workstation/",
+          "image": "/assets/images/site/menu/corner-office-desks-150x150-1.webp"
+        },
+        {
+          "title": "Height Adjustable Workstation",
+          "url": "/product-category/workstations/height-adjustable-workstation/",
+          "image": "/assets/images/site/menu/height-adjustable-workstation-150x150-1.webp"
+        },
+        {
+          "title": "Partition Workstations",
+          "url": "/product-category/workstations/partition-workstations/",
+          "image": "/assets/images/site/menu/partion-workstation-150x150-1.webp"
+        },
+        {
+          "title": "Workstation Components",
+          "url": "/product-category/workstations/workstation-components/",
+          "image": "/assets/images/site/menu/workstation-components-150x150-1.webp"
+        }
+      ],
+      "mega_top": 8,
+      "mega_image": 56
+    },
+    {
+      "title": "Tables",
+      "url": "/product-category/tables/",
+      "items": [
+        {
+          "title": "Boardroom Tables",
+          "url": "/product-category/tables/boardroom-tables/",
+          "image": "/assets/images/site/menu/boardroom-tables-150x150-1.webp"
+        },
+        {
+          "title": "Meeting Tables",
+          "url": "/product-category/tables/meeting-tables/",
+          "image": "/assets/images/site/menu/meeting-tables-150x150-1.webp"
+        },
+        {
+          "title": "Round Tables",
+          "url": "/product-category/tables/round-tables/",
+          "image": "/assets/images/site/menu/round-tables-150x150-1.webp"
+        },
+        {
+          "title": "Coffee Tables",
+          "url": "/product-category/tables/coffee-tables/",
+          "image": "/assets/images/site/menu/coffee-tables-150x150-1.webp"
+        },
+        {
+          "title": "Side Tables",
+          "url": "/product-category/tables/side-tables/",
+          "image": "/assets/images/site/menu/side-tables-150x150-1.webp"
+        },
+        {
+          "title": "Mobile Tables",
+          "url": "/product-category/tables/mobile-tables/",
+          "image": "/assets/images/site/menu/mobile-tables.webp"
+        },
+        {
+          "title": "Flip Top Tables",
+          "url": "/product-category/tables/flip-top-tables/",
+          "image": "/assets/images/site/menu/flip-top-tables-150x150-1.webp"
+        },
+        {
+          "title": "Folding Tables",
+          "url": "/product-category/tables/folding-tables/",
+          "image": "/assets/images/site/menu/folding-tables-150x150-1.webp"
+        },
+        {
+          "title": "Trestle Tables",
+          "url": "/product-category/tables/trestle-tables/",
+          "image": "/assets/images/site/menu/trestle-tables.webp"
+        },
+        {
+          "title": "Training Tables",
+          "url": "/product-category/tables/training-tables/",
+          "image": "/assets/images/site/menu/training-tables-150x150-1.webp"
+        },
+        {
+          "title": "Bar Tables",
+          "url": "/product-category/tables/bar-tables/",
+          "image": "/assets/images/site/menu/bar-tables-150x150-1.webp"
+        },
+        {
+          "title": "Drafting Tables",
+          "url": "/product-category/tables/drafting-tables/",
+          "image": "/assets/images/site/menu/drafting-tables-150x150-1.webp"
+        },
+        {
+          "title": "Kitchen Tables",
+          "url": "/product-category/tables/kitchen-tables/",
+          "image": "/assets/images/site/menu/kitchen-table-150x150-1.webp"
+        },
+        {
+          "title": "Outdoor Tables",
+          "url": "/product-category/tables/outdoor-tables/",
+          "image": "/assets/images/site/menu/outdoor-tables-150x150-1.webp"
+        },
+        {
+          "title": "Office Tables",
+          "url": "/product-category/tables/office-tables/",
+          "image": "/assets/images/site/menu/lisbon_140_black-150x150.webp.webp"
+        }
+      ],
+      "mega_top": 8,
+      "mega_image": 56
+    },
+    {
+      "title": "Storage",
+      "url": "/product-category/storage/",
+      "items": [
+        {
+          "title": "Desk Fixed Pedestals",
+          "url": "/product-category/storage/desk-fixed-pedestals/",
+          "image": "/assets/images/site/menu/desk-fixed-pedestal-1-150x150-1.webp"
+        },
+        {
+          "title": "Tambour Cabinets",
+          "url": "/product-category/storage/tambour-cabinets/",
+          "image": "/assets/images/site/menu/tambour-cabinets-150x150-1.webp"
+        },
+        {
+          "title": "Filing Cabinets",
+          "url": "/product-category/storage/filing-cabinets/",
+          "image": "/assets/images/site/menu/filing-cabinets-150x150-1.webp"
+        },
+        {
+          "title": "Sliding Door Cabinets",
+          "url": "/product-category/storage/sliding-door-cabinets/",
+          "image": "/assets/images/site/menu/sliding-door-cabinets-150x150-1.webp"
+        },
+        {
+          "title": "Credenzas/Buffets",
+          "url": "/product-category/storage/credenzas-buffets/",
+          "image": "/assets/images/site/menu/credenzabuffets-150x150-1.webp"
+        },
+        {
+          "title": "Bookcases",
+          "url": "/product-category/storage/bookcases/",
+          "image": "/assets/images/site/menu/bookcases-150x150-1.webp"
+        },
+        {
+          "title": "Stationery Cupboards",
+          "url": "/product-category/storage/stationery-cupboards/",
+          "image": "/assets/images/site/menu/stationary-cupboards-150x150-1.webp"
+        },
+        {
+          "title": "Storage Trolley",
+          "url": "/product-category/storage/storage-trolley/",
+          "image": "/assets/images/site/menu/storage-trolley-150x150-1.webp"
+        },
+        {
+          "title": "Metal Office Shelving",
+          "url": "/product-category/storage/metal-office-shelving/",
+          "image": "/assets/images/site/menu/metal-office-shelving-150x150-1.webp"
+        },
+        {
+          "title": "Desk Hutch",
+          "url": "/product-category/storage/desk-hutch/",
+          "image": "/assets/images/site/menu/desk-hutch-1-150x150-1.webp"
+        },
+        {
+          "title": "Storage Organisers",
+          "url": "/product-category/storage/storage-organisers/",
+          "image": "/assets/images/site/menu/storage-organisers-150x150-1.webp"
+        },
+        {
+          "title": "Lockers",
+          "url": "/product-category/storage/lockers/",
+          "image": "/assets/images/site/menu/metal-lockers-150x150-2.webp"
+        },
+        {
+          "title": "Pedestal Drawer Units",
+          "url": "/product-category/storage/pedestal-drawer-units/",
+          "image": "/assets/images/site/menu/pedestal-drawer-units-150x150-1.webp"
+        },
+        {
+          "title": "Office Cupboards",
+          "url": "/product-category/storage/office-cupboards/",
+          "image": "/assets/images/site/menu/office-cupboards-150x150-1.webp"
+        }
+      ],
+      "mega_top": 8,
+      "mega_image": 50
+    },
+    {
+      "title": "Sofas & Lounges",
+      "url": "/product-category/sofas-lounges/",
+      "items": [
+        {
+          "title": "Single Lounges",
+          "url": "/product-category/sofas-lounges/single-lounges/",
+          "image": "/assets/images/site/menu/single-lounges-150x150-1.webp"
+        },
+        {
+          "title": "2 Seater Lounges",
+          "url": "/product-category/sofas-lounges/2-seater-lounges/",
+          "image": "/assets/images/site/menu/2-seater-lounges-150x150-1.webp"
+        },
+        {
+          "title": "3 Seater Lounges",
+          "url": "/product-category/sofas-lounges/3-seater-lounges/",
+          "image": "/assets/images/site/menu/3-seater-lounges-150x150-1.webp"
+        },
+        {
+          "title": "Modular Lounges",
+          "url": "/product-category/sofas-lounges/modular-lounges/",
+          "image": "/assets/images/site/menu/modular-lounges-150x150-1.webp"
+        },
+        {
+          "title": "Ottomans",
+          "url": "/product-category/chairs/ottomans/",
+          "image": "/assets/images/site/menu/ottomans-150x150-1.webp"
+        },
+        {
+          "title": "Tub Chairs",
+          "url": "/product-category/chairs/tub-chairs/",
+          "image": "/assets/images/site/menu/tub-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Reception Seating",
+          "url": "/product-category/sofas-lounges/reception-seating/",
+          "image": "/assets/images/site/menu/reception-seating-150x150-1.webp"
+        },
+        {
+          "title": "Breakout Seating",
+          "url": "/product-category/chairs/breakout-seating/",
+          "image": "/assets/images/site/menu/breakout-seating-150x150-1.webp"
+        },
+        {
+          "title": "Arm Chairs",
+          "url": "/product-category/sofas-lounges/arm-chairs/",
+          "image": "/assets/images/site/menu/arm-chairs-150x150-1.webp"
+        }
+      ],
+      "mega_top": 8,
+      "mega_image": 56
+    },
+    {
+      "title": "Other",
+      "url": "/product-category/other/",
+      "items": [
+        {
+          "title": "Metal Lockers",
+          "url": "/product-category/other/metal-lockers/",
+          "image": "/assets/images/site/menu/metal-lockers-150x150-1.webp"
+        },
+        {
+          "title": "Melamine & Laminate Lockers",
+          "url": "/product-category/other/melamine-laminate-lockers/",
+          "image": "/assets/images/site/menu/melamine-laminate-lockers-150x150-1.webp"
+        },
+        {
+          "title": "School Lockers",
+          "url": "/product-category/other/school-lockers/",
+          "image": "/assets/images/site/menu/school-lockers-150x150-1.webp"
+        },
+        {
+          "title": "Whiteboards",
+          "url": "/product-category/other/whiteboards/",
+          "image": "/assets/images/site/menu/whiteboards-magnetic-150x150-1.webp"
+        },
+        {
+          "title": "Porcelain Whiteboard",
+          "url": "/product-category/other/porcelain-whiteboard/",
+          "image": "/assets/images/site/menu/porcelain-whiteboard-150x150-1.webp"
+        },
+        {
+          "title": "Glass Board",
+          "url": "/product-category/other/glass-board/",
+          "image": "/assets/images/site/menu/glassboard-150x150-1.webp"
+        },
+        {
+          "title": "Pinboards",
+          "url": "/product-category/other/pinboards/",
+          "image": "/assets/images/site/menu/pinboard-150x150-1-1.webp"
+        },
+        {
+          "title": "Acoustics",
+          "url": "/product-category/other/acoustics/",
+          "image": "/assets/images/site/menu/acoustics-150x150-1.webp"
+        },
+        {
+          "title": "Acoustic Screens",
+          "url": "/product-category/other/acoustic-screens/",
+          "image": "/assets/images/site/menu/pinboard-150x150-1.webp"
+        },
+        {
+          "title": "Acoustic Pods",
+          "url": "/product-category/other/acoustic-pods/",
+          "image": "/assets/images/site/menu/acoustic-pods-1-150x150-1.webp"
+        },
+        {
+          "title": "Lecturns",
+          "url": "/product-category/other/lecturns/",
+          "image": "/assets/images/site/menu/lecturns-150x150-1.webp"
+        }
+      ],
+      "mega_top": 38,
+      "mega_image": 50
+    },
+    {
+      "title": "Accessories",
+      "url": "/product-category/accessories/",
+      "items": [
+        {
+          "title": "Chair Accessories",
+          "url": "/product-category/accessories/chair-accessories/",
+          "image": "/assets/images/site/menu/chair-accessories-150x150-1.webp"
+        },
+        {
+          "title": "Desk Accessories",
+          "url": "/product-category/accessories/desk-accessories/",
+          "image": "/assets/images/site/menu/desk-accessories-150x150-1.webp"
+        },
+        {
+          "title": "Monitor Arms",
+          "url": "/product-category/desks/monitor-arms/",
+          "image": "/assets/images/site/menu/monitor-arms-2-150x150-1.webp"
+        },
+        {
+          "title": "Soft Wiring & Cable Management",
+          "url": "/product-category/accessories/soft-wiring-cable-management/",
+          "image": "/assets/images/site/menu/soft-wiring-cable-management-150x150-1.webp"
+        },
+        {
+          "title": "Office Planters",
+          "url": "/product-category/accessories/office-planters/",
+          "image": "/assets/images/site/menu/office-planters-150x150-1.webp"
+        },
+        {
+          "title": "Storage Accessories",
+          "url": "/product-category/accessories/storage-accessories/",
+          "image": "/assets/images/site/menu/storage-accessories-150x150-1.webp"
+        },
+        {
+          "title": "Screen Accessories",
+          "url": "/product-category/accessories/screen-accessories/",
+          "image": "/assets/images/site/menu/screen-accessories-150x150-1.webp"
+        },
+        {
+          "title": "Technology",
+          "url": "/product-category/accessories/technology/",
+          "image": "/assets/images/site/menu/technology-150x150-1.webp"
+        },
+        {
+          "title": "Trolleys",
+          "url": "/product-category/accessories/trolleys/",
+          "image": "/assets/images/site/menu/trolleys-150x150-1.webp"
+        }
+      ],
+      "mega_top": 38,
+      "mega_image": 50
+    },
+    {
+      "title": "Hospitality Furniture",
+      "url": "/product-category/hospitality-furniture/",
+      "items": [
+        {
+          "title": "Indoor Chairs",
+          "url": "/product-category/hospitality-furniture/indoor-chairs/",
+          "image": "/assets/images/site/menu/indoor-chairs-1-150x150-1.webp"
+        },
+        {
+          "title": "Outdoor Chairs",
+          "url": "/product-category/chairs/outdoor-chairs/",
+          "image": "/assets/images/site/menu/outdoor-chairs-150x150-1.webp"
+        },
+        {
+          "title": "Indoor Stools",
+          "url": "/product-category/hospitality-furniture/indoor-stools/",
+          "image": "/assets/images/site/menu/indoor-stools-150x150-1.webp"
+        },
+        {
+          "title": "Outdoor Stools",
+          "url": "/product-category/hospitality-furniture/outdoor-stools/",
+          "image": "/assets/images/site/menu/outdoor-stools-1-150x150-1.webp"
+        },
+        {
+          "title": "Gaming Stools",
+          "url": "/product-category/hospitality-furniture/gaming-stools/",
+          "image": "/assets/images/site/menu/gaming-stools-2-150x150-1.webp"
+        },
+        {
+          "title": "Table Bases",
+          "url": "/product-category/hospitality-furniture/table-bases/",
+          "image": "/assets/images/site/menu/table-bases-150x150-1.webp"
+        },
+        {
+          "title": "Table Tops",
+          "url": "/product-category/hospitality-furniture/table-tops/",
+          "image": "/assets/images/site/menu/table-tops-150x150-1.webp"
+        },
+        {
+          "title": "Tables with Tops",
+          "url": "/product-category/hospitality-furniture/tables-with-tops/",
+          "image": "/assets/images/site/menu/tables-with-tops-150x150-1.webp"
+        },
+        {
+          "title": "Sun Lounges",
+          "url": "/product-category/hospitality-furniture/sun-lounges/",
+          "image": "/assets/images/site/menu/sun-lounges-150x150-1.webp"
+        },
+        {
+          "title": "Outdoor Furniture Sets",
+          "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/",
+          "image": "/assets/images/site/menu/outdoor-furniture-sets-150x150-1.webp"
+        }
+      ],
+      "mega_top": 38,
+      "mega_image": 56
+    }
+  ],
+  "drawer": [
+    {
+      "title": "Chairs",
+      "url": "/product-category/chairs/",
+      "items": [
+        {
+          "title": "Ergonomic Chairs",
+          "url": "/product-category/chairs/ergonomic-chairs/"
+        },
+        {
+          "title": "Task Chairs",
+          "url": "/product-category/chairs/task-chairs/"
+        },
+        {
+          "title": "Executive Chairs",
+          "url": "/product-category/chairs/executive-chairs/"
+        },
+        {
+          "title": "Leather Chairs",
+          "url": "/product-category/chairs/leather-chairs/"
+        },
+        {
+          "title": "Heavy Duty Chairs",
+          "url": "/product-category/chairs/heavy-duty-chairs/"
+        },
+        {
+          "title": "Meeting Chairs",
+          "url": "/product-category/chairs/meeting-chairs/"
+        },
+        {
+          "title": "Visitor Chairs",
+          "url": "/product-category/chairs/visitor-chairs/"
+        },
+        {
+          "title": "Stacking Chairs",
+          "url": "/product-category/chairs/stacking-chairs/"
+        },
+        {
+          "title": "Drafting Chairs",
+          "url": "/product-category/chairs/drafting-chairs/"
+        },
+        {
+          "title": "Event & Conference Chairs",
+          "url": "/product-category/chairs/event-conference-chairs/"
+        },
+        {
+          "title": "Training Chairs",
+          "url": "/product-category/chairs/training-chairs/"
+        },
+        {
+          "title": "School Chairs",
+          "url": "/product-category/chairs/school-chairs/"
+        },
+        {
+          "title": "Lab Chairs & Stools",
+          "url": "/product-category/chairs/lab-chairs-stools/"
+        },
+        {
+          "title": "Beam Seating",
+          "url": "/product-category/chairs/beam-seating/"
+        },
+        {
+          "title": "Breakout Seating",
+          "url": "/product-category/chairs/breakout-seating/"
+        },
+        {
+          "title": "Tub Chairs",
+          "url": "/product-category/chairs/tub-chairs/"
+        },
+        {
+          "title": "Ottomans",
+          "url": "/product-category/chairs/ottomans/"
+        },
+        {
+          "title": "Bar Stools",
+          "url": "/product-category/chairs/bar-stools/"
+        },
+        {
+          "title": "Outdoor Chairs",
+          "url": "/product-category/chairs/outdoor-chairs/"
+        }
+      ]
+    },
+    {
+      "title": "Desks",
+      "url": "/product-category/desks/",
+      "items": [
+        {
+          "title": "Straight Desks",
+          "url": "/product-category/desks/straight-desks/"
+        },
+        {
+          "title": "Corner Desks",
+          "url": "/product-category/desks/corner-desks/"
+        },
+        {
+          "title": "L-Shaped Desks",
+          "url": "/product-category/desks/l-shaped-desks/"
+        },
+        {
+          "title": "Standing Desks",
+          "url": "/product-category/desks/standing-desks/"
+        },
+        {
+          "title": "Manager Desks",
+          "url": "/product-category/desks/manager-desks/"
+        },
+        {
+          "title": "Office Pods",
+          "url": "/product-category/desks/office-pods/"
+        },
+        {
+          "title": "Cable Management",
+          "url": "/product-category/desks/cable-management/"
+        },
+        {
+          "title": "Monitor Arms",
+          "url": "/product-category/desks/monitor-arms/"
+        },
+        {
+          "title": "Straight Reception Desks",
+          "url": "/product-category/desks/straight-reception-desks/"
+        },
+        {
+          "title": "L Shape Reception Desks",
+          "url": "/product-category/desks/l-shape-reception-desks/"
+        },
+        {
+          "title": "Modular Reception Desks",
+          "url": "/product-category/desks/modular-reception-desks/"
+        }
+      ]
+    },
+    {
+      "title": "Workstations",
+      "url": "/product-category/workstations/",
+      "items": [
+        {
+          "title": "1 Person Workstation",
+          "url": "/product-category/workstations/1-person-workstation/"
+        },
+        {
+          "title": "2 Person Workstation",
+          "url": "/product-category/workstations/2-person-workstation/"
+        },
+        {
+          "title": "3 Person Workstation",
+          "url": "/product-category/workstations/3-person-workstation/"
+        },
+        {
+          "title": "4 Person Workstation",
+          "url": "/product-category/workstations/4-person-workstation/"
+        },
+        {
+          "title": "5 Person Workstation",
+          "url": "/product-category/workstations/5-person-workstation/"
+        },
+        {
+          "title": "6 Person Workstation",
+          "url": "/product-category/workstations/6-person-workstation/"
+        },
+        {
+          "title": "8 Person Workstation",
+          "url": "/product-category/workstations/8-person-workstation/"
+        },
+        {
+          "title": "10 Person Workstation",
+          "url": "/product-category/workstations/10-person-workstation/"
+        },
+        {
+          "title": "Corner Workstation",
+          "url": "/product-category/workstations/corner-workstation/"
+        },
+        {
+          "title": "Height Adjustable Workstation",
+          "url": "/product-category/workstations/height-adjustable-workstation/"
+        },
+        {
+          "title": "Partition Workstations",
+          "url": "/product-category/workstations/partition-workstations/"
+        },
+        {
+          "title": "Workstation Components",
+          "url": "/product-category/workstations/workstation-components/"
+        }
+      ]
+    },
+    {
+      "title": "Tables",
+      "url": "/product-category/tables/",
+      "items": [
+        {
+          "title": "Boardroom Tables",
+          "url": "/product-category/tables/boardroom-tables/"
+        },
+        {
+          "title": "Meeting Tables",
+          "url": "/product-category/tables/meeting-tables/"
+        },
+        {
+          "title": "Round Tables",
+          "url": "/product-category/tables/round-tables/"
+        },
+        {
+          "title": "Coffee Tables",
+          "url": "/product-category/tables/coffee-tables/"
+        },
+        {
+          "title": "Side Tables",
+          "url": "/product-category/tables/side-tables/"
+        },
+        {
+          "title": "Mobile Tables",
+          "url": "/product-category/tables/mobile-tables/"
+        },
+        {
+          "title": "Flip Top Tables",
+          "url": "/product-category/tables/flip-top-tables/"
+        },
+        {
+          "title": "Folding Tables",
+          "url": "/product-category/tables/folding-tables/"
+        },
+        {
+          "title": "Trestle Tables",
+          "url": "/product-category/tables/trestle-tables/"
+        },
+        {
+          "title": "Training Tables",
+          "url": "/product-category/tables/training-tables/"
+        },
+        {
+          "title": "Bar Tables",
+          "url": "/product-category/tables/bar-tables/"
+        },
+        {
+          "title": "Drafting Tables",
+          "url": "/product-category/tables/drafting-tables/"
+        },
+        {
+          "title": "Kitchen Tables",
+          "url": "/product-category/tables/kitchen-tables/"
+        },
+        {
+          "title": "Outdoor Tables",
+          "url": "/product-category/tables/outdoor-tables/"
+        }
+      ]
+    },
+    {
+      "title": "Storage",
+      "url": "/product-category/storage/",
+      "items": [
+        {
+          "title": "Desk Fixed Pedestals",
+          "url": "/product-category/storage/desk-fixed-pedestals/"
+        },
+        {
+          "title": "Tambour Cabinets",
+          "url": "/product-category/storage/tambour-cabinets/"
+        },
+        {
+          "title": "Filing Cabinets",
+          "url": "/product-category/storage/filing-cabinets/"
+        },
+        {
+          "title": "Sliding Door Cabinets",
+          "url": "/product-category/storage/sliding-door-cabinets/"
+        },
+        {
+          "title": "Credenzas/Buffets",
+          "url": "/product-category/storage/credenzas-buffets/"
+        },
+        {
+          "title": "Bookcases",
+          "url": "/product-category/storage/bookcases/"
+        },
+        {
+          "title": "Storage Trolley",
+          "url": "/product-category/storage/storage-trolley/"
+        },
+        {
+          "title": "Office Cupboards",
+          "url": "/product-category/storage/office-cupboards/"
+        },
+        {
+          "title": "Metal Office Shelving",
+          "url": "/product-category/storage/metal-office-shelving/"
+        },
+        {
+          "title": "Desk Hutch",
+          "url": "/product-category/storage/desk-hutch/"
+        },
+        {
+          "title": "Storage Organisers",
+          "url": "/product-category/storage/storage-organisers/"
+        },
+        {
+          "title": "Lockers",
+          "url": "/product-category/storage/lockers/"
+        }
+      ]
+    },
+    {
+      "title": "Sofas & Lounges",
+      "url": "/product-category/sofas-lounges/",
+      "items": [
+        {
+          "title": "Single Lounges",
+          "url": "/product-category/sofas-lounges/single-lounges/"
+        },
+        {
+          "title": "2 Seater Lounges",
+          "url": "/product-category/sofas-lounges/2-seater-lounges/"
+        },
+        {
+          "title": "3 Seater Lounges",
+          "url": "/product-category/sofas-lounges/3-seater-lounges/"
+        },
+        {
+          "title": "Modular Lounges",
+          "url": "/product-category/sofas-lounges/modular-lounges/"
+        },
+        {
+          "title": "Ottomans",
+          "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/"
+        },
+        {
+          "title": "Australian Made Lounges",
+          "url": "/product-category/sofas-lounges/australian-made-lounges/"
+        },
+        {
+          "title": "Tub Chairs",
+          "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/"
+        },
+        {
+          "title": "Reception Seating",
+          "url": "/product-category/sofas-lounges/reception-seating/"
+        },
+        {
+          "title": "Breakout Seating",
+          "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+        },
+        {
+          "title": "Arm Chair",
+          "url": "/product-category/sofas-lounges/arm-chairs/"
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "url": "/product-category/other/",
+      "items": [
+        {
+          "title": "Metal Lockers",
+          "url": "/product-category/other/metal-lockers/"
+        },
+        {
+          "title": "Melamine & Laminate Lockers",
+          "url": "/product-category/other/melamine-laminate-lockers/"
+        },
+        {
+          "title": "School Lockers",
+          "url": "/product-category/other/school-lockers/"
+        },
+        {
+          "title": "Whiteboards",
+          "url": "/product-category/other/whiteboards/"
+        },
+        {
+          "title": "Porcelain Whiteboard",
+          "url": "/product-category/other/porcelain-whiteboard/"
+        },
+        {
+          "title": "Glass Board",
+          "url": "/product-category/other/glass-board/"
+        },
+        {
+          "title": "Pinboards",
+          "url": "/product-category/other/pinboards/"
+        },
+        {
+          "title": "Acoustics",
+          "url": "/product-category/other/acoustics/"
+        },
+        {
+          "title": "Acoustic Screens",
+          "url": "/product-category/other/acoustic-screens/"
+        },
+        {
+          "title": "Acoustic Pods",
+          "url": "/product-category/other/acoustic-pods/"
+        },
+        {
+          "title": "Lecturns",
+          "url": "/product-category/other/lecturns/"
+        }
+      ]
+    },
+    {
+      "title": "Accessories",
+      "url": "/product-category/accessories/",
+      "items": [
+        {
+          "title": "Chair Accessories",
+          "url": "/product-category/accessories/chair-accessories/"
+        },
+        {
+          "title": "Desk Accessories",
+          "url": "/product-category/accessories/desk-accessories/"
+        },
+        {
+          "title": "Monitor Arms",
+          "url": "/product-category/desks/monitor-arms/"
+        },
+        {
+          "title": "Soft Wiring & Cable Management",
+          "url": "/product-category/accessories/soft-wiring-cable-management/"
+        },
+        {
+          "title": "Office Planters",
+          "url": "/product-category/accessories/office-planters/"
+        },
+        {
+          "title": "Garden Screens",
+          "url": "/product-category/accessories/garden-screens/"
+        },
+        {
+          "title": "Storage Accessories",
+          "url": "/product-category/accessories/storage-accessories/"
+        },
+        {
+          "title": "Screen Accessories",
+          "url": "/product-category/accessories/screen-accessories/"
+        },
+        {
+          "title": "Technology",
+          "url": "/product-category/accessories/technology/"
+        },
+        {
+          "title": "Trolleys",
+          "url": "/product-category/accessories/trolleys/"
+        }
+      ]
+    },
+    {
+      "title": "Hospitality Furniture",
+      "url": "/product-category/hospitality-furniture/",
+      "items": [
+        {
+          "title": "Indoor Chairs",
+          "url": "/product-category/hospitality-furniture/indoor-chairs/"
+        },
+        {
+          "title": "Outdoor Chairs",
+          "url": "/product-category/chairs/outdoor-chairs/"
+        },
+        {
+          "title": "Indoor Stools",
+          "url": "/product-category/hospitality-furniture/indoor-stools/"
+        },
+        {
+          "title": "Outdoor Stools",
+          "url": "/product-category/hospitality-furniture/outdoor-stools/"
+        },
+        {
+          "title": "Gaming Stools",
+          "url": "/product-category/hospitality-furniture/gaming-stools/"
+        },
+        {
+          "title": "Table Bases",
+          "url": "/product-category/hospitality-furniture/table-bases/"
+        },
+        {
+          "title": "Table Tops",
+          "url": "/product-category/hospitality-furniture/table-tops/"
+        },
+        {
+          "title": "Tables with Tops",
+          "url": "/product-category/hospitality-furniture/tables-with-tops/"
+        },
+        {
+          "title": "Sun Lounges",
+          "url": "/product-category/hospitality-furniture/sun-lounges/"
+        },
+        {
+          "title": "Outdoor Furniture Sets",
+          "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+        }
+      ]
+    },
+    {
+      "title": "Get a Quote",
+      "url": "/request-a-quote/",
+      "items": []
+    }
+  ],
+  "footer_information": [
+    {
+      "title": "FAQs",
+      "url": "/faq/"
+    },
+    {
+      "title": "Request A Quote",
+      "url": "/request-a-quote/"
+    },
+    {
+      "title": "About Us",
+      "url": "/about-us/"
+    },
+    {
+      "title": "Blog",
+      "url": "/blog/"
+    },
+    {
+      "title": "Contact Us",
+      "url": "/contact-us/"
+    }
+  ],
+  "footer_policies": [
+    {
+      "title": "Privacy Policy",
+      "url": "/privacy-policy/"
+    },
+    {
+      "title": "Shipping Policy",
+      "url": "/shipping-policy/"
+    },
+    {
+      "title": "Refund-and-returns-policy",
+      "url": "/refund-and-returns-policy/"
+    },
+    {
+      "title": "Terms & Conditons",
+      "url": "/terms-of-service/"
+    }
+  ]
+}

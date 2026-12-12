@@ -1,0 +1,150 @@
+{
+ "id": 39676,
+ "handle": "mobile-pedestal-rapid-span",
+ "title": "Mobile Pedestal Rapid Span",
+ "type": "variable",
+ "body_html": "<p>The Mobile Pedestal Rapid Span is constructed of environmentally friendly melamine.<br>\nThe mobile pedestal comes with castors and a fifth wheel for stability and come standard with a lock.</p>\n<p>Mobile Pedestal Fully Lockable<br>\nSize: 447mm W x 465mm D x 690mm H<br>\nLockable With Metal Runners<br>\nBrushed Silver Handles<br>\nE0 Rated Melamine Board<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_spmp3-scaled.jpg\" title=\"Line Drawing plus measurements\">Line Drawing plus Measurements</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-mobile-pedestal/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "office-desks",
+  "pedestal-drawer-units",
+  "storage",
+  "straight-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  }
+ ],
+ "sku": "ROF00-44959",
+ "price_min": 209.0,
+ "price_max": 209.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39717,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44960",
+   "image": "/assets/images/products/2025/02/Mobile_Pedestal_RS_OPEN_SPMP3_W.webp",
+   "available": true
+  },
+  {
+   "id": 39718,
+   "title": "Beech",
+   "options": [
+    "Beech"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44962",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Mobile_Ped_Beech_SPMP3_B.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Mobile_Pedestal_RS_OPEN_SPMP3_W.webp",
+   "thumb": "/assets/images/products/2025/02/Mobile_Pedestal_RS_OPEN_SPMP3_W-300.webp",
+   "alt": "Mobile_Pedestal_RS_OPEN_SPMP3_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_2_e9a018b0-554b-4042-a408-ab00bf91124c.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_2_e9a018b0-554b-4042-a408-ab00bf91124c-300.webp",
+   "alt": "SPMP3_W_2_e9a018b0-554b-4042-a408-ab00bf91124c.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Mobile_Ped_Beech_OPEN_SPMP3_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Mobile_Ped_Beech_OPEN_SPMP3_B-300.webp",
+   "alt": "Rapid_Span_Mobile_Ped_Beech_OPEN_SPMP3_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Mobile_Ped_Beech_SPMP3_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Mobile_Ped_Beech_SPMP3_B-300.webp",
+   "alt": "Rapid_Span_Mobile_Ped_Beech_SPMP3_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_3_79892a2e-a1ec-4362-9fd1-14c9485954c7.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_3_79892a2e-a1ec-4362-9fd1-14c9485954c7-300.webp",
+   "alt": "SPMP3_W_3_79892a2e-a1ec-4362-9fd1-14c9485954c7.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_4_7bc5cd4a-5ca5-4f3d-83e3-c1676b35e200.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_4_7bc5cd4a-5ca5-4f3d-83e3-c1676b35e200-300.webp",
+   "alt": "SPMP3_W_4_7bc5cd4a-5ca5-4f3d-83e3-c1676b35e200.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_5_67ec68f3-3743-4ec4-9fba-d929a0e78567.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_5_67ec68f3-3743-4ec4-9fba-d929a0e78567-300.webp",
+   "alt": "SPMP3_W_5_67ec68f3-3743-4ec4-9fba-d929a0e78567.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_6_e94800f0-7232-4b2d-9a69-98c2a3926006.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_6_e94800f0-7232-4b2d-9a69-98c2a3926006-300.webp",
+   "alt": "SPMP3_W_6_e94800f0-7232-4b2d-9a69-98c2a3926006.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_7_766bd6ce-91c4-4eb2-b5f0-d988cc1451b6.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_7_766bd6ce-91c4-4eb2-b5f0-d988cc1451b6-300.webp",
+   "alt": "SPMP3_W_7_766bd6ce-91c4-4eb2-b5f0-d988cc1451b6.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_9_e15ab481-fa07-4966-b8db-e5546624170b.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_9_e15ab481-fa07-4966-b8db-e5546624170b-300.webp",
+   "alt": "SPMP3_W_9_e15ab481-fa07-4966-b8db-e5546624170b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPMP3_W_Situ_44e7c573-626e-4e81-9d9a-57a6c109ad02.webp",
+   "thumb": "/assets/images/products/2025/02/SPMP3_W_Situ_44e7c573-626e-4e81-9d9a-57a6c109ad02-300.webp",
+   "alt": "SPMP3_W_Situ_44e7c573-626e-4e81-9d9a-57a6c109ad02.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Mobile Pedestal Rapid Span - Desk Storage Melbourne",
+  "description": "The Mobile Pedestal Rapid Span. The mobile pedestal comes with castors and a fifth wheel for stability and come standard with a lock."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "office-desks",
+ "title": "Office Desks",
+ "url": "/product-category/desks/office-desks/",
+ "kind": "category",
+ "body_html": "",
+ "count": 22,
+ "image": "/assets/images/products/2026/01/office-desks-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Office Desks - Richmond Office Furniture",
+  "description": "Shop Office Desks at Richmond Office Furniture. Browse a wide range of Office Desks for all your office needs. Quality, style, and great prices."
+ }
+}

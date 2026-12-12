@@ -1,0 +1,82 @@
+{
+ "id": 66224,
+ "handle": "ds-desk-stool",
+ "title": "DS Desk Stool",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Desk height stool, ideal for short period sitting or with a height adjustable desk.</p>\n<p>With a 400mm round seat, upholstered in easy to clean black PU backed by a 3 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_ds_desk-scaled.jpg\" title=\"Line drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_ds_desk_stool_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/ds-desk-desk-height-stool/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div class=\"grid-col6 grid-tablet-col12\"></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "lab-chairs-stools"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "lab-chairs-stools",
+   "title": "Lab Chairs & Stools",
+   "url": "/product-category/chairs/lab-chairs-stools/"
+  }
+ ],
+ "sku": "ROF00-39663",
+ "price_min": 99.0,
+ "price_max": 119.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembly"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66239,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 99.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39664",
+   "image": "/assets/images/products/2025/02/DSDESK-1-792x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66240,
+   "title": "Yes Pre Assembly",
+   "options": [
+    "Yes Pre Assembly"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39666",
+   "image": "/assets/images/products/2025/02/DSDESK-1-792x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/DSDESK-1-792x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/DSDESK-1-792x1024-1-300.webp",
+   "alt": "DSDESK-1-792×1024-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "DS Desk Stool – Office Chairs Melbourne",
+  "description": "The DS Stool is a counter height stool, ideal for labs, creative stations and short periods of sitting at counter height."
+ }
+}

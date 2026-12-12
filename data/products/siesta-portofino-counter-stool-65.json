@@ -1,0 +1,182 @@
+{
+ "id": 78315,
+ "handle": "siesta-portofino-counter-stool-65",
+ "title": "Siesta Portofino Counter Stool 65",
+ "type": "variable",
+ "body_html": "<p>The Siesta Portofino 65cm Bar Stool is crafted using 3D injection moulding with glass-fibre reinforced polypropylene—offering the look of woven rope without the upkeep. Stylish, durable, and stackable.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibreUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\nSWL: 135kg<br>\n5 year warranty<br>\nStocked In: Anthracite &#8211; Black &#8211; Olive Green &#8211; Taupe &#8211; White &#8211; Marsala<br>\nSuitable for indoor &amp; outdoor commercial use<br>\nDimensions: 960H x 480W x 520D<br>\nSeat Height: 650mm<br>\nUnit Weight: 4.8kg<br>\nReplaceable feet<br>\nRecyclable at end of life<br>\nSupplied Unassembled (easy to assemble)</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "",
+ "price_min": 246.0,
+ "price_max": 246.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Dark Grey",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78324,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14054-532",
+   "image": "/assets/images/products/2026/01/portofino_bar_65_marsala_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78325,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14054-196",
+   "image": "/assets/images/products/2026/01/portofino_bar_65_olive_green_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78326,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14054-228",
+   "image": "/assets/images/products/2026/01/portofino_bar_65_taupe_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78328,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14054-254",
+   "image": "/assets/images/products/2026/01/portofino_bar_65_white_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78329,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14054-116",
+   "image": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78330,
+   "title": "Dark Grey",
+   "options": [
+    "Dark Grey"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14054-102",
+   "image": "/assets/images/products/2026/01/portofino_bar_65_darkgrey_front_side-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-2-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-3-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-4-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-5-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-6-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-counter-stool-65-7-300x300.png-300.webp",
+   "alt": "siesta portofino counter stool 65"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Portofino Counter Stool 65 - Hospitality Furniture Melbourne",
+  "description": "The Siesta Portofino 65cm Bar Stool is crafted using 3D injection moulding it offers a woven look, its also stylish durable, & stackable."
+ }
+}

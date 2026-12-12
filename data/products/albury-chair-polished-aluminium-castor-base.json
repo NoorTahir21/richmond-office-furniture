@@ -1,0 +1,267 @@
+{
+ "id": 62866,
+ "handle": "albury-chair-polished-aluminium-castor-base",
+ "title": "Albury Chair Polished aluminium Castor Base",
+ "type": "variable",
+ "body_html": "<p><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame: Mild steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Colours: Polished Aluminium</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Warranty: 12 Months</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Width: 660 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Height: 840 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Depth: 690 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Seat Height: 490 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Weight: 11.9 kg</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">High density foam</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Commercial grade fabric rub tested 50,000</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Adjustable height 480 &#8211; 540mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Castors D60mm unhood twin wheel no brake</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Top plate 170 x 170 x 5mm</span></p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-35213",
+ "price_min": 351.0,
+ "price_max": 370.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62896,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35214",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleNavyAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62897,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35216",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleSageAluminumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62898,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35218",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleTanAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62899,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35220",
+   "image": "/assets/images/products/2025/02/AlburyChairGravitySteelAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62900,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35222",
+   "image": "/assets/images/products/2025/02/AlburyChairGravitySlateAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62901,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35224",
+   "image": "/assets/images/products/2025/02/AlburyChairGravityDenimAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62902,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35226",
+   "image": "/assets/images/products/2025/02/AlburyChairGravityNavyAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62903,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 351.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35228",
+   "image": "/assets/images/products/2025/02/AlburyChairBlackVinylAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62904,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 351.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35230",
+   "image": "/assets/images/products/2025/02/AlburyChairCharcoalVinylAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62905,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 351.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35232",
+   "image": "/assets/images/products/2025/02/AlburyChairBlueVinylAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62906,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 363.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35234",
+   "image": "/assets/images/products/2025/02/AlburyChairEastwoodSlateAluminiumCastorBase.webp",
+   "available": true
+  },
+  {
+   "id": 62907,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 363.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35236",
+   "image": "/assets/images/products/2025/02/AlburyChairEastwoodTanAluminiumCastorBase.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleNavyAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleNavyAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleNavyAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleSageAluminumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleSageAluminumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleSageAluminumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleTanAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleTanAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleTanAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravitySteelAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravitySteelAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairGravitySteelAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravitySlateAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravitySlateAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairGravitySlateAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravityDenimAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravityDenimAluminiumCastorBase-300.webp",
+   "alt": "AlburyChairGravityDenimAluminiumCastorBase.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairGravityNavyAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairGravityNavyAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairGravityNavyAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairCharcoalVinylAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairCharcoalVinylAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairCharcoalVinylAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairBlackVinylAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairBlackVinylAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairBlackVinylAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairBlueVinylAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairBlueVinylAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairBlueVinylAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairEastwoodSlateAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairEastwoodSlateAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairEastwoodSlateAluminiumCastorBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairEastwoodTanAluminiumCastorBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairEastwoodTanAluminiumCastorBase-300x300.png-300.webp",
+   "alt": "AlburyChairEastwoodTanAluminiumCastorBase.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Chair Polished aluminium Castor Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

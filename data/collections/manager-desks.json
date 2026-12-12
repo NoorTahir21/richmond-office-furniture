@@ -1,0 +1,19 @@
+{
+ "handle": "manager-desks",
+ "title": "Manager Desks",
+ "url": "/product-category/desks/manager-desks/",
+ "kind": "category",
+ "body_html": "",
+ "count": 4,
+ "image": "/assets/images/products/2026/01/manager-desks-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Manager Desks - Richmond Office Furniture",
+  "description": "Shop Manager Desks at Richmond Office Furniture. Browse a wide range of Manager Desks for all your office needs. Quality, style, and great prices."
+ }
+}

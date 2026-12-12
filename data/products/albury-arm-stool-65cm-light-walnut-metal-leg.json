@@ -1,0 +1,344 @@
+{
+ "id": 63005,
+ "handle": "albury-arm-stool-65cm-light-walnut-metal-leg",
+ "title": "Albury Arm Stool 65cm Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame: Mild steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Colours: Light Walnut</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Origin: China</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Warranty: 12 Months</span><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Width: 600 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Height: 1020 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Depth: 660 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Seat Height: 660 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot Rail Height: 200 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Weight: 11.8 kg</span></p>\n<p><span data-mce-fragment=\"1\"><strong>Other Information</strong></span></p>\n<p>Warwick fabrics?</p>\n<p>100% polyester</p>\n<p>Martindale rub test : (ISO 12947-2) 100,000 cycles</p>\n<p>Fiaa care label #3</p>\n<p>Fire tested</p>\n<p>Fully welded metal shell frame with moulded foam seat</p>\n<p>Reinforced welds top cross bars</p>\n<p>Foot rail in polished stainless steel</p>\n<p>Frame carton supplied with 4 frames per carton &#8211; 1 with footrail attached &amp; 3 without footrail attached</p>\n<p class=\"pdethd\">",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-35345",
+ "price_min": 359.0,
+ "price_max": 385.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63039,
+   "title": "Pelle Java",
+   "options": [
+    "Pelle Java"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35346",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-walnut-metal-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 63040,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35348",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighPelleOnyxLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63041,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35350",
+   "image": "/assets/images/products/2025/02/Alburyarmstoolpelletanlightwalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 63042,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35352",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighPelleNavyLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63043,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35354",
+   "image": "/assets/images/products/2025/02/AlburyArmstool65cmhighPelleSageLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63044,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 364.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35356",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighGravityNavyLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63045,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 364.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35358",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighGravitySlateLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63046,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 364.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35360",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighGravityDenimLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63047,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 364.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35362",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighGravitySteelLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63048,
+   "title": "Eastwood Donkey",
+   "options": [
+    "Eastwood Donkey"
+   ],
+   "price": 359.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35364",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighEastwoodDonkeyLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63049,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35366",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighEastwoodSlateLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63050,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35368",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighEastwoodTanLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63051,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 359.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35370",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighBlackVinylLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63052,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 359.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35372",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighBlueVinylLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63053,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 359.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35374",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighCharcoalVinylLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 63054,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35376",
+   "image": "/assets/images/products/2025/02/AlburyArmStool65cmHighCharcoalVinylLightWalnutMetalLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-walnut-metal-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-walnut-metal-leg-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-walnut-metal-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-walnut-metal-leg-2-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-3-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-4-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-5-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-6-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-7-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-8-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-9-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-10-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-11-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-7-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-13-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-14-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-15-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-65cm-light-oak-metal-leg-16-300x300.png-300.webp",
+   "alt": "albury arm stool 65cm light walnut metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Arm Stool 65cm – Walnut Metal Leg Melbourne",
+  "description": "Albury Arm Stool 65cm Light Walnut $359‑$385 – steel frame, foam seat & polished foot rail. Fast delivery Australia‑wide, 12‑month warranty, in stock"
+ }
+}

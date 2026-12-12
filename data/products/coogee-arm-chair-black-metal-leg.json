@@ -1,0 +1,141 @@
+{
+ "id": 37807,
+ "handle": "coogee-arm-chair-black-metal-leg",
+ "title": "Coogee Arm Chair Black Metal Leg",
+ "type": "variable",
+ "body_html": "<p>&nbsp;</p>\n<div></div>\n<div></div>\n<div>\n<p class=\"pdethd\"><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 630 mm</p>\n<p>Height: 800 mm</p>\n<p>Depth: 600 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Arm Height: 670 mm</p>\n<p>Weight: 10.8 kg</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Detailed stitch line pattern in face of back</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Taper legs top D50mm, bottom D25mm</p>\n<p>Reinforced welds top cross bars</p>\n</div>\n<div></div>\n<div></div>\n<div></div>\n<div></div>\n<div></div>\n<div></div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "tub-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  }
+ ],
+ "sku": "ROF00-43195",
+ "price_min": 306.0,
+ "price_max": 306.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37834,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 306.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43196",
+   "image": "/assets/images/products/2025/02/KACCOMEBKGDE.webp",
+   "available": true
+  },
+  {
+   "id": 37835,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 306.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43198",
+   "image": "/assets/images/products/2025/02/KACCOMEBKGSL.webp",
+   "available": true
+  },
+  {
+   "id": 37836,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 306.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43200",
+   "image": "/assets/images/products/2025/02/KACCOMEBKGST.webp",
+   "available": true
+  },
+  {
+   "id": 37837,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 306.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43202",
+   "image": "/assets/images/products/2025/02/KACCOMEBKGNY.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KACCOMEBKGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOMEBKGDE-300.webp",
+   "alt": "KACCOMEBKGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACCOMEBKGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOMEBKGSL-300.webp",
+   "alt": "KACCOMEBKGSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACCOMEBKGST.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOMEBKGST-300x300.png-300.webp",
+   "alt": "KACCOMEBKGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACCOMEBKGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KACCOMEBKGNY-300x300.png-300.webp",
+   "alt": "KACCOMEBKGNY.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Coogee Arm Chair – Comfortable & Stylish Melbourne",
+  "description": "Coogee Arm Chair Black Metal Leg $306 – high-density foam with commercial-grade fabric and reinforced welds. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

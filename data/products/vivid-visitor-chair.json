@@ -1,0 +1,125 @@
+{
+ "id": 66180,
+ "handle": "vivid-visitor-chair",
+ "title": "Vivid Visitor Chair",
+ "type": "variable",
+ "body_html": "<p>The Vivid visitor chair will suit as a conference or visitor chair. Slimline design but with a strong polypropylene shell and powder coated solid steel sled base.</p>\n<p>Backed by a 5 year warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2020/01/Vivid-Chair.pdf\" rel=\"noopener\" target=\"_blank\">Specification Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "meeting-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-39645",
+ "price_min": 109.0,
+ "price_max": 109.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66229,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39646",
+   "image": "/assets/images/products/2025/02/Vivid-Chair-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 66230,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39648",
+   "image": "/assets/images/products/2025/02/Vivid-Chair-5-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Vivid-Chair-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/Vivid-Chair-300.webp",
+   "alt": "Vivid-Chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vivid-Chair-8-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/Vivid-Chair-8-300.webp",
+   "alt": "Vivid-Chair-8"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vivid-Chair-7-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/Vivid-Chair-7-300x300.webp-300.webp",
+   "alt": "Vivid-Chair-7"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vivid-Chair-6-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/Vivid-Chair-6-300x300.webp-300.webp",
+   "alt": "Vivid-Chair-6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vivid-Chair-4-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/Vivid-Chair-4-300x300.webp-300.webp",
+   "alt": "Vivid-Chair-4"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vivid-Chair-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/Vivid-Chair-2-300x300.webp-300.webp",
+   "alt": "Vivid-Chair-2"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Vivid Visitor Chair - Visitor Chairs Melbourne",
+  "description": "The Vivid visitor chair is a sleek, durable conference & visitor chair. Designed with a strong polypropylene shell & powder coated solid steel sled base."
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "id": 39648,
+ "handle": "bookcase-rapid-span",
+ "title": "Bookcase Rapid Span",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapid Span Storage range comes in a choice of solid White or Beech and is constructed of environmentally friendly melamine. Strong and durable and backed by a 5 year warranty.</p>\n<p>The bookcase comes adjustable 25mm thick shelves, with extra shelves available.</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-bookcase/?print-products=pdf\" title=\"Rapid Span Bookcase\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bookcases",
+  "metal-office-shelving",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "bookcases",
+   "title": "Bookcases",
+   "url": "/product-category/storage/bookcases/"
+  },
+  {
+   "handle": "metal-office-shelving",
+   "title": "Metal Office Shelving",
+   "url": "/product-category/storage/metal-office-shelving/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44941",
+ "price_min": 208.0,
+ "price_max": 248.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "900W X 315D X 1200H",
+    "900W X 315D X 1800H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39696,
+   "title": "White / 900W X 315D X 1200H",
+   "options": [
+    "White",
+    "900W X 315D X 1200H"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44942",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Bookase_1200_White_SPBC12_W.webp",
+   "available": true
+  },
+  {
+   "id": 39697,
+   "title": "White / 900W X 315D X 1800H",
+   "options": [
+    "White",
+    "900W X 315D X 1800H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44944",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1800_White_SPBC18_W.webp",
+   "available": true
+  },
+  {
+   "id": 39698,
+   "title": "Beech / 900W X 315D X 1200H",
+   "options": [
+    "Beech",
+    "900W X 315D X 1200H"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44946",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1200_Beech_SPBC12_B.webp",
+   "available": true
+  },
+  {
+   "id": 39699,
+   "title": "Beech / 900W X 315D X 1800H",
+   "options": [
+    "Beech",
+    "900W X 315D X 1800H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44948",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1800_Beech_SPBC18_B.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Bookase_1200_White_SPBC12_W.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Bookase_1200_White_SPBC12_W-300.webp",
+   "alt": "Rapid_Span_Bookase_1200_White_SPBC12_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bookcase_SPBC18_W.webp",
+   "thumb": "/assets/images/products/2025/02/Bookcase_SPBC18_W-300.webp",
+   "alt": "Bookcase_SPBC18_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1200_Beech_SPBC12_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1200_Beech_SPBC12_B-300.webp",
+   "alt": "Rapid_Span_Bookcase_1200_Beech_SPBC12_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1800_Beech_SPBC18_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1800_Beech_SPBC18_B-300.webp",
+   "alt": "Rapid_Span_Bookcase_1800_Beech_SPBC18_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1800_White_SPBC18_W.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Bookcase_1800_White_SPBC18_W-300.webp",
+   "alt": "Rapid_Span_Bookcase_1800_White_SPBC18_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPBC18_W_2.webp",
+   "thumb": "/assets/images/products/2025/02/SPBC18_W_2-300.webp",
+   "alt": "SPBC18_W_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPBC18_W_3.webp",
+   "thumb": "/assets/images/products/2025/02/SPBC18_W_3-300.webp",
+   "alt": "SPBC18_W_3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPBC18_W_4.webp",
+   "thumb": "/assets/images/products/2025/02/SPBC18_W_4-300.webp",
+   "alt": "SPBC18_W_4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SPBC18_W_5.webp",
+   "thumb": "/assets/images/products/2025/02/SPBC18_W_5-300.webp",
+   "alt": "SPBC18_W_5.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bookcase Rapid Span | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

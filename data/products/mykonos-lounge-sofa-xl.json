@@ -1,0 +1,390 @@
+{
+ "id": 59714,
+ "handle": "mykonos-lounge-sofa-xl",
+ "title": "Mykonos Lounge Sofa XL",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Mykonos Lounge Sofa XL is designed for easy self assembly, it is made of durable weather-resistant resin reinforced with glass fibre. Non-metallic frame will never unravel, rust or decay. It is UV protected which insures the colours will not fade. Can be disassembled. For indoor and outdoor contract use.</p>\n<h3 data-mce-fragment=\"1\"><strong>Features</strong></h3>\n<p>5 year structural warranty<br>\nMade in Europe<br>\nOptional cushions available in Beige, Anthracite, Light Brown &amp; Black only &#8211; 100mm thick cushion covered with Etisilk polyster fabric and finished with piping. Cushions are specially designed for Mykonos Lounge Set. Water resistant with UV for indoor/outdoor use. 2 year warranty on cushions<br>\nSuitable for indoor and outdoor use<br>\nSupplied unassembled ? Easy assembly<br>\nSWL: 150 kg<br>\nWeather resistant, UV Stabilised &#8211; Will not fade under direct sunlight<br>\nProduced in accordance with ISO 14001:2015 Environmental Management System Certification<strong><br>\n</strong></p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-31181",
+ "price_min": 1745.0,
+ "price_max": 1745.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Silver Grey",
+    "Silver Grey / Black Cushions",
+    "Silver Grey / Dark Grey Cushions",
+    "Silver Grey / Light Brown Cushions",
+    "Taupe",
+    "Taupe / Beige Cushions",
+    "Taupe / Light Brown Cushions",
+    "White",
+    "White / Dark Grey Cushions",
+    "White / Light Brown Cushions"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75135,
+   "title": "Silver Grey / Black Cushions",
+   "options": [
+    "Silver Grey / Black Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75136,
+   "title": "Silver Grey / Dark Grey Cushions",
+   "options": [
+    "Silver Grey / Dark Grey Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75137,
+   "title": "Silver Grey / Light Brown Cushions",
+   "options": [
+    "Silver Grey / Light Brown Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75139,
+   "title": "Taupe / Beige Cushions",
+   "options": [
+    "Taupe / Beige Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75140,
+   "title": "Taupe / Light Brown Cushions",
+   "options": [
+    "Taupe / Light Brown Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75142,
+   "title": "White / Dark Grey Cushions",
+   "options": [
+    "White / Dark Grey Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 75143,
+   "title": "White / Light Brown Cushions",
+   "options": [
+    "White / Light Brown Cushions"
+   ],
+   "price": 1745.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31181",
+   "image": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey darkgrey front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl taupe brown front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-front-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-front-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey front 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-back-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-back-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey back 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-back-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-back-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey back side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-back-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-back-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey black back 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-back-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-back-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey black back side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-front-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-front-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey black front 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey black front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-black-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey black side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey darkgrey front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-front-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey darkgrey front 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-back-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-back-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey darkgrey back side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey darkgrey side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-back-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-darkgrey-back-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey darkgrey back 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-back-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-back-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey brown back 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-back-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-back-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey brown back side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-front-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-front-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey brown front 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-silvergrey-brown-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl silvergrey brown front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-back-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-back-1-300.webp",
+   "alt": "mykonos resort sofa xl taupe back 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-back-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-back-side-1-300.webp",
+   "alt": "mykonos resort sofa xl taupe back side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-front.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-front-300.webp",
+   "alt": "mykonos resort sofa xl taupe front"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl taupe front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-side-300.webp",
+   "alt": "mykonos resort sofa xl taupe side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-side-300.webp",
+   "alt": "mykonos resort sofa xl taupe beige side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl taupe beige front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-front.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-front-300.webp",
+   "alt": "mykonos resort sofa xl taupe beige front"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-back.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-back-300.webp",
+   "alt": "mykonos resort sofa xl taupe beige back"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-back-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-beige-back-side-1-300.webp",
+   "alt": "mykonos resort sofa xl taupe beige back side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-back.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-back-300.webp",
+   "alt": "mykonos resort sofa xl taupe brown back"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-back-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-back-side-300.webp",
+   "alt": "mykonos resort sofa xl taupe brown back side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-front.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-front-300.webp",
+   "alt": "mykonos resort sofa xl taupe brown front"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-taupe-brown-side-300.webp",
+   "alt": "mykonos resort sofa xl taupe brown side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-back.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-back-300.webp",
+   "alt": "mykonos resort sofa xl white back"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-back-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-back-side-300.webp",
+   "alt": "mykonos resort sofa xl white back side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-front.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-front-300.webp",
+   "alt": "mykonos resort sofa xl white front"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl white front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-side-300.webp",
+   "alt": "mykonos resort sofa xl white side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-front.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-front-300.webp",
+   "alt": "mykonos resort sofa xl white brown front"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-front-side-300.webp",
+   "alt": "mykonos resort sofa xl white brown front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-side-300.webp",
+   "alt": "mykonos resort sofa xl white brown side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-back.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-back-300.webp",
+   "alt": "mykonos resort sofa xl white brown back"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-back-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-brown-back-side-300.webp",
+   "alt": "mykonos resort sofa xl white brown back side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-front.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-front-300.webp",
+   "alt": "mykonos resort sofa xl white darkgrey front"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-front-side-1-300.webp",
+   "alt": "mykonos resort sofa xl white darkgrey front side 1"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-side-300.webp",
+   "alt": "mykonos resort sofa xl white darkgrey side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-back-side.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-back-side-300.webp",
+   "alt": "mykonos resort sofa xl white darkgrey back side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-back.webp",
+   "thumb": "/assets/images/products/2025/07/mykonos-resort-sofa-xl-white-darkgrey-back-300.webp",
+   "alt": "mykonos resort sofa xl white darkgrey back"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mykonos Lounge Sofa XL | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

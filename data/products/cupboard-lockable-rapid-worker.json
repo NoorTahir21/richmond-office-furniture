@@ -1,0 +1,122 @@
+{
+ "id": 40084,
+ "handle": "cupboard-lockable-rapid-worker",
+ "title": "Cupboard Lockable Rapid Worker",
+ "type": "variable",
+ "body_html": "<p>The Cupboard Lockable Rapid Worker is constructed of environmentally friendly melamine . Built for heavy duty use and durable adjustable shelves made this office cupboard a great choice for bulk storage in your office.</p>\n<p>The cupboard is fully lockable with 3 adjustable shelves and 1 fixed</p>\n<p>Size: 1800mmH x 900mmW x 450mmD</p>\n<p>Full Door Cupboard<br>\nIncludes 1 x Fixed Mid Shelf and 3 x Adjustable Shelves Fully Lockable<br>\nIncludes 2 Keys<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-lockable-cupboard/?print-products=pdf\" title=\"Rapid Worker Lockable Cupboard\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "office-cupboards",
+  "stationery-cupboards",
+  "storage",
+  "storage-organisers"
+ ],
+ "categories": [
+  {
+   "handle": "office-cupboards",
+   "title": "Office Cupboards",
+   "url": "/product-category/storage/office-cupboards/"
+  },
+  {
+   "handle": "stationery-cupboards",
+   "title": "Stationery Cupboards",
+   "url": "/product-category/storage/stationery-cupboards/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-organisers",
+   "title": "Storage Organisers",
+   "url": "/product-category/storage/storage-organisers/"
+  }
+ ],
+ "sku": "ROF00-45417",
+ "price_min": 436.0,
+ "price_max": 436.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "beech/ironstone",
+    "Natural Oak/Ironstone",
+    "Natural White/Ironstone"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 40130,
+   "title": "Natural Oak/Ironstone",
+   "options": [
+    "Natural Oak/Ironstone"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45418",
+   "image": "/assets/images/products/2025/02/CSC2FD-NOI-663x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 40131,
+   "title": "Natural White/Ironstone",
+   "options": [
+    "Natural White/Ironstone"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45420",
+   "image": "/assets/images/products/2025/02/CSC2FD-NWI-1000x604-1.webp",
+   "available": true
+  },
+  {
+   "id": 40132,
+   "title": "beech/ironstone",
+   "options": [
+    "beech/ironstone"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45422",
+   "image": "/assets/images/products/2025/02/CSC2FD-BI-2-1-601x1000-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CSC2FD-NOI-663x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2FD-NOI-663x1000-1-300.webp",
+   "alt": "CSC2FD-NOI-663×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CSC2FD-NWI-1000x604-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2FD-NWI-1000x604-1-300.webp",
+   "alt": "CSC2FD-NWI-1000×604-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CSC2FD-BI-2-1-601x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2FD-BI-2-1-601x1000-1-300.webp",
+   "alt": "CSC2FD-BI-2-1-601×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CSC2FD-BI-4-676x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2FD-BI-4-676x1000-1-300.webp",
+   "alt": "CSC2FD-BI-4-676×1000-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Cupboard Lockable Rapid Worker - Office Furniture Melbourne",
+  "description": "Cupboard Lockable Rapid Worker is built for heavy duty use & adjustable shelves made this office cupboard a great choice for bulk storage in your office."
+ }
+}

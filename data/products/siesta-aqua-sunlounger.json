@@ -1,0 +1,80 @@
+{
+ "id": 68236,
+ "handle": "siesta-aqua-sunlounger",
+ "title": "Siesta Aqua Sunlounger",
+ "type": "simple",
+ "body_html": "<p>The Siesta Aqua Sun lounger features a young and dynamic styling. Maximise your comfort with the choice of 5 different back positions. The hidden wheels allow easy manoeuvrability which when combined with its stackability makes them ideal for environments where you need to setup and put away your sunloungers daily.</p>\n<p><strong>Features</strong><br>\n1 year structural warranty<br>\nStackable<br>\nWeather resistant, UV Stabilised.<br>\nSuitable for indoor and outdoor light commercial use<br>\nDimensions: 500W x 1870D x 300H<br>\nUnit Weight: 10kg, SWL: 135 kg<br>\nSupplied assembled<br>\nStocked In: White<br>\nMade in Europe</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "ROF00-41645",
+ "price_min": 225.0,
+ "price_max": 225.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Set Options",
+   "values": [
+    "Set of 10 Sunlounges",
+    "Set of 6 Sunlounges",
+    "Set of 7 Sunlounges",
+    "Set of 8 Sunlounges",
+    "Set of 9 Sunlounges"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Aqua-Sunlounger-White-510x273-1.webp",
+   "thumb": "/assets/images/products/2025/02/Aqua-Sunlounger-White-510x273-1-300x300.png-300.webp",
+   "alt": "Aqua-Sunlounger-White-510×273-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Aqua-Sunlounger-Stack-510x248-1.webp",
+   "thumb": "/assets/images/products/2025/02/Aqua-Sunlounger-Stack-510x248-1-300x300.png-300.webp",
+   "alt": "Aqua-Sunlounger-Stack-510×248-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Aqua-Sunlounger-Ambiance-1-510x340-1.webp",
+   "thumb": "/assets/images/products/2025/02/Aqua-Sunlounger-Ambiance-1-510x340-1-300.webp",
+   "alt": "Aqua-Sunlounger-Ambiance-1-510×340-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Aqua-Sunlounger-Ambiance.webp",
+   "thumb": "/assets/images/products/2025/02/Aqua-Sunlounger-Ambiance-300.webp",
+   "alt": "Aqua-Sunlounger-Ambiance.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_aqua_detail_02_low-41711-510x473-1.webp",
+   "thumb": "/assets/images/products/2025/02/004_aqua_detail_02_low-41711-510x473-1-300x300.png-300.webp",
+   "alt": "004_aqua_detail_02_low-41711-510×473-1.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Aqua Sunlounger | Hospitality Furniture Melbourne",
+  "description": "The Siesta Aqua Sun lounger features a young and dynamic styling. Maximise your comfort with the choice of 5 different back positions."
+ }
+}

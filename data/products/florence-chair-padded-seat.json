@@ -1,0 +1,137 @@
+{
+ "id": 67142,
+ "handle": "florence-chair-padded-seat",
+ "title": "Florence Chair Padded Seat",
+ "type": "variable",
+ "body_html": "<p>The Florence Chair Vinyl Seat is manufactured using a solid European beech wood frame sourced in Germany. It is a chair designed to withstand commercial use.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat: Quality foam and vinyl (Chocolate and Black)</li>\n<li>Frame: Quality stain finish solid European beech</li>\n<li>Dimensions: 440W x 440D x 850H x 480 Seat Height</li>\n<li>Unit Weight: 8kg</li>\n<li>SWL: 120kg</li>\n<li>Chair frame comes assembled &#8211; seat is to be installed with screws supplied<br>\n(Chair can be supplied assembled at extra cost)</li>\n<li>Stocked In: Chocolate, Natural</li>\n<li>Matching Products: Florence Barstool &#8211; Vinyl Seat</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40555",
+ "price_min": 225.0,
+ "price_max": 225.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Chocolate",
+    "Natural"
+   ]
+  },
+  {
+   "name": "Seat Pad Colour",
+   "values": [
+    "Black",
+    "Chocolate"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67193,
+   "title": "Natural / Black",
+   "options": [
+    "Natural",
+    "Black"
+   ],
+   "price": 225.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40556",
+   "image": "/assets/images/products/2025/02/KIT-A-C-Florence-Chair-Natural-Vinyl-Seat-Black-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 67197,
+   "title": "Natural / Chocolate",
+   "options": [
+    "Natural",
+    "Chocolate"
+   ],
+   "price": 225.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40558",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Chair-Natural-Vinyl-Seat-Choc.webp",
+   "available": true
+  },
+  {
+   "id": 67198,
+   "title": "Chocolate / Black",
+   "options": [
+    "Chocolate",
+    "Black"
+   ],
+   "price": 225.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40560",
+   "image": "/assets/images/products/2025/02/KIT-A-C-Florence-Chair-Chocolate-Vinyl-Seat-Black-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 67199,
+   "title": "Chocolate / Chocolate",
+   "options": [
+    "Chocolate",
+    "Chocolate"
+   ],
+   "price": 225.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40562",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Chair-Chocolate-Vinyl-Seat-Choc-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KIT-A-C-Florence-Chair-Natural-Vinyl-Seat-Black-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/KIT-A-C-Florence-Chair-Natural-Vinyl-Seat-Black-300.webp",
+   "alt": "KIT-A-C-Florence-Chair-Natural-Vinyl-Seat-Black.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KIT-A-B-Florence-Chair-Natural-Vinyl-Seat-Choc.webp",
+   "thumb": "/assets/images/products/2025/02/KIT-A-B-Florence-Chair-Natural-Vinyl-Seat-Choc-300.webp",
+   "alt": "KIT-A-B-Florence-Chair-Natural-Vinyl-Seat-Choc.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KIT-A-C-Florence-Chair-Chocolate-Vinyl-Seat-Black-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/KIT-A-C-Florence-Chair-Chocolate-Vinyl-Seat-Black-300x300.png-300.webp",
+   "alt": "KIT-A-C-Florence-Chair-Chocolate-Vinyl-Seat-Black.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KIT-A-B-Florence-Chair-Chocolate-Vinyl-Seat-Choc-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/KIT-A-B-Florence-Chair-Chocolate-Vinyl-Seat-Choc-300x300.png-300.webp",
+   "alt": "KIT-A-B-Florence-Chair-Chocolate-Vinyl-Seat-Choc.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/florencechairpvcimg.webp",
+   "thumb": "/assets/images/products/2025/02/florencechairpvcimg-300.webp",
+   "alt": "florencechairpvcimg.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Florence Chair Padded Seat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

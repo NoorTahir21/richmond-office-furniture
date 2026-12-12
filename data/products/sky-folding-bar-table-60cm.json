@@ -1,0 +1,207 @@
+{
+ "id": 64034,
+ "handle": "sky-folding-bar-table-60cm",
+ "title": "Sky Folding Bar Table 60cm",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Experience outdoor entertaining at its finest with the Sky Folding Bar Table 60 by Siesta, perfect for light commercial and domestic use. Crafted in Europe with durable materials and backed by a 5-year warranty, this table offers both style and reliability for any gathering.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Suitable for light commercial use only</li>\n<li data-mce-fragment=\"1\">5 year structural warranty</li>\n<li data-mce-fragment=\"1\">Dimensions: 600W x 600D x 1080H</li>\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Stocked in: Black, Anthracite, White, Olive Green &amp; Taupe</li>\n<li data-mce-fragment=\"1\">Suitable for indoor and outdoor use</li>\n<li data-mce-fragment=\"1\">Assembly required</li>\n<li data-mce-fragment=\"1\">The Sky Bar Table is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li data-mce-fragment=\"1\">Unit Weight: 7.25kg</li>\n<li data-mce-fragment=\"1\">Weather resistant, UV Stabilised &#8211; Will not fade under direct sunlight.</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-36761",
+ "price_min": 370.0,
+ "price_max": 370.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64077,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36762",
+   "image": "/assets/images/products/2025/02/sky-folding-bar-table-white-front.webp",
+   "available": true
+  },
+  {
+   "id": 64078,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36764",
+   "image": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-front.webp",
+   "available": true
+  },
+  {
+   "id": 64079,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36766",
+   "image": "/assets/images/products/2025/02/sky-folding-bar-table-black-front.webp",
+   "available": true
+  },
+  {
+   "id": 64080,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36768",
+   "image": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-front.webp",
+   "available": true
+  },
+  {
+   "id": 64081,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36770",
+   "image": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-front.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-white-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-white-front-300.webp",
+   "alt": "sky-folding-bar-table-white-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-white-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-white-back-300.webp",
+   "alt": "sky-folding-bar-table-white-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-white-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-white-side-300.webp",
+   "alt": "sky-folding-bar-table-white-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-front-300.webp",
+   "alt": "sky-folding-bar-table-darkgrey-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-side-300.webp",
+   "alt": "sky-folding-bar-table-darkgrey-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-side_7a9a06e6-74d7-47df-9629-f080203f103b.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-darkgrey-side_7a9a06e6-74d7-47df-9629-f080203f103b-300.webp",
+   "alt": "sky-folding-bar-table-darkgrey-side_7a9a06e6-74d7-47df-9629-f080203f103b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-black-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-black-front-300.webp",
+   "alt": "sky-folding-bar-table-black-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-black-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-black-back-300.webp",
+   "alt": "sky-folding-bar-table-black-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-black-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-black-side-300.webp",
+   "alt": "sky-folding-bar-table-black-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-front-300.webp",
+   "alt": "sky-folding-bar-table-olive-green-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-back-300.webp",
+   "alt": "sky-folding-bar-table-olive-green-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-olive-green-side-300.webp",
+   "alt": "sky-folding-bar-table-olive-green-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-front-300.webp",
+   "alt": "sky-folding-bar-table-taupe-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-back-300.webp",
+   "alt": "sky-folding-bar-table-taupe-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-taupe-side-300.webp",
+   "alt": "sky-folding-bar-table-taupe-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-stack.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-stack-300.webp",
+   "alt": "sky-folding-bar-table-stack.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-bar-table-stack-1.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-bar-table-stack-1-300.webp",
+   "alt": "sky-folding-bar-table-stack-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Folding Bar Table 60cm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

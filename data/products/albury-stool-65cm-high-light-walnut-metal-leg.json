@@ -1,0 +1,344 @@
+{
+ "id": 62734,
+ "handle": "albury-stool-65cm-high-light-walnut-metal-leg",
+ "title": "Albury Stool 65cm High Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame: Mild steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Colours: Light Walnut Veneer</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Warranty: 12 Months</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Width: 510 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Height: 1020 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Depth: 620 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Seat Height: 660 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot Rail Height: 200 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Weight: 10.3 kg</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">High density foam</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Commercial grade fabric rub tested 50,000</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Reinforced welds top cross bars</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot rail in polished stainless steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame carton supplied with 2 frames per carton &#8211; 1 with footrail attached &amp; 1 without footrail attached</span></p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-35085",
+ "price_min": 333.0,
+ "price_max": 371.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pella Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62768,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35086",
+   "image": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62769,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35088",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmGravitySlateLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62770,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35090",
+   "image": "/assets/images/products/2025/02/Alburystool65cmGravityDenimLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62771,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35092",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmGravityNavyLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62772,
+   "title": "Eastwood Donkey",
+   "options": [
+    "Eastwood Donkey"
+   ],
+   "price": 371.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35094",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodDonkeyLightwalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62773,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35096",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodTanLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62774,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 336.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35098",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodSlateLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62775,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35100",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlackvinylLightwalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62776,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35102",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmCharcoalVinylLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62777,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35104",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlueVinylLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62778,
+   "title": "Pella Java",
+   "options": [
+    "Pella Java"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35106",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlueVinylLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62779,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35108",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62780,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35110",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62781,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35112",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleSageLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62782,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35114",
+   "image": "/assets/images/products/2025/02/Alburystool65cmPelleTanLightWalnutmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62783,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35116",
+   "image": "/assets/images/products/2025/02/Alburystool65cmPelleTanLightWalnutmetalleg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-2-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-3-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-4-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/125-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/125-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-5-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-6-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-7-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-8-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-9-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-10-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-11-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-12-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-13-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-14-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-walnut-metal-leg-15-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light walnut metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Stool 65cm High – Light Walnut Metal Leg Melbourne",
+  "description": "Albury Stool 65cm High Light Walnut $333 – $371 – steel frame with light walnut veneer & foam seat. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

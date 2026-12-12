@@ -1,0 +1,82 @@
+{
+ "id": 58821,
+ "handle": "seattle-twin-bar-folding-table-base",
+ "title": "Seattle Twin Bar Folding Table Base",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Seattle Twin Folding Base is a high-quality aluminum table base designed for commercial applications. Its black powder-coated finish adds a touch of elegance and durability. The base features adjustable feet to ensure stability on any surface or you can add castors for mobility. With a 2-year warranty, customers can trust in its long-lasting performance. This table base is specifically designed for tops measuring 1200mm x 800mm in a rectangular shape, making it ideal for larger tabletops. Assembly is required to set up this versatile and functional folding base.</p>\n<p data-mce-fragment=\"1\"><strong>Product Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Alumnium Twin Folding table base</li>\n<li data-mce-fragment=\"1\">450?450 top cross</li>\n<li data-mce-fragment=\"1\">Pole Dia 67mm</li>\n<li data-mce-fragment=\"1\">Black powder coated</li>\n<li data-mce-fragment=\"1\">Adjustable feet</li>\n<li data-mce-fragment=\"1\">2-year warranty</li>\n<li data-mce-fragment=\"1\">For commercial application</li>\n<li data-mce-fragment=\"1\">Suitable for tops 1200?800 Rectangle</li>\n<li data-mce-fragment=\"1\">Suitable for tops up to 12kg? s</li>\n<li data-mce-fragment=\"1\">Standard bar height? 1050mm</li>\n<li data-mce-fragment=\"1\">Requires assembly</li>\n</ul>",
+ "short_description": "<p>&nbsp;</p>\n<p>&nbsp;</p>",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-29555",
+ "price_min": 376.0,
+ "price_max": 398.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Castors",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74333,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 376.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29555",
+   "image": "/assets/images/products/2025/02/seattle-twin-bar-base.webp",
+   "available": true
+  },
+  {
+   "id": 74334,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29555",
+   "image": "/assets/images/products/2025/02/seattle-twin-bar-base-square-top-with-castors-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/seattle-twin-bar-base.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-twin-bar-base-300x300.webp-300.webp",
+   "alt": "seattle twin bar folding table base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Seattle Twin Bar Folding Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

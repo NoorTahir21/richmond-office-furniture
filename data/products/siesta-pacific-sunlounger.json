@@ -1,0 +1,197 @@
+{
+ "id": 68181,
+ "handle": "siesta-pacific-sunlounger",
+ "title": "Siesta Pacific Sunlounger",
+ "type": "variable",
+ "body_html": "<p>The Siesta Pacific Sunlounger is an injection moulded lounge with an extremely durable breathable synthetic fabric cover. The non-metalic frame will never unravel, rust or decay. Reinforced with glass fibre to add strength and boost the weight capacity. The Pacific Sunlounger is stackable, non-slip feet and small wheels, back reclining in 5 positions, designed for outdoor use, UV stable and weather proof, it will not fade or go brittle in Australia&#8217;s harsh outdoor conditions. Strong yet lightweight, this sun lounger will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this sun lounger is as charming as it is functional. Very easy to clean, just hose it down.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5 position back rest<br>\nHidden wheels and non slip feet<br>\nHigh quality Batyline fabric by Serge Ferrari<br>\nMulti-filament, high-tenacity polyester yarn<br>\nSolution-dyed protective sheath<br>\nBiaxial tensioning for extreme resistance<br>\nExtreme tear resistance<br>\nHygienic &#8211; mould resistant treatment &amp; stain resistant<br>\nSWL: 150kg<br>\n3 year warranty<br>\nStocked In: Anthracite/Black – Black/Black – White/Blue – White/Taupe – White/Turquoise – White/White – Taupe/Taupe<br>\nDimensions: 1930D x 680W x 350H<br>\nUnit weight: 16.5kg<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nStackable</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "ROF00-41585",
+ "price_min": 550.0,
+ "price_max": 550.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite/Black",
+    "Black/Black",
+    "Taupe/Taupe",
+    "White/Blue",
+    "White/Taupe",
+    "White/Turquoise",
+    "White/White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76703,
+   "title": "Taupe/Taupe",
+   "options": [
+    "Taupe/Taupe"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41585",
+   "image": "/assets/images/products/2025/02/pacific-sunlounger-taupe-taupe.webp",
+   "available": true
+  },
+  {
+   "id": 68210,
+   "title": "Anthracite/Black",
+   "options": [
+    "Anthracite/Black"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "FL-118-10932-266",
+   "image": "/assets/images/products/2025/02/09_pacific_darkgrey_black_front_sideBaH6OC.webp",
+   "available": true
+  },
+  {
+   "id": 68212,
+   "title": "Black/Black",
+   "options": [
+    "Black/Black"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41590",
+   "image": "/assets/images/products/2024/09/pool-deck-commercial-pacific-sunlounger-black-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 68214,
+   "title": "White/Blue",
+   "options": [
+    "White/Blue"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41594",
+   "image": "/assets/images/products/2025/02/30_pacific_white_blue_front_sidexUEOus.webp",
+   "available": true
+  },
+  {
+   "id": 68216,
+   "title": "White/Turquoise",
+   "options": [
+    "White/Turquoise"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41598",
+   "image": "/assets/images/products/2025/02/35_pacific_white_turquoise_front_sideVNSm4k.webp",
+   "available": true
+  },
+  {
+   "id": 68218,
+   "title": "White/Taupe",
+   "options": [
+    "White/Taupe"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41602",
+   "image": "/assets/images/products/2025/02/19_pacific_white_dovegrey_front_sider4542B.webp",
+   "available": true
+  },
+  {
+   "id": 68220,
+   "title": "White/White",
+   "options": [
+    "White/White"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41606",
+   "image": "/assets/images/products/2025/02/24_pacific_white_white_front_sidesqYj8.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/09_pacific_darkgrey_black_front_sideBaH6OC.webp",
+   "thumb": "/assets/images/products/2025/02/09_pacific_darkgrey_black_front_sideBaH6OC-300x300.png-300.webp",
+   "alt": "09_pacific_darkgrey_black_front_sideBaH6OC.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/04_pacific_black_black_front_sideU2xFQ3.webp",
+   "thumb": "/assets/images/products/2025/02/04_pacific_black_black_front_sideU2xFQ3-300x300.png-300.webp",
+   "alt": "04_pacific_black_black_front_sideU2xFQ3.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/30_pacific_white_blue_front_sidexUEOus.webp",
+   "thumb": "/assets/images/products/2025/02/30_pacific_white_blue_front_sidexUEOus-300x300.png-300.webp",
+   "alt": "30_pacific_white_blue_front_sidexUEOus.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/35_pacific_white_turquoise_front_sideVNSm4k.webp",
+   "thumb": "/assets/images/products/2025/02/35_pacific_white_turquoise_front_sideVNSm4k-300x300.png-300.webp",
+   "alt": "35_pacific_white_turquoise_front_sideVNSm4k.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/19_pacific_white_dovegrey_front_sider4542B.webp",
+   "thumb": "/assets/images/products/2025/02/19_pacific_white_dovegrey_front_sider4542B-300x300.png-300.webp",
+   "alt": "19_pacific_white_dovegrey_front_sider4542B.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/24_pacific_white_white_front_sidesqYj8.webp",
+   "thumb": "/assets/images/products/2025/02/24_pacific_white_white_front_sidesqYj8-300x300.png-300.webp",
+   "alt": "24_pacific_white_white_front_sidesqYj8.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pacific-sunlounger-taupe-taupe.webp",
+   "thumb": "/assets/images/products/2025/02/pacific-sunlounger-taupe-taupe-300x300.webp-300.webp",
+   "alt": "pacific sunlounger"
+  },
+  {
+   "src": "/assets/images/products/2025/02/26_pacific_stackelIkcx-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/26_pacific_stackelIkcx-510x383-1-300x300.png-300.webp",
+   "alt": "26_pacific_stackelIkcx-510×383-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/359_pacific_oceanDZ2Hky-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/359_pacific_oceanDZ2Hky-510x383-1-300.webp",
+   "alt": "359_pacific_oceanDZ2Hky-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/398_pacific1FJ9h5.webp",
+   "thumb": "/assets/images/products/2025/02/398_pacific1FJ9h5-300.webp",
+   "alt": "398_pacific1FJ9h5.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/402_pacifici527BX-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/402_pacifici527BX-510x383-1-300.webp",
+   "alt": "402_pacifici527BX-510×383-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Pacific Sunlounger | Hospitality Furniture Melbourne",
+  "description": "The Siesta Pacific Sunlounger is stackable non-slip feet & small wheels back reclining in 5 positions. UV stable & weather proof it will not fade or go brittle."
+ }
+}

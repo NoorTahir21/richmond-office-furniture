@@ -1,0 +1,848 @@
+{
+ "id": 63211,
+ "handle": "boost-electric-height-adjustable-desk",
+ "title": "Boost Electric Height Adjustable Desk",
+ "type": "variable",
+ "body_html": "<p>Discover the Boost Electric Height Adjustable Desk range, with a comprehensive array of configurations, including single, corner and back-to-back workstations with screen division, all meeting Australian height standards.</p>\n<p>Equipped with standard LED digital controller, anti-collision and anti-tilt features, with a robust 120kg+ weight rating. Low noise and easy assembly ensure it meets all height adjustable workstation requirements. Optional integrated cable tray and snake add-ons simplify wiring management.</p>\n<p>Includes a 10 year warranty for added peace of mind.</p>\n<p><strong>Optional onsite assembly available for most metro areas, please contact us for assembly price.</strong></p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li class=\"p1\">Dual motor &#8211; 3 stage motorised legs</li>\n<li class=\"p1\">120kg weight loading capacity</li>\n<li class=\"p1\">Smooth &amp; quiet adjustment at 38mm per second</li>\n<li>Digital Control Panel With 3 Pre-Set Positions, LED Display Panel, Keypad Safety Lock &amp; Reminder Alarm Setting</li>\n<li class=\"p1\">Anti-collision and anti-tilt safety features</li>\n<li class=\"p1\">Optional Portable Battery Packs allows desk mobility free from GPOs</li>\n<li class=\"p1\">Height range of 620mm &#8211; 1270mm H</li>\n<li class=\"p1\">750mm depth top with scalloped cable access</li>\n<li class=\"p2\">Available in 1200mm, 1500mm or 1800mm wide</li>\n<li>Additional Add ons available &#8211; Cable Snake, Cable Tray Bridge, Battery Pack or Bluetooth control box. See mini catalogue for more info</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_boost_single_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/boost-single-sided-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "height-adjustable-workstation",
+  "standing-desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  },
+  {
+   "handle": "standing-desks",
+   "title": "Standing Desks",
+   "url": "/product-category/desks/standing-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-35601",
+ "price_min": 678.0,
+ "price_max": 1146.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 750mm",
+    "1500 x 750mm",
+    "1800 x 750mm"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black Frame Oak Top",
+    "Black Frame White top",
+    "White Frame Oak Top",
+    "White Frame White Top"
+   ]
+  },
+  {
+   "name": "Optional Extras",
+   "values": [
+    "Add Cable Tray",
+    "Add Cable Tray & Screen",
+    "Add Screen",
+    "No Optional Extras"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63236,
+   "title": "1200 x 750mm / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 678.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35602",
+   "image": "/assets/images/products/2025/02/Boost_whiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63237,
+   "title": "1200 x 750mm / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1200 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35604",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakwithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63238,
+   "title": "1200 x 750mm / White Frame Oak Top / Add Screen",
+   "options": [
+    "1200 x 750mm",
+    "White Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 953.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35606",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63239,
+   "title": "1200 x 750mm / White Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1200 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1047.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35608",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakwithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63240,
+   "title": "1200 x 750mm / White Frame White Top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 678.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35610",
+   "image": "/assets/images/products/2025/02/Boost_whitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63241,
+   "title": "1200 x 750mm / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1200 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35612",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63242,
+   "title": "1200 x 750mm / White Frame White Top / Add Screen",
+   "options": [
+    "1200 x 750mm",
+    "White Frame White Top",
+    "Add Screen"
+   ],
+   "price": 953.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35614",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63243,
+   "title": "1200 x 750mm / White Frame White Top / Add Cable Tray & Screen",
+   "options": [
+    "1200 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1047.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35616",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63244,
+   "title": "1200 x 750mm / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 678.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35618",
+   "image": "/assets/images/products/2025/02/Boost_blackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63245,
+   "title": "1200 x 750mm / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35620",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63246,
+   "title": "1200 x 750mm / Black Frame Oak Top / Add Screen",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 953.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35622",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63247,
+   "title": "1200 x 750mm / Black Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1047.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35624",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63248,
+   "title": "1200 x 750mm / Black Frame White top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 678.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35626",
+   "image": "/assets/images/products/2025/02/Boost_blackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63249,
+   "title": "1200 x 750mm / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35628",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63250,
+   "title": "1200 x 750mm / Black Frame White top / Add Screen",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame White top",
+    "Add Screen"
+   ],
+   "price": 953.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35630",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63251,
+   "title": "1200 x 750mm / Black Frame White top / Add Cable Tray & Screen",
+   "options": [
+    "1200 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1047.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35632",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63252,
+   "title": "1500 x 750mm / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35634",
+   "image": "/assets/images/products/2025/02/Boost_whiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63253,
+   "title": "1500 x 750mm / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 849.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35636",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakwithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63254,
+   "title": "1500 x 750mm / White Frame Oak Top / Add Screen",
+   "options": [
+    "1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 986.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35638",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63255,
+   "title": "1500 x 750mm / White Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1096.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35640",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakwithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63256,
+   "title": "1500 x 750mm / White Frame White Top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35642",
+   "image": "/assets/images/products/2025/02/Boost_whitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63258,
+   "title": "1500 x 750mm / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1500 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 849.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35644",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63259,
+   "title": "1500 x 750mm / White Frame White Top / Add Screen",
+   "options": [
+    "1500 x 750mm",
+    "White Frame White Top",
+    "Add Screen"
+   ],
+   "price": 986.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35646",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63260,
+   "title": "1500 x 750mm / White Frame White Top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1096.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35648",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63261,
+   "title": "1500 x 750mm / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35650",
+   "image": "/assets/images/products/2025/02/Boost_blackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63262,
+   "title": "1500 x 750mm / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 849.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35652",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63263,
+   "title": "1500 x 750mm / Black Frame Oak Top / Add Screen",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 986.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35654",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63264,
+   "title": "1500 x 750mm / Black Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1096.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35656",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63265,
+   "title": "1500 x 750mm / Black Frame White top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 688.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35658",
+   "image": "/assets/images/products/2025/02/Boost_blackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63266,
+   "title": "1500 x 750mm / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 849.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35660",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63267,
+   "title": "1500 x 750mm / Black Frame White top / Add Screen",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame White top",
+    "Add Screen"
+   ],
+   "price": 986.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35662",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63268,
+   "title": "1500 x 750mm / Black Frame White top / Add Cable Tray & Screen",
+   "options": [
+    "1500 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1096.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35664",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63269,
+   "title": "1800 x 750mm / White Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "White Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 709.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35666",
+   "image": "/assets/images/products/2025/02/Boost_whiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 63270,
+   "title": "1800 x 750mm / White Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35668",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakwithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63271,
+   "title": "1800 x 750mm / White Frame Oak Top / Add Screen",
+   "options": [
+    "1800 x 750mm",
+    "White Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1022.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35670",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63272,
+   "title": "1800 x 750mm / White Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 750mm",
+    "White Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35672",
+   "image": "/assets/images/products/2025/02/Boost_whiteoakwithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63273,
+   "title": "1800 x 750mm / White Frame White Top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "White Frame White Top",
+    "No Optional Extras"
+   ],
+   "price": 709.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35674",
+   "image": "/assets/images/products/2025/02/Boost_whitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 63274,
+   "title": "1800 x 750mm / White Frame White Top / Add Cable Tray",
+   "options": [
+    "1800 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35676",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63275,
+   "title": "1800 x 750mm / White Frame White Top / Add Screen",
+   "options": [
+    "1800 x 750mm",
+    "White Frame White Top",
+    "Add Screen"
+   ],
+   "price": 1022.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35678",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63276,
+   "title": "1800 x 750mm / White Frame White Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 750mm",
+    "White Frame White Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35680",
+   "image": "/assets/images/products/2025/02/Boost_whitewhitewithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63277,
+   "title": "1800 x 750mm / Black Frame Oak Top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame Oak Top",
+    "No Optional Extras"
+   ],
+   "price": 709.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35682",
+   "image": "/assets/images/products/2025/02/Boost_blackoak.webp",
+   "available": true
+  },
+  {
+   "id": 63278,
+   "title": "1800 x 750mm / Black Frame Oak Top / Add Cable Tray",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35684",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63279,
+   "title": "1800 x 750mm / Black Frame Oak Top / Add Screen",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame Oak Top",
+    "Add Screen"
+   ],
+   "price": 1022.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35686",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63280,
+   "title": "1800 x 750mm / Black Frame Oak Top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame Oak Top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35688",
+   "image": "/assets/images/products/2025/02/Boost_blackoakwithtrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63281,
+   "title": "1800 x 750mm / Black Frame White top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame White top",
+    "No Optional Extras"
+   ],
+   "price": 709.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35690",
+   "image": "/assets/images/products/2025/02/Boost_blackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 63282,
+   "title": "1800 x 750mm / Black Frame White top / Add Cable Tray",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35692",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithtray.webp",
+   "available": true
+  },
+  {
+   "id": 63283,
+   "title": "1800 x 750mm / Black Frame White top / Add Screen",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame White top",
+    "Add Screen"
+   ],
+   "price": 1022.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35694",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithscreen.webp",
+   "available": true
+  },
+  {
+   "id": 63284,
+   "title": "1800 x 750mm / Black Frame White top / Add Cable Tray & Screen",
+   "options": [
+    "1800 x 750mm",
+    "Black Frame White top",
+    "Add Cable Tray & Screen"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35696",
+   "image": "/assets/images/products/2025/02/Boost_blackwhitewithtrayscreen.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Boost_whiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whiteoak-300.webp",
+   "alt": "Boost_whiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whiteoakwithtray.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whiteoakwithtray-300.webp",
+   "alt": "Boost_whiteoakwithtray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whiteoakscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whiteoakscreen-300.webp",
+   "alt": "Boost_whiteoakscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whiteoakwithtrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whiteoakwithtrayscreen-300.webp",
+   "alt": "Boost_whiteoakwithtrayscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whitewhite-300.webp",
+   "alt": "Boost_whitewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whitewhitewithtray.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whitewhitewithtray-300.webp",
+   "alt": "Boost_whitewhitewithtray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whitewhitewithscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whitewhitewithscreen-300.webp",
+   "alt": "Boost_whitewhitewithscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_whitewhitewithtrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_whitewhitewithtrayscreen-300.webp",
+   "alt": "Boost_whitewhitewithtrayscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackoak-300.webp",
+   "alt": "Boost_blackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackoakwithtray.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackoakwithtray-300.webp",
+   "alt": "Boost_blackoakwithtray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackoakwithscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackoakwithscreen-300.webp",
+   "alt": "Boost_blackoakwithscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackoakwithtrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackoakwithtrayscreen-300.webp",
+   "alt": "Boost_blackoakwithtrayscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackwhite-300.webp",
+   "alt": "Boost_blackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackwhitewithtray.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackwhitewithtray-300.webp",
+   "alt": "Boost_blackwhitewithtray.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackwhitewithscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackwhitewithscreen-300.webp",
+   "alt": "Boost_blackwhitewithscreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Boost_blackwhitewithtrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/Boost_blackwhitewithtrayscreen-300.webp",
+   "alt": "Boost_blackwhitewithtrayscreen.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Boost Electric Height Adjustable Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

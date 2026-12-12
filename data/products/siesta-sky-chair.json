@@ -1,0 +1,199 @@
+{
+ "id": 67447,
+ "handle": "siesta-sky-chair",
+ "title": "Siesta Sky Chair",
+ "type": "variable",
+ "body_html": "<p>Sky arm chair is produced with recyclable polypropylene seat and legs reinforced with glass fiber. For indoor and outdoor use. Can be disassembled.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>5 year structural warranty</li>\n<li>Dimensions: 540W x 600D x 810H x 450 Seat Height</li>\n<li>Made in Europe</li>\n<li>Stocked in: Black, Anthracite, Red, White, Mango &amp; Taupe</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>SWL: 150 kg</li>\n<li>The Sky Chair chair is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li>Unit Weight: 5kg</li>\n<li>Weather resistant, UV Stabilised &#8211; Will not fade under direct sunlight.</li>\n<li>Supplied unassembled &#8211; Assembly required</li>\n<li>Not stackable</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40811",
+ "price_min": 198.0,
+ "price_max": 198.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Mango",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67472,
+   "title": "Mango",
+   "options": [
+    "Mango"
+   ],
+   "price": 198.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11236-178",
+   "image": "/assets/images/products/2025/02/Sky-Chair-Mango-Yellow.webp",
+   "available": true
+  },
+  {
+   "id": 67473,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 198.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11236-102",
+   "image": "/assets/images/products/2025/02/Sky-Chair-Anthracite.webp",
+   "available": true
+  },
+  {
+   "id": 67474,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 198.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11236-116",
+   "image": "/assets/images/products/2025/02/Sky-Chair-Black.webp",
+   "available": true
+  },
+  {
+   "id": 67475,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 198.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11236-200",
+   "image": "/assets/images/products/2025/02/Sky-Chair-Red.webp",
+   "available": true
+  },
+  {
+   "id": 67476,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 198.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11236-228",
+   "image": "/assets/images/products/2025/02/Sky-Chair-Taupe.webp",
+   "available": true
+  },
+  {
+   "id": 67477,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 198.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11236-254",
+   "image": "/assets/images/products/2025/02/Sky-Chair-White.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Sky-Chair-Mango-Yellow.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Chair-Mango-Yellow-300.webp",
+   "alt": "Sky-Chair-Mango-Yellow.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/028_sky_yellow_front_low-1524649342-510x726-1.webp",
+   "thumb": "/assets/images/products/2025/02/028_sky_yellow_front_low-1524649342-510x726-1-300.webp",
+   "alt": "028_sky_yellow_front_low-1524649342-510×726-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/027_sky_yellow_back_side_low-1524649375-510x676-1.webp",
+   "thumb": "/assets/images/products/2025/02/027_sky_yellow_back_side_low-1524649375-510x676-1-300x300.png-300.webp",
+   "alt": "027_sky_yellow_back_side_low-1524649375-510×676-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/026_sky_yellow_back_low-1524649427-510x789-1.webp",
+   "thumb": "/assets/images/products/2025/02/026_sky_yellow_back_low-1524649427-510x789-1-300x300.png-300.webp",
+   "alt": "026_sky_yellow_back_low-1524649427-510×789-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Chair-Anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Chair-Anthracite-300.webp",
+   "alt": "Sky-Chair-Anthracite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Chair-Black.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Chair-Black-300.webp",
+   "alt": "Sky-Chair-Black.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Chair-Red.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Chair-Red-300.webp",
+   "alt": "Sky-Chair-Red.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Chair-Taupe.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Chair-Taupe-300.webp",
+   "alt": "Sky-Chair-Taupe.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Chair-White.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Chair-White-300.webp",
+   "alt": "Sky-Chair-White.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/606_sky_sky_table-1526457153-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/606_sky_sky_table-1526457153-510x388-1-300.webp",
+   "alt": "606_sky_sky_table-1526457153-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/603_sky_family-1524664248-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/603_sky_family-1524664248-510x388-1-300.webp",
+   "alt": "603_sky_family-1524664248-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/631_sky_sky80-1531304629-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/631_sky_sky80-1531304629-510x388-1-300.webp",
+   "alt": "631_sky_sky80-1531304629-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/612_sky_vegas_medium_220-1527586181-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/612_sky_vegas_medium_220-1527586181-510x388-1-300.webp",
+   "alt": "612_sky_vegas_medium_220-1527586181-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/629_sky_sky80_air75-1530779149-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/629_sky_sky80_air75-1530779149-510x388-1-300.webp",
+   "alt": "629_sky_sky80_air75-1530779149-510×388-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Sky Chair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Sky Chair can handle the rough and tumble of both indoor and outdoor settings? Crafted with cutting-edge air moulding technology."
+ }
+}

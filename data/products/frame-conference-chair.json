@@ -1,0 +1,66 @@
+{
+ "id": 66179,
+ "handle": "frame-conference-chair",
+ "title": "Frame Conference Chair",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Ideal conference or visitor chair with a black perforated back rest and solid waterfall seat. Black solid rod sled base underframe.</p>\n<p>Backed by a 10 year warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2020/01/Frame-Chair.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Specification Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  }
+ ],
+ "sku": "ROF00-39639",
+ "price_min": 99.0,
+ "price_max": 99.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Frame-Chair.webp",
+   "thumb": "/assets/images/products/2025/02/Frame-Chair-300.webp",
+   "alt": "Frame-Chair.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Frame-Chair-Stackable.webp",
+   "thumb": "/assets/images/products/2025/02/Frame-Chair-Stackable-300.webp",
+   "alt": "Frame-Chair-Stackable.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FrameBL5.webp",
+   "thumb": "/assets/images/products/2025/02/FrameBL5-300.webp",
+   "alt": "FrameBL5.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Frame Conference Chair - Conference Chairs Melbourne",
+  "description": "The Frame Chair makes the ideal conference or visitor chair. Featuring a black perforated back rest, solid waterfall seat, and robust sled base stackable underframe."
+ }
+}

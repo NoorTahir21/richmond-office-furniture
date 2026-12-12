@@ -1,0 +1,19 @@
+{
+ "handle": "task-chairs",
+ "title": "Task Chairs",
+ "url": "/product-category/chairs/task-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 35,
+ "image": "/assets/images/products/2026/01/task-chairs-1-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Task Chairs - Richmond Office Furniture",
+  "description": "Shop Task Chairs at Richmond Office Furniture. Browse a wide range of Task Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

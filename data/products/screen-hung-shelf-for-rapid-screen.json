@@ -1,0 +1,68 @@
+{
+ "id": 39366,
+ "handle": "screen-hung-shelf-for-rapid-screen",
+ "title": "Screen Hung Shelf For Rapid Screen",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Screen hung shelf for Rapid Screen System, store folders at easy reach from your desk top, hangs from top rail of the screen.</p>\n<p>&nbsp;</p>\n<div></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "acoustic-screens",
+  "other",
+  "screen-accessories"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "screen-accessories",
+   "title": "Screen Accessories",
+   "url": "/product-category/accessories/screen-accessories/"
+  }
+ ],
+ "sku": "ROF00-44623",
+ "price_min": 67.0,
+ "price_max": 67.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Screen_Shelf_Bracket_SCSHELF_BRACKET_CBCSHELF_439c1edc-11e2-4a27-bed3-efffc73eb57e.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Screen_Shelf_Bracket_SCSHELF_BRACKET_CBCSHELF_439c1edc-11e2-4a27-bed3-efffc73eb57e-300.webp",
+   "alt": "Rapid_Screen_Shelf_Bracket_SCSHELF_BRACKET_CBCSHELF_439c1edc-11e2-4a27-bed3-efffc73eb57e.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Screen Hung Shelf For Rapid Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

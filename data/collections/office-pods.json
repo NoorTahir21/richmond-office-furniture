@@ -1,0 +1,19 @@
+{
+ "handle": "office-pods",
+ "title": "Office Pods",
+ "url": "/product-category/desks/office-pods/",
+ "kind": "category",
+ "body_html": "",
+ "count": 6,
+ "image": "/assets/images/products/2026/01/acoustic-pods-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Office Pods - Richmond Office Furniture",
+  "description": "Shop Office Pods at Richmond Office Furniture. Browse a wide range of Office Pods for all your office needs. Quality, style, and great prices."
+ }
+}

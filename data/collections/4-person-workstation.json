@@ -1,0 +1,19 @@
+{
+ "handle": "4-person-workstation",
+ "title": "4 Person Workstation",
+ "url": "/product-category/workstations/4-person-workstation/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/4-person-workstation-150x150-1.webp",
+ "parent": {
+  "handle": "workstations",
+  "title": "Workstations",
+  "url": "/product-category/workstations/"
+ },
+ "children": [],
+ "seo": {
+  "title": "4 Person Workstation - Richmond Office Furniture",
+  "description": "Shop 4 Person Workstation at Richmond Office Furniture. Browse a wide range of 4 Person Workstation for all your office needs. Quality, style, and great prices."
+ }
+}

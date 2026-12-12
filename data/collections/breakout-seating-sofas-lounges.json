@@ -1,0 +1,19 @@
+{
+ "handle": "breakout-seating-sofas-lounges",
+ "title": "Breakout Seating",
+ "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/",
+ "kind": "category",
+ "body_html": "",
+ "count": 26,
+ "image": "/assets/images/products/2026/01/breakout-seating-2-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Breakout Seating - Richmond Office Furniture",
+  "description": "Shop Breakout Seating at Richmond Office Furniture. Browse a wide range of Breakout Seating for all your office needs. Quality, style, and great prices."
+ }
+}

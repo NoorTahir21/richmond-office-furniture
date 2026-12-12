@@ -1,0 +1,784 @@
+{
+ "id": 60615,
+ "handle": "melamine-table-top-select-beech",
+ "title": "Melamine Table Top – Select Beech",
+ "type": "variable",
+ "body_html": "<p>Enhance your commercial space with the Melamine Table Top in Select Beech, crafted for durability and sophistication. Featuring a 25mm MDF construction and 2mm ABS edging, it ensures resilience in high-traffic environments. Backed by a 2-year warranty, this table top is the ideal choice for those seeking quality for their commercial applications.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Made in Australia</li>\n<li>25mm MDF Melamine table top</li>\n<li>2mm ABS Edging</li>\n<li>Dimensions: made to order</li>\n<li>2 year warranty</li>\n<li>Suitable for indoor commercial application</li>\n<li>Available in a range of finishes (Colour Chart available upon request)</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-32797",
+ "price_min": 115.0,
+ "price_max": 439.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1000x1000x25",
+    "1150x1000x25",
+    "1150x400x25",
+    "1150x500x25",
+    "1150x600x25",
+    "1150x700x25",
+    "1150x750x25",
+    "1150x800x25",
+    "1350x1000x25",
+    "1350x400x25",
+    "1350x500x25",
+    "1350x600x25",
+    "1350x700x25",
+    "1350x750x25",
+    "1350x800x25",
+    "1500x1000x25",
+    "1500x400x25",
+    "1500x500x25",
+    "1500x600x25",
+    "1500x700x25",
+    "1500x750x25",
+    "1500x800x25",
+    "1800x1000x25",
+    "1800x400x25",
+    "1800x500x25",
+    "1800x600x25",
+    "1800x700x25",
+    "1800x750x25",
+    "1800x800x25",
+    "400x1000x25",
+    "400x400x25",
+    "400x500x25",
+    "400x600x25",
+    "400x700x25",
+    "400x750x25",
+    "400x800x25",
+    "500x1000x25",
+    "500x500x25",
+    "500x600x25",
+    "500x700x25",
+    "500x750x25",
+    "500x800x25",
+    "600x1000x25",
+    "600x600x25",
+    "600x700x25",
+    "600x750x25",
+    "600x800x25",
+    "700x1000x25",
+    "700x700x25",
+    "700x750x25",
+    "700x800x25",
+    "750x1000x25",
+    "750x750x25",
+    "750x800x25",
+    "800x1000x25",
+    "800x800x25"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73546,
+   "title": "400x400x25",
+   "options": [
+    "400x400x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73547,
+   "title": "400x500x25",
+   "options": [
+    "400x500x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73548,
+   "title": "400x600x25",
+   "options": [
+    "400x600x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73549,
+   "title": "400x700x25",
+   "options": [
+    "400x700x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73550,
+   "title": "400x750x25",
+   "options": [
+    "400x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73551,
+   "title": "400x800x25",
+   "options": [
+    "400x800x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73552,
+   "title": "400x1000x25",
+   "options": [
+    "400x1000x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73553,
+   "title": "500x500x25",
+   "options": [
+    "500x500x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73554,
+   "title": "500x600x25",
+   "options": [
+    "500x600x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73555,
+   "title": "500x700x25",
+   "options": [
+    "500x700x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73556,
+   "title": "500x750x25",
+   "options": [
+    "500x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73557,
+   "title": "500x800x25",
+   "options": [
+    "500x800x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73558,
+   "title": "500x1000x25",
+   "options": [
+    "500x1000x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73559,
+   "title": "600x600x25",
+   "options": [
+    "600x600x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73560,
+   "title": "600x700x25",
+   "options": [
+    "600x700x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73561,
+   "title": "600x750x25",
+   "options": [
+    "600x750x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73562,
+   "title": "600x800x25",
+   "options": [
+    "600x800x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73563,
+   "title": "600x1000x25",
+   "options": [
+    "600x1000x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73564,
+   "title": "700x700x25",
+   "options": [
+    "700x700x25"
+   ],
+   "price": 135.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73565,
+   "title": "700x750x25",
+   "options": [
+    "700x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73566,
+   "title": "700x800x25",
+   "options": [
+    "700x800x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73567,
+   "title": "700x1000x25",
+   "options": [
+    "700x1000x25"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73568,
+   "title": "750x750x25",
+   "options": [
+    "750x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73569,
+   "title": "750x800x25",
+   "options": [
+    "750x800x25"
+   ],
+   "price": 155.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73570,
+   "title": "750x1000x25",
+   "options": [
+    "750x1000x25"
+   ],
+   "price": 179.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73571,
+   "title": "800x800x25",
+   "options": [
+    "800x800x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73572,
+   "title": "800x1000x25",
+   "options": [
+    "800x1000x25"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73573,
+   "title": "1000x1000x25",
+   "options": [
+    "1000x1000x25"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73574,
+   "title": "1150x400x25",
+   "options": [
+    "1150x400x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73575,
+   "title": "1150x500x25",
+   "options": [
+    "1150x500x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73576,
+   "title": "1150x600x25",
+   "options": [
+    "1150x600x25"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73577,
+   "title": "1150x700x25",
+   "options": [
+    "1150x700x25"
+   ],
+   "price": 165.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73578,
+   "title": "1150x750x25",
+   "options": [
+    "1150x750x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73579,
+   "title": "1150x800x25",
+   "options": [
+    "1150x800x25"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73580,
+   "title": "1150x1000x25",
+   "options": [
+    "1150x1000x25"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73581,
+   "title": "1350x400x25",
+   "options": [
+    "1350x400x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73582,
+   "title": "1350x500x25",
+   "options": [
+    "1350x500x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73583,
+   "title": "1350x600x25",
+   "options": [
+    "1350x600x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73584,
+   "title": "1350x700x25",
+   "options": [
+    "1350x700x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73585,
+   "title": "1350x750x25",
+   "options": [
+    "1350x750x25"
+   ],
+   "price": 229.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73586,
+   "title": "1350x800x25",
+   "options": [
+    "1350x800x25"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73587,
+   "title": "1350x1000x25",
+   "options": [
+    "1350x1000x25"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73591,
+   "title": "1500x400x25",
+   "options": [
+    "1500x400x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73592,
+   "title": "1500x500x25",
+   "options": [
+    "1500x500x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73593,
+   "title": "1500x600x25",
+   "options": [
+    "1500x600x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73588,
+   "title": "1500x700x25",
+   "options": [
+    "1500x700x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73594,
+   "title": "1500x750x25",
+   "options": [
+    "1500x750x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73589,
+   "title": "1500x800x25",
+   "options": [
+    "1500x800x25"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73595,
+   "title": "1500x1000x25",
+   "options": [
+    "1500x1000x25"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 73590,
+   "title": "1800x400x25",
+   "options": [
+    "1800x400x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 76400,
+   "title": "1800x500x25",
+   "options": [
+    "1800x500x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 76401,
+   "title": "1800x600x25",
+   "options": [
+    "1800x600x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 76403,
+   "title": "1800x700x25",
+   "options": [
+    "1800x700x25"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 76402,
+   "title": "1800x750x25",
+   "options": [
+    "1800x750x25"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 76404,
+   "title": "1800x800x25",
+   "options": [
+    "1800x800x25"
+   ],
+   "price": 345.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  },
+  {
+   "id": 76405,
+   "title": "1800x1000x25",
+   "options": [
+    "1800x1000x25"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32797",
+   "image": "/assets/images/products/2025/02/select-beech.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/select-beech.webp",
+   "thumb": "/assets/images/products/2025/02/select-beech-300.webp",
+   "alt": "melamine table top select beech"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Melamine Table Top - Select Beech | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

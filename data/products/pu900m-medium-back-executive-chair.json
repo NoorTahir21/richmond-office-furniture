@@ -1,0 +1,93 @@
+{
+ "id": 66227,
+ "handle": "pu900m-medium-back-executive-chair",
+ "title": "PU900M Medium Back Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The PU600M is an ideal boardroom or meeting chair. A classic design, featuring an upholstered seat and back, polished aluminium base and arm rests and single point lock, allowing the user to float or lock in an upright position.</p>\n<p>Upholstered in durable black PU upholstery and backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Medium back</li>\n<li>Upholstered PU leather look upholstery</li>\n<li>Polished aluminium base and arms</li>\n<li>Single point lock</li>\n<li>Boardroom or meeting chair</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_pu900m.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_pu900m_pdf.pdf\" title=\"Assembly Instructions\">Assembly instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/pu900m-medium-back-executive-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "meeting-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  }
+ ],
+ "sku": "ROF00-39685",
+ "price_min": 345.0,
+ "price_max": 365.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66261,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 345.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39686",
+   "image": "/assets/images/products/2025/02/PU900-2-1-805x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66262,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 365.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39688",
+   "image": "/assets/images/products/2025/02/PU900-2-1-805x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PU900-2-1-805x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/PU900-2-1-805x1024-1-300.webp",
+   "alt": "PU900-2-1-805×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PU900-1-808x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/PU900-1-808x1024-1-300.webp",
+   "alt": "PU900-1-808×1024-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "PU900M Medium Back Executive Chair - Office Chairs Melbourne",
+  "description": "PU900M Medium Back Executive Chair is a quality chair with a classic design. Featuring an upholstered seat and back, polished aluminium base & arm rests."
+ }
+}

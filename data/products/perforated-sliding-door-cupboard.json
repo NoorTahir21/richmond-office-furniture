@@ -1,0 +1,94 @@
+{
+ "id": 59847,
+ "handle": "perforated-sliding-door-cupboard",
+ "title": "Perforated Sliding Door Cupboard",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>Introducing the sleek and versatile GO Perforated Sliding Door Cupboard. This modern storage solution is designed to elevate your space while offering practical functionality.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">The perforated door feature and internal acoustic panel offer sound absorption, creating a peaceful work environment. The adjustable shelves, located on both sides of the unit, provide customisable storage options to accommodate your needs.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">The soft closing track system ensures doors close smoothly and silently, while the lockable doors come with two keys for your convenience.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Crafted with durability in mind, the carcass is made from sturdy 0.7mm cold roll steel plate, while the doors are constructed with an 0.8mm thickness for added strength.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Discover the perfect blend of style, functionality and durability with the GO Perforated Sliding Door Cupboard.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Backed by a 10 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Includes 2 x Adjustable Shelves ( 1 Each Side )<br>\nPerforated Door Feature With Internal Acoustic Panel For Sound Absorption<br>\nAdjustable Leveling Feet<br>\nSoft Closing Track System</p>\n<p><a href=\"https://rapidline.com.au/product/go-tambour-door-cupboard-1530mm-w/?print-products=pdf\" title=\"GO Tambour Door Perforated Cupboard 1530mm W\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "office-cupboards",
+  "sliding-door-cabinets",
+  "stationery-cupboards",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "office-cupboards",
+   "title": "Office Cupboards",
+   "url": "/product-category/storage/office-cupboards/"
+  },
+  {
+   "handle": "sliding-door-cabinets",
+   "title": "Sliding Door Cabinets",
+   "url": "/product-category/storage/sliding-door-cabinets/"
+  },
+  {
+   "handle": "stationery-cupboards",
+   "title": "Stationery Cupboards",
+   "url": "/product-category/storage/stationery-cupboards/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-31407",
+ "price_min": 757.0,
+ "price_max": 757.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black",
+    "White China"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74293,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 757.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31407",
+   "image": "/assets/images/products/2025/07/psdc1015-bl.webp",
+   "available": true
+  },
+  {
+   "id": 74294,
+   "title": "White China",
+   "options": [
+    "White China"
+   ],
+   "price": 757.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31407",
+   "image": "/assets/images/products/2025/07/psdc1015-wc-1000x893-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/psdc1015-wc-1000x893-1.webp",
+   "thumb": "/assets/images/products/2025/07/psdc1015-wc-1000x893-1-300.webp",
+   "alt": "psdc1015 wc 1000x893"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Perforated Sliding Door Cupboard | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

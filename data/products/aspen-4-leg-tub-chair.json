@@ -1,0 +1,169 @@
+{
+ "id": 76972,
+ "handle": "aspen-4-leg-tub-chair",
+ "title": "Aspen 4 Leg Tub Chair",
+ "type": "variable",
+ "body_html": "<p>The Aspen 4 Leg Tub Chair offers comfortable seating with its upholstered seat and back in a soft fabric. Supported by a sturdy powder-coated steel frame, this chair features moulded foam for enhanced comfort and support. Includes a 5-year warranty for added peace of mind.</p>\n<p>Product Features</p>\n<p>Aspen 4 Leg Tub Chair<br>\n630mm W x 630mm D x 840mm H<br>\nUpholstered In Choice of Light Grey Or Olive Fabric<br>\nMolded Foam – TH:(90)mm/Hardness:(75±5)/Density:(65±5)kg/m3/Fire Retardant<br>\n4 Leg Base Finished in Black PowderCoat<br>\n1.5mm Steel Thickness<br>\n32mm Dia Steel Legs<br>\nFabric Details-<br>\nComposition: 100% Polyester<br>\nMartindale Test: &gt;40000rubs<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "breakout-seating",
+  "meeting-chairs",
+  "reception-seating",
+  "sofas-lounges",
+  "tub-chairs",
+  "tub-chairs-sofas-lounges",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  },
+  {
+   "handle": "tub-chairs-sofas-lounges",
+   "title": "Tub Chairs",
+   "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ASPEN4LEGMS",
+ "price_min": 423.0,
+ "price_max": 423.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Fabric Colour",
+   "values": [
+    "Light Grey Fabric",
+    "Olive Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76976,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ASPEN4LE LG/BK",
+   "image": "/assets/images/products/2025/08/aspen4le-lg_bk-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 76977,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ASPEN4LE OL/BK",
+   "image": "/assets/images/products/2025/08/aspen4le-ol_bk-2-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-lg_bk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-lg_bk-2-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-ol_bk-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-ol_bk-4-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-ol_bk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-ol_bk-3-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-ol_bk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-ol_bk-2-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-ol_bk-5-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-ol_bk-5-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-ol_bk-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-ol_bk-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-lg_bk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-lg_bk-2-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-lg_bk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-lg_bk-3-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-lg_bk-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-lg_bk-4-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  },
+  {
+   "src": "/assets/images/products/2025/08/aspen4le-lg_bk-5-scaled.webp",
+   "thumb": "/assets/images/products/2025/08/aspen4le-lg_bk-5-scaled-300.webp",
+   "alt": "aspen sled tub chair light grey fabric"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Aspen 4 Leg Tub Chair - Visitor Chairs Melbourne",
+  "description": "The Aspen 4 Leg Tub Chair offers comfortable seating with its upholstered seat & back in a soft fabric. Supported by a sturdy powder-coated steel frame."
+ }
+}

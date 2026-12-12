@@ -1,0 +1,237 @@
+{
+ "id": 40195,
+ "handle": "mobile-pedestal-rapid-worker",
+ "title": "Mobile Pedestal Rapid Worker",
+ "type": "variable",
+ "body_html": "<p>The Mobile Pedestal Rapid Worker comes in a choice of Beech/Ironstone or Ironstone and is constructed of environmentally friendly melamine. Drawer set up options are 2 personal drawers &amp; 1 file drawer, 2 filing drawers and 4 personal drawers.<br>\nThe mobile pedestal comes with castors and a fifth wheel for stability and come standard with a lock.</p>\n<p>Melamine Mobile Pedestal<br>\nSize: 465mm W x 447mm D x 690mm H<br>\nLockable With Metal Runners<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-mobile-pedestal/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-accessories",
+  "desks",
+  "office-desks",
+  "pedestal-drawer-units",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-45501",
+ "price_min": 209.0,
+ "price_max": 209.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour Option",
+   "values": [
+    "Beech & Ironstone",
+    "Ironstone"
+   ]
+  },
+  {
+   "name": "Drawer Options",
+   "values": [
+    "2 Personal Drawers & 1 Filing Drawer",
+    "2 Filing drawers",
+    "4 Personal Drawers"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78432,
+   "title": "Beech & Ironstone / 2 Personal Drawers & 1 Filing Drawer",
+   "options": [
+    "Beech & Ironstone",
+    "2 Personal Drawers & 1 Filing Drawer"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "CMP2D1F B/I",
+   "image": "/assets/images/products/2025/02/cmp2d1f-b_i-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78433,
+   "title": "Beech & Ironstone / 2 Filing drawers",
+   "options": [
+    "Beech & Ironstone",
+    "2 Filing drawers"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "CMP2F B/I",
+   "image": "/assets/images/products/2025/02/cmp2f-b_i-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78434,
+   "title": "Beech & Ironstone / 4 Personal Drawers",
+   "options": [
+    "Beech & Ironstone",
+    "4 Personal Drawers"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "CMP4D B/I",
+   "image": "/assets/images/products/2025/02/cmp4d-b_i-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78435,
+   "title": "Ironstone / 2 Personal Drawers & 1 Filing Drawer",
+   "options": [
+    "Ironstone",
+    "2 Personal Drawers & 1 Filing Drawer"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "CMP2D1F I",
+   "image": "/assets/images/products/2025/02/cmp2d1f-i.webp",
+   "available": true
+  },
+  {
+   "id": 78436,
+   "title": "Ironstone / 2 Filing drawers",
+   "options": [
+    "Ironstone",
+    "2 Filing drawers"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "CMP2F I",
+   "image": "/assets/images/products/2025/02/cmp2f-i-1-scaled-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78437,
+   "title": "Ironstone / 4 Personal Drawers",
+   "options": [
+    "Ironstone",
+    "4 Personal Drawers"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "CMP4D I",
+   "image": "/assets/images/products/2025/02/cmp4d-i-0-scaled-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/cmp2d1f-b_i-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2d1f-b_i-2-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp4d-b_i-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp4d-b_i-1-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2d1f-i.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2d1f-i-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2f-b_i-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2f-b_i-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2d1f-b_i-2-copy-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2d1f-b_i-2-copy-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp4d-i-3-scaled-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cmp4d-i-3-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp4d-i-1-scaled-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cmp4d-i-1-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp4d-i-0-scaled-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cmp4d-i-0-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp4d-b_i-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp4d-b_i-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp4d-b_i-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp4d-b_i-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2f-i-3-scaled-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2f-i-3-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2f-i-1-scaled-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2f-i-1-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2f-i-0-scaled-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2f-i-0-scaled-300x300.png-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2d1f-i-1.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2d1f-i-1-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2d1f-b_i-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2d1f-b_i-3-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cmp2d1f-b_i-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cmp2d1f-b_i-2-scaled-300.webp",
+   "alt": "mobile pedestal rapid worker"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mobile Pedestal Rapid Worker | Melbourne - Richmond Office Furniture",
+  "description": "The Mobile Pedestal Rapid Worker used for under desk storage. Comes with castors and many drawer options with lock."
+ }
+}

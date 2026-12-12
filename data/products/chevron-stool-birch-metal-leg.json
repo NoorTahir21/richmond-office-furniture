@@ -1,0 +1,93 @@
+{
+ "id": 62629,
+ "handle": "chevron-stool-birch-metal-leg",
+ "title": "Chevron Stool Birch Metal Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colour: Birch Veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 560 mm<br data-mce-fragment=\"1\">Height: 1140 mm<br data-mce-fragment=\"1\">Depth: 600 mm<br data-mce-fragment=\"1\">Seat Height: 750 mm<br data-mce-fragment=\"1\">Foot Rail Height: 310 mm<br data-mce-fragment=\"1\">Weight: 12.2 kg</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Reinforced welds top cross bars<br data-mce-fragment=\"1\">Foot rail in polished stainless steel</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-34989",
+ "price_min": 331.0,
+ "price_max": 331.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Regis Charcoal",
+    "Regis Navy"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62654,
+   "title": "Regis Charcoal",
+   "options": [
+    "Regis Charcoal"
+   ],
+   "price": 331.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34990",
+   "image": "/assets/images/products/2025/02/chevron-stool-birch-metal-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62655,
+   "title": "Regis Navy",
+   "options": [
+    "Regis Navy"
+   ],
+   "price": 331.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34992",
+   "image": "/assets/images/products/2025/02/ChevronStoolRegisNavyBirchMetalLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/chevron-stool-birch-metal-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-stool-birch-metal-leg-300x300.png-300.webp",
+   "alt": "chevron stool birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/chevron-stool-birch-metal-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/chevron-stool-birch-metal-leg-2-300x300.png-300.webp",
+   "alt": "chevron stool birch metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Chevron Stool Birch Metal Leg – Stylish & Durable Melbourne",
+  "description": "Chevron Stool Birch $331 – mild steel frame with polished stainless steel foot rail. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

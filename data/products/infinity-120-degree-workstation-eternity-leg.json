@@ -1,0 +1,219 @@
+{
+ "id": 32450,
+ "handle": "infinity-120-degree-workstation-eternity-leg",
+ "title": "Infinity 120 Degree Workstation Eternity Leg",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>The latest addition to the Deluxe Infinity range, the brand new 120 Degree Workstation boasts a versatile layout, which promotes collaboration and allows for maximum seating throughout the workplace.</p>\n<p>Featuring a sturdy design with adjustable leveling feet for added stability and dual crossbars for enhanced structural integrity, and available with Eternity, Profile or Loop legs.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Deluxe Infinity 3 Person 120 Degree Workstation</p>\n<p>25mm T Worksurface With 1 x 80mm Dia Cable Entry Hole</p>\n<p>Available Table Top Finishes Natural Oak Or Natural White</p>\n<p>2866mm W x 2480mm D x 730mm H ( Overall )</p>\n<p>1205mm W x 1205mm D x 730mm H Per User</p>\n<p>60mm x 30mm Eternity Leg Underframe In Black Or White P/C</p>\n<p>Dual Cross Bar For Added Stability</p>\n<p>E0 Enviroboard Melamine Worksurface</p>\n<p>Adjustable leveling Feet</p>\n<p>Available With Or Without 495mm H Desk Mounted Privacy Screens</p>\n<p>Infill Rail Avail. At An Additional Cost ( See Code D-IF12 )</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/infinity-120-degree-workstation-eternity-leg/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_3p120d.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "3-person-workstation",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "3-person-workstation",
+   "title": "3 Person Workstation",
+   "url": "/product-category/workstations/3-person-workstation/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-1345",
+ "price_min": 1589.0,
+ "price_max": 2247.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Natural Oak",
+    "Natural White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "black P/C",
+    "White P/C"
+   ]
+  },
+  {
+   "name": "Optional Extras",
+   "values": [
+    "With Screens",
+    "Without Screens"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32476,
+   "title": "Natural Oak / black P/C / Without Screens",
+   "options": [
+    "Natural Oak",
+    "black P/C",
+    "Without Screens"
+   ],
+   "price": 1589.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1346",
+   "image": "/assets/images/products/2024/12/prod_images_d_iel3p120d_no_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32477,
+   "title": "Natural Oak / black P/C / With Screens",
+   "options": [
+    "Natural Oak",
+    "black P/C",
+    "With Screens"
+   ],
+   "price": 2247.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1348",
+   "image": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_no_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32481,
+   "title": "Natural Oak / White P/C / Without Screens",
+   "options": [
+    "Natural Oak",
+    "White P/C",
+    "Without Screens"
+   ],
+   "price": 1589.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1350",
+   "image": "/assets/images/products/2024/12/prod_images_d_iel3p120d_no_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32482,
+   "title": "Natural Oak / White P/C / With Screens",
+   "options": [
+    "Natural Oak",
+    "White P/C",
+    "With Screens"
+   ],
+   "price": 2247.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1352",
+   "image": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_no_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32483,
+   "title": "Natural White / black P/C / Without Screens",
+   "options": [
+    "Natural White",
+    "black P/C",
+    "Without Screens"
+   ],
+   "price": 1589.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1354",
+   "image": "/assets/images/products/2024/12/prod_images_d_iel3p120d_nw_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32484,
+   "title": "Natural White / black P/C / With Screens",
+   "options": [
+    "Natural White",
+    "black P/C",
+    "With Screens"
+   ],
+   "price": 2247.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1356",
+   "image": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_nw_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32485,
+   "title": "Natural White / White P/C / Without Screens",
+   "options": [
+    "Natural White",
+    "White P/C",
+    "Without Screens"
+   ],
+   "price": 1589.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1358",
+   "image": "/assets/images/products/2024/12/prod_images_d_iel3p120d_nw_ws.webp",
+   "available": true
+  },
+  {
+   "id": 32486,
+   "title": "Natural White / White P/C / With Screens",
+   "options": [
+    "Natural White",
+    "White P/C",
+    "With Screens"
+   ],
+   "price": 2247.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1360",
+   "image": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_nw_ws.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_iel3p120d_no_bl.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_iel3p120d_no_bl-300.webp",
+   "alt": "prod_images_d_iel3p120d_no_bl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_no_bl.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_no_bl-300.webp",
+   "alt": "prod_images_d_ielws3p120d_no_bl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_iel3p120d_nw_ws.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_iel3p120d_nw_ws-300.webp",
+   "alt": "prod_images_d_iel3p120d_nw_ws.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_nw_ws.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_nw_ws-300.webp",
+   "alt": "prod_images_d_ielws3p120d_nw_ws.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_iel3p120d_nw_bl.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_iel3p120d_nw_bl-300.webp",
+   "alt": "prod_images_d_iel3p120d_nw_bl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_nw_bl.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_nw_bl-300.webp",
+   "alt": "prod_images_d_ielws3p120d_nw_bl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_iel3p120d_no_ws.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_iel3p120d_no_ws-300.webp",
+   "alt": "prod_images_d_iel3p120d_no_ws.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_no_ws.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_ielws3p120d_no_ws-300.webp",
+   "alt": "prod_images_d_ielws3p120d_no_ws.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Infinity 120 Degree Workstation Eternity Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

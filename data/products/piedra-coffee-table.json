@@ -1,0 +1,81 @@
+{
+ "id": 79026,
+ "handle": "piedra-coffee-table",
+ "title": "Piedra Coffee Table",
+ "type": "simple",
+ "body_html": "<p>The Piedra Coffee Table features a striking Grey Carrara Marble table top, offering a sophisticated and unique touch to any living space. Supported by a robust black powder-coated steel frame, this table provides a sturdy and elegant foundation. The 12mm thick sintered stone top ensures durability and easy maintenance, while the 18mm MFC bottom pad protects the surface. Backed by a 5-year warranty for added peace of mind.</p>\n<p>Product Features</p>\n<p>Piedra Coffee Table<br>\nGrey Carrara Marble Table Top<br>\n1200mm W x 600mm D x 420mm H<br>\n12mm T Sintered Stone Table Top<br>\n18mm T MFC Bottom Pad ( On Table Top )<br>\nBlack P/C Steel Frame<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "hospitality-furniture",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "PCT126 CAR/BK",
+ "price_min": 290.0,
+ "price_max": 290.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_4.webp",
+   "thumb": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_4-300.webp",
+   "alt": "piedra coffee table"
+  },
+  {
+   "src": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk.webp",
+   "thumb": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk-300.webp",
+   "alt": "piedra coffee table"
+  },
+  {
+   "src": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_2.webp",
+   "thumb": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_2-300.webp",
+   "alt": "piedra coffee table"
+  },
+  {
+   "src": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_3.webp",
+   "thumb": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_3-300.webp",
+   "alt": "piedra coffee table"
+  },
+  {
+   "src": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_4.webp",
+   "thumb": "/assets/images/products/2026/01/piedra_coffee_table_pct126_car_bk_4-300.webp",
+   "alt": "piedra coffee table"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Piedra Coffee Table - Reception Coffee Table",
+  "description": "Piedra Coffee Table features a striking Grey Carrara Marble table top, offering a sophisticated and unique touch to any living space."
+ }
+}

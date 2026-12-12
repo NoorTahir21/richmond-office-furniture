@@ -1,0 +1,19 @@
+{
+ "handle": "corner-workstation",
+ "title": "Corner Workstation",
+ "url": "/product-category/workstations/corner-workstation/",
+ "kind": "category",
+ "body_html": "",
+ "count": 11,
+ "image": "/assets/images/products/2026/01/corner-office-desks-150x150-1.webp",
+ "parent": {
+  "handle": "workstations",
+  "title": "Workstations",
+  "url": "/product-category/workstations/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Corner Workstation - Richmond Office Furniture",
+  "description": "Shop Corner Workstation at Richmond Office Furniture. Browse a wide range of Corner Workstation for all your office needs. Quality, style, and great prices."
+ }
+}

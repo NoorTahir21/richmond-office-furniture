@@ -1,0 +1,114 @@
+{
+ "id": 79006,
+ "handle": "eternity-slimline-mobile-pedestal",
+ "title": "Eternity Slimline Mobile Pedestal",
+ "type": "variable",
+ "body_html": "<p>The Eternity Slimline Mobile Pedestal offers a sleek, professional design with practical storage solutions, featuring multiple drawers for personal and filing needs. Engineered with a robust anti-tilt mechanism and enhanced stability features, it ensures secure organization and durability. Comes with a 10 Year Warranty for long-lasting performance.</p>\n<p>Product Features</p>\n<p>Eternity Slimline Mobile Pedestal<br>\n300mm W x 535mm D x 580mm H<br>\n2 Personal Drawers and 1 Filing Drawer<br>\nFinished In White China Or Black Satin P/C All Over<br>\nAnti-Tilt Mechanism and 5th Wheel for Added Stability<br>\nMaster Key Locking Series<br>\n110kg Weight Rating On Overall Unit<br>\n10 Year Warranty</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "pedestal-drawer-units",
+  "storage",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ETERNMP3MS",
+ "price_min": 199.0,
+ "price_max": 199.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Satin",
+    "White Satin"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79013,
+   "title": "Black Satin",
+   "options": [
+    "Black Satin"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "EMP3 BL",
+   "image": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-black.webp",
+   "available": true
+  },
+  {
+   "id": 79014,
+   "title": "White Satin",
+   "options": [
+    "White Satin"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "EMP3 WC",
+   "image": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white.webp",
+   "thumb": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white-300.webp",
+   "alt": "eternity slimline mobile pedestal"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-black.webp",
+   "thumb": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-black-300.webp",
+   "alt": "eternity slimline mobile pedestal"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white.webp",
+   "thumb": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white-300.webp",
+   "alt": "eternity slimline mobile pedestal"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-black-side.webp",
+   "thumb": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-black-side-300.webp",
+   "alt": "eternity slimline mobile pedestal"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white-1.webp",
+   "thumb": "/assets/images/products/2026/01/eternity-slimeline-mobile-pedestal-white-1-300.webp",
+   "alt": "eternity slimline mobile pedestal"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Eternity Slimline Mobile Pedestal - Mobile Draw Melbourne",
+  "description": "Eternity Slimline Mobile Pedestal offers a sleek, professional design with practical storage solutions, featuring multiple drawers for personal and filing needs"
+ }
+}

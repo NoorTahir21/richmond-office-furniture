@@ -1,0 +1,164 @@
+{
+ "id": 63302,
+ "handle": "siesta-sky-pro-chair",
+ "title": "Siesta Sky Pro Chair",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Siesta Sky Pro chair takes the Sky Chair to new heights with its ability to stack and no assembly required. Since entering the market the Sky Chair has become one of our best-selling chairs. With its modern appearance comfort and strength we have seen the Sky pop up at restaurants and resorts across the country. Customers have told us that while they love the Sky Chair it would be great if they didn?t have to assemble it and it was stackable. So after going back to the drawing board we have delivered on both these suggestions. We are pleased to introduce the Sky Pro</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">5 year structural warranty</li>\n<li data-mce-fragment=\"1\">Dimensions: 540W x 600D x 810H x 450 Seat Height</li>\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Stocked in: Black, Anthracite, White, Taupe, Olive Green and Marsala</li>\n<li data-mce-fragment=\"1\">Suitable for indoor and outdoor use</li>\n<li data-mce-fragment=\"1\">SWL: 150 kg</li>\n<li data-mce-fragment=\"1\">The Sky Stacking Chair is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li data-mce-fragment=\"1\">Unit Weight: 5kg</li>\n<li data-mce-fragment=\"1\">Weather resistant, UV Stabilised &#8211; Will not fade under direct sunlight. Furnlink warrant excessive fading in a given period, refer to<a data-mce-fragment=\"1\" href=\"https://furnlink.com.au/warranty/\">product warranties</a>.</li>\n<li data-mce-fragment=\"1\">Supplied assembled</li>\n<li data-mce-fragment=\"1\">Stackable</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-35731",
+ "price_min": 211.0,
+ "price_max": 211.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63329,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11237-116",
+   "image": "/assets/images/products/2025/02/sky_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 63330,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11237-254",
+   "image": "/assets/images/products/2025/02/sky_white_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 63331,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11237-102",
+   "image": "/assets/images/products/2025/02/sky_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 63332,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11237-228",
+   "image": "/assets/images/products/2025/02/019_sky_pro_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 63333,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11237-196",
+   "image": "/assets/images/products/2025/02/014_sky_pro_olive_green_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 63334,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11237-532",
+   "image": "/assets/images/products/2025/02/031_sky_pro_marsala_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/sky_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/sky_black_front_side-300.webp",
+   "alt": "sky_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/sky_white_front_side-300.webp",
+   "alt": "sky_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky_darkgrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/sky_darkgrey_front_side-300.webp",
+   "alt": "sky_darkgrey_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky_stack.webp",
+   "thumb": "/assets/images/products/2025/02/sky_stack-300.webp",
+   "alt": "sky_stack.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_sky_pro_olive_green_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/014_sky_pro_olive_green_front_side-300.webp",
+   "alt": "014_sky_pro_olive_green_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_sky_pro_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/019_sky_pro_taupe_front_side-300.webp",
+   "alt": "019_sky_pro_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/031_sky_pro_marsala_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/031_sky_pro_marsala_front_side-300.webp",
+   "alt": "031_sky_pro_marsala_front_side.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Sky Pro Chair - Hospitality Furniture Melbourne",
+  "description": "The Siesta Sky pro chair is a versatile seating solution that stands the test of time? Modern appearance, comfort & strength. Stackable & no assembly required."
+ }
+}

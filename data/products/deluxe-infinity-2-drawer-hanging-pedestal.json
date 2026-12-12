@@ -1,0 +1,135 @@
+{
+ "id": 32587,
+ "handle": "deluxe-infinity-2-drawer-hanging-pedestal",
+ "title": "Deluxe Infinity 2 Drawer Hanging Pedestal",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>With a durable steel carcass and lockable drawer fronts, the Deluxe 2 drawer hanging pedestal seamlessly integrates with Rapidline&#8217;s Deluxe Infinity Fixed Height Workstations ? Profile, Loop and Eternity. Crafted from eco-friendly melamine, this sleek pedestal boasts 2 lockable drawers for added security.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Deluxe 2 Drawer Hanging Pedestal</p>\n<p>400mm W x 480mm D x 350mm H</p>\n<p>Steel Carcass ? Melamine Drawer Fronts</p>\n<p>For Use With Deluxe Profile, Loop &amp; Eternity Fixed Height Workstations</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/deluxe-infinity-2-drawer-hanging-pedestal/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_d_hp2d.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/bitnami/wordpress/wp-content/uploads/line_draw_d_hp2d.pdf\" title=\"Line Drawing with measurements\">Line Drawing with measurements</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-fixed-pedestals",
+  "desks",
+  "pedestal-drawer-units",
+  "storage",
+  "storage-accessories",
+  "workstation-components",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "desk-fixed-pedestals",
+   "title": "Desk Fixed Pedestals",
+   "url": "/product-category/storage/desk-fixed-pedestals/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-accessories",
+   "title": "Storage Accessories",
+   "url": "/product-category/accessories/storage-accessories/"
+  },
+  {
+   "handle": "workstation-components",
+   "title": "Workstation Components",
+   "url": "/product-category/workstations/workstation-components/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-1601",
+ "price_min": 200.0,
+ "price_max": 200.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Melamine Drawer Fronts + Black P/C",
+    "Natural Oak Drawer Fronts + Black P/C",
+    "Natural White Drawer Fronts + White P/C"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32612,
+   "title": "Black Melamine Drawer Fronts + Black P/C",
+   "options": [
+    "Black Melamine Drawer Fronts + Black P/C"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1602",
+   "image": "/assets/images/products/2024/12/prod_images_d_hp2d_blk_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32613,
+   "title": "Natural Oak Drawer Fronts + Black P/C",
+   "options": [
+    "Natural Oak Drawer Fronts + Black P/C"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1604",
+   "image": "/assets/images/products/2024/12/prod_images_d_hp2d_no_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32614,
+   "title": "Natural White Drawer Fronts + White P/C",
+   "options": [
+    "Natural White Drawer Fronts + White P/C"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1606",
+   "image": "/assets/images/products/2024/12/prod_images_d_hp2d_nw_ws-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_hp2d_blk_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_hp2d_blk_bl-scaled-1-300.webp",
+   "alt": "prod_images_d_hp2d_blk_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_hp2d_no_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_hp2d_no_bl-scaled-1-300.webp",
+   "alt": "prod_images_d_hp2d_no_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_d_hp2d_nw_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_d_hp2d_nw_ws-scaled-1-300.webp",
+   "alt": "prod_images_d_hp2d_nw_ws-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe Infinity 2 Drawer Hanging Pedestal | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

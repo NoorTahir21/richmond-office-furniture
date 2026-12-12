@@ -1,0 +1,231 @@
+{
+ "id": 37075,
+ "handle": "rio-office-chair-afrdi-level-6",
+ "title": "Rio Office Chair AFRDI Level 6",
+ "type": "variable",
+ "body_html": "<p><strong><u>Rio Features</u></strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable back height (ratchet)</li>\n<li>Adjustable seat and back angle</li>\n<li>Back available in two sizes</li>\n<li>Moulded seat foam</li>\n<li>Mesh back</li>\n<li>3 Lever ergonomic mechanism</li>\n<li>Optional adjustable arms</li>\n<li>600mm Black nylon base</li>\n<li>Available in Metro black only</li>\n<li>Minor assembly required</li>\n<li>AFRDI tested to level 6</li>\n<li>7 Year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-42509",
+ "price_min": 249.0,
+ "price_max": 338.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  },
+  {
+   "name": "Adjustable Arms",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37101,
+   "title": "Low / No / No Send in Box",
+   "options": [
+    "Low",
+    "No",
+    "No Send in Box"
+   ],
+   "price": 249.0,
+   "compare_at_price": 268.0,
+   "sku": "ROF00-42510",
+   "image": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37102,
+   "title": "Low / No / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 274.0,
+   "compare_at_price": 293.0,
+   "sku": "ROF00-42512",
+   "image": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37103,
+   "title": "Low / Yes / No Send in Box",
+   "options": [
+    "Low",
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 292.0,
+   "compare_at_price": 314.0,
+   "sku": "ROF00-42514",
+   "image": "/assets/images/products/2025/02/RIO-LC-MB.webp",
+   "available": true
+  },
+  {
+   "id": 37104,
+   "title": "Low / Yes / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 317.0,
+   "compare_at_price": 339.0,
+   "sku": "ROF00-42516",
+   "image": "/assets/images/products/2025/02/RIO-LC-MB.webp",
+   "available": true
+  },
+  {
+   "id": 37105,
+   "title": "High / No / No Send in Box",
+   "options": [
+    "High",
+    "No",
+    "No Send in Box"
+   ],
+   "price": 270.0,
+   "compare_at_price": 291.0,
+   "sku": "ROF00-42518",
+   "image": "/assets/images/products/2025/02/RIO-H-MB.webp",
+   "available": true
+  },
+  {
+   "id": 37106,
+   "title": "High / No / Yes Pre Assemble",
+   "options": [
+    "High",
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 295.0,
+   "compare_at_price": 316.0,
+   "sku": "ROF00-42520",
+   "image": "/assets/images/products/2025/02/RIO-H-MB.webp",
+   "available": true
+  },
+  {
+   "id": 37107,
+   "title": "High / Yes / No Send in Box",
+   "options": [
+    "High",
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 313.0,
+   "compare_at_price": 337.0,
+   "sku": "ROF00-42522",
+   "image": "/assets/images/products/2025/02/RIO-HC-MB.webp",
+   "available": true
+  },
+  {
+   "id": 37108,
+   "title": "High / Yes / Yes Pre Assemble",
+   "options": [
+    "High",
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 338.0,
+   "compare_at_price": 362.0,
+   "sku": "ROF00-42524",
+   "image": "/assets/images/products/2025/02/RIO-HC-MB.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-2-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-3-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-4-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-5-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-6-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-7-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-office-chair-afrdi-level-6-8-300x300.png-300.webp",
+   "alt": "rio office chair afrdi level 6"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rio Office Chair AFRDI Level 6 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": 39180,
+ "handle": "wmv-bk-mesh-visitor-chair",
+ "title": "WMV BK Mesh Visitor Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Ideal for a visitor or meeting chair. Robust design with 4 chrome legs and arms, good size mesh back and fabric seat. Backed by a 5 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_wmv_bk-scaled.jpg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawings with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_wmv_bk_pdf.pdf\" title=\"Assembly Instructions\">Assembly instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/wmv-bk-visitor-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div>\n<div></div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "mesh-office-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-44461",
+ "price_min": 170.0,
+ "price_max": 185.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Assembly option",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 72846,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 170.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44461",
+   "image": "/assets/images/products/2025/02/wmv-bk-mesh-visitor-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 72847,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44461",
+   "image": "/assets/images/products/2025/02/wmv-bk-mesh-visitor-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/wmv-bk-mesh-visitor-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/wmv-bk-mesh-visitor-chair-300x300.png-300.webp",
+   "alt": "wmv bk mesh visitor chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "WMV BK Mesh Visitor Chair - Visitor Chairs Melbourne",
+  "description": "The WMV BK Mesh Visitor Chair is Ideal for a visitor or meeting chair with 4 chrome legs and arms, good size mesh back and fabric seat."
+ }
+}

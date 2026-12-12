@@ -1,0 +1,219 @@
+{
+ "id": 61666,
+ "handle": "pacific-lounge-armchair",
+ "title": "Pacific Lounge Armchair",
+ "type": "variable",
+ "body_html": "<div></div>\n<div>Pacific stacking lounge armchair with Batyline fabric from Serge Ferrari is made from a weather-proof, UV-protected resin reinforced by glass fiber that stands up to summer showers and strong sun, making it the ideal, worry-free addition to your outdoor seating area. For domestic or commercial use.</div>\n<div></div>\n<div><strong>Features </strong></div>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe by Siesta</li>\n<li data-mce-fragment=\"1\">High quality polypropylene reinforced with fibre glass</li>\n<li data-mce-fragment=\"1\">UV stabilised (Fade Resistant)</li>\n<li data-mce-fragment=\"1\">Seat height 390mm</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 850h x 800d x 760w</li>\n<li data-mce-fragment=\"1\">Stackable to 4 high</li>\n<li data-mce-fragment=\"1\">Unit weight: 9kg</li>\n<li data-mce-fragment=\"1\">CATAS tested</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">High quality Batyline Duo fabric by Serge Ferrari</li>\n<li data-mce-fragment=\"1\">Multi-filament, high-tenacity polyester yarn</li>\n<li data-mce-fragment=\"1\">Solution-dyed protective sheath</li>\n<li data-mce-fragment=\"1\">Biaxiale tensioning for extreme resistance</li>\n<li data-mce-fragment=\"1\">Extreme tear resistance</li>\n<li data-mce-fragment=\"1\">Comfortable</li>\n<li data-mce-fragment=\"1\">UV protected</li>\n<li data-mce-fragment=\"1\">Weather protected</li>\n<li data-mce-fragment=\"1\">Quick drying</li>\n<li data-mce-fragment=\"1\">Hygienic &#8211; mould resistant treatment</li>\n<li data-mce-fragment=\"1\">stain resistant</li>\n<li data-mce-fragment=\"1\">Fabric can be replaced</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; outdoor commercial application</li>\n<li data-mce-fragment=\"1\">Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets",
+  "outdoor-settings"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  },
+  {
+   "handle": "outdoor-settings",
+   "title": "Outdoor Settings",
+   "url": "/product-category/hospitality-furniture/outdoor-settings/"
+  }
+ ],
+ "sku": "ROF00-34083",
+ "price_min": 332.0,
+ "price_max": 332.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite/Black",
+    "Black/Black",
+    "Taupe/Taupe",
+    "White/White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61724,
+   "title": "Anthracite/Black",
+   "options": [
+    "Anthracite/Black"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34084",
+   "image": "/assets/images/products/2025/02/009_pacific_lounge_armchair_darkgrey_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61725,
+   "title": "Black/Black",
+   "options": [
+    "Black/Black"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34086",
+   "image": "/assets/images/products/2025/02/004_pacific_lounge_armchair_black_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61726,
+   "title": "Taupe/Taupe",
+   "options": [
+    "Taupe/Taupe"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34088",
+   "image": "/assets/images/products/2025/02/014_pacific_lounge_armchair_taupe_taupe_front_side_35f1013b-334a-48e8-b245-19ffb995ccb2.webp",
+   "available": true
+  },
+  {
+   "id": 61727,
+   "title": "White/White",
+   "options": [
+    "White/White"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34090",
+   "image": "/assets/images/products/2025/02/019_pacific_lounge_armchair_white_white_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/009_pacific_lounge_armchair_darkgrey_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/009_pacific_lounge_armchair_darkgrey_black_front_side-300.webp",
+   "alt": "009_pacific_lounge_armchair_darkgrey_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_pacific_lounge_armchair_darkgrey_black_back.webp",
+   "thumb": "/assets/images/products/2025/02/006_pacific_lounge_armchair_darkgrey_black_back-300.webp",
+   "alt": "006_pacific_lounge_armchair_darkgrey_black_back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_pacific_lounge_armchair_darkgrey_black_back_side.webp",
+   "thumb": "/assets/images/products/2025/02/007_pacific_lounge_armchair_darkgrey_black_back_side-300.webp",
+   "alt": "007_pacific_lounge_armchair_darkgrey_black_back_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/008_pacific_lounge_armchair_darkgrey_black_front.webp",
+   "thumb": "/assets/images/products/2025/02/008_pacific_lounge_armchair_darkgrey_black_front-300.webp",
+   "alt": "008_pacific_lounge_armchair_darkgrey_black_front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010_pacific_lounge_armchair_darkgrey_black_side.webp",
+   "thumb": "/assets/images/products/2025/02/010_pacific_lounge_armchair_darkgrey_black_side-300.webp",
+   "alt": "010_pacific_lounge_armchair_darkgrey_black_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/021_pacific_lounge_armchair_stack.webp",
+   "thumb": "/assets/images/products/2025/02/021_pacific_lounge_armchair_stack-300.webp",
+   "alt": "021_pacific_lounge_armchair_stack.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_pacific_lounge_armchair_white_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/019_pacific_lounge_armchair_white_white_front_side-300.webp",
+   "alt": "019_pacific_lounge_armchair_white_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/016_pacific_lounge_armchair_white_white_back.webp",
+   "thumb": "/assets/images/products/2025/02/016_pacific_lounge_armchair_white_white_back-300.webp",
+   "alt": "016_pacific_lounge_armchair_white_white_back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/017_pacific_lounge_armchair_white_white_back_side.webp",
+   "thumb": "/assets/images/products/2025/02/017_pacific_lounge_armchair_white_white_back_side-300.webp",
+   "alt": "017_pacific_lounge_armchair_white_white_back_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/018_pacific_lounge_armchair_white_white_front.webp",
+   "thumb": "/assets/images/products/2025/02/018_pacific_lounge_armchair_white_white_front-300.webp",
+   "alt": "018_pacific_lounge_armchair_white_white_front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/020_pacific_lounge_armchair_white_white_side.webp",
+   "thumb": "/assets/images/products/2025/02/020_pacific_lounge_armchair_white_white_side-300.webp",
+   "alt": "020_pacific_lounge_armchair_white_white_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_pacific_lounge_armchair_black_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/004_pacific_lounge_armchair_black_black_front_side-300.webp",
+   "alt": "004_pacific_lounge_armchair_black_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_pacific_lounge_armchair_black_black_back.webp",
+   "thumb": "/assets/images/products/2025/02/001_pacific_lounge_armchair_black_black_back-300.webp",
+   "alt": "001_pacific_lounge_armchair_black_black_back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/002_pacific_lounge_armchair_black_black_back_side.webp",
+   "thumb": "/assets/images/products/2025/02/002_pacific_lounge_armchair_black_black_back_side-300.webp",
+   "alt": "002_pacific_lounge_armchair_black_black_back_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_pacific_lounge_armchair_black_black_front.webp",
+   "thumb": "/assets/images/products/2025/02/003_pacific_lounge_armchair_black_black_front-300.webp",
+   "alt": "003_pacific_lounge_armchair_black_black_front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_pacific_lounge_armchair_black_black_front_side_1.webp",
+   "thumb": "/assets/images/products/2025/02/004_pacific_lounge_armchair_black_black_front_side_1-300.webp",
+   "alt": "004_pacific_lounge_armchair_black_black_front_side_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_pacific_lounge_armchair_black_black_side.webp",
+   "thumb": "/assets/images/products/2025/02/005_pacific_lounge_armchair_black_black_side-300.webp",
+   "alt": "005_pacific_lounge_armchair_black_black_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_pacific_lounge_armchair_taupe_taupe_front_side_35f1013b-334a-48e8-b245-19ffb995ccb2.webp",
+   "thumb": "/assets/images/products/2025/02/014_pacific_lounge_armchair_taupe_taupe_front_side_35f1013b-334a-48e8-b245-19ffb995ccb2-300.webp",
+   "alt": "014_pacific_lounge_armchair_taupe_taupe_front_side_35f1013b-334a-48e8-b245-19ffb995ccb2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011_pacific_lounge_armchair_taupe_taupe_back.webp",
+   "thumb": "/assets/images/products/2025/02/011_pacific_lounge_armchair_taupe_taupe_back-300.webp",
+   "alt": "011_pacific_lounge_armchair_taupe_taupe_back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/012_pacific_lounge_armchair_taupe_taupe_back_side.webp",
+   "thumb": "/assets/images/products/2025/02/012_pacific_lounge_armchair_taupe_taupe_back_side-300.webp",
+   "alt": "012_pacific_lounge_armchair_taupe_taupe_back_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/013_pacific_lounge_armchair_taupe_taupe_front.webp",
+   "thumb": "/assets/images/products/2025/02/013_pacific_lounge_armchair_taupe_taupe_front-300.webp",
+   "alt": "013_pacific_lounge_armchair_taupe_taupe_front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/015_pacific_lounge_armchair_taupe_taupe_side_a86dcd0d-19ee-4910-9a44-04bb1bb0b7d6.webp",
+   "thumb": "/assets/images/products/2025/02/015_pacific_lounge_armchair_taupe_taupe_side_a86dcd0d-19ee-4910-9a44-04bb1bb0b7d6-300.webp",
+   "alt": "015_pacific_lounge_armchair_taupe_taupe_side_a86dcd0d-19ee-4910-9a44-04bb1bb0b7d6.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Pacific Lounge Armchair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

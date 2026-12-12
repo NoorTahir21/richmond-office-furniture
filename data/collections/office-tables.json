@@ -1,0 +1,19 @@
+{
+ "handle": "office-tables",
+ "title": "Office Tables",
+ "url": "/product-category/tables/office-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 17,
+ "image": "/assets/images/products/2026/01/lisbon_140_black-150x150.webp.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Office Tables - Richmond Office Furniture",
+  "description": "Shop Office Tables at Richmond Office Furniture. Browse a wide range of Office Tables for all your office needs. Quality, style, and great prices."
+ }
+}

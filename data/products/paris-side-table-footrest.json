@@ -1,0 +1,171 @@
+{
+ "id": 32649,
+ "handle": "paris-side-table-footrest",
+ "title": "Paris Side Table/Footrest",
+ "type": "variable",
+ "body_html": "<p>Experience enhanced comfort and functionality with the Paris Side Table from Siesta, meticulously manufactured in Europe to meet the highest standards of quality and durability. Constructed from premium polypropylene reinforced with glass fibre and UV stabilizers, this table withstands the elements, making it a perfect addition to any outdoor lounge area paired with the Paris Lounge Chair.</p>\n<p>Measuring 400H x 420W x 410D and weighing just 3kg, the Paris Side Table is lightweight yet sturdy, offering a stable surface for drinks, books, or as a footrest alongside your seating arrangement. Its versatile design makes it equally suitable for indoor use, complementing various decor styles with options like Black, Anthracite, Olive Green, Taupe, White, and Marsala.</p>\n<p>Easy to assemble and equipped with replaceable feet for added stability, the Paris Side Table ensures hassle-free setup and maintenance. Backed by a 5-year warranty and CATAS tested for performance, it guarantees long-term reliability and satisfaction in both residential and commercial settings. Embrace outdoor relaxation with a side table that combines practicality with aesthetic appeal, embodying Siesta&#8217;s commitment to innovation and sustainability in every detail.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Made in Europe by Siesta</li>\n<li>High quality polypropylene reinforced with glass fibre</li>\n<li>UV stabilised (will not fade)</li>\n<li>Weather resistant</li>\n<li>CATAS tested</li>\n<li>Produced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard</li>\n<li>5 year warranty</li>\n<li>Stocked In: Black, Anthracite, Olive Green, Taupe, White, Marsala</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n<li>Dimensions: 400H x 410D x 420W</li>\n<li>Unit weight: 3kg</li>\n<li>Replaceable Feet</li>\n<li>Recyclable at end of life</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-1693",
+ "price_min": 148.0,
+ "price_max": 148.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32666,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1694",
+   "image": "/assets/images/products/2024/12/FL-118-14277-532_front_side_1.webp",
+   "available": true
+  },
+  {
+   "id": 32667,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1696",
+   "image": "/assets/images/products/2024/12/FL-118-14277-196_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 32668,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1698",
+   "image": "/assets/images/products/2024/12/FL-118-14277-228_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 32669,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1700",
+   "image": "/assets/images/products/2024/12/FL-118-14277-158_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 32670,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1702",
+   "image": "/assets/images/products/2024/12/FL-118-14277-116_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 32671,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1704",
+   "image": "/assets/images/products/2024/12/FL-118-14277-254_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/FL-118-14277-532_front_side_1.webp",
+   "thumb": "/assets/images/products/2024/12/FL-118-14277-532_front_side_1-300x300.png-300.webp",
+   "alt": "FL-118-14277-532_front_side_1.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-118-14277-196_front_side.webp",
+   "thumb": "/assets/images/products/2024/12/FL-118-14277-196_front_side-300.webp",
+   "alt": "FL-118-14277-196_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-118-14277-116_front_side.webp",
+   "thumb": "/assets/images/products/2024/12/FL-118-14277-116_front_side-300x300.png-300.webp",
+   "alt": "FL-118-14277-116_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-118-14277-158_front_side.webp",
+   "thumb": "/assets/images/products/2024/12/FL-118-14277-158_front_side-300x300.png-300.webp",
+   "alt": "FL-118-14277-158_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-118-14277-228_front_side.webp",
+   "thumb": "/assets/images/products/2024/12/FL-118-14277-228_front_side-300x300.png-300.webp",
+   "alt": "FL-118-14277-228_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2024/12/FL-118-14277-254_front_side.webp",
+   "thumb": "/assets/images/products/2024/12/FL-118-14277-254_front_side-300x300.png-300.webp",
+   "alt": "FL-118-14277-254_front_side.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Paris Side Table/Footrest | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "heavy-duty-chairs",
+ "title": "Heavy Duty Chairs",
+ "url": "/product-category/chairs/heavy-duty-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 8,
+ "image": "/assets/images/products/2026/01/heavy-duty-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Heavy Duty Chairs - Richmond Office Furniture",
+  "description": "Shop Heavy Duty Chairs at Richmond Office Furniture. Browse a wide range of Heavy Duty Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

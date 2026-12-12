@@ -1,0 +1,76 @@
+{
+ "id": 38541,
+ "handle": "bologna-2-way-table-base",
+ "title": "Bologna 2 Way Table Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Cast aluminium</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 860 mm</p>\n<p>Height: 720 mm</p>\n<p>Depth: 645 mm</p>\n<p>Weight: 6.7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to 1200 x 800mm</p>\n<p>This base is not suited for heavy tops ie. stone or heavy timber</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43931",
+ "price_min": 171.0,
+ "price_max": 171.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_84f93c29-7937-4ee3-b54b-e82c62b6bb05.webp",
+   "thumb": "/assets/images/products/2025/02/1_84f93c29-7937-4ee3-b54b-e82c62b6bb05-300.webp",
+   "alt": "1_84f93c29-7937-4ee3-b54b-e82c62b6bb05.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_83e867f8-afe9-41e4-8d60-494d5874c2bc.webp",
+   "thumb": "/assets/images/products/2025/02/2_83e867f8-afe9-41e4-8d60-494d5874c2bc-300.webp",
+   "alt": "2_83e867f8-afe9-41e4-8d60-494d5874c2bc.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_a3cae285-d4be-4e81-8a05-698ea642f221.webp",
+   "thumb": "/assets/images/products/2025/02/3_a3cae285-d4be-4e81-8a05-698ea642f221-300.webp",
+   "alt": "3_a3cae285-d4be-4e81-8a05-698ea642f221.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_8f77fe2e-8aac-4299-9b7f-8005a22c0b7f.webp",
+   "thumb": "/assets/images/products/2025/02/4_8f77fe2e-8aac-4299-9b7f-8005a22c0b7f-300.webp",
+   "alt": "4_8f77fe2e-8aac-4299-9b7f-8005a22c0b7f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5_1aee6007-a338-406a-9092-b0c5dce0b626.webp",
+   "thumb": "/assets/images/products/2025/02/5_1aee6007-a338-406a-9092-b0c5dce0b626-300.webp",
+   "alt": "5_1aee6007-a338-406a-9092-b0c5dce0b626.jpg"
+  }
+ ],
+ "dimensions": "860 × 720 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bologna 2 Way Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

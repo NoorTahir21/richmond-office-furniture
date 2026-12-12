@@ -1,0 +1,102 @@
+{
+ "id": 58815,
+ "handle": "seattle-pneumatic-folding-table-base",
+ "title": "Seattle Pneumatic Folding Table Base",
+ "type": "variable",
+ "body_html": "<p>The Seattle Pneumatic Folding Base combines convenience and functionality in a sleek aluminum design. With its pneumatic function, this table base allows for easy height adjustment, providing flexibility to accommodate different seating preferences. The black powder-coated finish adds a touch of elegance and durability to the base. It features adjustable feet to ensure stability on any surface. Backed by a 2-year warranty, customers can rely on its reliable performance. Ideal for commercial applications, this base is suitable for tabletops ranging from 600mm round to 800mm square, weighing up to 12kg. Standing at a standard café height of 720mm, it offers a comfortable seating experience. Assembly is required to set up this versatile folding base.</p>\n<h2><strong>Product Features</strong></h2>\n<ul>\n<li>Brand: Durafurn</li>\n<li>Aluminium folding table base pneumatic function</li>\n<li>2 year warranty</li>\n<li>Stocked In: Black</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n<li>Top Cross: 450&#215;450</li>\n<li>Dimensions: 720H x 67DIA pole x 670DIA base span</li>\n<li>Optional Castor Wheels (note: Adds approx 50mm to the height &#8211; cutdown can be requested)</li>\n<li>Base adjustable from 735H to 1090H</li>\n<li>Base with castors adjustable from 790H to 1150H</li>\n<li>Maximum Suitable Table Top Size: 800mm square – 12kgs</li>\n<li>Adjustable feet</li>\n<li>Supplied unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-29547",
+ "price_min": 337.0,
+ "price_max": 359.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Add Castors",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76551,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29547",
+   "image": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base.webp",
+   "available": true
+  },
+  {
+   "id": 76552,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 359.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29547",
+   "image": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-1-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-1-scaled-300x300.webp-300.webp",
+   "alt": "seattle pneumatic folding table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-1-scaled-300x300.webp-300.webp",
+   "alt": "seattle pneumatic folding table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-2.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-2-300x300.webp-300.webp",
+   "alt": "seattle pneumatic folding table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-3-scaled-300x300.webp-300.webp",
+   "alt": "seattle pneumatic folding table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-pneumatic-folding-table-base-300x300.webp-300.webp",
+   "alt": "seattle pneumatic folding table base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Seattle Pneumatic Folding Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

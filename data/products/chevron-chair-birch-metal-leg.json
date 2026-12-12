@@ -1,0 +1,87 @@
+{
+ "id": 62630,
+ "handle": "chevron-chair-birch-metal-leg",
+ "title": "Chevron Chair Birch Metal Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Birch veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 560 mm<br data-mce-fragment=\"1\">Height: 850 mm<br data-mce-fragment=\"1\">Depth: 600 mm<br data-mce-fragment=\"1\">Seat Height: 460 mm<br data-mce-fragment=\"1\">Weight: 10.1 kg<br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\"></strong></p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">High density foam<br data-mce-fragment=\"1\">Commercial grade vinyl rub tested 100000<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34993",
+ "price_min": 261.0,
+ "price_max": 261.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Regis Charcoal",
+    "Regis Navy"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62658,
+   "title": "Regis Charcoal",
+   "options": [
+    "Regis Charcoal"
+   ],
+   "price": 261.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34994",
+   "image": "/assets/images/products/2025/02/ChevronChairRegisCharcoalBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62660,
+   "title": "Regis Navy",
+   "options": [
+    "Regis Navy"
+   ],
+   "price": 261.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34996",
+   "image": "/assets/images/products/2025/02/ChevronChairRegisNavyBirchMetalLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/ChevronChairRegisCharcoalBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/ChevronChairRegisCharcoalBirchMetalLeg-300.webp",
+   "alt": "ChevronChairRegisCharcoalBirchMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ChevronChairRegisNavyBirchMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/ChevronChairRegisNavyBirchMetalLeg-300.webp",
+   "alt": "ChevronChairRegisNavyBirchMetalLeg.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chevron Chair Birch Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

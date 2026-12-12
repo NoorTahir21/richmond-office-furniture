@@ -1,0 +1,147 @@
+{
+ "id": 67140,
+ "handle": "durafurn-function-chair-fabric",
+ "title": "Durafurn Function Chair Fabric",
+ "type": "variable",
+ "body_html": "<p>The Function Chair is built for strength and comfort, this chair will enhance the interior of any commercial venue. The contemporary style will never date, and it&#8217;s functional stacking ability will always prove an asset. The super strong welded steel frame will ensure these chairs will never bend out of shape or snap, and the commercial upholstery ensures easy cleaning, an important feature for any?busy venue.</p>\n<h3>Features</h3>\n<ul>\n<li>Stackable</li>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat &amp; Back: Cushion made with high resiliency foam. Quality fire retardant fabric</li>\n<li>Heavy duty 25mm square steel tube frame</li>\n<li>Dimensions: 440W x 530D x 930H x 460 Seat Height</li>\n<li>Unit Weight: 7kg</li>\n<li>SWL: 150kg</li>\n<li>Supplied assembled</li>\n<li>Chair trolley available</li>\n<li>Stocked In: Dark Blue Fabric with Gold Fleck or Black Fabric with Gold Fleck</li>\n<li>Replaceable feet</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-40531",
+ "price_min": 96.0,
+ "price_max": 96.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Fabric",
+    "Blue Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67172,
+   "title": "Black Fabric",
+   "options": [
+    "Black Fabric"
+   ],
+   "price": 96.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40532",
+   "image": "/assets/images/products/2025/07/durafurn-function-chair-fabric-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 67173,
+   "title": "Blue Fabric",
+   "options": [
+    "Blue Fabric"
+   ],
+   "price": 96.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40534",
+   "image": "/assets/images/products/2025/02/Function-Blue-Fabric-Black-Frame-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-6-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-7-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-fabric-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-fabric-8-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Function Chair Fabric | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Function Chair fabric. features a strong steel frame, commercial fabric, and a 150kg SWL. Stackable for busy venues."
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "id": 38082,
+ "handle": "albury-chair-light-oak-timber-leg",
+ "title": "Albury Chair Light Oak Timber Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Solid ash timber</p>\n<p>Colours: Light oak stain</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Weight: 9.3 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Corner block reinforced legs</p>\n<p>Taper legs top D50mm, bottom D38mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-43453",
+ "price_min": 374.0,
+ "price_max": 393.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38117,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 379.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43454",
+   "image": "/assets/images/products/2025/02/KSCALTILOGST.webp",
+   "available": true
+  },
+  {
+   "id": 38118,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 379.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43456",
+   "image": "/assets/images/products/2025/02/KSCALTILOGSL.webp",
+   "available": true
+  },
+  {
+   "id": 38119,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 379.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43458",
+   "image": "/assets/images/products/2025/02/KSCALTILOGDE.webp",
+   "available": true
+  },
+  {
+   "id": 38120,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 379.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43460",
+   "image": "/assets/images/products/2025/02/KSCALTILOGNY.webp",
+   "available": true
+  },
+  {
+   "id": 38121,
+   "title": "eastwood-bison",
+   "options": [
+    "eastwood-bison"
+   ],
+   "price": 377.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43462",
+   "image": "/assets/images/products/2025/02/KSCALTILOFBI.webp",
+   "available": true
+  },
+  {
+   "id": 38122,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 386.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43464",
+   "image": "/assets/images/products/2025/02/KSCALTILOFSL.webp",
+   "available": true
+  },
+  {
+   "id": 38123,
+   "title": "eastwood-donkey",
+   "options": [
+    "eastwood-donkey"
+   ],
+   "price": 377.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43466",
+   "image": "/assets/images/products/2025/02/KSCALTILOFDO.webp",
+   "available": true
+  },
+  {
+   "id": 38124,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 386.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43468",
+   "image": "/assets/images/products/2025/02/Alburylightoaktan_92132986-6c89-4201-ae38-31618fa1393d.webp",
+   "available": true
+  },
+  {
+   "id": 38125,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43470",
+   "image": "/assets/images/products/2025/02/KSCALTILOVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38126,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43472",
+   "image": "/assets/images/products/2025/02/KSCALTILOVCC-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38127,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43474",
+   "image": "/assets/images/products/2025/02/Alburylightoakblue.webp",
+   "available": true
+  },
+  {
+   "id": 38128,
+   "title": "pelle-java",
+   "options": [
+    "pelle-java"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43476",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleJavaLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38129,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43478",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleNavyLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38130,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43480",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleOnyxLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38131,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43482",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleSageLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 38132,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43484",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleTanLightOaktimberleg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOGST.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOGST-300.webp",
+   "alt": "KSCALTILOGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOGSL-300.webp",
+   "alt": "KSCALTILOGSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOGDE-300x300.png-300.webp",
+   "alt": "KSCALTILOGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOGNY-300x300.png-300.webp",
+   "alt": "KSCALTILOGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOFBI.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOFBI-300.webp",
+   "alt": "KSCALTILOFBI.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOFSL.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOFSL-300.webp",
+   "alt": "KSCALTILOFSL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOFDO.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOFDO-300.webp",
+   "alt": "KSCALTILOFDO.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburylightoaktan_92132986-6c89-4201-ae38-31618fa1393d.webp",
+   "thumb": "/assets/images/products/2025/02/Alburylightoaktan_92132986-6c89-4201-ae38-31618fa1393d-300x300.png-300.webp",
+   "alt": "Alburylightoaktan_92132986-6c89-4201-ae38-31618fa1393d.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOVBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOVBK-scaled-300.webp",
+   "alt": "KSCALTILOVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALTILOVCC-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALTILOVCC-scaled-300.webp",
+   "alt": "KSCALTILOVCC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburylightoakblue.webp",
+   "thumb": "/assets/images/products/2025/02/Alburylightoakblue-300x300.png-300.webp",
+   "alt": "Alburylightoakblue.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleJavaLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleJavaLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleJavaLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleNavyLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleNavyLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleNavyLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleOnyxLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleOnyxLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleOnyxLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleSageLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleSageLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleSageLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleTanLightOaktimberleg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleTanLightOaktimberleg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleTanLightOaktimberleg.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Chair Light Oak – Solid Timber Comfort Melbourne",
+  "description": "Albury Chair Light Oak Timber Leg $374‑$393 – solid timber frame & foam seat with reinforced legs. Fast delivery AU‑wide, 12‑month warranty, in stock"
+ }
+}

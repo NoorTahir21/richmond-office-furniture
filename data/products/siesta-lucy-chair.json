@@ -1,0 +1,156 @@
+{
+ "id": 67495,
+ "handle": "siesta-lucy-chair",
+ "title": "Siesta Lucy Chair",
+ "type": "variable",
+ "body_html": "<p>The Lucy Chair is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</p>\n<h3>Features</h3>\n<ul>\n<li>Stackable: 4 to 6 high</li>\n<li>Suitable for indoor or outdoor use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: W450 x D530 x H820 Seat Height 450</li>\n<li>Unit Weight: 3.3kg</li>\n<li>SWL: 150Kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Stocked in: Black, White, Anthracite &amp; Taupe</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40877",
+ "price_min": 152.0,
+ "price_max": 165.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67537,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 165.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40878",
+   "image": "/assets/images/products/2025/02/019-lucy-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 67538,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 165.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40880",
+   "image": "/assets/images/products/2025/02/009-lucy-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 67539,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 152.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40882",
+   "image": "/assets/images/products/2025/02/wkac9bil.webp",
+   "available": true
+  },
+  {
+   "id": 67540,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 165.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40884",
+   "image": "/assets/images/products/2025/02/cnusp5ti.webp",
+   "available": true
+  },
+  {
+   "id": 67541,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 165.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40886",
+   "image": "/assets/images/products/2025/02/z7pc4kop-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/019-lucy-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/019-lucy-taupe-front-side-300.webp",
+   "alt": "019-lucy-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009-lucy-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/009-lucy-darkgrey-front-side-300.webp",
+   "alt": "009-lucy-darkgrey-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004-lucy-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/004-lucy-black-front-side-300.webp",
+   "alt": "004-lucy-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024-lucy-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/024-lucy-white-front-side-300.webp",
+   "alt": "024-lucy-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LucyChairOliveGreen.webp",
+   "thumb": "/assets/images/products/2025/02/LucyChairOliveGreen-300.webp",
+   "alt": "LucyChairOliveGreen.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/026-lucy-stack-510x771-1.webp",
+   "thumb": "/assets/images/products/2025/02/026-lucy-stack-510x771-1-300.webp",
+   "alt": "026-lucy-stack-510×771-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/710-lucy-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/710-lucy-510x388-1-300.webp",
+   "alt": "710-lucy-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/722-lucy-sky70-510x339-1.webp",
+   "thumb": "/assets/images/products/2025/02/722-lucy-sky70-510x339-1-300.webp",
+   "alt": "722-lucy-sky70-510×339-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Lucy Chair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Lucy Chair is UV stable, weatherproof & stackable. Perfect for commercial indoor & outdoor use."
+ }
+}

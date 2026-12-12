@@ -1,0 +1,279 @@
+{
+ "id": 39446,
+ "handle": "go-filing-cabinets",
+ "title": "GO Filing Cabinets",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Go filing cabinet range is built to last with a riveted construction, anti tilt locking and heavy duty ball bearing runners.</p>\n<p>Fully tested to Australian standards and backed by a 10 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/go-vertical-filing-cabinet/?print-products=pdf\" title=\"GO Vertical Filing Cabinet\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "filing-cabinets",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "filing-cabinets",
+   "title": "Filing Cabinets",
+   "url": "/product-category/storage/filing-cabinets/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44717",
+ "price_min": 285.0,
+ "price_max": 385.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "2 Drawer",
+    "3 Drawer",
+    "4 Drawer"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black Ripple",
+    "Graphite Ripple",
+    "Silver Grey",
+    "White China"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39496,
+   "title": "2 Drawer / White China",
+   "options": [
+    "2 Drawer",
+    "White China"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44718",
+   "image": "/assets/images/products/2025/02/GFCA2_WS.webp",
+   "available": true
+  },
+  {
+   "id": 39497,
+   "title": "2 Drawer / Silver Grey",
+   "options": [
+    "2 Drawer",
+    "Silver Grey"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44720",
+   "image": "/assets/images/products/2025/02/GFCA2SG.webp",
+   "available": true
+  },
+  {
+   "id": 39498,
+   "title": "2 Drawer / Graphite Ripple",
+   "options": [
+    "2 Drawer",
+    "Graphite Ripple"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44722",
+   "image": "/assets/images/products/2025/02/GFCA2_GR.webp",
+   "available": true
+  },
+  {
+   "id": 39499,
+   "title": "2 Drawer / Black Ripple",
+   "options": [
+    "2 Drawer",
+    "Black Ripple"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44724",
+   "image": "/assets/images/products/2025/02/GFCA2_BR.webp",
+   "available": true
+  },
+  {
+   "id": 39500,
+   "title": "3 Drawer / White China",
+   "options": [
+    "3 Drawer",
+    "White China"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44726",
+   "image": "/assets/images/products/2025/02/GFCA3_WS.webp",
+   "available": true
+  },
+  {
+   "id": 39501,
+   "title": "3 Drawer / Silver Grey",
+   "options": [
+    "3 Drawer",
+    "Silver Grey"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44728",
+   "image": "/assets/images/products/2025/02/GFCA3SG.webp",
+   "available": true
+  },
+  {
+   "id": 39502,
+   "title": "3 Drawer / Graphite Ripple",
+   "options": [
+    "3 Drawer",
+    "Graphite Ripple"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44730",
+   "image": "/assets/images/products/2025/02/GFCA3_GR.webp",
+   "available": true
+  },
+  {
+   "id": 39503,
+   "title": "3 Drawer / Black Ripple",
+   "options": [
+    "3 Drawer",
+    "Black Ripple"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44732",
+   "image": "/assets/images/products/2025/02/GFCA3_BR.webp",
+   "available": true
+  },
+  {
+   "id": 39504,
+   "title": "4 Drawer / White China",
+   "options": [
+    "4 Drawer",
+    "White China"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44734",
+   "image": "/assets/images/products/2025/02/GFCA4-WS_1.webp",
+   "available": true
+  },
+  {
+   "id": 39505,
+   "title": "4 Drawer / Silver Grey",
+   "options": [
+    "4 Drawer",
+    "Silver Grey"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44736",
+   "image": "/assets/images/products/2025/02/GFCA4-SG-507x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39506,
+   "title": "4 Drawer / Graphite Ripple",
+   "options": [
+    "4 Drawer",
+    "Graphite Ripple"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44738",
+   "image": "/assets/images/products/2025/02/GFCA4-GR_1.webp",
+   "available": true
+  },
+  {
+   "id": 39507,
+   "title": "4 Drawer / Black Ripple",
+   "options": [
+    "4 Drawer",
+    "Black Ripple"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44740",
+   "image": "/assets/images/products/2025/02/GFCA4_BR.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GFCA2_WS.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA2_WS-300.webp",
+   "alt": "GFCA2_WS.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA3_WS.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA3_WS-300.webp",
+   "alt": "GFCA3_WS.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA4-WS_1.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA4-WS_1-300.webp",
+   "alt": "GFCA4-WS_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA2SG.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA2SG-300.webp",
+   "alt": "GFCA2SG.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA3SG.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA3SG-300.webp",
+   "alt": "GFCA3SG.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA4-SG-507x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA4-SG-507x1024-1-300.webp",
+   "alt": "GFCA4-SG-507×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA2_GR.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA2_GR-300.webp",
+   "alt": "GFCA2_GR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA3_BR.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA3_BR-300.webp",
+   "alt": "GFCA3_BR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA3_GR.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA3_GR-300.webp",
+   "alt": "GFCA3_GR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA2_BR.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA2_BR-300.webp",
+   "alt": "GFCA2_BR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA4-GR_1.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA4-GR_1-300.webp",
+   "alt": "GFCA4-GR_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GFCA4_BR.webp",
+   "thumb": "/assets/images/products/2025/02/GFCA4_BR-300.webp",
+   "alt": "GFCA4_BR.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Filing Cabinets | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "id": 65293,
+ "handle": "dry-bar-office-table",
+ "title": "Dry Bar Office Table",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidline dry bar comes with a flush to the floor disc base in white, black or stainless steel, with a 600mm dimeter top in a range of colours.</p>\n<p>Ideal for kitchens, breakout or hospitality applications.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Circular Dry Bar Table with Flat Disc Base</li>\n<li>E1 Enviroboard Top</li>\n<li>Adjustable Levelling Feet</li>\n<li>Available in White or Black Powdercoated, or Stainless Steel Base</li>\n<li>Available in Natural Oak, Natural White, Beech or Cherry Top</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "office-tables",
+  "round-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-39517",
+ "price_min": 192.0,
+ "price_max": 209.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Cherry",
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black",
+    "Stainless Steel",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65334,
+   "title": "Natural Oak / White",
+   "options": [
+    "Natural Oak",
+    "White"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39518",
+   "image": "/assets/images/products/2025/02/CDBT6-NOWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65335,
+   "title": "Natural Oak / Black",
+   "options": [
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39520",
+   "image": "/assets/images/products/2025/02/CDBT6-NOBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65336,
+   "title": "Natural Oak / Stainless Steel",
+   "options": [
+    "Natural Oak",
+    "Stainless Steel"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39522",
+   "image": "/assets/images/products/2025/02/CDBT6-NOSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65337,
+   "title": "Beech / White",
+   "options": [
+    "Beech",
+    "White"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39524",
+   "image": "/assets/images/products/2025/02/CDBT6-BWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65338,
+   "title": "Beech / Black",
+   "options": [
+    "Beech",
+    "Black"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39526",
+   "image": "/assets/images/products/2025/02/CDBT6-BBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65339,
+   "title": "Beech / Stainless Steel",
+   "options": [
+    "Beech",
+    "Stainless Steel"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39528",
+   "image": "/assets/images/products/2025/02/CDBT6-BSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65341,
+   "title": "White / White",
+   "options": [
+    "White",
+    "White"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39530",
+   "image": "/assets/images/products/2025/02/CDBT6-NWWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65342,
+   "title": "White / Black",
+   "options": [
+    "White",
+    "Black"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39532",
+   "image": "/assets/images/products/2025/02/CDBT6-NWBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65343,
+   "title": "White / Stainless Steel",
+   "options": [
+    "White",
+    "Stainless Steel"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39534",
+   "image": "/assets/images/products/2025/02/CDBT6-NWSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65344,
+   "title": "Cherry / White",
+   "options": [
+    "Cherry",
+    "White"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39536",
+   "image": "/assets/images/products/2025/02/CDBT6-CWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65345,
+   "title": "Cherry / Black",
+   "options": [
+    "Cherry",
+    "Black"
+   ],
+   "price": 192.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39538",
+   "image": "/assets/images/products/2025/02/CDBT6-CBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 65346,
+   "title": "Cherry / Stainless Steel",
+   "options": [
+    "Cherry",
+    "Stainless Steel"
+   ],
+   "price": 209.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39540",
+   "image": "/assets/images/products/2025/02/CDBT6-CSS-1024x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-NOWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-NOWS-1024x1024-1-300.webp",
+   "alt": "CDBT6-NOWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-NOBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-NOBL-1024x1024-1-300.webp",
+   "alt": "CDBT6-NOBL-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-NOSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-NOSS-1024x1024-1-300.webp",
+   "alt": "CDBT6-NOSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-NWWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-NWWS-1024x1024-1-300.webp",
+   "alt": "CDBT6-NWWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-NWBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-NWBL-1024x1024-1-300.webp",
+   "alt": "CDBT6-NWBL-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-NWSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-NWSS-1024x1024-1-300.webp",
+   "alt": "CDBT6-NWSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-BWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-BWS-1024x1024-1-300.webp",
+   "alt": "CDBT6-BWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-BBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-BBL-1024x1024-1-300.webp",
+   "alt": "CDBT6-BBL-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-BSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-BSS-1024x1024-1-300.webp",
+   "alt": "CDBT6-BSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-CWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-CWS-1024x1024-1-300.webp",
+   "alt": "CDBT6-CWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-CBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-CBL-1024x1024-1-300.webp",
+   "alt": "CDBT6-CBL-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CDBT6-CSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CDBT6-CSS-1024x1024-1-300.webp",
+   "alt": "CDBT6-CSS-1024×1024-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Dry Bar Office Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

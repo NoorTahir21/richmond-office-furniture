@@ -1,0 +1,78 @@
+{
+ "id": 68910,
+ "handle": "plaza-lounge-chair",
+ "title": "Plaza Lounge Chair",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Plaza lounge chair is made of solid wood frame with stainless steel legs &amp; metal spring seat support giving a quality made lounge for your reception area.</p>\n<p><strong>Plaza Features</strong></p>\n<ul>\n<li>Solid hardwood frame</li>\n<li>Stainless steel feet</li>\n<li>Zig zag steel spring</li>\n<li>Webbed base</li>\n<li>Pocket spring seat</li>\n<li>Loose cushions upholstered both sides</li>\n<li>Suitable for indoor use only</li>\n<li>Available in single, double or triple seat options?/li&gt;</li>\n<li>Available in black PU only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 130kg per seat</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-42285",
+ "price_min": 582.0,
+ "price_max": 582.0,
+ "compare_at_price": 627.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PL-1S.webp",
+   "thumb": "/assets/images/products/2025/02/PL-1S-300.webp",
+   "alt": "PL-1S.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PL-Group.webp",
+   "thumb": "/assets/images/products/2025/02/PL-Group-300.webp",
+   "alt": "PL-Group.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PL-1S_with_dimension.webp",
+   "thumb": "/assets/images/products/2025/02/PL-1S_with_dimension-300.webp",
+   "alt": "PL-1S_with_dimension.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Plaza Lounge Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

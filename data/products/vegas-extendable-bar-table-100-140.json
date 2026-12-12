@@ -1,0 +1,151 @@
+{
+ "id": 61477,
+ "handle": "vegas-extendable-bar-table-100-140",
+ "title": "Vegas Extendable Bar Table 100-140",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Vegas table is a versatile piece of furniture designed for indoor and outdoor use. It has been constructed so it can be 100cm or 140cm long making it ideal for accommodating 4 to 6 people. Its polypropylene construction provide durability and weather-resistance. The table&#8217;s clean and modern design makes it a great addition to any space whether it be a dining room or a patio.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe by Siesta</li>\n<li data-mce-fragment=\"1\">High quality polypropylene reinforced with fibre glass</li>\n<li data-mce-fragment=\"1\">Will not unravel or rust</li>\n<li data-mce-fragment=\"1\">UV resistant</li>\n<li data-mce-fragment=\"1\">Extendable table from 1000 to 1400mm</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 1000/1400x1000x1060h</li>\n<li data-mce-fragment=\"1\">Unit weight: 34kg</li>\n<li data-mce-fragment=\"1\">5 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; shaded outdoor commercial application</li>\n<li data-mce-fragment=\"1\">Supplied unassembled</li>\n<li data-mce-fragment=\"1\">Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-33901",
+ "price_min": 637.0,
+ "price_max": 637.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61516,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33902",
+   "image": "/assets/images/products/2025/02/002-vegas-bar-table-100-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61517,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33904",
+   "image": "/assets/images/products/2025/02/005-vegas-bar-table-100-darkgrey-front-sideAnthracite.webp",
+   "available": true
+  },
+  {
+   "id": 61518,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33906",
+   "image": "/assets/images/products/2025/02/008-vegas-bar-table-100-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61519,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 637.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33908",
+   "image": "/assets/images/products/2025/02/011-vegas-bar-table-100-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/002-vegas-bar-table-100-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/002-vegas-bar-table-100-black-front-side-300.webp",
+   "alt": "002-vegas-bar-table-100-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005-vegas-bar-table-100-darkgrey-front-sideAnthracite.webp",
+   "thumb": "/assets/images/products/2025/02/005-vegas-bar-table-100-darkgrey-front-sideAnthracite-300.webp",
+   "alt": "005-vegas-bar-table-100-darkgrey-front-sideAnthracite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/008-vegas-bar-table-100-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/008-vegas-bar-table-100-taupe-front-side-300.webp",
+   "alt": "008-vegas-bar-table-100-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011-vegas-bar-table-100-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/011-vegas-bar-table-100-white-front-side-300.webp",
+   "alt": "011-vegas-bar-table-100-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegas_ext_table.webp",
+   "thumb": "/assets/images/products/2025/02/Vegas_ext_table-300x300.png-300.webp",
+   "alt": "Vegas_ext_table.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegus_lifestyle.webp",
+   "thumb": "/assets/images/products/2025/02/Vegus_lifestyle-300.webp",
+   "alt": "Vegus_lifestyle.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Vegas Extendable Bar Table 100-140 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

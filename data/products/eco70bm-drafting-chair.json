@@ -1,0 +1,132 @@
+{
+ "id": 39326,
+ "handle": "eco70bm-drafting-chair",
+ "title": "ECO70BM Drafting Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Medium back drafting chair with a height range of 630 &#8211; 800mm. Complete with a foot ring and back tilt.</p>\n<p>Upholstered in fabric and backed by a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Medium back</li>\n<li>Foot ring</li>\n<li>Semi ergonomic</li>\n<li>2 levers</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_ec070bm_bl_drafting-scaled.jpg\" title=\"Line drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_ec070bm_drafting_chair_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/ec070bm-drafting-medium-back-drafting-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "drafting-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "drafting-chairs",
+   "title": "Drafting Chairs",
+   "url": "/product-category/chairs/drafting-chairs/"
+  }
+ ],
+ "sku": "ROF00-44605",
+ "price_min": 219.0,
+ "price_max": 292.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Adjustable Arms Option",
+   "values": [
+    "No Arms",
+    "With Arms"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembly"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39361,
+   "title": "No Arms / No Send in Box",
+   "options": [
+    "No Arms",
+    "No Send in Box"
+   ],
+   "price": 219.0,
+   "compare_at_price": 227.0,
+   "sku": "ROF00-44606",
+   "image": "/assets/images/products/2025/02/EC070BM_DRAFTING_4_4ee10611-1506-4770-a588-f62d7870abd7.webp",
+   "available": true
+  },
+  {
+   "id": 39362,
+   "title": "No Arms / Yes Pre Assembly",
+   "options": [
+    "No Arms",
+    "Yes Pre Assembly"
+   ],
+   "price": 239.0,
+   "compare_at_price": 247.0,
+   "sku": "ROF00-44608",
+   "image": "/assets/images/products/2025/02/EC070BM_DRAFTING_4_4ee10611-1506-4770-a588-f62d7870abd7.webp",
+   "available": true
+  },
+  {
+   "id": 39363,
+   "title": "With Arms / No Send in Box",
+   "options": [
+    "With Arms",
+    "No Send in Box"
+   ],
+   "price": 272.0,
+   "compare_at_price": 283.0,
+   "sku": "ROF00-44610",
+   "image": "/assets/images/products/2025/02/EC070BM_DRAFTING_5_d25d986a-c919-43b8-8929-0baa0ea085d5.webp",
+   "available": true
+  },
+  {
+   "id": 39373,
+   "title": "With Arms / Yes Pre Assembly",
+   "options": [
+    "With Arms",
+    "Yes Pre Assembly"
+   ],
+   "price": 292.0,
+   "compare_at_price": 303.0,
+   "sku": "ROF00-44612",
+   "image": "/assets/images/products/2025/02/EC070BM_DRAFTING_5_d25d986a-c919-43b8-8929-0baa0ea085d5.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/eco70bm-drafting-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/eco70bm-drafting-chair-300x300.png-300.webp",
+   "alt": "eco70bm drafting chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eco70bm-drafting-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/eco70bm-drafting-chair-2-300x300.png-300.webp",
+   "alt": "eco70bm drafting chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eco70bm-drafting-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/eco70bm-drafting-chair-3-300x300.png-300.webp",
+   "alt": "eco70bm drafting chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/eco70bm-drafting-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/eco70bm-drafting-chair-4-300x300.png-300.webp",
+   "alt": "eco70bm drafting chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "ECO70BM Drafting Chair - Drafting Chairs Melbourne",
+  "description": "The EC070BM Drafting Chair is a commercial grade medium back drafting chair with foot ring & back tilt its also upholstered in quality fabric."
+ }
+}

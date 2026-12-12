@@ -1,0 +1,138 @@
+{
+ "id": 62225,
+ "handle": "milan-mesh-back-chair",
+ "title": "Milan Mesh Back Chair",
+ "type": "variable",
+ "body_html": "<p>The Milan Mesh Back chair is fully ergonomic and has a 4 lever heavy-duty mechanism with Seat Slide. The luxurious moulded foam seat, mesh back and five-star spider base ensure comfort and durability.</p>\n<p>The product comes with a level 6 AFRDI rating and is BIFMA tested.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Adjustable arms available as an additional extra &#8211; use code: SL38L1</li>\n<li>AFRDI Level 6</li>\n<li>BIFMA Tested</li>\n<li>AFRDI Load Rated to 160kg</li>\n<li>10-year warranty</li>\n<li>SL38L1: 360mm H x 180mm W x 250mm D</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_milan_mb_bl.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_milan_chair_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/milan-mesh-back-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-34595",
+ "price_min": 350.0,
+ "price_max": 435.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Adjustable Arms Option",
+   "values": [
+    "No Arms",
+    "With Arms"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembly"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62250,
+   "title": "No Arms / No Send in Box",
+   "options": [
+    "No Arms",
+    "No Send in Box"
+   ],
+   "price": 350.0,
+   "compare_at_price": 364.0,
+   "sku": "ROF00-34596",
+   "image": "/assets/images/products/2025/02/MILAN-MB-BL-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62251,
+   "title": "No Arms / Yes Pre Assembly",
+   "options": [
+    "No Arms",
+    "Yes Pre Assembly"
+   ],
+   "price": 370.0,
+   "compare_at_price": 384.0,
+   "sku": "ROF00-34598",
+   "image": "/assets/images/products/2025/02/MILAN-MB-BL-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62252,
+   "title": "With Arms / No Send in Box",
+   "options": [
+    "With Arms",
+    "No Send in Box"
+   ],
+   "price": 415.0,
+   "compare_at_price": 434.0,
+   "sku": "ROF00-34600",
+   "image": "/assets/images/products/2025/02/338-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62253,
+   "title": "With Arms / Yes Pre Assembly",
+   "options": [
+    "With Arms",
+    "Yes Pre Assembly"
+   ],
+   "price": 435.0,
+   "compare_at_price": 454.0,
+   "sku": "ROF00-34602",
+   "image": "/assets/images/products/2025/02/338-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/338-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/338-300x300.png-300.webp",
+   "alt": "milan mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/milan-mesh-back-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/milan-mesh-back-chair-300x300.png-300.webp",
+   "alt": "milan mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/339-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/339-300x300.png-300.webp",
+   "alt": "milan mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/340-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/340-300x300.png-300.webp",
+   "alt": "milan mesh back chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Milan Mesh Back Chair - Office Chairs Melbourne",
+  "description": "The Milan Mesh Back chair is fully ergonomic and has a 4 lever heavy-duty mechanism with Seat Slide."
+ }
+}

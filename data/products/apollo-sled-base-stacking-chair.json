@@ -1,0 +1,146 @@
+{
+ "id": 77598,
+ "handle": "apollo-sled-base-stacking-chair",
+ "title": "Apollo Sled Base Stacking Chair",
+ "type": "variable",
+ "body_html": "<p>The Apollo Chair is a smart, durable, and space-effective seating solution designed to withstand heavy use without sacrificing comfort. Featuring a Black Polypropylene Seat and Back Rest, the Apollo combines a rugged build with practical features like a 150kg weight rating and an easy-to-clean finish. For added comfort, the Apollo is also available with an upholstered Black Vinyl Seat Pad option. Its efficient, stackable design makes it the ideal choice for breakout and training areas that demand quality and versatility.</p>\n<p>An Apollo Trolley is also available, allowing for convenient transport and storage of up to 25 stacked chairs.</p>\n<p>Product Features</p>\n<p>Apollo Chair<br>\nHeavy Duty Stacking Chair<br>\nBlack Polypropylene Seat &amp; Back Rest<br>\nChoice Of Polypropylene Seat Pan OR Seat Upholstered In Black Vinyl<br>\nRobust Solid Steel Sled base Frame Finished In Black Powdercoat<br>\nO/A Height: 800mm<br>\nO/A Width: 485mm<br>\nO/A Depth: 505mm<br>\nBack Height: 350mm<br>\nBack Width: 485mm<br>\nSeat Height: 455mm<br>\nSeat Width: 440mm<br>\nSeat Depth: 410mm<br>\n150 Kg Weight Rating<br>\nBIFMA Tested &amp; Certified<br>\nNylon Glides With Linking Feature<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "APOLLOMS",
+ "price_min": 119.0,
+ "price_max": 126.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Add Seat Pad",
+   "values": [
+    "Add Seat Pad Black Vinyl",
+    "No Seat Pad"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77602,
+   "title": "No Seat Pad",
+   "options": [
+    "No Seat Pad"
+   ],
+   "price": 119.0,
+   "compare_at_price": null,
+   "sku": "APOLLOMS",
+   "image": "/assets/images/products/2025/12/apollo-sled-base-chair-angle-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 77601,
+   "title": "Add Seat Pad Black Vinyl",
+   "options": [
+    "Add Seat Pad Black Vinyl"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "APOLLOMS",
+   "image": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-6-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-7-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-sled-base-stacking-chair-9-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Apollo Sled Base Stacking Chair – Stacking Chairs Melbourne",
+  "description": "The Apollo Sled Base Stacking Chair is a smart, durable, and space-effective seating solution designed to withstand heavy use without sacrificing comfort."
+ }
+}

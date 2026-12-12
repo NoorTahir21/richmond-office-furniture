@@ -1,0 +1,104 @@
+{
+ "id": 66892,
+ "handle": "air-table-180cm-long",
+ "title": "Air Table 180cm Long",
+ "type": "variable",
+ "body_html": "<p>The Siesta Air Table 180cm long is produced by the latest generation of air moulding technology with a single injection of polypropylene. This table comes with HPL compact laminated 12mm thick tops. Available in black or white. This table is UV stabilised making it suitable for indoor and outdoor use. Can be disassembled.</p>\n<p>This table is a classy option for any commercial venue. It boasts sturdiness and durability and comes with a 2 year structural warranty.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor and outdoor commercial use*.</li>\n<li>Available Sizes: 1800 x 900RCT</li>\n<li>Unit Weights: 1800?900 &#8211; 41kg</li>\n<li>Table height: 740mm</li>\n<li>Available In: Black and White</li>\n<li>Made of polypropylene</li>\n<li>Matching Products: Air chair</li>\n<li>Replaceable feet</li>\n<li>Supplied unassembled</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40281",
+ "price_min": 1360.0,
+ "price_max": 1360.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66902,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 1360.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40282",
+   "image": "/assets/images/products/2025/02/Air-Table-180-White-510x510_efec42a1-a596-48b6-ba87-7e0558155133.webp",
+   "available": true
+  },
+  {
+   "id": 66903,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 1360.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40284",
+   "image": "/assets/images/products/2025/02/Air-Table-180-Black-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Air-Table-180-White-510x510_efec42a1-a596-48b6-ba87-7e0558155133.webp",
+   "thumb": "/assets/images/products/2025/02/Air-Table-180-White-510x510_efec42a1-a596-48b6-ba87-7e0558155133-300.webp",
+   "alt": "Air-Table-180-White-510x510_efec42a1-a596-48b6-ba87-7e0558155133.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Air-Table-180-Black-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Air-Table-180-Black-510x510-1-300.webp",
+   "alt": "Air-Table-180-Black-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Air-Table-180-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Air-Table-180-510x510-1-300.webp",
+   "alt": "Air-Table-180-510×510-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Air Table 180cm Long | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

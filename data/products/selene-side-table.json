@@ -1,0 +1,169 @@
+{
+ "id": 32311,
+ "handle": "selene-side-table",
+ "title": "Selene Side Table",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>The Rapidline Selene Side Table makes the perfect addition to any relaxed working space, meeting room or breakout area. With the ability to slide under lounges, this side table takes up minimum space and provides a light weight, easy to move solution for taking notes and writing.</p>\n<p>Featuring a quality EO Enviroboard 18mm thick table top with powercoated underframe and oval base plate offering stability and support.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Selene Side Table</p>\n<p>E0 Enviroboard 18mm T Table Top With Matching Edge Tape</p>\n<p>Available With Black, Natural Oak Or Natural White Table Tops</p>\n<p>Underframe Finished In Black Or White Powdercoat</p>\n<p>560mm W x 340mm D x 600mm H</p>\n<p>500mm W x 280mm D Oval Base Plate</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/selene-side-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_sstf500.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "side-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "side-tables",
+   "title": "Side Tables",
+   "url": "/product-category/tables/side-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-1071",
+ "price_min": 131.0,
+ "price_max": 131.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Black",
+    "Natural Oak",
+    "Natural White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black Base",
+    "White Base"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32320,
+   "title": "Black / Black Base",
+   "options": [
+    "Black",
+    "Black Base"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1072",
+   "image": "/assets/images/products/2024/12/prod_images_sst5634_blk_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32321,
+   "title": "Black / White Base",
+   "options": [
+    "Black",
+    "White Base"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1074",
+   "image": "/assets/images/products/2024/12/prod_images_sst5634_blk_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32322,
+   "title": "Natural Oak / Black Base",
+   "options": [
+    "Natural Oak",
+    "Black Base"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1076",
+   "image": "/assets/images/products/2024/12/prod_images_sst5634_no_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32323,
+   "title": "Natural Oak / White Base",
+   "options": [
+    "Natural Oak",
+    "White Base"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1078",
+   "image": "/assets/images/products/2024/12/prod_images_sst5634_no_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32324,
+   "title": "Natural White / Black Base",
+   "options": [
+    "Natural White",
+    "Black Base"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1080",
+   "image": "/assets/images/products/2024/12/prod_images_sst5634_nw_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32325,
+   "title": "Natural White / White Base",
+   "options": [
+    "Natural White",
+    "White Base"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1082",
+   "image": "/assets/images/products/2024/12/prod_images_sst5634_nw_ws-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_sst5634_blk_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_sst5634_blk_bl-scaled-1-300.webp",
+   "alt": "prod_images_sst5634_blk_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_sst5634_blk_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_sst5634_blk_ws-scaled-1-300.webp",
+   "alt": "prod_images_sst5634_blk_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_sst5634_no_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_sst5634_no_bl-scaled-1-300.webp",
+   "alt": "prod_images_sst5634_no_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_sst5634_no_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_sst5634_no_ws-scaled-1-300.webp",
+   "alt": "prod_images_sst5634_no_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_sst5634_nw_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_sst5634_nw_bl-scaled-1-300.webp",
+   "alt": "prod_images_sst5634_nw_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_sst5634_nw_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_sst5634_nw_ws-scaled-1-300.webp",
+   "alt": "prod_images_sst5634_nw_ws-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Selene Side Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

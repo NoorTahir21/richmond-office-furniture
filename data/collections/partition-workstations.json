@@ -1,0 +1,19 @@
+{
+ "handle": "partition-workstations",
+ "title": "Partition Workstations",
+ "url": "/product-category/workstations/partition-workstations/",
+ "kind": "category",
+ "body_html": "",
+ "count": 1,
+ "image": "/assets/images/products/2026/01/partion-workstation-150x150-1.webp",
+ "parent": {
+  "handle": "workstations",
+  "title": "Workstations",
+  "url": "/product-category/workstations/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Partition Workstations - Richmond Office Furniture",
+  "description": "Shop Partition Workstations at Richmond Office Furniture. Browse a wide range of Partition Workstations for all your office needs. Quality, style, and great prices."
+ }
+}

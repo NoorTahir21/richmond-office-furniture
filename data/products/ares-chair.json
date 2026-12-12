@@ -1,0 +1,204 @@
+{
+ "id": 67745,
+ "handle": "ares-chair",
+ "title": "Siesta Ares Chair",
+ "type": "variable",
+ "body_html": "<p>The Siesta Ares chair is no ordinary plastic Stool. It&#8217;s extraordinary strength is due to the entire stool being one-piece injection moulded polypropylene, the legs reinforced with glass fibre for even more stability. The plastic is packed with UV stabiliser, so this stool will not fade or go brittle even in the sunniest weather conditions. Siesta&#8217;s Ares Barstool is built to last in busy commercial venues, indoor or outdo</p>\n<p><strong>Features</strong></p>\n<p>Stackable 4 to 6 high</p>\n<p>Suitable for indoor and outdoor commercial use</p>\n<p>Made of UV stabilised polypropylene reinforced with glass fibre</p>\n<p>Dimensions: 475W x 580D x 830H x 450 Seat Height</p>\n<p>Unit Weight: 4.5kg, SWL: 150kg</p>\n<p>Supplied assembled</p>\n<p>Weather resistant, UV Stabilised, Glass fibre reinforced</p>\n<p>Stocked In: Anthracite, Black, White, Chocolate, Taupe</p>\n<p>Replaceable feet</p>\n<p>CATAS Tested</p>\n<p>Matching Products: Artemis Armchair, Ares Barstool</p>\n<p>Made in Europe</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41111",
+ "price_min": 126.0,
+ "price_max": 126.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Chocolate",
+    "Silver Grey",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76716,
+   "title": "Silver Grey",
+   "options": [
+    "Silver Grey"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41111",
+   "image": "/assets/images/products/2025/02/ares-chair-silver-grey.webp",
+   "available": true
+  },
+  {
+   "id": 67788,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41112",
+   "image": "/assets/images/products/2025/02/014_ares_darkgrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 67789,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41114",
+   "image": "/assets/images/products/2025/02/004_ares_black_front_side-1.webp",
+   "available": true
+  },
+  {
+   "id": 67790,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41116",
+   "image": "/assets/images/products/2025/02/009_ares_brown_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 67791,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41118",
+   "image": "/assets/images/products/2025/02/019_ares_dovegrey_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 67792,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 126.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41120",
+   "image": "/assets/images/products/2025/02/029_ares_white_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/014_ares_darkgrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/014_ares_darkgrey_front_side-300.webp",
+   "alt": "014_ares_darkgrey_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_ares_black_front_side-1.webp",
+   "thumb": "/assets/images/products/2025/02/004_ares_black_front_side-1-300.webp",
+   "alt": "004_ares_black_front_side-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_ares_brown_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/009_ares_brown_front_side-300x300.png-300.webp",
+   "alt": "009_ares_brown_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_ares_dovegrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/019_ares_dovegrey_front_side-300x300.png-300.webp",
+   "alt": "019_ares_dovegrey_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/029_ares_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/029_ares_white_front_side-300x300.png-300.webp",
+   "alt": "029_ares_white_front_side.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ares-Chair-Dimensions-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Ares-Chair-Dimensions-510x510-1-300.webp",
+   "alt": "Ares-Chair-Dimensions-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/031_ares_stack-510x756-1.webp",
+   "thumb": "/assets/images/products/2025/02/031_ares_stack-510x756-1-300x300.png-300.webp",
+   "alt": "031_ares_stack-510×756-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/015_ares_darkgrey_side-510x786-1.webp",
+   "thumb": "/assets/images/products/2025/02/015_ares_darkgrey_side-510x786-1-300x300.png-300.webp",
+   "alt": "015_ares_darkgrey_side-510×786-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/011_ares_darkgrey_back-510x878-1.webp",
+   "thumb": "/assets/images/products/2025/02/011_ares_darkgrey_back-510x878-1-300x300.png-300.webp",
+   "alt": "011_ares_darkgrey_back-510×878-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/012_ares_darkgrey_back_side-510x721-1.webp",
+   "thumb": "/assets/images/products/2025/02/012_ares_darkgrey_back_side-510x721-1-300x300.png-300.webp",
+   "alt": "012_ares_darkgrey_back_side-510×721-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/013_ares_darkgrey_front-510x971-1.webp",
+   "thumb": "/assets/images/products/2025/02/013_ares_darkgrey_front-510x971-1-300x300.png-300.webp",
+   "alt": "013_ares_darkgrey_front-510×971-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/364_ares_ocean-510x370-1.webp",
+   "thumb": "/assets/images/products/2025/02/364_ares_ocean-510x370-1-300.webp",
+   "alt": "364_ares_ocean-510×370-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ares-Chair-Ambiance-327-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/Ares-Chair-Ambiance-327-510x383-1-300.webp",
+   "alt": "Ares-Chair-Ambiance-327-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/323_ares_ares80-510x383-1.webp",
+   "thumb": "/assets/images/products/2025/02/323_ares_ares80-510x383-1-300.webp",
+   "alt": "323_ares_ares80-510×383-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ares-chair-silver-grey.webp",
+   "thumb": "/assets/images/products/2025/02/ares-chair-silver-grey-300x300.webp-300.webp",
+   "alt": "ares chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Ares Chair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Ares Chair is a great plastic chair. It's strength is due to the entire chair being one-piece injection moulded polypropylene."
+ }
+}

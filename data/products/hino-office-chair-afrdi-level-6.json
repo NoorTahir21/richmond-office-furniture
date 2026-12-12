@@ -1,0 +1,139 @@
+{
+ "id": 37073,
+ "handle": "hino-office-chair-afrdi-level-6",
+ "title": "Hino Office Chair AFRDI Level 6",
+ "type": "variable",
+ "body_html": "<p><strong><u>Hino Features</u></strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable back height (ratchet)</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable weight tension</li>\n<li>Moulded seat foam</li>\n<li>Mega big boy seat</li>\n<li>Mesh back</li>\n<li>3 Lever heavy duty ergonomic mechanism</li>\n<li>Optional adjustable arms</li>\n<li>700mm Black nylon base</li>\n<li>Available in Metro black only</li>\n<li>Minor assembly required</li>\n<li>Chair not available with drafting kit</li>\n<li>AFRDI tested to level 6</li>\n<li>7 Year warranty</li>\n<li>Weight limit is 140kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-42497",
+ "price_min": 290.0,
+ "price_max": 358.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Adjustable Arms",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37085,
+   "title": "No / No Send in Box",
+   "options": [
+    "No",
+    "No Send in Box"
+   ],
+   "price": 290.0,
+   "compare_at_price": 313.0,
+   "sku": "ROF00-42498",
+   "image": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37086,
+   "title": "No / Yes Pre Assemble",
+   "options": [
+    "No",
+    "Yes Pre Assemble"
+   ],
+   "price": 315.0,
+   "compare_at_price": 338.0,
+   "sku": "ROF00-42500",
+   "image": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37087,
+   "title": "Yes / No Send in Box",
+   "options": [
+    "Yes",
+    "No Send in Box"
+   ],
+   "price": 333.0,
+   "compare_at_price": 359.0,
+   "sku": "ROF00-42502",
+   "image": "/assets/images/products/2025/02/HinoC-MB.webp",
+   "available": true
+  },
+  {
+   "id": 37088,
+   "title": "Yes / Yes Pre Assemble",
+   "options": [
+    "Yes",
+    "Yes Pre Assemble"
+   ],
+   "price": 358.0,
+   "compare_at_price": 384.0,
+   "sku": "ROF00-42504",
+   "image": "/assets/images/products/2025/02/HinoC-MB.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-300x300.png-300.webp",
+   "alt": "hino office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-2-300x300.png-300.webp",
+   "alt": "hino office chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/hino-office-chair-afrdi-level-6-3-300x300.png-300.webp",
+   "alt": "hino office chair afrdi level 6"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Hino Office Chair AFRDI Level 6 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

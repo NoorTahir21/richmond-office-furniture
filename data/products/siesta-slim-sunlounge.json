@@ -1,0 +1,344 @@
+{
+ "id": 64201,
+ "handle": "siesta-slim-sunlounge",
+ "title": "Siesta Slim Sunlounge",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Slim Sunlounger is stackable and comes with hidden wheels and anti-slippery rubbers. It is made of durable weather-resistant resin. Non metallic frame will never unravel, rust or decay. UV stable and weather proof, it will not fade or go brittle in Australia&#8217;s harsh outdoor conditions. Strong yet lightweight, this sun lounger will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this sun lounger is as charming as it is functional. Very easy to clean, just hose it down. For outdoor use.</p>\n<h3 data-mce-fragment=\"1\">Features</h3>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe by Siesta</li>\n<li data-mce-fragment=\"1\">Australian Registered Design</li>\n<li data-mce-fragment=\"1\">High quality polypropylene reinforced with fibre glass</li>\n<li data-mce-fragment=\"1\">Hidden wheels and non slip feet</li>\n<li data-mce-fragment=\"1\">CATAS tested</li>\n<li data-mce-fragment=\"1\">UV stabilised (Fade Resistant)</li>\n<li data-mce-fragment=\"1\">Seat height 300mm</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 700h x 1800d x 720w</li>\n<li data-mce-fragment=\"1\">Stackable</li>\n<li data-mce-fragment=\"1\">Unit weight: 17.5kg</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; outdoor commercial application</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "ROF00-36917",
+ "price_min": 569.0,
+ "price_max": 900.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  },
+  {
+   "name": "Add Cushions",
+   "values": [
+    "No",
+    "Seat Cushion",
+    "Seat Cushion & Head Pillow"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64248,
+   "title": "White / No",
+   "options": [
+    "White",
+    "No"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "FL-118-11798",
+   "image": "/assets/images/products/2025/02/Slimsunloungewhite-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64249,
+   "title": "White / Seat Cushion",
+   "options": [
+    "White",
+    "Seat Cushion"
+   ],
+   "price": 818.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36920",
+   "image": "/assets/images/products/2025/02/Slimsunloungewhitecushion-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64250,
+   "title": "White / Seat Cushion & Head Pillow",
+   "options": [
+    "White",
+    "Seat Cushion & Head Pillow"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36922",
+   "image": "/assets/images/products/2025/02/Slim_white_with_seat_pillow.webp",
+   "available": true
+  },
+  {
+   "id": 64251,
+   "title": "Anthracite / No",
+   "options": [
+    "Anthracite",
+    "No"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36917",
+   "image": "/assets/images/products/2025/02/Slimsunloungeanthracite-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64252,
+   "title": "Anthracite / Seat Cushion",
+   "options": [
+    "Anthracite",
+    "Seat Cushion"
+   ],
+   "price": 818.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36926",
+   "image": "/assets/images/products/2025/02/Slimsunloungeanthracitecushion-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64253,
+   "title": "Anthracite / Seat Cushion & Head Pillow",
+   "options": [
+    "Anthracite",
+    "Seat Cushion & Head Pillow"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36928",
+   "image": "/assets/images/products/2025/02/Slim_anthracite_with_dark_grey_seat_pillow_cushion.webp",
+   "available": true
+  },
+  {
+   "id": 64254,
+   "title": "Black / No",
+   "options": [
+    "Black",
+    "No"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36930",
+   "image": "/assets/images/products/2025/02/Slimsunloungeblack-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64255,
+   "title": "Black / Seat Cushion",
+   "options": [
+    "Black",
+    "Seat Cushion"
+   ],
+   "price": 818.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36932",
+   "image": "/assets/images/products/2025/02/Slimsunloungecushionblack-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64256,
+   "title": "Black / Seat Cushion & Head Pillow",
+   "options": [
+    "Black",
+    "Seat Cushion & Head Pillow"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36934",
+   "image": "/assets/images/products/2025/02/Slim_black_with_black_seat_pillow_cushion.webp",
+   "available": true
+  },
+  {
+   "id": 64257,
+   "title": "Taupe / No",
+   "options": [
+    "Taupe",
+    "No"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36936",
+   "image": "/assets/images/products/2025/02/Slimsunloungetaupe-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64258,
+   "title": "Taupe / Seat Cushion",
+   "options": [
+    "Taupe",
+    "Seat Cushion"
+   ],
+   "price": 818.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36938",
+   "image": "/assets/images/products/2025/02/Slimsunloungecushiontaupe-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 64259,
+   "title": "Taupe / Seat Cushion & Head Pillow",
+   "options": [
+    "Taupe",
+    "Seat Cushion & Head Pillow"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36940",
+   "image": "/assets/images/products/2025/02/Slim_taupe_with_light_brown_seat_pllow_cushion.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungewhite-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungewhite-300x300.png-300.webp",
+   "alt": "Slimsunloungewhite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungewhitecushion-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungewhitecushion-300.webp",
+   "alt": "Slimsunloungewhitecushion.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungewhiteside-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungewhiteside-300x300.png-300.webp",
+   "alt": "Slimsunloungewhiteside.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungewhiteback-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungewhiteback-300x300.png-300.webp",
+   "alt": "Slimsunloungewhiteback.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungewhitefront-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungewhitefront-300x300.png-300.webp",
+   "alt": "Slimsunloungewhitefront.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeanthracite-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeanthracite-300x300.png-300.webp",
+   "alt": "Slimsunloungeanthracite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeanthracitecushion-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeanthracitecushion-300x300.png-300.webp",
+   "alt": "Slimsunloungeanthracitecushion.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeanthraciteside-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeanthraciteside-300x300.png-300.webp",
+   "alt": "Slimsunloungeanthraciteside.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeanthraciteback-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeanthraciteback-300x300.png-300.webp",
+   "alt": "Slimsunloungeanthraciteback.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeanthracitefront-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeanthracitefront-300x300.png-300.webp",
+   "alt": "Slimsunloungeanthracitefront.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeblack-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeblack-300x300.png-300.webp",
+   "alt": "Slimsunloungeblack.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungecushionblack-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungecushionblack-300x300.png-300.webp",
+   "alt": "Slimsunloungecushionblack.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeblackside-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeblackside-300x300.png-300.webp",
+   "alt": "Slimsunloungeblackside.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeblackback-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeblackback-300x300.png-300.webp",
+   "alt": "Slimsunloungeblackback.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungeblackfront-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungeblackfront-300x300.png-300.webp",
+   "alt": "Slimsunloungeblackfront.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungetaupe-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungetaupe-300x300.png-300.webp",
+   "alt": "Slimsunloungetaupe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungecushiontaupe-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungecushiontaupe-300x300.png-300.webp",
+   "alt": "Slimsunloungecushiontaupe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungetaupeside-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungetaupeside-300x300.png-300.webp",
+   "alt": "Slimsunloungetaupeside.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungetaupeback-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungetaupeback-300x300.png-300.webp",
+   "alt": "Slimsunloungetaupeback.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungetaupefront-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungetaupefront-300x300.png-300.webp",
+   "alt": "Slimsunloungetaupefront.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slimsunloungestacked-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Slimsunloungestacked-300x300.png-300.webp",
+   "alt": "Slimsunloungestacked.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slim_anthracite_with_dark_grey_seat_pillow_cushion.webp",
+   "thumb": "/assets/images/products/2025/02/Slim_anthracite_with_dark_grey_seat_pillow_cushion-300x300.png-300.webp",
+   "alt": "Slim_anthracite_with_dark_grey_seat_pillow_cushion.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slim_black_with_black_seat_pillow_cushion.webp",
+   "thumb": "/assets/images/products/2025/02/Slim_black_with_black_seat_pillow_cushion-300.webp",
+   "alt": "Slim_black_with_black_seat_pillow_cushion.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slim_taupe_with_light_brown_seat_pllow_cushion.webp",
+   "thumb": "/assets/images/products/2025/02/Slim_taupe_with_light_brown_seat_pllow_cushion-300.webp",
+   "alt": "Slim_taupe_with_light_brown_seat_pllow_cushion.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Slim_white_with_seat_pillow.webp",
+   "thumb": "/assets/images/products/2025/02/Slim_white_with_seat_pillow-300.webp",
+   "alt": "Slim_white_with_seat_pillow.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Slim Sunlounge | Hospitality Furniture Melbourne",
+  "description": "The Siesta Slim Sunlounger is stackable and comes with hidden wheels and anti-slippery rubbers. It's durable weather-resistant resin. Very easy to clean."
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": 59991,
+ "handle": "evo-visitor-chair",
+ "title": "EVO Visitor Chair",
+ "type": "variable",
+ "body_html": "<h3 data-mce-fragment=\"1\"><strong>Description</strong></h3>\n<p data-mce-fragment=\"1\">The Rapidline Evo Visitor Chair is the perfect choice for visitor and reception areas, with a comfortable upholstered black fabric or PU back rest and seat pan, paired with a chrome sled base and button feet.</p>\n<h3 data-mce-fragment=\"1\"><strong>Features</strong></h3>\n<p>Fully Welded Chrome Sled Base With Button Feet</p>\n<p>3 year warranty</p>\n<h3><strong>Specifications</strong></h3>\n<p>SKU Height Width Depth<br data-mce-fragment=\"1\">EVO 825mm 480mm 495mm</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-31675",
+ "price_min": 97.0,
+ "price_max": 103.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black Fabric",
+    "Black PU"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74469,
+   "title": "Black Fabric",
+   "options": [
+    "Black Fabric"
+   ],
+   "price": 97.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31675",
+   "image": "/assets/images/products/2025/02/evo-visitor-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 74470,
+   "title": "Black PU",
+   "options": [
+    "Black PU"
+   ],
+   "price": 103.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31675",
+   "image": "/assets/images/products/2025/07/evo-bpu-1000x667-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/evo-visitor-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evo-visitor-chair-300x300.png-300.webp",
+   "alt": "evo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/evo-visitor-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/evo-visitor-chair-300x300.png-300.webp",
+   "alt": "evo visitor chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Evo Visitor Chair - Visitor Chairs Melbourne",
+  "description": "The Evo Visitor Chair is the perfect choice for visitor and reception areas, with a comfortable upholstered black fabric or PU back rest and seat pan."
+ }
+}

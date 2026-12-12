@@ -1,0 +1,148 @@
+{
+ "id": 60190,
+ "handle": "3-piece-setting-with-sky-chair",
+ "title": "3 Piece Setting with Sky Chair",
+ "type": "variable",
+ "body_html": "<p>Transform your outdoor spaces with our meticulously crafted 3 Piece Setting, featuring the durable and stylish Sky Table 70 and two Sky Chairs. Crafted with high-quality materials, with a CATAS tested design, a 5-year warranty, and a substantial SWL of 150kg.</p>\n<p><strong>PACKAGE INCLUDES:</strong></p>\n<ul>\n<li><a href=\"https://furnlink.com.au/ranges/sky-table-70/\">Sky Table 70 by Siesta x 1</a></li>\n<li><a href=\"https://furnlink.com.au/chairs/sky-chair/\">Sky Chair by Siesta x 2</a></li>\n<li>Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32027",
+ "price_min": 765.0,
+ "price_max": 765.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74840,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 765.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32027",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-darkgrey-front-side-2.webp",
+   "available": true
+  },
+  {
+   "id": 74841,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 765.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32027",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-black-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 74842,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 765.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32027",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-taupe-front-side-1.webp",
+   "available": true
+  },
+  {
+   "id": 74843,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 765.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32027",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-white-front-side-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/689-sky-sky70.webp",
+   "thumb": "/assets/images/products/2025/02/689-sky-sky70-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-darkgrey-front-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-darkgrey-front-side-2-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-darkgrey-front-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-darkgrey-front-side-2-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-black-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-black-front-side-1-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-80-black-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-80-black-front-side-1-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-taupe-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-taupe-front-side-1-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-taupe-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-taupe-front-side-1-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-white-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-white-front-side-1-300.webp",
+   "alt": "3 piece setting with sky chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-80-white-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-80-white-front-side-1-300.webp",
+   "alt": "3 piece setting with sky chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop 3 Piece Setting with Sky Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

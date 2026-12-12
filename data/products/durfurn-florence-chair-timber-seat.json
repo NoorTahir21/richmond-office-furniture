@@ -1,0 +1,92 @@
+{
+ "id": 67194,
+ "handle": "durfurn-florence-chair-timber-seat",
+ "title": "Durafurn Florence Chair Timber Seat",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Florence Chair Timber Seat is manufactured using a solid European beech wood frame sourced in Germany. It is a chair designed to withstand commercial use.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat: Stain finish solid European beech</li>\n<li>Frame: Quality stain finish solid European beech</li>\n<li>Dimensions: 440W x 440D x 850H x 460 Seat Height</li>\n<li>Unit Weight: 8kg</li>\n<li>SWL: 120kg</li>\n<li>Chair frame comes assembled &#8211; seat is to be installed with screws supplied(Chair can be supplied assembled at extra cost)</li>\n<li>Stocked In: Chocolate, Natural</li>\n<li>Matching Products: Florence Barstool &#8211; Timber Seat</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40565",
+ "price_min": 225.0,
+ "price_max": 225.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Chocolate",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67204,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 225.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40566",
+   "image": "/assets/images/products/2025/02/Florence-Chair-Timber-Seat-Natural-510x510-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 67205,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 225.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40568",
+   "image": "/assets/images/products/2025/02/Florence-Chair-Timber-Seat-Chocolate-510x510-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Florence-Chair-Timber-Seat-Natural-510x510-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Florence-Chair-Timber-Seat-Natural-510x510-1-300.webp",
+   "alt": "Florence-Chair-Timber-Seat-Natural-510×510-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Florence-Chair-Timber-Seat-Chocolate-510x510-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Florence-Chair-Timber-Seat-Chocolate-510x510-1-300.webp",
+   "alt": "Florence-Chair-Timber-Seat-Chocolate-510×510-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/florencechairtimberimg.webp",
+   "thumb": "/assets/images/products/2025/02/florencechairtimberimg-300.webp",
+   "alt": "florencechairtimberimg.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Florence Chair Timber Seat | Hospitality Furniture Melbourne",
+  "description": "The Florence Chair Timber Seat is manufactured using a solid European beech wood frame sourced in Germany. It is a chair designed to withstand commercial use."
+ }
+}

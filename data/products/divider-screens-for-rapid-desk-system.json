@@ -1,0 +1,391 @@
+{
+ "id": 39575,
+ "handle": "divider-screens-for-rapid-desk-system",
+ "title": "Divider Screens For Rapid Desk System",
+ "type": "variable",
+ "body_html": "<p>The slimline 30mm deep Rapid Screen is easy to assemble, pinable with fabric upholstery above desk height and charcoal melamine under the desk to minimise wear.</p>\n<p>Choose 1650mm high for privacy or 1250mm high for greater communication.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Pinable</li>\n<li>Slimline screen system with full range of hanging accessories</li>\n<li>Choice of 4 leg systems</li>\n<li>Cable holes for wire management</li>\n<li>E1 enviroboard</li>\n<li>Easy to Assemble</li>\n<li>Choose from 1250mm or 1650mm High Screens</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/30mm-rapid-span-screens/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_rapid_screens_assembly_instructions_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "acoustic-screens",
+  "desk-accessories",
+  "other"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  }
+ ],
+ "sku": "ROF00-44843",
+ "price_min": 180.0,
+ "price_max": 379.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Blue",
+    "Grey"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1250H x 1200mmW",
+    "1250H x 1500mmW",
+    "1250H x 1800mmW",
+    "1250H x 750mmW",
+    "1650H x 1200mmW",
+    "1650H x 1500mmW",
+    "1650H x 1800mmW",
+    "1650H x 750mmW"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39606,
+   "title": "Grey / 1250H x 750mmW",
+   "options": [
+    "Grey",
+    "1250H x 750mmW"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44844",
+   "image": "/assets/images/products/2025/02/SC712-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39607,
+   "title": "Grey / 1250H x 1200mmW",
+   "options": [
+    "Grey",
+    "1250H x 1200mmW"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44846",
+   "image": "/assets/images/products/2025/02/SC1212-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39608,
+   "title": "Grey / 1250H x 1500mmW",
+   "options": [
+    "Grey",
+    "1250H x 1500mmW"
+   ],
+   "price": 272.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44848",
+   "image": "/assets/images/products/2025/02/SC1512-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39609,
+   "title": "Grey / 1250H x 1800mmW",
+   "options": [
+    "Grey",
+    "1250H x 1800mmW"
+   ],
+   "price": 306.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44850",
+   "image": "/assets/images/products/2025/02/SC1812-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39610,
+   "title": "Grey / 1650H x 750mmW",
+   "options": [
+    "Grey",
+    "1650H x 750mmW"
+   ],
+   "price": 190.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44852",
+   "image": "/assets/images/products/2025/02/SC716-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39611,
+   "title": "Grey / 1650H x 1200mmW",
+   "options": [
+    "Grey",
+    "1650H x 1200mmW"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44854",
+   "image": "/assets/images/products/2025/02/SC1216-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39612,
+   "title": "Grey / 1650H x 1500mmW",
+   "options": [
+    "Grey",
+    "1650H x 1500mmW"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44856",
+   "image": "/assets/images/products/2025/02/SC1516-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39613,
+   "title": "Grey / 1650H x 1800mmW",
+   "options": [
+    "Grey",
+    "1650H x 1800mmW"
+   ],
+   "price": 379.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44858",
+   "image": "/assets/images/products/2025/02/SC1816-GR.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39614,
+   "title": "Blue / 1250H x 750mmW",
+   "options": [
+    "Blue",
+    "1250H x 750mmW"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44860",
+   "image": "/assets/images/products/2025/02/SC712-BU.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39615,
+   "title": "Blue / 1250H x 1200mmW",
+   "options": [
+    "Blue",
+    "1250H x 1200mmW"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44862",
+   "image": "/assets/images/products/2025/02/1250H_Rapid_Screen_Light_Blue_ANGLE_SC1812_BU.webp",
+   "available": true
+  },
+  {
+   "id": 39616,
+   "title": "Blue / 1250H x 1500mmW",
+   "options": [
+    "Blue",
+    "1250H x 1500mmW"
+   ],
+   "price": 272.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44864",
+   "image": "/assets/images/products/2025/02/SC1512-BU.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39617,
+   "title": "Blue / 1250H x 1800mmW",
+   "options": [
+    "Blue",
+    "1250H x 1800mmW"
+   ],
+   "price": 306.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44866",
+   "image": "/assets/images/products/2025/02/SC1812-BU.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39618,
+   "title": "Blue / 1650H x 750mmW",
+   "options": [
+    "Blue",
+    "1650H x 750mmW"
+   ],
+   "price": 190.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44868",
+   "image": "/assets/images/products/2025/02/SC716-BU.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39619,
+   "title": "Blue / 1650H x 1200mmW",
+   "options": [
+    "Blue",
+    "1650H x 1200mmW"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44870",
+   "image": "/assets/images/products/2025/02/SC1516-BU.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39620,
+   "title": "Blue / 1650H x 1500mmW",
+   "options": [
+    "Blue",
+    "1650H x 1500mmW"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44872",
+   "image": "/assets/images/products/2025/02/SC1816-BU.1-1000x723-1.webp",
+   "available": true
+  },
+  {
+   "id": 39621,
+   "title": "Blue / 1650H x 1800mmW",
+   "options": [
+    "Blue",
+    "1650H x 1800mmW"
+   ],
+   "price": 379.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44874",
+   "image": "/assets/images/products/2025/02/1650H_Rapid_Screen_Light_Blue_ANGLE_SC1816_BU.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/SC1512-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1512-GR.1-1000x723-1-300.webp",
+   "alt": "SC1512-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC712-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC712-GR.1-1000x723-1-300.webp",
+   "alt": "SC712-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1212-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1212-GR.1-1000x723-1-300.webp",
+   "alt": "SC1212-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1812-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1812-GR.1-1000x723-1-300.webp",
+   "alt": "SC1812-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Screen_1250H_SC1812_GR.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Screen_1250H_SC1812_GR-300.webp",
+   "alt": "Rapid_Screen_1250H_SC1812_GR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC716-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC716-GR.1-1000x723-1-300.webp",
+   "alt": "SC716-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1216-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1216-GR.1-1000x723-1-300.webp",
+   "alt": "SC1216-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1516-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1516-GR.1-1000x723-1-300.webp",
+   "alt": "SC1516-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1816-GR.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1816-GR.1-1000x723-1-300.webp",
+   "alt": "SC1816-GR.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid_screen_1650_high_SC1816_GR.webp",
+   "thumb": "/assets/images/products/2025/02/rapid_screen_1650_high_SC1816_GR-300.webp",
+   "alt": "rapid_screen_1650_high_SC1816_GR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC712-BU.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC712-BU.1-1000x723-1-300.webp",
+   "alt": "SC712-BU.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1250H_Rapid_Screen_Light_Blue_ANGLE_SC1812_BU.webp",
+   "thumb": "/assets/images/products/2025/02/1250H_Rapid_Screen_Light_Blue_ANGLE_SC1812_BU-300x300.png-300.webp",
+   "alt": "1250H_Rapid_Screen_Light_Blue_ANGLE_SC1812_BU.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1512-BU.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1512-BU.1-1000x723-1-300.webp",
+   "alt": "SC1512-BU.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1812-BU.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1812-BU.1-1000x723-1-300.webp",
+   "alt": "SC1812-BU.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC716-BU.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC716-BU.1-1000x723-1-300.webp",
+   "alt": "SC716-BU.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1650H_Rapid_Screen_Light_Blue_ANGLE_SC1816_BU.webp",
+   "thumb": "/assets/images/products/2025/02/1650H_Rapid_Screen_Light_Blue_ANGLE_SC1816_BU-300x300.png-300.webp",
+   "alt": "1650H_Rapid_Screen_Light_Blue_ANGLE_SC1816_BU.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1516-BU.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1516-BU.1-1000x723-1-300.webp",
+   "alt": "SC1516-BU.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SC1816-BU.1-1000x723-1.webp",
+   "thumb": "/assets/images/products/2025/02/SC1816-BU.1-1000x723-1-300.webp",
+   "alt": "SC1816-BU.1-1000×723-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1250H_Rapid_Screen_Light_Blue2_SC1812_BU.webp",
+   "thumb": "/assets/images/products/2025/02/1250H_Rapid_Screen_Light_Blue2_SC1812_BU-300x300.png-300.webp",
+   "alt": "1250H_Rapid_Screen_Light_Blue2_SC1812_BU.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1650H_Rapid_Screen_Light_Blue_SC1816_BU.webp",
+   "thumb": "/assets/images/products/2025/02/1650H_Rapid_Screen_Light_Blue_SC1816_BU-300x300.png-300.webp",
+   "alt": "1650H_Rapid_Screen_Light_Blue_SC1816_BU.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Screen-2-Person-POD-2-1024x783-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Screen-2-Person-POD-2-1024x783-1-300.webp",
+   "alt": "Rapid-Screen-2-Person-POD-2-1024×783-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Divider Screens For Rapid Desk System | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "mobile-tables",
+ "title": "Mobile Tables",
+ "url": "/product-category/tables/mobile-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/mobile-tables.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Mobile Tables - Richmond Office Furniture",
+  "description": "Shop Mobile Tables at Richmond Office Furniture. Browse a wide range of Mobile Tables for all your office needs. Quality, style, and great prices."
+ }
+}

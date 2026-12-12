@@ -1,0 +1,272 @@
+// Product detail template: /product/<handle>/
+// Shopify: templates/product.json -> main-product + related-products sections.
+import { getProduct, getProductIndex, esc, html, priceHtml } from '../lib/data.js';
+import { breadcrumbs } from '../components/breadcrumbs.js';
+import { productCard } from '../components/product-card.js';
+import { icon } from '../components/icons.js';
+import { cart, quote, wishlist } from '../store/cart.js';
+import notFound from './not-found.js';
+
+function toast(msg) {
+  document.querySelector('.toast')?.remove();
+  document.body.insertAdjacentHTML('beforeend', `<div class="toast" role="status">${msg}</div>`);
+  setTimeout(() => document.querySelector('.toast')?.remove(), 3200);
+}
+
+function setMeta(text) {
+  if (!text) return;
+  let el = document.querySelector('meta[name="description"]');
+  if (!el) { el = document.createElement('meta'); el.name = 'description'; document.head.append(el); }
+  el.content = text;
+}
+
+export default async function product(main) {
+  const m = location.pathname.match(/^\/product\/([^/]+)\/$/);
+  const handle = m && m[1];
+  if (!handle) return notFound(main);
+
+  let p;
+  try { p = await getProduct(handle); } catch { return notFound(main); }
+
+  document.title = p.seo?.title || `${p.title} - Richmond Office Furniture`;
+  setMeta(p.seo?.description);
+
+  const images = p.images?.length ? p.images : [{ src: '/assets/images/site/logo.webp', thumb: '/assets/images/site/logo.webp', alt: p.title }];
+  const cats = p.categories || [];
+  const crumbItems = cats.length ? cats.slice(0, 2).map((c) => ({ title: c.title, url: c.url })) : [{ title: 'Shop', url: '/shop/' }];
+  const crumbHtml = `<nav class="breadcrumbs product-breadcrumbs" aria-label="Breadcrumb">${[{ title: 'Home', url: '/' }, ...crumbItems].map((it, i, arr) =>
+    `${i ? '<span class="divider">/</span>' : ''}<a href="${it.url}">${esc(it.title)}</a>`
+  ).join(' ')}</nav>`;
+
+  const defaultPrice = { min: p.price_min, max: p.price_max, cmp: p.compare_at_price, sale: p.on_sale };
+  const inWish = wishlist.items().some((w) => w.handle === p.handle);
+
+  const optionsHtml = p.options?.length ? html`<div class="product-variations">
+    <button type="button" class="variations-clear is-hidden" data-clear-vars>Clear</button>
+    ${p.options.map((opt, idx) => html`<div class="variation-row">
+      <label for="var-opt-${idx}">${esc(opt.name)}</label>
+      <select id="var-opt-${idx}" data-var-select="${idx}">
+        <option value="">Choose an option</option>
+        ${opt.values.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`)}
+      </select>
+    </div>`)}
+  </div>` : '';
+
+  const docsHtml = p.metafields?.assembly_docs?.length
+    ? `<ul class="assembly-docs">${p.metafields.assembly_docs.map((d) => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title || 'Download Document')}</a></li>`).join('')}</ul>`
+    : '<p>No assembly documents are attached to this product.</p>';
+
+  const shareUrl = encodeURIComponent(location.href);
+  const shareTitle = encodeURIComponent(p.title);
+
+  main.innerHTML = html`<section class="section product-page">
+    <div class="container">
+      <div class="product-row">
+        <div class="product-gallery">
+          <div class="product-gallery__main">
+            ${p.on_sale ? '<div class="badge-container"><div class="badge"><span class="badge-inner on-sale">Sale!</span></div></div>' : ''}
+            <img id="product-main-img" src="${images[0].src}" alt="${esc(images[0].alt || p.title)}" fetchpriority="high">
+            <button type="button" class="product-gallery__zoom" data-zoom-img aria-label="Enlarge image">${icon('search')}</button>
+          </div>
+          ${images.length > 1 ? html`<div class="product-gallery__thumbs">
+            ${images.map((im, i) => `<button type="button" class="product-thumb${i === 0 ? ' is-active' : ''}" data-thumb="${i}" aria-label="View image ${i + 1}"><img src="${im.thumb || im.src}" alt="${esc(im.alt || p.title)}" width="120" height="120" loading="lazy"></button>`)}
+          </div>` : ''}
+        </div>
+
+        <div class="product-info">
+          ${crumbHtml}
+          <h1 class="product-info__title">${esc(p.title)}</h1>
+          <div class="is-divider"></div>
+          <div class="product-info__price" data-price>${priceHtml(defaultPrice)}</div>
+          ${p.short_description ? `<div class="product-info__short">${p.short_description}</div>` : ''}
+          ${optionsHtml}
+          <div class="product-actions">
+            <div class="qty-control">
+              <button type="button" class="qty-btn" data-qty-minus aria-label="Decrease quantity">${icon('minus')}</button>
+              <input type="number" id="product-qty" value="1" min="1" step="1" aria-label="Quantity">
+              <button type="button" class="qty-btn" data-qty-plus aria-label="Increase quantity">${icon('plus')}</button>
+            </div>
+            <button type="button" class="button product-add-cart" data-add-cart>Add to cart</button>
+            <button type="button" class="button product-add-quote" data-add-quote>Get a quote</button>
+            <button type="button" class="product-wishlist-btn${inWish ? ' is-active' : ''}" data-toggle-wish aria-label="Add to wishlist" title="Wishlist">${icon('heart')}</button>
+          </div>
+
+          <div class="express-pay-demo" aria-label="Express checkout demo">
+            <div class="express-pay-demo__row">
+              <button type="button" class="express-btn express-btn--apple" data-demo-pay>Apple Pay</button>
+              <button type="button" class="express-btn express-btn--gpay" data-demo-pay>G Pay</button>
+            </div>
+            <button type="button" class="express-btn express-btn--link" data-demo-pay>Pay securely with link</button>
+            <button type="button" class="express-btn express-btn--paypal" data-demo-pay>Pay with PayPal</button>
+          </div>
+
+          <div class="product-meta">
+            ${p.sku ? `<div><span>SKU:</span> <strong data-sku>${esc(p.sku)}</strong></div>` : ''}
+            ${cats.length ? `<div><span>Categories:</span> ${cats.map((c) => `<a href="${c.url}">${esc(c.title)}</a>`).join(', ')}</div>` : ''}
+            ${p.vendor ? `<div><span>Brand:</span> ${p.vendor_handle ? `<a href="/brand/${esc(p.vendor_handle)}/">${esc(p.vendor)}</a>` : esc(p.vendor)}</div>` : ''}
+          </div>
+
+          <div class="product-share" aria-label="Share product">
+            <a href="https://www.facebook.com/sharer.php?u=${shareUrl}" target="_blank" rel="noopener" aria-label="Share on Facebook">${icon('facebook')}</a>
+            <a href="https://twitter.com/share?url=${shareUrl}&text=${shareTitle}" target="_blank" rel="noopener" aria-label="Share on Twitter">${icon('twitter')}</a>
+            <a href="mailto:?subject=${shareTitle}&body=${shareUrl}" aria-label="Email product">${icon('envelope')}</a>
+            <a href="https://pinterest.com/pin/create/button/?url=${shareUrl}" target="_blank" rel="noopener" aria-label="Pin on Pinterest">${icon('pinterest')}</a>
+            <a href="https://www.linkedin.com/shareArticle?mini=true&url=${shareUrl}&title=${shareTitle}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">${icon('linkedin')}</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-tabs">
+        <div class="product-tabs__nav" role="tablist">
+          <button type="button" class="product-tab is-active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+          <button type="button" class="product-tab" role="tab" aria-selected="false" data-tab="docs">Assembly &amp; Document</button>
+          <button type="button" class="product-tab" role="tab" aria-selected="false" data-tab="reviews">Reviews (0)</button>
+        </div>
+        <div class="product-tabs__panels">
+          <div class="product-panel is-active" data-panel="desc">${p.body_html || '<p>No description available.</p>'}</div>
+          <div class="product-panel" data-panel="docs">${docsHtml}</div>
+          <div class="product-panel" data-panel="reviews"><p>There are no reviews yet.</p></div>
+        </div>
+      </div>
+
+      <div class="related-products" id="related-products"></div>
+    </div>
+  </section>`;
+
+  bindProduct(main, p, images, defaultPrice);
+  loadRelated(main.querySelector('#related-products'), p);
+}
+
+function bindProduct(main, p, images, defaultPrice) {
+  const mainImg = main.querySelector('#product-main-img');
+  const thumbs = [...main.querySelectorAll('[data-thumb]')];
+  const setImage = (src, idx = -1) => {
+    if (src) mainImg.src = src;
+    thumbs.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+  };
+  thumbs.forEach((b) => b.addEventListener('click', () => {
+    const i = +b.dataset.thumb;
+    setImage(images[i]?.src, i);
+  }));
+
+  // Lightbox zoom
+  main.querySelector('[data-zoom-img]')?.addEventListener('click', () => {
+    const modal = document.createElement('div');
+    modal.className = 'lightbox';
+    modal.innerHTML = `<button type="button" class="lightbox__close" aria-label="Close">${icon('close')}</button><img src="${mainImg.src}" alt="${esc(p.title)}">`;
+    modal.addEventListener('click', (e) => { if (e.target === modal || e.target.closest('.lightbox__close')) modal.remove(); });
+    document.body.append(modal);
+  });
+
+  // Variations
+  const selects = [...main.querySelectorAll('[data-var-select]')];
+  const clearBtn = main.querySelector('[data-clear-vars]');
+  const priceEl = main.querySelector('[data-price]');
+  const skuEl = main.querySelector('[data-sku]');
+  let activeVariant = null;
+
+  // Auto-select first value if only 1 option? No, WooCommerce starts unselected or matches selected.
+  const updateVariant = () => {
+    const chosen = selects.map((s) => s.value);
+    const anyChosen = chosen.some(Boolean);
+    clearBtn?.classList.toggle('is-hidden', !anyChosen);
+    if (selects.length && chosen.every(Boolean)) {
+      activeVariant = (p.variants || []).find((v) => v.options.every((val, idx) => val === chosen[idx])) || null;
+    } else {
+      activeVariant = null;
+    }
+    if (activeVariant) {
+      priceEl.innerHTML = priceHtml({
+        min: activeVariant.price, max: activeVariant.price,
+        cmp: activeVariant.compare_at_price,
+        sale: !!(activeVariant.compare_at_price && activeVariant.compare_at_price > activeVariant.price),
+      });
+      if (skuEl && activeVariant.sku) skuEl.textContent = activeVariant.sku;
+      if (activeVariant.image) {
+        const idx = images.findIndex((im) => im.src === activeVariant.image);
+        setImage(activeVariant.image, idx);
+      }
+    } else {
+      priceEl.innerHTML = priceHtml(defaultPrice);
+      if (skuEl && p.sku) skuEl.textContent = p.sku;
+    }
+  };
+  selects.forEach((s) => s.addEventListener('change', updateVariant));
+  clearBtn?.addEventListener('click', () => {
+    selects.forEach((s) => { s.value = ''; });
+    updateVariant();
+    setImage(images[0].src, 0);
+  });
+
+  // Quantity
+  const qtyInput = main.querySelector('#product-qty');
+  main.querySelector('[data-qty-minus]').addEventListener('click', () => { qtyInput.value = Math.max(1, (+qtyInput.value || 1) - 1); });
+  main.querySelector('[data-qty-plus]').addEventListener('click', () => { qtyInput.value = (+qtyInput.value || 1) + 1; });
+
+  const buildItem = () => {
+    if (p.options?.length && !activeVariant) {
+      toast('Please select product options before adding.');
+      selects.find((s) => !s.value)?.focus();
+      return null;
+    }
+    return {
+      handle: p.handle,
+      variantId: activeVariant ? activeVariant.id : null,
+      title: p.title,
+      variantTitle: activeVariant ? activeVariant.title : '',
+      price: activeVariant ? activeVariant.price : p.price_min,
+      image: (activeVariant && activeVariant.image) || images[0].thumb || images[0].src,
+      qty: Math.max(1, +qtyInput.value || 1),
+    };
+  };
+
+  main.querySelector('[data-add-cart]').addEventListener('click', () => {
+    const item = buildItem();
+    if (!item) return;
+    cart.add(item);
+    toast(`“${esc(p.title)}” has been added to your cart. <a href="/cart/">View cart</a>`);
+  });
+
+  main.querySelector('[data-add-quote]').addEventListener('click', () => {
+    const item = buildItem();
+    if (!item) return;
+    quote.add(item);
+    toast(`“${esc(p.title)}” added to your quote list. <a href="/request-a-quote/">View quote list</a>`);
+  });
+
+  const wishBtn = main.querySelector('[data-toggle-wish]');
+  wishBtn.addEventListener('click', () => {
+    const existing = wishlist.items().findIndex((w) => w.handle === p.handle);
+    if (existing >= 0) {
+      wishlist.remove(existing);
+      wishBtn.classList.remove('is-active');
+      toast('Removed from wishlist.');
+    } else {
+      wishlist.add({ handle: p.handle, variantId: null, title: p.title, variantTitle: '', price: p.price_min, image: images[0].thumb || images[0].src, qty: 1 });
+      wishBtn.classList.add('is-active');
+      toast(`Added to wishlist. <a href="/wishlist/">View wishlist</a>`);
+    }
+  });
+
+  main.querySelectorAll('[data-demo-pay]').forEach((b) => b.addEventListener('click', () => {
+    toast('Demo only: express checkout is not connected to a payment processor.');
+  }));
+
+  // Tabs
+  const tabs = [...main.querySelectorAll('[data-tab]')];
+  const panels = [...main.querySelectorAll('[data-panel]')];
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    const key = t.dataset.tab;
+    tabs.forEach((x) => { const on = x === t; x.classList.toggle('is-active', on); x.setAttribute('aria-selected', on); });
+    panels.forEach((x) => x.classList.toggle('is-active', x.dataset.panel === key));
+  }));
+}
+
+async function loadRelated(el, p) {
+  if (!el) return;
+  const idx = await getProductIndex();
+  const cols = new Set(p.collections || []);
+  const rel = idx.filter((x) => x.h !== p.handle && x.c.some((c) => cols.has(c))).slice(0, 4);
+  if (!rel.length) return;
+  el.innerHTML = `<h3 class="related-products__heading">Related products</h3><div class="related-products__grid">${rel.map((x) => productCard(x)).join('')}</div>`;
+}

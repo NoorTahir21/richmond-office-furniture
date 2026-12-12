@@ -1,0 +1,19 @@
+// Policy page template: /privacy-policy/, /terms-of-service/, /shipping-policy/, /refund-and-returns-policy/
+// Shopify: templates/page.json -> main-page section.
+import { getPage, esc, html } from '../lib/data.js';
+import notFound from './not-found.js';
+
+export default async function pagePolicy(main) {
+  const handle = location.pathname.replace(/^\/|\/$/g, '');
+  let data;
+  try { data = await getPage(handle); } catch { return notFound(main); }
+
+  document.title = data.seo_title || `${data.title} - Richmond Office Furniture`;
+  const hasH1 = /<h1[\s>]/i.test(data.body_html || '');
+  main.innerHTML = html`<section class="section policy-page">
+    <div class="container policy-container">
+      ${hasH1 ? '' : `<h1 class="policy-title">${esc(data.title)}</h1>`}
+      <div class="entry-content">${data.body_html}</div>
+    </div>
+  </section>`;
+}

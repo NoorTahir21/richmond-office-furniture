@@ -1,0 +1,19 @@
+{
+ "handle": "screen-accessories",
+ "title": "Screen Accessories",
+ "url": "/product-category/accessories/screen-accessories/",
+ "kind": "category",
+ "body_html": "",
+ "count": 8,
+ "image": "/assets/images/products/2026/01/screen-accessories-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Screen Accessories - Richmond Office Furniture",
+  "description": "Shop Screen Accessories at Richmond Office Furniture. Browse a wide range of Screen Accessories for all your office needs. Quality, style, and great prices."
+ }
+}

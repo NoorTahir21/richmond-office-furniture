@@ -1,0 +1,170 @@
+{
+ "id": 39531,
+ "handle": "cork-boards-wall-mounted",
+ "title": "Cork Boards Wall Mounted",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidine corkboard is ideal for all those office notes and reminders. With a pinable composite corkboard surface with a galvanised steel backing and a low density fibreboard core.</p>\n<p>Incorporating concealed fixing points and backed by an 8 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Composite Corkboard</li>\n<li>Aluminium Frame</li>\n<li>Concealed Corner Fixings</li>\n<li>Suitable for Pins or Stickers</li>\n<li>Pins Included</li>\n<li>Low Density Fibreboard Core (LDF)</li>\n<li>Galvanised Steel Backing</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "other",
+  "pinboards"
+ ],
+ "categories": [
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "pinboards",
+   "title": "Pinboards",
+   "url": "/product-category/other/pinboards/"
+  }
+ ],
+ "sku": "ROF00-44781",
+ "price_min": 70.0,
+ "price_max": 303.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200W x 1200H",
+    "1200W X 900H",
+    "1500W x 1200H",
+    "1500W x 900H",
+    "1800W x 1200H",
+    "1800W x 900H",
+    "2400W x 1200H",
+    "900W X 600H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39541,
+   "title": "900W X 600H",
+   "options": [
+    "900W X 600H"
+   ],
+   "price": 70.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44782",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39542,
+   "title": "1200W X 900H",
+   "options": [
+    "1200W X 900H"
+   ],
+   "price": 113.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44784",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39543,
+   "title": "1200W x 1200H",
+   "options": [
+    "1200W x 1200H"
+   ],
+   "price": 150.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44786",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39544,
+   "title": "1500W x 900H",
+   "options": [
+    "1500W x 900H"
+   ],
+   "price": 144.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44788",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39545,
+   "title": "1500W x 1200H",
+   "options": [
+    "1500W x 1200H"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44790",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39546,
+   "title": "1800W x 900H",
+   "options": [
+    "1800W x 900H"
+   ],
+   "price": 150.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44792",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39547,
+   "title": "1800W x 1200H",
+   "options": [
+    "1800W x 1200H"
+   ],
+   "price": 211.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44794",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  },
+  {
+   "id": 39548,
+   "title": "2400W x 1200H",
+   "options": [
+    "2400W x 1200H"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44796",
+   "image": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1.webp",
+   "thumb": "/assets/images/products/2025/02/CorkBoard-2-1000x772-1-300.webp",
+   "alt": "CorkBoard-2-1000×772-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CorkBoard-3-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/CorkBoard-3-1000x664-1-300.webp",
+   "alt": "CorkBoard-3-1000×664-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CorkBoard-4-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/CorkBoard-4-1000x664-1-300.webp",
+   "alt": "CorkBoard-4-1000×664-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cork Boards Wall Mounted | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

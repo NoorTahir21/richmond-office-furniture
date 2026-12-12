@@ -1,0 +1,377 @@
+{
+ "id": 39812,
+ "handle": "rapid-span-desk",
+ "title": "Rapid Span Desk",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Rapid Span is a versatile desk system, allowing choice of top size and colour, leg system and matching storage and tables.</p>\n<p>Use as a stand alone desk or create a workstation layout to suit your requirements.</p>\n<p>The desk range can be used as a stand alone desk or in workstation runs, with an E1 top with cable tidy, perforated metal modesty and adjustable feet.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>One Piece Top with Cable Entry Holes for cable management</li>\n<li>E1 Enviroboard</li>\n<li>Metal Powdercoated Leg</li>\n<li>Cable Tidy in Leg</li>\n<li>Adjustable Feet</li>\n<li>Perforated Metal Modesty Panel</li>\n</ul>\n<div>\n<div>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_rapid_span_desk_assembly_instructions_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-desk/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "office-desks",
+  "straight-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  }
+ ],
+ "sku": "ROF00-45081",
+ "price_min": 251.0,
+ "price_max": 285.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200X700D",
+    "1500X700D",
+    "1800X700D"
+   ]
+  },
+  {
+   "name": "Frame",
+   "values": [
+    "Black",
+    "Silver",
+    "White"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39827,
+   "title": "1200X700D / White / White",
+   "options": [
+    "1200X700D",
+    "White",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45082",
+   "image": "/assets/images/products/2025/02/RSD-e1493186898933-1024x700-1.webp",
+   "available": true
+  },
+  {
+   "id": 39828,
+   "title": "1200X700D / White / Beech",
+   "options": [
+    "1200X700D",
+    "White",
+    "Beech"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45084",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_white_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39829,
+   "title": "1200X700D / Black / White",
+   "options": [
+    "1200X700D",
+    "Black",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45086",
+   "image": "/assets/images/products/2025/02/RSD187_BW.webp",
+   "available": true
+  },
+  {
+   "id": 39830,
+   "title": "1200X700D / Black / Beech",
+   "options": [
+    "1200X700D",
+    "Black",
+    "Beech"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45088",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_black_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39831,
+   "title": "1200X700D / Silver / White",
+   "options": [
+    "1200X700D",
+    "Silver",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45090",
+   "image": "/assets/images/products/2025/02/Desk_RSD187_W.webp",
+   "available": true
+  },
+  {
+   "id": 39832,
+   "title": "1200X700D / Silver / Beech",
+   "options": [
+    "1200X700D",
+    "Silver",
+    "Beech"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45092",
+   "image": "/assets/images/products/2025/02/RSD127-B-SF.webp",
+   "available": true
+  },
+  {
+   "id": 39833,
+   "title": "1500X700D / White / White",
+   "options": [
+    "1500X700D",
+    "White",
+    "White"
+   ],
+   "price": 264.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45094",
+   "image": "/assets/images/products/2025/02/RSD-e1493186898933-1024x700-1.webp",
+   "available": true
+  },
+  {
+   "id": 39834,
+   "title": "1500X700D / White / Beech",
+   "options": [
+    "1500X700D",
+    "White",
+    "Beech"
+   ],
+   "price": 264.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45096",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_white_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39835,
+   "title": "1500X700D / Black / White",
+   "options": [
+    "1500X700D",
+    "Black",
+    "White"
+   ],
+   "price": 264.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45098",
+   "image": "/assets/images/products/2025/02/RSD187_BW.webp",
+   "available": true
+  },
+  {
+   "id": 39836,
+   "title": "1500X700D / Black / Beech",
+   "options": [
+    "1500X700D",
+    "Black",
+    "Beech"
+   ],
+   "price": 264.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45100",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_black_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39837,
+   "title": "1500X700D / Silver / White",
+   "options": [
+    "1500X700D",
+    "Silver",
+    "White"
+   ],
+   "price": 264.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45102",
+   "image": "/assets/images/products/2025/02/Desk_RSD187_W.webp",
+   "available": true
+  },
+  {
+   "id": 39838,
+   "title": "1500X700D / Silver / Beech",
+   "options": [
+    "1500X700D",
+    "Silver",
+    "Beech"
+   ],
+   "price": 264.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45104",
+   "image": "/assets/images/products/2025/02/RSD127-B-SF.webp",
+   "available": true
+  },
+  {
+   "id": 39839,
+   "title": "1800X700D / White / Beech",
+   "options": [
+    "1800X700D",
+    "White",
+    "Beech"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45106",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_white_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39840,
+   "title": "1800X700D / Black / White",
+   "options": [
+    "1800X700D",
+    "Black",
+    "White"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45108",
+   "image": "/assets/images/products/2025/02/RSD187_BW.webp",
+   "available": true
+  },
+  {
+   "id": 39841,
+   "title": "1800X700D / Black / Beech",
+   "options": [
+    "1800X700D",
+    "Black",
+    "Beech"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45110",
+   "image": "/assets/images/products/2025/02/Rapid_span_desk_black_frame.webp",
+   "available": true
+  },
+  {
+   "id": 39842,
+   "title": "1800X700D / Silver / White",
+   "options": [
+    "1800X700D",
+    "Silver",
+    "White"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45112",
+   "image": "/assets/images/products/2025/02/Desk_RSD187_W.webp",
+   "available": true
+  },
+  {
+   "id": 39843,
+   "title": "1800X700D / Silver / Beech",
+   "options": [
+    "1800X700D",
+    "Silver",
+    "Beech"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45114",
+   "image": "/assets/images/products/2025/02/RSD127-B-SF.webp",
+   "available": true
+  },
+  {
+   "id": 39844,
+   "title": "1800X700D / White / White",
+   "options": [
+    "1800X700D",
+    "White",
+    "White"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45116",
+   "image": "/assets/images/products/2025/02/RSD-e1493186898933-1024x700-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RSD-e1493186898933-1024x700-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSD-e1493186898933-1024x700-1-300.webp",
+   "alt": "RSD-e1493186898933-1024×700-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD187_BW.webp",
+   "thumb": "/assets/images/products/2025/02/RSD187_BW-300.webp",
+   "alt": "RSD187_BW.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Desk_RSD187_W.webp",
+   "thumb": "/assets/images/products/2025/02/Desk_RSD187_W-300.webp",
+   "alt": "Desk_RSD187_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1877M_SW_7.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1877M_SW_7-300.webp",
+   "alt": "RSD1877M_SW_7.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1877M_SW_2.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1877M_SW_2-300.webp",
+   "alt": "RSD1877M_SW_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD1877M_SW_6.webp",
+   "thumb": "/assets/images/products/2025/02/RSD1877M_SW_6-300.webp",
+   "alt": "RSD1877M_SW_6.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD157_BW.webp",
+   "thumb": "/assets/images/products/2025/02/RSD157_BW-300.webp",
+   "alt": "RSD157_BW.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSD127-B-SF.webp",
+   "thumb": "/assets/images/products/2025/02/RSD127-B-SF-300.webp",
+   "alt": "RSD127-B-SF.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_span_desk_black_frame.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_span_desk_black_frame-300.webp",
+   "alt": "Rapid_span_desk_black_frame.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_span_desk_white_frame.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_span_desk_white_frame-300.webp",
+   "alt": "Rapid_span_desk_white_frame.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rapid Span Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

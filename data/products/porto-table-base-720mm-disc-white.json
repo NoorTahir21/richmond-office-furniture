@@ -1,0 +1,121 @@
+{
+ "id": 38274,
+ "handle": "porto-table-base-720mm-disc-white",
+ "title": "Porto Table Base 720mm Disc White",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Porto table base 720mm Disc White finished in matt white is part of the Porto range of table bases designed for commercial venues, add any top to complete.</p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: White matt</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 720 mm</p>\n<p>Height: 700 mm &amp; 730 mm</p>\n<p>Depth: 720 mm</p>\n<p>Weight: 30 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Steel spider 800 x 800 x 20mm</p>\n<p>Column D102mm</p>\n<p>Adjustable foot glides to 6mm</p>\n<p>Suggested top dimensions &#8211; up to D1200mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43641",
+ "price_min": 196.0,
+ "price_max": 196.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "700mmH",
+    "730mmH"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38310,
+   "title": "700mmH",
+   "options": [
+    "700mmH"
+   ],
+   "price": 196.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43642",
+   "image": "/assets/images/products/2025/02/BTPODI72WH-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38311,
+   "title": "730mmH",
+   "options": [
+    "730mmH"
+   ],
+   "price": 196.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43644",
+   "image": "/assets/images/products/2025/02/BTPODI72WH-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38312,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43646",
+   "image": "/assets/images/products/2025/02/BTPODI72WH02.webp",
+   "available": true
+  },
+  {
+   "id": 38313,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43648",
+   "image": "/assets/images/products/2025/02/BTPODI72WH01.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BTPODI72WH-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/BTPODI72WH-scaled-300.webp",
+   "alt": "BTPODI72WH.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTPODI72WH03.webp",
+   "thumb": "/assets/images/products/2025/02/BTPODI72WH03-300.webp",
+   "alt": "BTPODI72WH03.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTPODI72WH02.webp",
+   "thumb": "/assets/images/products/2025/02/BTPODI72WH02-300.webp",
+   "alt": "BTPODI72WH02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTPODI72WH01.webp",
+   "thumb": "/assets/images/products/2025/02/BTPODI72WH01-300.webp",
+   "alt": "BTPODI72WH01.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Porto Table Base 720mm Disc White | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

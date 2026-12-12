@@ -1,0 +1,134 @@
+{
+ "id": 68742,
+ "handle": "phoenix-stool-padded-seat-back",
+ "title": "Phoenix Stool Padded Seat & Back",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">The Phoenix stool padded seat &amp; back are modern in design and packed with comfort. They are made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak. Both the chair and stool are recommended for indoor use and are not stackable.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: American oak</p>\n<p>Colours: Natural, Light oak, Light Walnut, Black</p>\n<p>Seat &amp; Back Pad Colour: Black Vinyl</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 1130 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 770 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 9.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Commercial grade vinyl rub tested 100,000</p>\n<p>Alum. footrail protector</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-42135",
+ "price_min": 399.0,
+ "price_max": 399.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77521,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 399.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42135",
+   "image": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 77519,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 399.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42135",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-oak-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 77520,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 399.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42135",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-walnut-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 77518,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 399.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42135",
+   "image": "/assets/images/products/2025/02/phoenix-stool-black-frame-black-vinyl-seat-back-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-2-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-3-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-4-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-back-5-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat & back"
+  }
+ ],
+ "dimensions": "520 × 1130 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Phoenix Stool Padded Seat & Back | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": 58517,
+ "handle": "em300-mesh-drafting-chair",
+ "title": "EM300 Mesh Drafting Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Ever popular fully ergonomic mesh back Drafting chair.</p>\n<p>With good size mesh back, moulded foam seat available in fabric or PU for easy cleaning. Adjustable arms an optional extra.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Fully ergonomic</li>\n<li>Mesh back</li>\n<li>Injection moulded foam</li>\n<li>Fabric or Pu seat</li>\n<li>3 Lever chair</li>\n</ul>\n<div>\n<div></div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "office-furniture"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "office-furniture",
+   "title": "Office Furniture",
+   "url": "/product-category/office-furniture/"
+  }
+ ],
+ "sku": "ROF00-28995",
+ "price_min": 279.0,
+ "price_max": 355.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Seat Cover Options",
+   "values": [
+    "Black Fabric",
+    "Black Vinyl"
+   ]
+  },
+  {
+   "name": "Options",
+   "values": [
+    "No Adjustable Arms",
+    "With Adjustable Arms"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74583,
+   "title": "Black Fabric / No Adjustable Arms / No Send in Box",
+   "options": [
+    "Black Fabric",
+    "No Adjustable Arms",
+    "No Send in Box"
+   ],
+   "price": 279.0,
+   "compare_at_price": 290.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/0873bfa878a8f17504dc38aed9234264.webp",
+   "available": true
+  },
+  {
+   "id": 74584,
+   "title": "Black Fabric / No Adjustable Arms / Yes Pre Assemble",
+   "options": [
+    "Black Fabric",
+    "No Adjustable Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 299.0,
+   "compare_at_price": 310.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/0873bfa878a8f17504dc38aed9234264.webp",
+   "available": true
+  },
+  {
+   "id": 74585,
+   "title": "Black Fabric / With Adjustable Arms / No Send in Box",
+   "options": [
+    "Black Fabric",
+    "With Adjustable Arms",
+    "No Send in Box"
+   ],
+   "price": 335.0,
+   "compare_at_price": 347.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/a6fb1b7f7fa6c5c42c9991209b43e562.webp",
+   "available": true
+  },
+  {
+   "id": 74586,
+   "title": "Black Fabric / With Adjustable Arms / Yes Pre Assemble",
+   "options": [
+    "Black Fabric",
+    "With Adjustable Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 355.0,
+   "compare_at_price": 367.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/a6fb1b7f7fa6c5c42c9991209b43e562.webp",
+   "available": true
+  },
+  {
+   "id": 74587,
+   "title": "Black Vinyl / No Adjustable Arms / No Send in Box",
+   "options": [
+    "Black Vinyl",
+    "No Adjustable Arms",
+    "No Send in Box"
+   ],
+   "price": 279.0,
+   "compare_at_price": 290.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/0873bfa878a8f17504dc38aed9234264.webp",
+   "available": true
+  },
+  {
+   "id": 74588,
+   "title": "Black Vinyl / No Adjustable Arms / Yes Pre Assemble",
+   "options": [
+    "Black Vinyl",
+    "No Adjustable Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 299.0,
+   "compare_at_price": 310.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/0873bfa878a8f17504dc38aed9234264.webp",
+   "available": true
+  },
+  {
+   "id": 74589,
+   "title": "Black Vinyl / With Adjustable Arms / No Send in Box",
+   "options": [
+    "Black Vinyl",
+    "With Adjustable Arms",
+    "No Send in Box"
+   ],
+   "price": 335.0,
+   "compare_at_price": 347.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/a6fb1b7f7fa6c5c42c9991209b43e562.webp",
+   "available": true
+  },
+  {
+   "id": 74590,
+   "title": "Black Vinyl / With Adjustable Arms / Yes Pre Assemble",
+   "options": [
+    "Black Vinyl",
+    "With Adjustable Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 355.0,
+   "compare_at_price": 367.0,
+   "sku": "ROF00-28995",
+   "image": "/assets/images/products/2025/07/a6fb1b7f7fa6c5c42c9991209b43e562.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/66a9677bf99251e0fd3f3cc31b3b3ac2.webp",
+   "thumb": "/assets/images/products/2025/07/66a9677bf99251e0fd3f3cc31b3b3ac2-300.webp",
+   "alt": "66a9677bf99251e0fd3f3cc31b3b3ac2"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mc_images_adj_arms.webp",
+   "thumb": "/assets/images/products/2025/07/mc_images_adj_arms-300.webp",
+   "alt": "mc images adj arms"
+  },
+  {
+   "src": "/assets/images/products/2025/07/a6fb1b7f7fa6c5c42c9991209b43e562.webp",
+   "thumb": "/assets/images/products/2025/07/a6fb1b7f7fa6c5c42c9991209b43e562-300.webp",
+   "alt": "a6fb1b7f7fa6c5c42c9991209b43e562"
+  },
+  {
+   "src": "/assets/images/products/2025/07/0873bfa878a8f17504dc38aed9234264.webp",
+   "thumb": "/assets/images/products/2025/07/0873bfa878a8f17504dc38aed9234264-300.webp",
+   "alt": "0873bfa878a8f17504dc38aed9234264"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Fully Ergonomic Mesh Drafting Chair – 5 Year Warranty",
+  "description": "The EM300 Mesh Drafting Chair is $290.00–$367.00. Fully ergonomic, 3-lever design with optional PU seat. Backed by a 5-year warranty. Fast delivery. In stock."
+ }
+}

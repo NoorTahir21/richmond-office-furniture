@@ -1,0 +1,123 @@
+{
+ "id": 37215,
+ "handle": "london-stool",
+ "title": "London Stool",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 350 mm</p>\n<p>Height: 780 mm</p>\n<p>Depth: 350 mm</p>\n<p>Seat Height: 780 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Moulded foam seat 80mm</p>\n<p>Commercial grade vinyl rub tested 100,000</p>\n<p>Steel tube 25 x 25mm</p>\n<p>Tube gauge 1.5mm</p>\n<div class=\"stk-techsheet\"></div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-42619",
+ "price_min": 145.0,
+ "price_max": 145.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Blue",
+    "Charcoal",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37227,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42620",
+   "image": "/assets/images/products/2025/02/KSTLOBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37228,
+   "title": "Charcoal",
+   "options": [
+    "Charcoal"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42622",
+   "image": "/assets/images/products/2025/02/KSTLOCC-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37229,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42624",
+   "image": "/assets/images/products/2025/02/KSTLOWH-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37230,
+   "title": "Blue",
+   "options": [
+    "Blue"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42626",
+   "image": "/assets/images/products/2025/02/KSTLOBL-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KSTLOBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSTLOBK-scaled-300.webp",
+   "alt": "KSTLOBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSTLOBL-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSTLOBL-scaled-300.webp",
+   "alt": "KSTLOBL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSTLOCC-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSTLOCC-scaled-300.webp",
+   "alt": "KSTLOCC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSTLOWH-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSTLOWH-scaled-300.webp",
+   "alt": "KSTLOWH.jpg"
+  }
+ ],
+ "dimensions": "350 × 780 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop London Stool | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": 81230,
+ "handle": "durafurn-atlanta-armchair-large-ply-backrest",
+ "title": "Durafurn Atlanta Armchair – large Ply Backrest",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Atlanta Armchair with Ply Backrest features a durable wood grain aluminium frame, offering stylish and comfortable seating for indoor commercial spaces. Built with a SWL of 150kg, stackable design, and 12-year warranty, this chair is a space-efficient solution for busy environments.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWood Grain Alumnium Frame<br>\n2mm material thickness<br>\n12 Year Warranty<br>\nSWL: 150kg<br>\nSuitable for indoor commercial application<br>\nDimensions: 845mm H x 580mm W x 560mm D &#8211; SH 475mm &#8211; Arm H 660<br>\nStackable to 5 high<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "stacking-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 346.0,
+ "price_max": 346.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Oak",
+    "Wenge"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Taupe Vinyl",
+    "Black Vinyl",
+    "Navy Vinyl",
+    "Grey Fabric",
+    "Dark Grey Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81243,
+   "title": "Oak / Taupe Vinyl",
+   "options": [
+    "Oak",
+    "Taupe Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13030-228",
+   "image": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 81244,
+   "title": "Oak / Black Vinyl",
+   "options": [
+    "Oak",
+    "Black Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13030-116",
+   "image": "/assets/images/products/2026/02/oak-black-vinyl-8-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81245,
+   "title": "Oak / Navy Vinyl",
+   "options": [
+    "Oak",
+    "Navy Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13030-536",
+   "image": "/assets/images/products/2026/02/oak-navy-vinyl-8.webp",
+   "available": true
+  },
+  {
+   "id": 81246,
+   "title": "Oak / Grey Fabric",
+   "options": [
+    "Oak",
+    "Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13030-164",
+   "image": "/assets/images/products/2026/02/oak-grey-fabric-8.webp",
+   "available": true
+  },
+  {
+   "id": 81247,
+   "title": "Oak / Dark Grey Fabric",
+   "options": [
+    "Oak",
+    "Dark Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13030-158",
+   "image": "/assets/images/products/2026/02/oak-dark-grey-fabric-9.webp",
+   "available": true
+  },
+  {
+   "id": 81248,
+   "title": "Wenge / Taupe Vinyl",
+   "options": [
+    "Wenge",
+    "Taupe Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13031-228",
+   "image": "/assets/images/products/2026/02/wenge-taupe-vinyl-10.webp",
+   "available": true
+  },
+  {
+   "id": 81249,
+   "title": "Wenge / Black Vinyl",
+   "options": [
+    "Wenge",
+    "Black Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13031-116",
+   "image": "/assets/images/products/2026/02/wenge-black-vinyl-9.webp",
+   "available": true
+  },
+  {
+   "id": 81250,
+   "title": "Wenge / Navy Vinyl",
+   "options": [
+    "Wenge",
+    "Navy Vinyl"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13031-536",
+   "image": "/assets/images/products/2026/02/wenge-navy-vinyl-9.webp",
+   "available": true
+  },
+  {
+   "id": 81251,
+   "title": "Wenge / Grey Fabric",
+   "options": [
+    "Wenge",
+    "Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13031-164",
+   "image": "/assets/images/products/2026/02/wenge-grey-fabric-10-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81252,
+   "title": "Wenge / Dark Grey Fabric",
+   "options": [
+    "Wenge",
+    "Dark Grey Fabric"
+   ],
+   "price": 346.0,
+   "compare_at_price": null,
+   "sku": "FL-162-13031-158",
+   "image": "/assets/images/products/2026/02/wenge-dark-grey-fabric-9.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-6-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-7-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-9-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-10-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-atlanta-armchair-–-large-ply-backrest-11-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Atlanta Armchair - Hospitality Furniture Melbourne",
+  "description": "The Durafurn Atlanta Armchair large Ply Backrest features a durable wood grain aluminium frame, this chair is perfect for busy commercial environments."
+ }
+}

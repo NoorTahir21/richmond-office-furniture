@@ -1,0 +1,272 @@
+{
+ "id": 65772,
+ "handle": "albury-chair-light-oak-metal-leg",
+ "title": "Albury Chair Light Oak Metal Leg",
+ "type": "variable",
+ "body_html": "<div class=\"stk-desc-cont\">\n<div class=\"stk-desc\">\n<p class=\"pdethd\"><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Light oak veneer</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Weight: 9.6 kg</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p>Warwick gravity heavy commercial fabric</p>\n<p>93% polyester 5% cotton 2% nylon</p>\n<p>Martindale rub test : (ISO 12947-2, 12kpa) 72,000 cycles</p>\n<p>Fiaa care label #3</p>\n<p>Fire rated &#8211; Tested for AS1530.3</p>\n<p>High density foam seat</p>\n<p>Taper legs top D50mm, bottom D25mm</p>\n<p>Reinforced welds top cross bars</p>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-38317",
+ "price_min": 273.0,
+ "price_max": 292.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65809,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38318",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-denim.webp",
+   "available": true
+  },
+  {
+   "id": 65810,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38320",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 65811,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38322",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 65812,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38324",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 65813,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38326",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-eastwood-slate.webp",
+   "available": true
+  },
+  {
+   "id": 65816,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38332",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-eastwood-tan.webp",
+   "available": true
+  },
+  {
+   "id": 65817,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38334",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 65818,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38336",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 65819,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 273.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38338",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-blue-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 65821,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38342",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 65823,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38346",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 77915,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38317",
+   "image": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-steel-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-blue-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-blue-vinyl-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-charcoal-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-charcoal-vinyl-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-eastwood-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-eastwood-slate-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-eastwood-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-eastwood-tan-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-tan-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-pelle-navy-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-steel-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-black-vinyl-300.webp",
+   "alt": "albury chair light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-denim.webp",
+   "thumb": "/assets/images/products/2025/02/albury-chair-light-oak-frame-gravity-denim-300.webp",
+   "alt": "albury chair light oak metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Chair Light Oak Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

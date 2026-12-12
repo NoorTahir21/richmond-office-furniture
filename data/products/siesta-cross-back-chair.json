@@ -1,0 +1,141 @@
+{
+ "id": 61529,
+ "handle": "siesta-cross-back-chair",
+ "title": "Siesta Cross Back Chair",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Siesta Cross Back chair is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor use only.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Stackable: 4 to 6 high</li>\n<li data-mce-fragment=\"1\">Suitable for indoor use only</li>\n<li data-mce-fragment=\"1\">Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li data-mce-fragment=\"1\">Dimensions: W510 x D510 x H870 Seat Height 440</li>\n<li data-mce-fragment=\"1\">Unit Weight: 3.6kg</li>\n<li data-mce-fragment=\"1\">SWL: 150Kg</li>\n<li data-mce-fragment=\"1\">Supplied assembled</li>\n<li data-mce-fragment=\"1\">Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-33943",
+ "price_min": 168.0,
+ "price_max": 168.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61559,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33944",
+   "image": "/assets/images/products/2025/02/Cafe_Polypropylene_Cross_Chair_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61560,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33946",
+   "image": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-darkgrey-front-side-3.webp",
+   "available": true
+  },
+  {
+   "id": 61561,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33948",
+   "image": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-olive-green-front-side-1-1.webp",
+   "available": true
+  },
+  {
+   "id": 61562,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33950",
+   "image": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-taupe-front-side-1-1.webp",
+   "available": true
+  },
+  {
+   "id": 61563,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 168.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33952",
+   "image": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-white-front-side-1-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Cafe_Polypropylene_Cross_Chair_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/Cafe_Polypropylene_Cross_Chair_black_front_side-300.webp",
+   "alt": "Cafe_Polypropylene_Cross_Chair_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-darkgrey-front-side-3.webp",
+   "thumb": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-darkgrey-front-side-3-300.webp",
+   "alt": "cafe-polypropylene-cross-chair-darkgrey-front-side-3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-olive-green-front-side-1-1.webp",
+   "thumb": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-olive-green-front-side-1-1-300.webp",
+   "alt": "cafe-polypropylene-cross-chair-olive-green-front-side-1-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-taupe-front-side-1-1.webp",
+   "thumb": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-taupe-front-side-1-1-300.webp",
+   "alt": "cafe-polypropylene-cross-chair-taupe-front-side-1-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-white-front-side-1-1.webp",
+   "thumb": "/assets/images/products/2025/02/cafe-polypropylene-cross-chair-white-front-side-1-1-300.webp",
+   "alt": "cafe-polypropylene-cross-chair-white-front-side-1-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Cross Back Chair - Hospitality Furniture Melbourne",
+  "description": "Siesta Cross Back Chair is produced with a single injection of polypropylene reinforced with glass fibre. Perfect for indoor & outdoor use."
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": 61384,
+ "handle": "texas-stool-timber",
+ "title": "Texas Stool Timber",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild Steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 1130 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 770 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 8.75 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Natural, Light Oak, Light Walnut, Black timber colour THU-20</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Tube 20mm dia x 1.8mm gauge</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-33789",
+ "price_min": 257.0,
+ "price_max": 257.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Veneer",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61397,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33790",
+   "image": "/assets/images/products/2025/02/texas-stool-timber-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61398,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33792",
+   "image": "/assets/images/products/2025/02/TexasstoolLightoaktimber.webp",
+   "available": true
+  },
+  {
+   "id": 61399,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33794",
+   "image": "/assets/images/products/2025/02/TexasStoolLightWalnuttimber.webp",
+   "available": true
+  },
+  {
+   "id": 61400,
+   "title": "Black Veneer",
+   "options": [
+    "Black Veneer"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33796",
+   "image": "/assets/images/products/2025/02/TexasStoolBlackveneer.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-300x300.png-300.webp",
+   "alt": "texas stool timber"
+  },
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-6-300x300.png-300.webp",
+   "alt": "texas stool timber"
+  },
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-7-300x300.png-300.webp",
+   "alt": "texas stool timber"
+  },
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-8-300x300.png-300.webp",
+   "alt": "texas stool timber"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Texas Stool Timber | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

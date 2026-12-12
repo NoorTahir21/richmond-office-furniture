@@ -1,0 +1,159 @@
+{
+ "id": 32280,
+ "handle": "cascade-mesh-chair",
+ "title": "Cascade Mesh Chair",
+ "type": "variable",
+ "body_html": "<p>Experience ultimate comfort and style with the Cascade Operator Chair.</p>\n<p>Combining modern design with ergonomic excellence, this superior office chair features a breathable mesh back and high-density foam seat for all-day comfort at the desk. Its advanced synchro mechanism gas lift and adjustable settings, including lumbar support and adjustable armrests, ensure a perfect fit tailored to your needs. Ideal for long hours of use, the Cascade Mesh Chair offers exceptional support and durability, backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>Cascade Medium Back Mesh Chair ? Black</p>\n<p>Synchro Mechanism Gas Lift</p>\n<p>Back Rest and Seat Pan Tilt</p>\n<p>Black Mesh Back Rest and Black Upholstered Seat Pan</p>\n<p>Adjustable Lumbar Support</p>\n<p>Includes Removable Adjustable Arms</p>\n<p>Back Height: 535mm</p>\n<p>Back Width: 380mm</p>\n<p>Seat Width: 510mm</p>\n<p>Seat Depth: 520mm</p>\n<p>Seat Height: 500mm ? 600mm</p>\n<p>Overall Height: 1015mm- 1115mm</p>\n<p>Overall Width: 625mm</p>\n<p>Overall Depth: 625mm</p>\n<p>5 Year Warranty</p>\n<div class=\"elementor-element elementor-element-01355ba elementor-widget__width-inherit elementor-widget elementor-widget-button\" data-element_type=\"widget\" data-id=\"01355ba\" data-widget_type=\"button.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-button-wrapper\"><a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://rapidline.com.au/product/cascade-mesh-chair/?print-products=pdf\" rel=\"noopener\" target=\"_blank\"><span class=\"elementor-button-content-wrapper\"><span class=\"elementor-button-text\">Spec Sheet</span></span></a></div>\n</div>\n</div>\n<div class=\"elementor-element elementor-element-7339952 elementor-widget__width-inherit dc-has-condition dc-condition-not_empty elementor-widget elementor-widget-button\" data-element_type=\"widget\" data-id=\"7339952\" data-widget_type=\"button.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-button-wrapper\"><a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://rapidline.com.au/bitnami/wordpress/wp-content/uploads/assem_inst_cascade_mb_bk.pdf\" rel=\"noopener\" target=\"_blank\"><span class=\"elementor-button-content-wrapper\"><span class=\"elementor-button-text\">Assembly Instructions</span></span></a></div>\n</div>\n</div>\n<div class=\"elementor-element elementor-element-ad3b4f2 elementor-widget__width-inherit dc-has-condition dc-condition-not_empty elementor-widget elementor-widget-button\" data-element_type=\"widget\" data-id=\"ad3b4f2\" data-widget_type=\"button.default\" id=\"line\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-button-wrapper\"><a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://rapidline.com.au/bitnami/wordpress/wp-content/uploads/line_draw_cascade_mb_bk.jpg\" rel=\"noopener\" target=\"_blank\"><span class=\"elementor-button-content-wrapper\"><span class=\"elementor-button-text\">Line Drawing</span></span></a></div>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-1001",
+ "price_min": 257.0,
+ "price_max": 277.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32283,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 257.0,
+   "compare_at_price": 268.0,
+   "sku": "ROF00-1002",
+   "image": "/assets/images/products/2025/02/cascade-mesh-chair-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32284,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 277.0,
+   "compare_at_price": 288.0,
+   "sku": "ROF00-1004",
+   "image": "/assets/images/products/2025/02/cascade-mesh-chair-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-1-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-1-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-2-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-3-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-4-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-5-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-6-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-7-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-8-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-9-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-10-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-11-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-12-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cascade-mesh-chair-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/cascade-mesh-chair-13-300x300.png-300.webp",
+   "alt": "cascade mesh chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Cascade Mesh Chair - Office Chairs Melbourne",
+  "description": "The Cascade Operator Chair combines modern design with ergonomic excellence, featuring a breathable mesh back and high-density foam seat."
+ }
+}

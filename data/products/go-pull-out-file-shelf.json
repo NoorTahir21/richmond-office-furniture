@@ -1,0 +1,102 @@
+{
+ "id": 39031,
+ "handle": "go-pull-out-file-shelf",
+ "title": "GO Pull Out File Shelf",
+ "type": "variable",
+ "body_html": "<div>\n<p><strong>Product Features</strong></p>\n</div>\n<div>\n<p>The Go Tambour door cupboard needs no space to open doors, saving valuable floor space and can fit easily into a workstation layout with a range of heights and 2 widths to choose from.</p>\n<p>A range of accessories allows a full range of filing solutions. Fully riveted construction backed by a 10 year warranty.</p>\n<p>The pull out shelf allows you to sort files at the Tambour unit.</p>\n<p><a href=\"https://rapidline.com.au/product/go-tambour-pull-out-file-shelf/?print-products=pdf\" title=\"GO Tambour Pull Out File Shelf\">Download Brochure</a></p>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "storage",
+  "storage-accessories",
+  "tambour-cabinets"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-accessories",
+   "title": "Storage Accessories",
+   "url": "/product-category/accessories/storage-accessories/"
+  },
+  {
+   "handle": "tambour-cabinets",
+   "title": "Tambour Cabinets",
+   "url": "/product-category/storage/tambour-cabinets/"
+  }
+ ],
+ "sku": "ROF00-44293",
+ "price_min": 171.0,
+ "price_max": 191.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mmW",
+    "900mmW"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39035,
+   "title": "900mmW / White",
+   "options": [
+    "900mmW",
+    "White"
+   ],
+   "price": 171.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44294",
+   "image": "/assets/images/products/2025/02/Tambour-Door-Accessories-1-e1492060533132-1000x609-1.webp",
+   "available": true
+  },
+  {
+   "id": 39036,
+   "title": "1200mmW / White",
+   "options": [
+    "1200mmW",
+    "White"
+   ],
+   "price": 191.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44296",
+   "image": "/assets/images/products/2025/02/Tambour-Door-Accessories-1-e1492060533132-1000x609-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Tambour-Door-Accessories-1-e1492060533132-1000x609-1.webp",
+   "thumb": "/assets/images/products/2025/02/Tambour-Door-Accessories-1-e1492060533132-1000x609-1-300.webp",
+   "alt": "Tambour-Door-Accessories-1-e1492060533132-1000×609-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Pull Out File Shelf | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

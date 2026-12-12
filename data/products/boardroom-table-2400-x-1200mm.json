@@ -1,0 +1,146 @@
+{
+ "id": 40044,
+ "handle": "boardroom-table-2400-x-1200mm",
+ "title": "Boardroom Table 2400 x 1200mm",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapid Worker boardroom table feature a robust ironstone base and a 25mm thick melamine top.<br>\nAvailable in a two piece for a 3200mm length top or one piece 2400mm length top.</p>\n<p>5 year warranty.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Boardroom Meeting Table</li>\n<li>25mm Top</li>\n<li>18mm Sides</li>\n<li>Rectangle Top</li>\n<li>Ironstone Base</li>\n<li>Durable construction</li>\n<li>E1 rated melamine board</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-meeting-boardroom-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "boardroom-tables",
+  "meeting-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "boardroom-tables",
+   "title": "Boardroom Tables",
+   "url": "/product-category/tables/boardroom-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-45367",
+ "price_min": 423.0,
+ "price_max": 423.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 40076,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45368",
+   "image": "/assets/images/products/2025/02/cbt2412-nw_i-1-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 40077,
+   "title": "Beech",
+   "options": [
+    "Beech"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45370",
+   "image": "/assets/images/products/2025/02/c_ib_it2412-b_i-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 40078,
+   "title": "Natural Oak",
+   "options": [
+    "Natural Oak"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45372",
+   "image": "/assets/images/products/2025/02/cbt2412-no_i-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-no_i-1.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-no_i-1-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-nw_i-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-nw_i-1-scaled-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-no_i-1.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-no_i-1-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/c_ib_it2412-b_i-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/c_ib_it2412-b_i-2-scaled-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/c_ib_it2412-b_i-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/c_ib_it2412-b_i-scaled-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-nw_i-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-nw_i-2-scaled-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-no_i-5.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-no_i-5-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-no_i-4.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-no_i-4-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-no_i-3.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-no_i-3-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/cbt2412-no_i-2.webp",
+   "thumb": "/assets/images/products/2025/02/cbt2412-no_i-2-300.webp",
+   "alt": "boardroom table 2400 x 1200mm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Boardroom Table 2400 x 1200mm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

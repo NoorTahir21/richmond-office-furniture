@@ -1,0 +1,280 @@
+{
+ "id": 59193,
+ "handle": "albury-xl-arm-chair-natural-timber-leg",
+ "title": "Albury XL Arm Chair Natural Timber Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Solid Ash Timber<br data-mce-fragment=\"1\">Colours: Natural<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 660 mm<br data-mce-fragment=\"1\">Height: 930 mm<br data-mce-fragment=\"1\">Depth: 720 mm<br data-mce-fragment=\"1\">Seat Height: 500 mm<br data-mce-fragment=\"1\">Arm Height: 670 mm<br data-mce-fragment=\"1\">Weight: 13.5 kg</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-30213",
+ "price_min": 509.0,
+ "price_max": 536.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73874,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinavbk.webp",
+   "available": true
+  },
+  {
+   "id": 73875,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinavbl.webp",
+   "available": true
+  },
+  {
+   "id": 73876,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 509.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinavcc.webp",
+   "available": true
+  },
+  {
+   "id": 73878,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 527.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinafsl.webp",
+   "available": true
+  },
+  {
+   "id": 73879,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 527.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinafta.webp",
+   "available": true
+  },
+  {
+   "id": 73880,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinagde.webp",
+   "available": true
+  },
+  {
+   "id": 73881,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinagny.webp",
+   "available": true
+  },
+  {
+   "id": 73882,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinagsl.webp",
+   "available": true
+  },
+  {
+   "id": 73883,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinagst-1.webp",
+   "available": true
+  },
+  {
+   "id": 73885,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 536.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/4f7hlqzr.webp",
+   "available": true
+  },
+  {
+   "id": 73887,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 536.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/kxltualtinapsa.webp",
+   "available": true
+  },
+  {
+   "id": 73888,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30213",
+   "image": "/assets/images/products/2025/07/albury-xl-natural-timber-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/kxltualtinapny-2.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtinapny-2-300x300.png-300.webp",
+   "alt": "albury xl arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinapon-1.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinapon-1-300x300.png-300.webp",
+   "alt": "kxltualtinapon"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinagst-1.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinagst-1-300x300.png-300.webp",
+   "alt": "kxltualtinagst"
+  },
+  {
+   "src": "/assets/images/products/2025/07/4f7hlqzr-1.webp",
+   "thumb": "/assets/images/products/2025/07/4f7hlqzr-1-300x300.png-300.webp",
+   "alt": "4f7hlqzr"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinapsa.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinapsa-300x300.png-300.webp",
+   "alt": "kxltualtinapsa"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinapta.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinapta-300x300.png-300.webp",
+   "alt": "kxltualtinapta"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinagny.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinagny-300x300.png-300.webp",
+   "alt": "kxltualtinagny"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinagsl.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinagsl-300x300.png-300.webp",
+   "alt": "kxltualtinagsl"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinagde.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinagde-300x300.png-300.webp",
+   "alt": "kxltualtinagde"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinafsl.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinafsl-300x300.png-300.webp",
+   "alt": "kxltualtinafsl"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinafta.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinafta-300x300.png-300.webp",
+   "alt": "kxltualtinafta"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinavcc.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinavcc-300x300.png-300.webp",
+   "alt": "kxltualtinavcc"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinavbl.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinavbl-300x300.png-300.webp",
+   "alt": "kxltualtinavbl"
+  },
+  {
+   "src": "/assets/images/products/2025/07/kxltualtinavbk.webp",
+   "thumb": "/assets/images/products/2025/07/kxltualtinavbk-300x300.png-300.webp",
+   "alt": "kxltualtinavbk"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury XL Arm Chair Natural Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

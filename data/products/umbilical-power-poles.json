@@ -1,0 +1,195 @@
+{
+ "id": 65844,
+ "handle": "umbilical-power-poles",
+ "title": "Umbilical Power Poles",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The umbilical power poles is a flexible and attractive way of carrying wires from the ceiling to a cable basket or above desk power.</p>\n<p>Use in conjunction with ceiling starter and interconnecting leads.</p>\n<p>Backed by a 2 year warranty.</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "cable-management",
+  "desk-accessories",
+  "soft-wiring-cable-management"
+ ],
+ "categories": [
+  {
+   "handle": "cable-management",
+   "title": "Cable Management",
+   "url": "/product-category/desks/cable-management/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "soft-wiring-cable-management",
+   "title": "Soft Wiring & Cable Management",
+   "url": "/product-category/accessories/soft-wiring-cable-management/"
+  }
+ ],
+ "sku": "ROF00-38389",
+ "price_min": 131.0,
+ "price_max": 598.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "2100mmL",
+    "2800mmL",
+    "770mmL"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Silver",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65864,
+   "title": "770mmL / White",
+   "options": [
+    "770mmL",
+    "White"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38390",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65865,
+   "title": "770mmL / Black",
+   "options": [
+    "770mmL",
+    "Black"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38392",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65866,
+   "title": "770mmL / Silver",
+   "options": [
+    "770mmL",
+    "Silver"
+   ],
+   "price": 131.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38394",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65867,
+   "title": "2100mmL / White",
+   "options": [
+    "2100mmL",
+    "White"
+   ],
+   "price": 506.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38396",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65868,
+   "title": "2100mmL / Black",
+   "options": [
+    "2100mmL",
+    "Black"
+   ],
+   "price": 506.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38398",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65869,
+   "title": "2100mmL / Silver",
+   "options": [
+    "2100mmL",
+    "Silver"
+   ],
+   "price": 506.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38400",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65870,
+   "title": "2800mmL / White",
+   "options": [
+    "2800mmL",
+    "White"
+   ],
+   "price": 598.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38402",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65871,
+   "title": "2800mmL / Black",
+   "options": [
+    "2800mmL",
+    "Black"
+   ],
+   "price": 598.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38404",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  },
+  {
+   "id": 65872,
+   "title": "2800mmL / Silver",
+   "options": [
+    "2800mmL",
+    "Silver"
+   ],
+   "price": 598.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38406",
+   "image": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1.webp",
+   "thumb": "/assets/images/products/2025/02/SWUMBILICAL-SW770SW2.1SW2.8-1024x840-1-300.webp",
+   "alt": "SWUMBILICAL-SW770SW2.1SW2.8-1024×840-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SWUMBILICAL-SW2.1SW2.8-1024x840-1.webp",
+   "thumb": "/assets/images/products/2025/02/SWUMBILICAL-SW2.1SW2.8-1024x840-1-300.webp",
+   "alt": "SWUMBILICAL-SW2.1SW2.8-1024×840-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Umbilical Power Poles | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

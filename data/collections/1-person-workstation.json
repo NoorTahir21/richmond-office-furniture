@@ -1,0 +1,19 @@
+{
+ "handle": "1-person-workstation",
+ "title": "1 Person Workstation",
+ "url": "/product-category/workstations/1-person-workstation/",
+ "kind": "category",
+ "body_html": "",
+ "count": 14,
+ "image": "/assets/images/products/2026/01/1-person-workstation-150x150-1.webp",
+ "parent": {
+  "handle": "workstations",
+  "title": "Workstations",
+  "url": "/product-category/workstations/"
+ },
+ "children": [],
+ "seo": {
+  "title": "1 Person Workstation - Richmond Office Furniture",
+  "description": "Shop 1 Person Workstation at Richmond Office Furniture. Browse a wide range of 1 Person Workstation for all your office needs. Quality, style, and great prices."
+ }
+}

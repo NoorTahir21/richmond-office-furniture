@@ -1,0 +1,92 @@
+{
+ "id": 78939,
+ "handle": "gust-mesh-back-chair",
+ "title": "Gust Mesh Back Chair",
+ "type": "simple",
+ "body_html": "<p>The Gust Mesh Back Chair prioritises ergonomic comfort with its breathable mesh back and supportive fabric seat. Featuring a heavy-duty mechanism with seat slide, height-adjustable lumbar support, and BIFMA X5.11 certification, this chair ensures long-lasting support and durability. Backed by a 10-year warranty for peace of mind.</p>\n<p><strong>Product Features</strong></p>\n<p>Gust Mesh Chair<br>\nBlack Mesh Back<br>\nBlack Fabric Seat pan<br>\n700mm Dia Black Nylon 5 Star Spider Base<br>\nHeight Adjustable Lumbar Support<br>\nSuper Heavy Duty 4 Lever Ergonomic Mechanism With Seat Slide<br>\nRatchet Height Adjust Back Rest<br>\nBIFMA X5.11 Certified<br>\n160Kg Weight Rating<br>\nBack Height: 620mm<br>\nBack Width: 450mm-490mm<br>\nSeat Width: 540mm<br>\nSeat Depth: 500mm + 560mm ( Seat Slide )<br>\nSeat Height: 455mm – 555mm<br>\nOverall Height: 1100mm – 1260mm ( Gas height Adjustment + Ratchet Back )<br>\nOverall Width: 690mm<br>\nOverall Depth: 630mm</p>\n<p>10 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "heavy-duty-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "heavy-duty-chairs",
+   "title": "Heavy Duty Chairs",
+   "url": "/product-category/chairs/heavy-duty-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "GUST HD FBK",
+ "price_min": 379.0,
+ "price_max": 379.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/gust_hd_fbk_2.webp",
+   "thumb": "/assets/images/products/2026/01/gust_hd_fbk_2-300.webp",
+   "alt": "gust mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/gust-mesh-back-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/gust-mesh-back-chair-2-300x300.png-300.webp",
+   "alt": "gust mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/gust-mesh-back-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/gust-mesh-back-chair-3-300x300.png-300.webp",
+   "alt": "gust mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/gust-mesh-back-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/gust-mesh-back-chair-4-300x300.png-300.webp",
+   "alt": "gust mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/gust-mesh-back-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/gust-mesh-back-chair-5-300x300.png-300.webp",
+   "alt": "gust mesh back chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/gust-mesh-back-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/gust-mesh-back-chair-6-300x300.png-300.webp",
+   "alt": "gust mesh back chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Gust Mesh Back Chair - Office Chairs Melbourne",
+  "description": "The Gust Mesh Back Chair offers ergonomic comfort, breathable mesh back. Heavy-duty mechanism with seat slide, height-adjustable lumbar support."
+ }
+}

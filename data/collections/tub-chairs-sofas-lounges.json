@@ -1,0 +1,19 @@
+{
+ "handle": "tub-chairs-sofas-lounges",
+ "title": "Tub Chairs",
+ "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/",
+ "kind": "category",
+ "body_html": "",
+ "count": 9,
+ "image": "/assets/images/products/2026/01/tub-chairs-2-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Tub Chairs - Richmond Office Furniture",
+  "description": "Shop Tub Chairs at Richmond Office Furniture. Browse a wide range of Tub Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

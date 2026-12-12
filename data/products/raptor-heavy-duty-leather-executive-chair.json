@@ -1,0 +1,160 @@
+{
+ "id": 78829,
+ "handle": "raptor-heavy-duty-leather-executive-chair",
+ "title": "Raptor Heavy Duty Leather Executive Chair",
+ "type": "variable",
+ "body_html": "<p>Raptor Heavy Duty Leather Executive Chair is made of 24/7, use as an alternative to the KAB chair. Real cow hide leather upholstery, heavy duty adjustable action, AFRDI rated with weight rating of 200kg.</p>\n<p>Adjustable seat height<br>\nAdjustable seat and back angle<br>\nAdjustable seat depth (seat slider)<br>\nAdjustable weight tension<br>\nAdjustable lumbar support<br>\nOption adjustable headrest<br>\nAdjustable arms<br>\nMoulded seat and back foam<br>\nSaddle seat<br>\nSynchron mechanism with 3 locking positions<br>\n720mm aluminium 5 star base<br>\nBrake castor<br>\nAFRDI tested to level 6<br>\nMulti shift use 200kg<br>\nAvailable in black leather only<br>\nMinor assembly required<br>\nSuitable for indoor use only<br>\n7 year warranty<br>\nWeight limit is 200kg</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "heavy-duty-chairs",
+  "leather-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "heavy-duty-chairs",
+   "title": "Heavy Duty Chairs",
+   "url": "/product-category/chairs/heavy-duty-chairs/"
+  },
+  {
+   "handle": "leather-chairs",
+   "title": "Leather Chairs",
+   "url": "/product-category/chairs/leather-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 1336.0,
+ "price_max": 1410.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Headrest",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78839,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 1410.0,
+   "compare_at_price": null,
+   "sku": "Raptor-H",
+   "image": "/assets/images/products/2026/01/65-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78838,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 1336.0,
+   "compare_at_price": null,
+   "sku": "Raptor-L",
+   "image": "/assets/images/products/2026/01/raptor-l-2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/65-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/65-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/59-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/59-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/60-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/60-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/61-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/61-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/62-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/62-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/63-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/63-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/64-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/64-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/65-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/65-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/66-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/66-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/67-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/67-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/68-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/68-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/69-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/69-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/70-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/70-300x300.png-300.webp",
+   "alt": "raptor heavy duty leather executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Raptor Heavy Duty Leather Executive Chair Office Chairs Melbourne",
+  "description": "Raptor Heavy Duty Leather Executive Chair is made of 24/7, use as an alternative to the KAB chair. Leather upholstery, AFRDI rated with weight rating of 200kg."
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": 39277,
+ "handle": "drafting-kit",
+ "title": "DRAFTING KIT",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<div>\n<div>\n<ul>\n<li>Warranty 3 Years</li>\n</ul>\n</div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "chair-accessories",
+  "chairs",
+  "drafting-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "chair-accessories",
+   "title": "Chair Accessories",
+   "url": "/product-category/accessories/chair-accessories/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "drafting-chairs",
+   "title": "Drafting Chairs",
+   "url": "/product-category/chairs/drafting-chairs/"
+  }
+ ],
+ "sku": "ROF00-44531",
+ "price_min": 95.0,
+ "price_max": 95.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/drafting-kit-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/drafting-kit-300x300.png-300.webp",
+   "alt": "drafting kit"
+  },
+  {
+   "src": "/assets/images/products/2025/02/drafting-kit-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/drafting-kit-2-300x300.png-300.webp",
+   "alt": "drafting kit"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Drafting Kit - Drafting Chairs Melbourne",
+  "description": "Drafting Kit to suit operator & mesh chairs, 500mm diameter chrome height adjustable drafting ring with 460mm high black gas strut."
+ }
+}

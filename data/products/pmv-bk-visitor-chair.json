@@ -1,0 +1,90 @@
+{
+ "id": 39178,
+ "handle": "pmv-bk-visitor-chair",
+ "title": "PMV-BK Visitor Chair",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidline PMV-BK is a versatile mesh back chair which is perfect to use as a visitor, meeting or conference chair. The PMV-BK features a heavy duty polypropylene seat with chrome sled stackable base. This chair also links to make neat rows, and can be easily moved in a stack using a trolley.</p>\n<div class=\"elementor-tabs-wrapper\" role=\"tablist\">\n<div aria-controls=\"elementor-tab-content-1221\" aria-expanded=\"true\" class=\"elementor-tab-title elementor-tab-desktop-title elementor-active\" data-tab=\"1\" id=\"elementor-tab-title-1221\" role=\"tab\" tabindex=\"0\"><strong>Product Features</strong></div>\n<div aria-controls=\"elementor-tab-content-1221\" aria-expanded=\"true\" data-tab=\"1\" role=\"tab\" tabindex=\"0\"></div>\n<div aria-controls=\"elementor-tab-content-1221\" aria-expanded=\"true\" data-tab=\"1\" role=\"tab\" tabindex=\"0\">Stackable Mesh Back Visitor Chair – Black<br>\nBlack Mesh Back Rest with Black Heavy Duty Polypropylene Seat Pan<br>\nLinking Mechanism Built Into Chrome Sled Base<br>\n110kg Weight Rating<br>\n5 Year Warranty</div>\n</div>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_pmv_bk-scaled.jpeg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/product/pmv-bk-visitor-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div>\n<div></div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-44447",
+ "price_min": 145.0,
+ "price_max": 145.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Add Seat Cushion",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/pmv-bk-visitor-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/pmv-bk-visitor-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/pmv-bk-visitor-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/pmv-bk-visitor-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/pmv-bk-visitor-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/pmv-bk-visitor-chair-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/pmv-bk-visitor-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/pmv-bk-visitor-chair-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "PMV-BK Visitor Chair - Stacking Chairs Melbourne",
+  "description": "The PMV-BK Visitor Chair is a versatile mesh back chair which is perfect to use as a visitor, meeting or conference chair."
+ }
+}

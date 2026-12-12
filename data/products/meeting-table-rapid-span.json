@@ -1,0 +1,202 @@
+{
+ "id": 39716,
+ "handle": "meeting-table-rapid-span",
+ "title": "Meeting Table Rapid Span",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Rapid Span table has a retro look which gives a more informal feel to meetings.</p>\n<p>With a silver frame and choice of top colour and backed by a 5 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-meeting-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_rapid_span_meeting_table_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "meeting-tables",
+  "office-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-44981",
+ "price_min": 395.0,
+ "price_max": 405.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Cherry",
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1800 x 750mm",
+    "1800 X 900MM"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39734,
+   "title": "Natural Oak / 1800 x 750mm",
+   "options": [
+    "Natural Oak",
+    "1800 x 750mm"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44982",
+   "image": "/assets/images/products/2025/02/RST189-NO-1024x642-1.webp",
+   "available": true
+  },
+  {
+   "id": 39735,
+   "title": "Natural Oak / 1800 X 900MM",
+   "options": [
+    "Natural Oak",
+    "1800 X 900MM"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44984",
+   "image": "/assets/images/products/2025/02/RST189-NO-1024x642-1.webp",
+   "available": true
+  },
+  {
+   "id": 39736,
+   "title": "White / 1800 x 750mm",
+   "options": [
+    "White",
+    "1800 x 750mm"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44986",
+   "image": "/assets/images/products/2025/02/Meeting_Table_RS_RST189_W.webp",
+   "available": true
+  },
+  {
+   "id": 39737,
+   "title": "White / 1800 X 900MM",
+   "options": [
+    "White",
+    "1800 X 900MM"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44988",
+   "image": "/assets/images/products/2025/02/Meeting_Table_RS_RST189_W.webp",
+   "available": true
+  },
+  {
+   "id": 39738,
+   "title": "Beech / 1800 x 750mm",
+   "options": [
+    "Beech",
+    "1800 x 750mm"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44990",
+   "image": "/assets/images/products/2025/02/Rapid_span_table.webp",
+   "available": true
+  },
+  {
+   "id": 39739,
+   "title": "Beech / 1800 X 900MM",
+   "options": [
+    "Beech",
+    "1800 X 900MM"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44992",
+   "image": "/assets/images/products/2025/02/Rapid_span_table.webp",
+   "available": true
+  },
+  {
+   "id": 39740,
+   "title": "Cherry / 1800 x 750mm",
+   "options": [
+    "Cherry",
+    "1800 x 750mm"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44994",
+   "image": "/assets/images/products/2025/02/RST189-C-copy.webp",
+   "available": true
+  },
+  {
+   "id": 39741,
+   "title": "Cherry / 1800 X 900MM",
+   "options": [
+    "Cherry",
+    "1800 X 900MM"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44996",
+   "image": "/assets/images/products/2025/02/RST189-C-copy.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RST189-NO-1024x642-1.webp",
+   "thumb": "/assets/images/products/2025/02/RST189-NO-1024x642-1-300.webp",
+   "alt": "RST189-NO-1024×642-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Meeting_Table_RS_RST189_W.webp",
+   "thumb": "/assets/images/products/2025/02/Meeting_Table_RS_RST189_W-300.webp",
+   "alt": "Meeting_Table_RS_RST189_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_span_table.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_span_table-300x300.png-300.webp",
+   "alt": "Rapid_span_table.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RST189-C-copy.webp",
+   "thumb": "/assets/images/products/2025/02/RST189-C-copy-300.webp",
+   "alt": "RST189-C-copy.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RST189_W_2.webp",
+   "thumb": "/assets/images/products/2025/02/RST189_W_2-300.webp",
+   "alt": "RST189_W_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RST189_W_3.webp",
+   "thumb": "/assets/images/products/2025/02/RST189_W_3-300.webp",
+   "alt": "RST189_W_3.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Meeting Table Rapid Span | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

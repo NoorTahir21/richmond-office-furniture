@@ -1,0 +1,87 @@
+{
+ "id": 40193,
+ "handle": "filing-cabinet-rapid-worker",
+ "title": "Filing Cabinet Rapid Worker",
+ "type": "variable",
+ "body_html": "<p>The Rapid Worker Filing Cabinet is constructed of heavy duty environmentally friendly melamine. The 3 or 4 drawer filing cabinet comes with metal runners, takes foolscap files and is fully assembled and comes with lockable drawers.</p>\n<p>Colour: Beech front top, Ironstone sides &amp; back.</p>\n<p>5 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-filing-cabinet/?print-products=pdf\" title=\"Rapid Worker Filing Cabinet\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "filing-cabinets",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "filing-cabinets",
+   "title": "Filing Cabinets",
+   "url": "/product-category/storage/filing-cabinets/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-45485",
+ "price_min": 367.0,
+ "price_max": 430.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "3 drawer 465W X 600D X 990H",
+    "4 drawer 465W X 600D X 1300H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 40201,
+   "title": "3 drawer 465W X 600D X 990H",
+   "options": [
+    "3 drawer 465W X 600D X 990H"
+   ],
+   "price": 367.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45486",
+   "image": "/assets/images/products/2025/02/C3FC_B_I.webp",
+   "available": true
+  },
+  {
+   "id": 40202,
+   "title": "4 drawer 465W X 600D X 1300H",
+   "options": [
+    "4 drawer 465W X 600D X 1300H"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45488",
+   "image": "/assets/images/products/2025/02/RapidWorker4DrawerFilingCabinetBeechIronstone.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/C3FC_B_I.webp",
+   "thumb": "/assets/images/products/2025/02/C3FC_B_I-300.webp",
+   "alt": "C3FC_B_I.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RapidWorker4DrawerFilingCabinetBeechIronstone.webp",
+   "thumb": "/assets/images/products/2025/02/RapidWorker4DrawerFilingCabinetBeechIronstone-300.webp",
+   "alt": "RapidWorker4DrawerFilingCabinetBeechIronstone.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Filing Cabinet Rapid Worker - Filing Cabinet Melbourne",
+  "description": "Filing Cabinet Rapid Worker is a heavy duty filing cabinet. 3 or 4 drawer filing cabinet come with metal runners, fully assembled & lockable"
+ }
+}

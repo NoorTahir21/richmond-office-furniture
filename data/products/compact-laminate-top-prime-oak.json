@@ -1,0 +1,784 @@
+{
+ "id": 59543,
+ "handle": "compact-laminate-top-prime-oak",
+ "title": "Compact Laminate Top Prime Oak",
+ "type": "variable",
+ "body_html": "<p>The Compact Laminate Top, boasting a 13mm high-impact surface that&#8217;s incredibly durable and resistant to scratches, wear, stains, and moisture. Suitable for both indoor and outdoor use, this Australian-made tabletop comes with a 5-year structural warranty and offers custom sizing options, making it a versatile and long-lasting addition to your furniture.</p>\n<p><strong>Features</strong></p>\n<p>Suitable for indoor &amp; outdoor<br>\ncommercial use</p>\n<ul>\n<li>5 Year Warranty</li>\n<li>13mm thick &#8211; extremely durable hardwearing high impact surface</li>\n<li>resistant to scratches, wear, stains and moisture</li>\n<li>Standard colors include Black, White, Calacutta Grey, Dark Cement &amp; Prime Oak</li>\n<li>Additional range of colors available on order</li>\n<li>Minimum 2-week lead time on all order</li>\n<li>Custom sizes and shapes can be</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-30845",
+ "price_min": 109.0,
+ "price_max": 1135.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1000 x 1000 x 13",
+    "1150 x 1000 x 13",
+    "1150 x 400 x 13",
+    "1150 x 500 x 13",
+    "1150 x 600 x 13",
+    "1150 x 700 x 13",
+    "1150 x 750 x 13",
+    "1150 x 800 x 13",
+    "1350 x 1000 x 13",
+    "1350 x 400x 13",
+    "1350 x 500 x 13",
+    "1350 x 600 x 13",
+    "1350 x 700 x 13",
+    "1350 x 750 x 13",
+    "1350 x 800 x 13",
+    "1500 x 1000 x 13",
+    "1500 x 400 x 13",
+    "1500 x 500 x 13",
+    "1500 x 600 x 13",
+    "1500 x 700 x 13",
+    "1500 x 750 x 13",
+    "1500 x 800 x 13",
+    "1800 x 1000 x 13",
+    "1800 x 400 x13",
+    "1800 x 500 x 13",
+    "1800 x 600 x 13",
+    "1800 x 700 x 13",
+    "1800 x 750 x 13",
+    "1800 x 800 x 13",
+    "400 x 1000 x 13",
+    "400 x 400 x 13",
+    "400 x 500 x 13",
+    "400 x 600 x 13",
+    "400 x 700 x 13",
+    "400 x 750 x 13",
+    "400 x 800 x 13",
+    "500 x 1000 x 13",
+    "500 x 500 x 13",
+    "500 x 600 x 13",
+    "500 x 700 x 13",
+    "500 x 750 x 13",
+    "500 x 800 x 13",
+    "600 x 1000 x 13",
+    "600 x 600 x 13",
+    "600 x 700 x 13",
+    "600 x 750 x 13",
+    "600 x 800 x 13",
+    "700 x 1000 x 13",
+    "700 x 700 x 13",
+    "700 x 750 x 13",
+    "700 x 800 x 13",
+    "750 x 1000 x 13",
+    "750 x 750 x 13",
+    "750 x 800 x 13",
+    "800 x 1000 x 13",
+    "800 x 800 x 13"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74826,
+   "title": "400 x 400 x 13",
+   "options": [
+    "400 x 400 x 13"
+   ],
+   "price": 109.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74827,
+   "title": "400 x 500 x 13",
+   "options": [
+    "400 x 500 x 13"
+   ],
+   "price": 155.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74828,
+   "title": "400 x 600 x 13",
+   "options": [
+    "400 x 600 x 13"
+   ],
+   "price": 155.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74829,
+   "title": "400 x 700 x 13",
+   "options": [
+    "400 x 700 x 13"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74830,
+   "title": "400 x 750 x 13",
+   "options": [
+    "400 x 750 x 13"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74831,
+   "title": "400 x 800 x 13",
+   "options": [
+    "400 x 800 x 13"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74776,
+   "title": "400 x 1000 x 13",
+   "options": [
+    "400 x 1000 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74777,
+   "title": "500 x 500 x 13",
+   "options": [
+    "500 x 500 x 13"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74778,
+   "title": "500 x 600 x 13",
+   "options": [
+    "500 x 600 x 13"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74779,
+   "title": "500 x 700 x 13",
+   "options": [
+    "500 x 700 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74780,
+   "title": "500 x 750 x 13",
+   "options": [
+    "500 x 750 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74781,
+   "title": "500 x 800 x 13",
+   "options": [
+    "500 x 800 x 13"
+   ],
+   "price": 255.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74782,
+   "title": "500 x 1000 x 13",
+   "options": [
+    "500 x 1000 x 13"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74783,
+   "title": "600 x 600 x 13",
+   "options": [
+    "600 x 600 x 13"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74784,
+   "title": "600 x 700 x 13",
+   "options": [
+    "600 x 700 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74785,
+   "title": "600 x 750 x 13",
+   "options": [
+    "600 x 750 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74786,
+   "title": "600 x 800 x 13",
+   "options": [
+    "600 x 800 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74787,
+   "title": "600 x 1000 x 13",
+   "options": [
+    "600 x 1000 x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74788,
+   "title": "700 x 700 x 13",
+   "options": [
+    "700 x 700 x 13"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74789,
+   "title": "700 x 750 x 13",
+   "options": [
+    "700 x 750 x 13"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74790,
+   "title": "700 x 800 x 13",
+   "options": [
+    "700 x 800 x 13"
+   ],
+   "price": 349.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74791,
+   "title": "700 x 1000 x 13",
+   "options": [
+    "700 x 1000 x 13"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74792,
+   "title": "750 x 750 x 13",
+   "options": [
+    "750 x 750 x 13"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74793,
+   "title": "750 x 800 x 13",
+   "options": [
+    "750 x 800 x 13"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74794,
+   "title": "750 x 1000 x 13",
+   "options": [
+    "750 x 1000 x 13"
+   ],
+   "price": 505.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74795,
+   "title": "800 x 800 x 13",
+   "options": [
+    "800 x 800 x 13"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74796,
+   "title": "800 x 1000 x 13",
+   "options": [
+    "800 x 1000 x 13"
+   ],
+   "price": 505.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74797,
+   "title": "1000 x 1000 x 13",
+   "options": [
+    "1000 x 1000 x 13"
+   ],
+   "price": 625.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74798,
+   "title": "1150 x 400 x 13",
+   "options": [
+    "1150 x 400 x 13"
+   ],
+   "price": 309.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74799,
+   "title": "1150 x 500 x 13",
+   "options": [
+    "1150 x 500 x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74800,
+   "title": "1150 x 600 x 13",
+   "options": [
+    "1150 x 600 x 13"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74801,
+   "title": "1150 x 700 x 13",
+   "options": [
+    "1150 x 700 x 13"
+   ],
+   "price": 529.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74802,
+   "title": "1150 x 750 x 13",
+   "options": [
+    "1150 x 750 x 13"
+   ],
+   "price": 605.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74803,
+   "title": "1150 x 800 x 13",
+   "options": [
+    "1150 x 800 x 13"
+   ],
+   "price": 605.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74804,
+   "title": "1150 x 1000 x 13",
+   "options": [
+    "1150 x 1000 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74805,
+   "title": "1350 x 400x 13",
+   "options": [
+    "1350 x 400x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74806,
+   "title": "1350 x 500 x 13",
+   "options": [
+    "1350 x 500 x 13"
+   ],
+   "price": 475.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74807,
+   "title": "1350 x 600 x 13",
+   "options": [
+    "1350 x 600 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74808,
+   "title": "1350 x 700 x 13",
+   "options": [
+    "1350 x 700 x 13"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74811,
+   "title": "1350 x 750 x 13",
+   "options": [
+    "1350 x 750 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74809,
+   "title": "1350 x 800 x 13",
+   "options": [
+    "1350 x 800 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74810,
+   "title": "1350 x 1000 x 13",
+   "options": [
+    "1350 x 1000 x 13"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74812,
+   "title": "1500 x 400 x 13",
+   "options": [
+    "1500 x 400 x 13"
+   ],
+   "price": 375.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74813,
+   "title": "1500 x 500 x 13",
+   "options": [
+    "1500 x 500 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74814,
+   "title": "1500 x 600 x 13",
+   "options": [
+    "1500 x 600 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74815,
+   "title": "1500 x 700 x 13",
+   "options": [
+    "1500 x 700 x 13"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74816,
+   "title": "1500 x 750 x 13",
+   "options": [
+    "1500 x 750 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74817,
+   "title": "1500 x 800 x 13",
+   "options": [
+    "1500 x 800 x 13"
+   ],
+   "price": 759.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74818,
+   "title": "1500 x 1000 x 13",
+   "options": [
+    "1500 x 1000 x 13"
+   ],
+   "price": 945.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74819,
+   "title": "1800 x 400 x13",
+   "options": [
+    "1800 x 400 x13"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74820,
+   "title": "1800 x 500 x 13",
+   "options": [
+    "1800 x 500 x 13"
+   ],
+   "price": 569.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74821,
+   "title": "1800 x 600 x 13",
+   "options": [
+    "1800 x 600 x 13"
+   ],
+   "price": 679.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74825,
+   "title": "1800 x 700 x 13",
+   "options": [
+    "1800 x 700 x 13"
+   ],
+   "price": 789.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74822,
+   "title": "1800 x 750 x 13",
+   "options": [
+    "1800 x 750 x 13"
+   ],
+   "price": 899.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74823,
+   "title": "1800 x 800 x 13",
+   "options": [
+    "1800 x 800 x 13"
+   ],
+   "price": 899.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 74824,
+   "title": "1800 x 1000 x 13",
+   "options": [
+    "1800 x 1000 x 13"
+   ],
+   "price": 1135.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30845",
+   "image": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/prime-oak-woodmatt-1-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/prime-oak-woodmatt-1-300.webp",
+   "alt": "compact laminate top prime oak"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Compact Laminate Top Prime Oak | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

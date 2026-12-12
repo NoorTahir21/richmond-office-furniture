@@ -1,0 +1,96 @@
+{
+ "id": 67095,
+ "handle": "function-chair-trolley",
+ "title": "Function Chair Trolley",
+ "type": "simple",
+ "body_html": "<p>High Quality Australian made chair trolley for moving Function Chairs</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for Duraseat Function Chairs</li>\n<li>Made with a strong durable fully welded steel frame and foam filled tyres</li>\n<li>Unit Weight: 15kg</li>\n<li>Supplied assembled</li>\n<li>Stocked In: Black hammer tone</li>\n<li>Replaceable tyres</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "chair-accessories",
+  "chairs",
+  "event-conference-chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "trolleys"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "chair-accessories",
+   "title": "Chair Accessories",
+   "url": "/product-category/accessories/chair-accessories/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "trolleys",
+   "title": "Trolleys",
+   "url": "/product-category/accessories/trolleys/"
+  }
+ ],
+ "sku": "ROF00-40505",
+ "price_min": 668.0,
+ "price_max": 668.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Chair-Trolleyu8hwV9-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/Chair-Trolleyu8hwV9-768x576-1-300.webp",
+   "alt": "Chair-Trolleyu8hwV9-768×576-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Function-Chairs-Stacking-with-Trolley5MhtDN-768x576-1.webp",
+   "thumb": "/assets/images/products/2025/02/Function-Chairs-Stacking-with-Trolley5MhtDN-768x576-1-300.webp",
+   "alt": "Function-Chairs-Stacking-with-Trolley5MhtDN-768×576-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Chair-Trolley-Dimensionsn2jaJw.webp",
+   "thumb": "/assets/images/products/2025/02/Chair-Trolley-Dimensionsn2jaJw-300.webp",
+   "alt": "Chair-Trolley-Dimensionsn2jaJw.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Function Chair Trolley | Hospitality Furniture Melbourne",
+  "description": "The Function Chair Trolley. Features a durable welded steel frame and foam filled tyres."
+ }
+}

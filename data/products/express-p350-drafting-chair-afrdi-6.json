@@ -1,0 +1,134 @@
+{
+ "id": 62324,
+ "handle": "express-p350-drafting-chair-afrdi-6",
+ "title": "Express P350 Drafting Chair AFRDI 6",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Express P350 drafting chair range is a proven work horse for your office, full ergonomic adjustments and moulded seat &amp; back foam for comfort. Express office chairs for Melbourne, Sydney &amp; Brisbane.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>P350 Features</li>\n<li>Adjustable seat height</li>\n<li>Adjustable back height</li>\n<li>Adjustable seat and back angle</li>\n<li>Optional adjustable arms</li>\n<li>Available in high and low back</li>\n<li>Moulded seat and back foam</li>\n<li>3 lever ergonomic mechanism</li>\n<li>600mm black nylon base</li>\n<li>Available in Metro black only</li>\n<li>AFRDI tested to level 6</li>\n<li>Minor assembly required</li>\n<li>Suitable for indoor use only</li>\n<li>7 year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "drafting-chairs",
+  "ergonomic-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "drafting-chairs",
+   "title": "Drafting Chairs",
+   "url": "/product-category/chairs/drafting-chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-34685",
+ "price_min": 300.0,
+ "price_max": 373.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Back Height",
+   "values": [
+    "High",
+    "Medium"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62345,
+   "title": "Medium / No Send in Box",
+   "options": [
+    "Medium",
+    "No Send in Box"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34686",
+   "image": "/assets/images/products/2025/02/express-p350-drafting-chair-afrdi-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62346,
+   "title": "Medium / Yes Pre Assemble",
+   "options": [
+    "Medium",
+    "Yes Pre Assemble"
+   ],
+   "price": 350.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34688",
+   "image": "/assets/images/products/2025/02/express-p350-drafting-chair-afrdi-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62347,
+   "title": "High / No Send in Box",
+   "options": [
+    "High",
+    "No Send in Box"
+   ],
+   "price": 323.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34690",
+   "image": "/assets/images/products/2025/02/P350HighBackDraftingchair.webp",
+   "available": true
+  },
+  {
+   "id": 62348,
+   "title": "High / Yes Pre Assemble",
+   "options": [
+    "High",
+    "Yes Pre Assemble"
+   ],
+   "price": 373.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34692",
+   "image": "/assets/images/products/2025/02/P350HighBackDraftingchair.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/express-p350-drafting-chair-afrdi-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/express-p350-drafting-chair-afrdi-6-300x300.png-300.webp",
+   "alt": "express p350 drafting chair afrdi 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/express-p350-drafting-chair-afrdi-6-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/express-p350-drafting-chair-afrdi-6-2-300x300.png-300.webp",
+   "alt": "express p350 drafting chair afrdi 6"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "AFRDI Drafting Chair Melbourne – 130kg, Express Delivery",
+  "description": "The P350 Drafting Chair is $300.00–$373.00. AFRDI L6 approved, 130kg rated, with a 7-year warranty. Express delivery to Melbourne, Sydney & Brisbane. In stock."
+ }
+}

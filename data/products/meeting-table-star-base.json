@@ -1,0 +1,450 @@
+{
+ "id": 39919,
+ "handle": "meeting-table-star-base",
+ "title": "Meeting Table Star Base",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The 4 Star round table has a choice of 3 base colours to match your office as well as a variety of top colours.</p>\n<p>With a sturdy 4 star base with adjustable feet and backed by a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Stable 4 star base</li>\n<li>Adjustable feet</li>\n<li>E1 rated melamine board</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-4-star-meeting-round-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_4_star_round_table_frame_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "meeting-tables",
+  "office-tables",
+  "round-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-45213",
+ "price_min": 236.0,
+ "price_max": 258.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mm DIA",
+    "900mm DIA"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black Satin",
+    "Precious Silver",
+    "White Satin"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Cherry",
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39933,
+   "title": "900mm DIA / White Satin / Natural Oak",
+   "options": [
+    "900mm DIA",
+    "White Satin",
+    "Natural Oak"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45214",
+   "image": "/assets/images/products/2025/02/RWRT12-NO-1000x698_5226a98b-7aa0-40e5-8928-367c5a7d13cb.webp",
+   "available": true
+  },
+  {
+   "id": 39934,
+   "title": "900mm DIA / White Satin / White",
+   "options": [
+    "900mm DIA",
+    "White Satin",
+    "White"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45216",
+   "image": "/assets/images/products/2025/02/RWRT12-W-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39935,
+   "title": "900mm DIA / White Satin / Beech",
+   "options": [
+    "900mm DIA",
+    "White Satin",
+    "Beech"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45218",
+   "image": "/assets/images/products/2025/02/RSRT9-B-1024x683-1.webp",
+   "available": true
+  },
+  {
+   "id": 39936,
+   "title": "900mm DIA / White Satin / Cherry",
+   "options": [
+    "900mm DIA",
+    "White Satin",
+    "Cherry"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45220",
+   "image": "/assets/images/products/2025/02/RSRT6-C-1024x683-1.webp",
+   "available": true
+  },
+  {
+   "id": 39937,
+   "title": "900mm DIA / Black Satin / Natural Oak",
+   "options": [
+    "900mm DIA",
+    "Black Satin",
+    "Natural Oak"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45222",
+   "image": "/assets/images/products/2025/02/RBRT9-NO-1000x698-1.webp",
+   "available": true
+  },
+  {
+   "id": 39938,
+   "title": "900mm DIA / Black Satin / White",
+   "options": [
+    "900mm DIA",
+    "Black Satin",
+    "White"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45224",
+   "image": "/assets/images/products/2025/02/RBRT12-W-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39939,
+   "title": "900mm DIA / Black Satin / Beech",
+   "options": [
+    "900mm DIA",
+    "Black Satin",
+    "Beech"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45226",
+   "image": "/assets/images/products/2025/02/RBRT12-B-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39940,
+   "title": "900mm DIA / Black Satin / Cherry",
+   "options": [
+    "900mm DIA",
+    "Black Satin",
+    "Cherry"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45228",
+   "image": "/assets/images/products/2025/02/RBRT12-C-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39941,
+   "title": "900mm DIA / Precious Silver / White",
+   "options": [
+    "900mm DIA",
+    "Precious Silver",
+    "White"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45230",
+   "image": "/assets/images/products/2025/02/RSRT12-W-3-1024x718-1.webp",
+   "available": true
+  },
+  {
+   "id": 39942,
+   "title": "900mm DIA / Precious Silver / Beech",
+   "options": [
+    "900mm DIA",
+    "Precious Silver",
+    "Beech"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45232",
+   "image": "/assets/images/products/2025/02/RSRT9-B-1024x683-1.webp",
+   "available": true
+  },
+  {
+   "id": 39943,
+   "title": "900mm DIA / Precious Silver / Cherry",
+   "options": [
+    "900mm DIA",
+    "Precious Silver",
+    "Cherry"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45234",
+   "image": "/assets/images/products/2025/02/RWRT12-C-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39944,
+   "title": "1200mm DIA / White Satin / Natural Oak",
+   "options": [
+    "1200mm DIA",
+    "White Satin",
+    "Natural Oak"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45236",
+   "image": "/assets/images/products/2025/02/RWRT12-NO-1000x698_5226a98b-7aa0-40e5-8928-367c5a7d13cb.webp",
+   "available": true
+  },
+  {
+   "id": 39945,
+   "title": "1200mm DIA / White Satin / White",
+   "options": [
+    "1200mm DIA",
+    "White Satin",
+    "White"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45238",
+   "image": "/assets/images/products/2025/02/RWRT12-W-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39946,
+   "title": "1200mm DIA / White Satin / Beech",
+   "options": [
+    "1200mm DIA",
+    "White Satin",
+    "Beech"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45240",
+   "image": "/assets/images/products/2025/02/RWRT12-B-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39947,
+   "title": "1200mm DIA / White Satin / Cherry",
+   "options": [
+    "1200mm DIA",
+    "White Satin",
+    "Cherry"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45242",
+   "image": "/assets/images/products/2025/02/RWRT12-C-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39948,
+   "title": "1200mm DIA / Black Satin / Natural Oak",
+   "options": [
+    "1200mm DIA",
+    "Black Satin",
+    "Natural Oak"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45244",
+   "image": "/assets/images/products/2025/02/RBRT9-NO-1000x698-1.webp",
+   "available": true
+  },
+  {
+   "id": 39949,
+   "title": "1200mm DIA / Black Satin / White",
+   "options": [
+    "1200mm DIA",
+    "Black Satin",
+    "White"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45246",
+   "image": "/assets/images/products/2025/02/RBRT12-W-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39950,
+   "title": "1200mm DIA / Black Satin / Beech",
+   "options": [
+    "1200mm DIA",
+    "Black Satin",
+    "Beech"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45248",
+   "image": "/assets/images/products/2025/02/RBRT12-B-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39951,
+   "title": "1200mm DIA / Black Satin / Cherry",
+   "options": [
+    "1200mm DIA",
+    "Black Satin",
+    "Cherry"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45250",
+   "image": "/assets/images/products/2025/02/RBRT12-C-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39952,
+   "title": "1200mm DIA / Precious Silver / White",
+   "options": [
+    "1200mm DIA",
+    "Precious Silver",
+    "White"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45252",
+   "image": "/assets/images/products/2025/02/RSRT12-W-3-1024x718-1.webp",
+   "available": true
+  },
+  {
+   "id": 39953,
+   "title": "1200mm DIA / Precious Silver / Beech",
+   "options": [
+    "1200mm DIA",
+    "Precious Silver",
+    "Beech"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45254",
+   "image": "/assets/images/products/2025/02/RWRT12-B-1024x715-1.webp",
+   "available": true
+  },
+  {
+   "id": 39954,
+   "title": "1200mm DIA / Precious Silver / Cherry",
+   "options": [
+    "1200mm DIA",
+    "Precious Silver",
+    "Cherry"
+   ],
+   "price": 258.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45256",
+   "image": "/assets/images/products/2025/02/RWRT12-C-1024x715-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RBRT12-W-1024x715-1.webp",
+   "thumb": "/assets/images/products/2025/02/RBRT12-W-1024x715-1-300.webp",
+   "alt": "RBRT12-W-1024×715-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSRT12-W-3-1024x718-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSRT12-W-3-1024x718-1-300.webp",
+   "alt": "RSRT12-W-3-1024×718-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RWRT12-W-1024x715-1.webp",
+   "thumb": "/assets/images/products/2025/02/RWRT12-W-1024x715-1-300.webp",
+   "alt": "RWRT12-W-1024×715-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RBRT12-B-1024x715-1.webp",
+   "thumb": "/assets/images/products/2025/02/RBRT12-B-1024x715-1-300x300.png-300.webp",
+   "alt": "RBRT12-B-1024×715-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RWRT12-B-1024x715-1.webp",
+   "thumb": "/assets/images/products/2025/02/RWRT12-B-1024x715-1-300.webp",
+   "alt": "RWRT12-B-1024×715-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSRT9-B-1024x683-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSRT9-B-1024x683-1-300.webp",
+   "alt": "RSRT9-B-1024×683-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RBRT12-C-1024x715-1.webp",
+   "thumb": "/assets/images/products/2025/02/RBRT12-C-1024x715-1-300x300.png-300.webp",
+   "alt": "RBRT12-C-1024×715-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RWRT12-C-1024x715-1.webp",
+   "thumb": "/assets/images/products/2025/02/RWRT12-C-1024x715-1-300.webp",
+   "alt": "RWRT12-C-1024×715-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSRT6-C-1024x683-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSRT6-C-1024x683-1-300.webp",
+   "alt": "RSRT6-C-1024×683-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RBRT9-NO-1000x698-1.webp",
+   "thumb": "/assets/images/products/2025/02/RBRT9-NO-1000x698-1-300.webp",
+   "alt": "RBRT9-NO-1000×698-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RWRT12-NO-1000x698_5226a98b-7aa0-40e5-8928-367c5a7d13cb.webp",
+   "thumb": "/assets/images/products/2025/02/RWRT12-NO-1000x698_5226a98b-7aa0-40e5-8928-367c5a7d13cb-300.webp",
+   "alt": "RWRT12-NO-1000x698_5226a98b-7aa0-40e5-8928-367c5a7d13cb.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSRT12-NO-1000x667-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSRT12-NO-1000x667-1-300.webp",
+   "alt": "RSRT12-NO-1000×667-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Meeting Table Star Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

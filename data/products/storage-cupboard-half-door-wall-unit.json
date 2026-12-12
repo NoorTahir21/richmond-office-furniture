@@ -1,0 +1,117 @@
+{
+ "id": 40099,
+ "handle": "storage-cupboard-half-door-wall-unit",
+ "title": "Storage Cupboard Half Door Wall Unit",
+ "type": "variable",
+ "body_html": "<p>The Storage Cupboard Half Door Rapid Worker is constructed of environmentally friendly melamine. The wall unit is a combination of open shelves on top and a lockable storage unit under.</p>\n<p>Half Door Wall Unit<br>\nIncludes 1 x Fixed Mid Shelf and 3 Adjustable Shelves<br>\nFully Lockable<br>\nIncludes 2 Keys<br>\nSize: 900mm W x 450mm D x 1800mm H<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-wall-unit/?print-products=pdf\" title=\"Rapid Worker Wall Unit\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bookcases",
+  "stationery-cupboards",
+  "storage",
+  "storage-organisers"
+ ],
+ "categories": [
+  {
+   "handle": "bookcases",
+   "title": "Bookcases",
+   "url": "/product-category/storage/bookcases/"
+  },
+  {
+   "handle": "stationery-cupboards",
+   "title": "Stationery Cupboards",
+   "url": "/product-category/storage/stationery-cupboards/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-organisers",
+   "title": "Storage Organisers",
+   "url": "/product-category/storage/storage-organisers/"
+  }
+ ],
+ "sku": "ROF00-45425",
+ "price_min": 414.0,
+ "price_max": 414.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "beech/ironstone",
+    "Natural Oak/Ironstone",
+    "Natural White/Ironstone"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 40137,
+   "title": "beech/ironstone",
+   "options": [
+    "beech/ironstone"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45426",
+   "image": "/assets/images/products/2025/02/CSC2HD-BI-568x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 40138,
+   "title": "Natural Oak/Ironstone",
+   "options": [
+    "Natural Oak/Ironstone"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45428",
+   "image": "/assets/images/products/2025/02/CSC2HD-NOI-678x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 40142,
+   "title": "Natural White/Ironstone",
+   "options": [
+    "Natural White/Ironstone"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45430",
+   "image": "/assets/images/products/2025/02/CSC2HD-NWI-1000x750-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CSC2HD-BI-568x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2HD-BI-568x1000-1-300.webp",
+   "alt": "CSC2HD-BI-568×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CSC2HD-NOI-678x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2HD-NOI-678x1000-1-300.webp",
+   "alt": "CSC2HD-NOI-678×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CSC2HD-NWI-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/CSC2HD-NWI-1000x750-1-300.webp",
+   "alt": "CSC2HD-NWI-1000×750-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Storage Cupboard Half Door Storage - Office Cupboard Melbourne",
+  "description": "The Storage Cupboard Half Door Rapid Worker 1800mmH. The wall unit is a combination of open shelves on top and a lockable storage unit under."
+ }
+}

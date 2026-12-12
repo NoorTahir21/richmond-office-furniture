@@ -1,0 +1,197 @@
+{
+ "id": 67494,
+ "handle": "siesta-maya-chair",
+ "title": "Siesta Maya Chair",
+ "type": "variable",
+ "body_html": "<p>The Siesta Maya Chair is no ordinary plastic chair. It&#8217;s extraordinary strength is due to the entire chair being one-piece injection moulded thermoplastic, the legs reinforced with glass fibre for even more stability. The plastic is packed with UV stabiliser, so this chair will not fade or go brittle even in the sunniest weather conditions. The Maya Chair has a CATAS Certificate (complies to European commercial standards). Don?t get Siesta&#8217;s Maya Chair confused with other. Maya versions on the market, this one is the only one built to last in busy commercial venues, indoor or outdoor.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Stackable: 4 to 6 high</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: 460W x 535D x 815H x 450 Seat Height</li>\n<li>Unit Weight: 4kg</li>\n<li>SWL: 150kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Stocked In: Anthracite, Black, Orange, Silver Grey, White, Green</li>\n<li>Replaceable feet</li>\n<li>CATAS Tested</li>\n<li>Matching Products: Maya Barstool</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40855",
+ "price_min": 106.0,
+ "price_max": 106.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Green",
+    "Light Blue",
+    "Orange",
+    "Silver Grey",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67515,
+   "title": "Silver Grey",
+   "options": [
+    "Silver Grey"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40856",
+   "image": "/assets/images/products/2025/02/iv8qloh8-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 67516,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40858",
+   "image": "/assets/images/products/2025/02/005_maya_dark_grey_front_side9gDVgB.webp",
+   "available": true
+  },
+  {
+   "id": 67517,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40860",
+   "image": "/assets/images/products/2025/02/006_maya_black_front_sidem4wjO6.webp",
+   "available": true
+  },
+  {
+   "id": 67518,
+   "title": "Green",
+   "options": [
+    "Green"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40862",
+   "image": "/assets/images/products/2025/02/015_maya_tropical_green_front_sideM-9_FH.webp",
+   "available": true
+  },
+  {
+   "id": 67519,
+   "title": "Orange",
+   "options": [
+    "Orange"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40864",
+   "image": "/assets/images/products/2025/02/003_maya_orange_front_sideZ6396B.webp",
+   "available": true
+  },
+  {
+   "id": 67520,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40866",
+   "image": "/assets/images/products/2025/02/001_maya_white_front_side7a0LhT.webp",
+   "available": true
+  },
+  {
+   "id": 67521,
+   "title": "Light Blue",
+   "options": [
+    "Light Blue"
+   ],
+   "price": 106.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40868",
+   "image": "/assets/images/products/2025/02/xv4r881r-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/004_maya_grey_front_sidewjyf1K.webp",
+   "thumb": "/assets/images/products/2025/02/004_maya_grey_front_sidewjyf1K-300x300.png-300.webp",
+   "alt": "004_maya_grey_front_sidewjyf1K.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005_maya_dark_grey_front_side9gDVgB.webp",
+   "thumb": "/assets/images/products/2025/02/005_maya_dark_grey_front_side9gDVgB-300x300.png-300.webp",
+   "alt": "005_maya_dark_grey_front_side9gDVgB.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_maya_black_front_sidem4wjO6.webp",
+   "thumb": "/assets/images/products/2025/02/006_maya_black_front_sidem4wjO6-300x300.png-300.webp",
+   "alt": "006_maya_black_front_sidem4wjO6.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/015_maya_tropical_green_front_sideM-9_FH.webp",
+   "thumb": "/assets/images/products/2025/02/015_maya_tropical_green_front_sideM-9_FH-300x300.png-300.webp",
+   "alt": "015_maya_tropical_green_front_sideM-9_FH.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_maya_orange_front_sideZ6396B.webp",
+   "thumb": "/assets/images/products/2025/02/003_maya_orange_front_sideZ6396B-300x300.png-300.webp",
+   "alt": "003_maya_orange_front_sideZ6396B.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_maya_white_front_side7a0LhT.webp",
+   "thumb": "/assets/images/products/2025/02/001_maya_white_front_side7a0LhT-300x300.png-300.webp",
+   "alt": "001_maya_white_front_side7a0LhT.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Maya-Chair-Dimensions4y2WVE.webp",
+   "thumb": "/assets/images/products/2025/02/Maya-Chair-Dimensions4y2WVE-300.webp",
+   "alt": "Maya-Chair-Dimensions4y2WVE.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/018_maya_stack_01opFfku.webp",
+   "thumb": "/assets/images/products/2025/02/018_maya_stack_01opFfku-300x300.png-300.webp",
+   "alt": "018_maya_stack_01opFfku.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/410_maya_octopus_606AKJEL.webp",
+   "thumb": "/assets/images/products/2025/02/410_maya_octopus_606AKJEL-300.webp",
+   "alt": "410_maya_octopus_606AKJEL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/411_maya_octopus_601S4zol.webp",
+   "thumb": "/assets/images/products/2025/02/411_maya_octopus_601S4zol-300.webp",
+   "alt": "411_maya_octopus_601S4zol.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Maya_Light_Blue.webp",
+   "thumb": "/assets/images/products/2025/02/Maya_Light_Blue-300x300.png-300.webp",
+   "alt": "Maya_Light_Blue.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Maya Chair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Maya Chair is no ordinary plastic chair. It's strength is due to the entire chair being one-piece injection moulded thermoplastic. Indoor & Outdoor use."
+ }
+}

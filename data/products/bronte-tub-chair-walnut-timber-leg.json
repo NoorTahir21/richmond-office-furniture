@@ -1,0 +1,205 @@
+{
+ "id": 64790,
+ "handle": "bronte-tub-chair-walnut-timber-leg",
+ "title": "Bronte Tub Chair Walnut Timber Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Solid ash timber<br>\nColours: Light Walnut stain<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 650 mm<br>\nHeight: 880 mm<br>\nDepth: 650 mm<br>\nSeat Height: 470 mm<br>\nArm Height: 600 mm<br>\nWeight: 12.2kg</p>\n<p><strong>Other Information</strong><br>\nHigh density foam<br>\nDetailed stitch line pattern in face of back<br>\nCommercial grade fabric rub tested 50,000<br>\nCorner block reinforced legs<br>\nTaper legs top D50mm, bottom D38mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-38077",
+ "price_min": 515.0,
+ "price_max": 540.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Charcoal Vinyl",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81886,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 525.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38077",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64805,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 525.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38078",
+   "image": "/assets/images/products/2025/02/KTUBRTIWAGST.webp",
+   "available": true
+  },
+  {
+   "id": 64806,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 525.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38080",
+   "image": "/assets/images/products/2025/02/KTUBRTIWAGSL.webp",
+   "available": true
+  },
+  {
+   "id": 64807,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 525.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38082",
+   "image": "/assets/images/products/2025/02/KTUBRTIWAGNY.webp",
+   "available": true
+  },
+  {
+   "id": 64810,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 515.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38088",
+   "image": "/assets/images/products/2025/02/KTUBRTIWAVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 64811,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 515.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38090",
+   "image": "/assets/images/products/2025/02/KTUBRTIWAVCC.webp",
+   "available": true
+  },
+  {
+   "id": 64812,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38092",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64813,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38094",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutTimberLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTIWAGST.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTIWAGST-300.webp",
+   "alt": "KTUBRTIWAGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTIWAGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTIWAGNY-300.webp",
+   "alt": "KTUBRTIWAGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontewalnutcloud.webp",
+   "thumb": "/assets/images/products/2025/02/Brontewalnutcloud-300x300.png-300.webp",
+   "alt": "Brontewalnutcloud.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontewalnutdenim.webp",
+   "thumb": "/assets/images/products/2025/02/Brontewalnutdenim-300x300.png-300.webp",
+   "alt": "Brontewalnutdenim.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTIWAVBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTIWAVBK-scaled-300.webp",
+   "alt": "KTUBRTIWAVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTIWAVCC.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTIWAVCC-300.webp",
+   "alt": "KTUBRTIWAVCC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleJavaLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleJavaLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleJavaLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleNavyLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleOnyxLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleSageLightWalnutTimberLeg.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bronte Tub Chair Walnut Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "id": 62659,
+ "handle": "albury-stool-65cm-high-birch-metal-leg",
+ "title": "Albury Stool 65cm High Birch Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame: Mild steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Colours: Birch Veneer</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Warranty: 12 Months</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Width: 510 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Height: 1020 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Depth: 620 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Seat Height: 660 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot Rail Height: 200 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Weight: 10.3 kg</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">High density foam</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Commercial grade fabric rub tested 50,000</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Reinforced welds top cross bars</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot rail in polished stainless steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame carton supplied with 2 frames per carton &#8211; 1 with footrail attached &amp; 1 without footrail attached</span></p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-35021",
+ "price_min": 333.0,
+ "price_max": 352.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62702,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35022",
+   "image": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62703,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35024",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmGravitySlateBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62704,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35026",
+   "image": "/assets/images/products/2025/02/alburystool65cmgravitydenimbirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62705,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35028",
+   "image": "/assets/images/products/2025/02/alburystool65cmgravitynavybirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62706,
+   "title": "Eastwood Donkey",
+   "options": [
+    "Eastwood Donkey"
+   ],
+   "price": 336.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35030",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodDonkeyBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62707,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35032",
+   "image": "/assets/images/products/2025/02/alburystool65cmeastwoodtanbirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62708,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35034",
+   "image": "/assets/images/products/2025/02/alburystool65cmeastwoodslatebirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62709,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35036",
+   "image": "/assets/images/products/2025/02/alburystool65cmblackvinylbirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62710,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35038",
+   "image": "/assets/images/products/2025/02/alburystool65cmcharcoalvinylbirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62711,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35040",
+   "image": "/assets/images/products/2025/02/alburystool65cmbluevinylbirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62712,
+   "title": "Pelle Java",
+   "options": [
+    "Pelle Java"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35042",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlueVinylBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62713,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35044",
+   "image": "/assets/images/products/2025/02/alburystool65cmpellenavybirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62714,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35046",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyBirchMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62715,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35048",
+   "image": "/assets/images/products/2025/02/alburystool65cmpellesagebirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62716,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35050",
+   "image": "/assets/images/products/2025/02/alburystool65cmpelletanbirchmetalleg_430x.webp",
+   "available": true
+  },
+  {
+   "id": 62717,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35052",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleTanBirchMetalLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-2-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-3-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-4-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-5-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-6-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-7-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-8-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-9-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-10-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-11-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-12-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-13-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-14-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-15-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-birch-metal-leg-16-300x300.png-300.webp",
+   "alt": "albury stool 65cm high birch metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Stool 65cm High – Birch Metal Leg Melbourne",
+  "description": "Albury Stool 65cm High Birch $333 – $352 – steel frame with birch veneer & foam seat. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "single-lounges",
+ "title": "Single Lounges",
+ "url": "/product-category/sofas-lounges/single-lounges/",
+ "kind": "category",
+ "body_html": "",
+ "count": 18,
+ "image": "/assets/images/products/2026/01/single-lounges-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Single Lounges - Richmond Office Furniture",
+  "description": "Shop Single Lounges at Richmond Office Furniture. Browse a wide range of Single Lounges for all your office needs. Quality, style, and great prices."
+ }
+}

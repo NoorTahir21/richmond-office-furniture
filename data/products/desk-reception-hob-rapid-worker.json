@@ -1,0 +1,205 @@
+{
+ "id": 40196,
+ "handle": "desk-reception-hob-rapid-worker",
+ "title": "Desk Reception Hob Rapid Worker",
+ "type": "variable",
+ "body_html": "<p>The Desk Reception Hob Rapid Worker is constructed of environmentally friendly melamine with 25mm thick tops and an 18mm ironstone base. The desk reception hob rapid worker adds privacy and can be used as a reception counter. Use on any Rapid Worker desk or corner workstation.</p>\n<p>Rapid Worker Rectangular Reception Hob<br>\n350mm D x 400mm H<br>\n25mm T Horizonal Pieces with 18mm T Vertical Pieces<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-rectangular-reception-hob/?print-products=pdf\" title=\"Rapid Worker Rectangular Reception Hob\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "desk-accessories",
+  "desk-hutch",
+  "desks",
+  "office-desks",
+  "storage",
+  "straight-desks",
+  "straight-reception-desks"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "desk-hutch",
+   "title": "Desk Hutch",
+   "url": "/product-category/storage/desk-hutch/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "straight-reception-desks",
+   "title": "Straight Reception Desks",
+   "url": "/product-category/desks/straight-reception-desks/"
+  }
+ ],
+ "sku": "ROF00-45517",
+ "price_min": 135.0,
+ "price_max": 145.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech & Ironstone",
+    "Oak/Ironstone",
+    "White/Ironstone"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 350 x 400",
+    "1800 x 350 x 400"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 85632,
+   "title": "Beech & Ironstone / 1500 x 350 x 400",
+   "options": [
+    "Beech & Ironstone",
+    "1500 x 350 x 400"
+   ],
+   "price": 135.0,
+   "compare_at_price": null,
+   "sku": "CHOB15N B/I",
+   "image": "/assets/images/products/2025/02/Rapidworkerdeskhobbeech.webp",
+   "available": true
+  },
+  {
+   "id": 85633,
+   "title": "Beech & Ironstone / 1800 x 350 x 400",
+   "options": [
+    "Beech & Ironstone",
+    "1800 x 350 x 400"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "CHOB18N B/I",
+   "image": "/assets/images/products/2025/02/Rapidworkerdeskhobbeech.webp",
+   "available": true
+  },
+  {
+   "id": 40236,
+   "title": "Oak/Ironstone / 1500 x 350 x 400",
+   "options": [
+    "Oak/Ironstone",
+    "1500 x 350 x 400"
+   ],
+   "price": 135.0,
+   "compare_at_price": null,
+   "sku": "CHOB15N NO/I",
+   "image": "/assets/images/products/2025/02/CHOB18-NOI.webp",
+   "available": true
+  },
+  {
+   "id": 40237,
+   "title": "Oak/Ironstone / 1800 x 350 x 400",
+   "options": [
+    "Oak/Ironstone",
+    "1800 x 350 x 400"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "CHOB18N NO/I",
+   "image": "/assets/images/products/2025/02/CHOB18-NOI.webp",
+   "available": true
+  },
+  {
+   "id": 40238,
+   "title": "White/Ironstone / 1500 x 350 x 400",
+   "options": [
+    "White/Ironstone",
+    "1500 x 350 x 400"
+   ],
+   "price": 135.0,
+   "compare_at_price": null,
+   "sku": "CHOB15N NW/I",
+   "image": "/assets/images/products/2025/02/CHOB18-NWI.webp",
+   "available": true
+  },
+  {
+   "id": 40239,
+   "title": "White/Ironstone / 1800 x 350 x 400",
+   "options": [
+    "White/Ironstone",
+    "1800 x 350 x 400"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "CHOB18N NW/I",
+   "image": "/assets/images/products/2025/02/CHOB18-NWI.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CHOB18-NOI.webp",
+   "thumb": "/assets/images/products/2025/02/CHOB18-NOI-300.webp",
+   "alt": "CHOB18-NOI.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CHOB15N-NOI.webp",
+   "thumb": "/assets/images/products/2025/02/CHOB15N-NOI-300.webp",
+   "alt": "CHOB15N-NOI.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CHOB18-NWI.webp",
+   "thumb": "/assets/images/products/2025/02/CHOB18-NWI-300.webp",
+   "alt": "CHOB18-NWI.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapidworkerdeskhobbeech.webp",
+   "thumb": "/assets/images/products/2025/02/Rapidworkerdeskhobbeech-300.webp",
+   "alt": "Rapidworkerdeskhobbeech.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid-worker-desk-reception-hob-cherry.webp",
+   "thumb": "/assets/images/products/2025/02/rapid-worker-desk-reception-hob-cherry-300.webp",
+   "alt": "desk reception hob rapid worker"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RAPID_WORKER_HOB_2.webp",
+   "thumb": "/assets/images/products/2025/02/RAPID_WORKER_HOB_2-300.webp",
+   "alt": "RAPID_WORKER_HOB_2.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Desk Reception Hob Rapid Worker | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

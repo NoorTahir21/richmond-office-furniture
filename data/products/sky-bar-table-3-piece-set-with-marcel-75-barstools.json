@@ -1,0 +1,108 @@
+{
+ "id": 60214,
+ "handle": "sky-bar-table-3-piece-set-with-marcel-75-barstools",
+ "title": "Sky Bar Table 3 Piece Set with Marcel 75 Barstools",
+ "type": "variable",
+ "body_html": "<h2>Description</h2>\n<p>Upgrade your entertainment space with the Sky Bar Table 3 Piece Set featuring 1 Sky Folding Bar Table 60 and 2 Marcel Barstools 75. Crafted in Europe by Siesta, the table is made from high-quality polypropylene reinforced with fibre glass, ensuring both durability and style. The UV-stabilized design guarantees fade resistance, maintaining its vibrant look over time.</p>\n<p>PACKAGE INCLUDES:</p>\n<ul>\n<li><a href=\"https://furnlink.com.au/ranges/sky-folding-bar-table-60/\">Sky Folding Bar Table 60 by Siesta x 1</a></li>\n<li><a href=\"https://furnlink.com.au/new-products/marcel-bar-stool-75/\">Marcel Bar Stool 75 by Siesta x 2</a></li>\n<li>Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32071",
+ "price_min": 883.0,
+ "price_max": 883.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74270,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 883.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32071",
+   "image": "/assets/images/products/2025/02/plastic-bar-marcel-barstool-75-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 74271,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 883.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32071",
+   "image": "/assets/images/products/2025/02/plastic-bar-marcel-barstool-75-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 74272,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 883.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32071",
+   "image": "/assets/images/products/2025/02/plastic-bar-marcel-barstool-75-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 74273,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 883.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32071",
+   "image": "/assets/images/products/2025/02/plastic-bar-marcel-barstool-75-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/841-marcel-bar-75-sky-folding-table-bar-60.webp",
+   "thumb": "/assets/images/products/2025/02/841-marcel-bar-75-sky-folding-table-bar-60-300.webp",
+   "alt": "sky bar table 3 piece set with marcel 75 barstools"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Bar Table 3 Piece Set with Marcel 75 Barstools | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

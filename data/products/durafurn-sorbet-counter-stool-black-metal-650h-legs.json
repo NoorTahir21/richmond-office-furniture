@@ -1,0 +1,279 @@
+{
+ "id": 54739,
+ "handle": "durafurn-sorbet-counter-stool-black-metal-650h-legs",
+ "title": "Durafurn Sorbet Counter Stool Black Metal 650H Legs",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Sorbet Counter Stool with Black Legs is a European-manufactured, elegant seating choice for indoor commercial spaces. It features a 38mm black powder-coated steel tube frame with sleek tapered legs and an eye-catching gold ring. The stool includes a comfortable #201 gold-colored stainless steel footrest. Measuring 570W x 600D x 1005H with a seat height of 645mm, it supports up to 150kg and comes with a 3-year warranty.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Made in Europe</li>\n<li>Brand: Durafurn</li>\n<li>38mm black powdered steel tube with tapered leg</li>\n<li>Gold flec stainless steel foot ring</li>\n<li>High quality foam &amp; vinyl</li>\n<li>SWL:150kg</li>\n<li>3-year warranty</li>\n<li>Stocked in (upholstery): Anthracite, Black &amp; Taupe Vinyl &#8211; Anthracite, Light Grey &amp; Navy Woven Fabric &#8211; Tan, Mocha &amp; Charcoal Premium Vinyl &#8211; Avocado &amp; Denim Velvet</li>\n<li>Stocked in (leg frame): Black Metal Legs with gold tips and footrail</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 950H x 570W 600D x 645 Seat Height</li>\n<li>Extensive selection of frame &amp; upholstery choices available for custom orders</li>\n<li>Supplied unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-14801",
+ "price_min": 463.0,
+ "price_max": 518.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Fabric",
+    "Anthracite Vinyl",
+    "Avocado Velvet",
+    "Black Vinyl",
+    "Charcoal Fabric",
+    "Denim Velvet",
+    "Light Grey Fabric",
+    "Mocha Fabric",
+    "Navy Fabric",
+    "Tan Fabric",
+    "Taupe Fabric",
+    "Taupe Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 54744,
+   "title": "Denim Velvet",
+   "options": [
+    "Denim Velvet"
+   ],
+   "price": 485.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14802",
+   "image": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 54745,
+   "title": "Avocado Velvet",
+   "options": [
+    "Avocado Velvet"
+   ],
+   "price": 485.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14804",
+   "image": "/assets/images/products/2024/12/FL-106-13802-534_05_0213c3cc-79bf-4b2e-a8d7-a8bd872d3b48-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 54746,
+   "title": "Taupe Fabric",
+   "options": [
+    "Taupe Fabric"
+   ],
+   "price": 485.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14806",
+   "image": "/assets/images/products/2024/12/FL-106-13802-528_05_b70d130b-5c8b-4cb9-8222-a7a6fb70a62e.webp",
+   "available": true
+  },
+  {
+   "id": 54747,
+   "title": "Navy Fabric",
+   "options": [
+    "Navy Fabric"
+   ],
+   "price": 485.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14808",
+   "image": "/assets/images/products/2024/12/FL-106-13802-424_05_c3d7af7c-b7c0-4b6d-a435-d37f9ab77f03.webp",
+   "available": true
+  },
+  {
+   "id": 54748,
+   "title": "Anthracite Fabric",
+   "options": [
+    "Anthracite Fabric"
+   ],
+   "price": 485.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14810",
+   "image": "/assets/images/products/2024/12/FL-106-13802-422_05_ce066473-75b8-4d20-af1b-6ca51849b316.webp",
+   "available": true
+  },
+  {
+   "id": 54749,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 485.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14812",
+   "image": "/assets/images/products/2024/12/FL-106-13802-176_05_cb22caa3-bd3e-4f1f-a478-4faf23e26fae.webp",
+   "available": true
+  },
+  {
+   "id": 54750,
+   "title": "Tan Fabric",
+   "options": [
+    "Tan Fabric"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14814",
+   "image": "/assets/images/products/2024/12/FL-106-13802-416_05_9720dd19-3528-41ed-98db-7108af149b46.webp",
+   "available": true
+  },
+  {
+   "id": 54751,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14816",
+   "image": "/assets/images/products/2024/12/FL-106-13802-420_05_ed33c0d3-b3ac-4556-9d39-51248940bcdd.webp",
+   "available": true
+  },
+  {
+   "id": 54752,
+   "title": "Mocha Fabric",
+   "options": [
+    "Mocha Fabric"
+   ],
+   "price": 518.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14818",
+   "image": "/assets/images/products/2024/12/FL-106-13802-418_05_8a978687-9fb1-49d5-b56c-c1b581fd4cdb.webp",
+   "available": true
+  },
+  {
+   "id": 54753,
+   "title": "Taupe Vinyl",
+   "options": [
+    "Taupe Vinyl"
+   ],
+   "price": 463.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14820",
+   "image": "/assets/images/products/2024/12/FL-106-13802-228_05_ee8be605-d881-4d46-b71d-ffa19a4c533f.webp",
+   "available": true
+  },
+  {
+   "id": 54754,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 463.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14822",
+   "image": "/assets/images/products/2024/12/FL-106-13802-116_05.webp",
+   "available": true
+  },
+  {
+   "id": 54755,
+   "title": "Anthracite Vinyl",
+   "options": [
+    "Anthracite Vinyl"
+   ],
+   "price": 463.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14824",
+   "image": "/assets/images/products/2024/12/FL-106-13802-102_05_f2c8c810-c276-46b4-81be-8376c7e33715.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-2-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-3-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-4-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-5-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-6-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-7-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-8-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-9-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-10-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-11-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-sorbet-counter-stool-black-metal-650h-legs-12-300x300.png-300.webp",
+   "alt": "durafurn sorbet counter stool black metal 650h legs"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Sorbet Counter Stool Black Metal 650H Legs",
+  "description": "The Durafurn Sorbet Counter Stool Black Metal 650H Legs is a European-manufactured, elegant seating choice for indoor commercial spaces."
+ }
+}

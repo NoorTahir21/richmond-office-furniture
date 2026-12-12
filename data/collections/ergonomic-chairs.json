@@ -1,0 +1,19 @@
+{
+ "handle": "ergonomic-chairs",
+ "title": "Ergonomic Chairs",
+ "url": "/product-category/chairs/ergonomic-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 48,
+ "image": "/assets/images/products/2026/01/ergo-air-with-arms-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Ergonomic Chairs - Richmond Office Furniture",
+  "description": "Shop Ergonomic Chairs at Richmond Office Furniture. Browse a wide range of Ergonomic Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": 68467,
+ "handle": "albury-xl-arm-chair-oak-metal-leg",
+ "title": "Albury XL Arm Chair Oak Metal Leg",
+ "type": "variable",
+ "body_html": "<p>Product<strong> Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Light oak veneer</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 660 mm</p>\n<p>Height: 930 mm</p>\n<p>Depth: 720 mm</p>\n<p>Seat Height: 500 mm</p>\n<p>Arm Height: 670 mm</p>\n<p>Weight: 14.8 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Moulded foam</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Taper legs top D50mm, bottom D25mm</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41869",
+ "price_min": 401.0,
+ "price_max": 428.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Tan",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68517,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 428.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41870",
+   "image": "/assets/images/products/2025/02/Alburyxloaksage.webp",
+   "available": true
+  },
+  {
+   "id": 68518,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 428.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41872",
+   "image": "/assets/images/products/2025/02/Alburyxloaknavy.webp",
+   "available": true
+  },
+  {
+   "id": 68521,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 428.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41878",
+   "image": "/assets/images/products/2025/02/AlburyXLarmchairPelleTanLightOakMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 68525,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 420.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41886",
+   "image": "/assets/images/products/2025/02/AlburyXLarmchairtanoak.webp",
+   "available": true
+  },
+  {
+   "id": 68526,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41888",
+   "image": "/assets/images/products/2025/02/KXLTUALMELOGSL.webp",
+   "available": true
+  },
+  {
+   "id": 68527,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41890",
+   "image": "/assets/images/products/2025/02/KXLTUALMELOGST.webp",
+   "available": true
+  },
+  {
+   "id": 68528,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41892",
+   "image": "/assets/images/products/2025/02/KXLTUALMELOGNY.webp",
+   "available": true
+  },
+  {
+   "id": 68530,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 401.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41896",
+   "image": "/assets/images/products/2025/02/KXLTUALMELOVBK.webp",
+   "available": true
+  },
+  {
+   "id": 68531,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 401.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41898",
+   "image": "/assets/images/products/2025/02/AlburyXLlightoakcharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 68532,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 401.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41900",
+   "image": "/assets/images/products/2025/02/AlburyXLlightoakblue.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Alburyxloaksage.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyxloaksage-300x300.png-300.webp",
+   "alt": "Alburyxloaksage.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyxloakonyx.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyxloakonyx-300x300.png-300.webp",
+   "alt": "Alburyxloakonyx.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyxloakjava.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyxloakjava-300x300.png-300.webp",
+   "alt": "Alburyxloakjava.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLarmchairPelleTanLightOakMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLarmchairPelleTanLightOakMetalLeg-300x300.png-300.webp",
+   "alt": "AlburyXLarmchairPelleTanLightOakMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KXLTUALMELOFSL.webp",
+   "thumb": "/assets/images/products/2025/02/KXLTUALMELOFSL-300.webp",
+   "alt": "KXLTUALMELOFSL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLarmchairtanoak.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLarmchairtanoak-300x300.png-300.webp",
+   "alt": "AlburyXLarmchairtanoak.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KXLTUALMELOGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KXLTUALMELOGSL-300.webp",
+   "alt": "KXLTUALMELOGSL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KXLTUALMELOGST.webp",
+   "thumb": "/assets/images/products/2025/02/KXLTUALMELOGST-300.webp",
+   "alt": "KXLTUALMELOGST.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KXLTUALMELOGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KXLTUALMELOGNY-300.webp",
+   "alt": "KXLTUALMELOGNY.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KXLTUALMELOGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KXLTUALMELOGDE-300x300.png-300.webp",
+   "alt": "KXLTUALMELOGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KXLTUALMELOVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KXLTUALMELOVBK-300.webp",
+   "alt": "KXLTUALMELOVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLlightoakcharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLlightoakcharcoal-300x300.png-300.webp",
+   "alt": "AlburyXLlightoakcharcoal.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyXLlightoakblue.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyXLlightoakblue-300x300.png-300.webp",
+   "alt": "AlburyXLlightoakblue.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury XL Arm Chair Oak Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

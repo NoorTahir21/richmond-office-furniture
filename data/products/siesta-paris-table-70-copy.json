@@ -1,0 +1,152 @@
+{
+ "id": 79755,
+ "handle": "siesta-paris-table-70-copy",
+ "title": "Siesta Paris Table 70",
+ "type": "variable",
+ "body_html": "<p>The Siesta Paris Table 70 is a durable, European made polypropylene lounge or side table, reinforced with glass fiber and UV stabilizers for indoor/outdoor use.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with fibre glass<br>\nUV stabilised (will not fade)<br>\nOverall dimensions: 700w x 700d x 740h<br>\nUnit weight: 13.5kg<br>\n5 year warranty<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nAvailable in other colours<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-settings",
+  "outdoor-tables",
+  "side-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-settings",
+   "title": "Outdoor Settings",
+   "url": "/product-category/hospitality-furniture/outdoor-settings/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "side-tables",
+   "title": "Side Tables",
+   "url": "/product-category/tables/side-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "",
+ "price_min": 370.0,
+ "price_max": 370.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79756,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13986-158",
+   "image": "/assets/images/products/2026/01/fl-118-13988-158_anthracite-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79757,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13986-116",
+   "image": "/assets/images/products/2026/01/fl-118-13988-116_black-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79758,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13986-228",
+   "image": "/assets/images/products/2026/01/fl-118-13988-228_taupe-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79759,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13986-254",
+   "image": "/assets/images/products/2026/01/fl-118-13988-254_-white-front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13988-228_taupe-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13988-228_taupe-front_side-300x300.webp-300.webp",
+   "alt": "siesta paris table 80"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13988-116_black-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13988-116_black-front_side-300.webp",
+   "alt": "siesta paris table 80"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13988-158_anthracite-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13988-158_anthracite-front_side-300x300.webp-300.webp",
+   "alt": "siesta paris table 80"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13988-228_taupe-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13988-228_taupe-front_side-300x300.webp-300.webp",
+   "alt": "siesta paris table 80"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13988-254_-white-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13988-254_-white-front_side-300x300.webp-300.webp",
+   "alt": "siesta paris table 80"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Siesta Paris Table 70 | Melbourne - Richmond Office Furniture",
+  "description": "The Siesta Paris Table 70 is a durable, European made polypropylene lounge or side table, reinforced with glass fiber & UV stabilizers for indoor/outdoor use."
+ }
+}

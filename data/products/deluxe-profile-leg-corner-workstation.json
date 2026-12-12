@@ -1,0 +1,280 @@
+{
+ "id": 65151,
+ "handle": "deluxe-profile-leg-corner-workstation",
+ "title": "Deluxe Profile Leg Corner Workstation",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Maximise space and create an efficient working environment with Deluxe Rapid Infinity. 750mm deep Enviroboard tops, with cable access hole.</p>\n<p>White or oak tops, and black or white frames create a modern, clean look to your fit out. Configure multiple corner workstations together to create pods with or without screens for large workspaces.</p>\n<p>The 60 x 30 profile leg adds a minimalist look to each workstation.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_deluxe_profile_leg_corner_workstations_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/infinity-profile-leg-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "l-shape-reception-desks",
+  "l-shaped-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shape-reception-desks",
+   "title": "L Shape Reception Desks",
+   "url": "/product-category/desks/l-shape-reception-desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-39305",
+ "price_min": 585.0,
+ "price_max": 635.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500W x 1500W x 750mmD",
+    "1800W x 1500W x 750mmD",
+    "1800W x 1800W x 750mmD"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65159,
+   "title": "1500W x 1500W x 750mmD / Natural Oak / Black",
+   "options": [
+    "1500W x 1500W x 750mmD",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 585.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39306",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65160,
+   "title": "1500W x 1500W x 750mmD / Natural Oak / White",
+   "options": [
+    "1500W x 1500W x 750mmD",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 585.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39308",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65161,
+   "title": "1500W x 1500W x 750mmD / White / Black",
+   "options": [
+    "1500W x 1500W x 750mmD",
+    "White",
+    "Black"
+   ],
+   "price": 585.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39310",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65162,
+   "title": "1500W x 1500W x 750mmD / White / White",
+   "options": [
+    "1500W x 1500W x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 585.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39312",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65163,
+   "title": "1800W x 1500W x 750mmD / Natural Oak / Black",
+   "options": [
+    "1800W x 1500W x 750mmD",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 612.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39314",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65164,
+   "title": "1800W x 1500W x 750mmD / Natural Oak / White",
+   "options": [
+    "1800W x 1500W x 750mmD",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 612.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39316",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65165,
+   "title": "1800W x 1500W x 750mmD / White / Black",
+   "options": [
+    "1800W x 1500W x 750mmD",
+    "White",
+    "Black"
+   ],
+   "price": 612.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39318",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65166,
+   "title": "1800W x 1500W x 750mmD / White / White",
+   "options": [
+    "1800W x 1500W x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 612.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39320",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65167,
+   "title": "1800W x 1800W x 750mmD / Natural Oak / Black",
+   "options": [
+    "1800W x 1800W x 750mmD",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 635.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39322",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65168,
+   "title": "1800W x 1800W x 750mmD / Natural Oak / White",
+   "options": [
+    "1800W x 1800W x 750mmD",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 635.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39324",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65169,
+   "title": "1800W x 1800W x 750mmD / White / Black",
+   "options": [
+    "1800W x 1800W x 750mmD",
+    "White",
+    "Black"
+   ],
+   "price": 635.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39326",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65170,
+   "title": "1800W x 1800W x 750mmD / White / White",
+   "options": [
+    "1800W x 1800W x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 635.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39328",
+   "image": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-BL.1-1024x817-1-300.webp",
+   "alt": "D-IPLCWS1P181875-NO-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS1P181875-NO-WH.1-1024x817-1-300.webp",
+   "alt": "D-IPLCWS1P181875-NO-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-BL.1-1024x817-1-300.webp",
+   "alt": "D-IPLCWS1P181875-BW-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS1P181875-BW-WH.1-1024x817-1-300.webp",
+   "alt": "D-IPLCWS1P181875-BW-WH.1-1024×817-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe Profile Leg Corner Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

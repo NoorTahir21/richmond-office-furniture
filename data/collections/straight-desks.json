@@ -1,0 +1,19 @@
+{
+ "handle": "straight-desks",
+ "title": "Straight Desks",
+ "url": "/product-category/desks/straight-desks/",
+ "kind": "category",
+ "body_html": "",
+ "count": 21,
+ "image": "/assets/images/products/2026/01/straight-desks-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Straight Desks - Richmond Office Furniture",
+  "description": "Shop Straight Desks at Richmond Office Furniture. Browse a wide range of Straight Desks for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "handle": "workstations",
+ "title": "Workstations",
+ "url": "/product-category/workstations/",
+ "kind": "category",
+ "body_html": "Browse workstations that fit your office layout, including modular workstations, height-adjustable options, and collaborative setups for teams.",
+ "count": 48,
+ "image": "/assets/images/products/2026/01/untitled-design-2026-01-07t172432.754.webp",
+ "parent": null,
+ "children": [
+  "1-person-workstation",
+  "2-person-workstation",
+  "3-person-workstation",
+  "4-person-workstation",
+  "corner-workstation",
+  "height-adjustable-workstation",
+  "partition-workstations",
+  "workstation-components"
+ ],
+ "seo": {
+  "title": "Workstations - Richmond Office Furniture",
+  "description": "Discover a wide variety of office workstations. Perfect for team setups or individual use, including height-adjustable and modular designs."
+ }
+}

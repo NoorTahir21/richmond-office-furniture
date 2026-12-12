@@ -1,0 +1,159 @@
+{
+ "id": 62275,
+ "handle": "bolt-executive-mesh-office-chair",
+ "title": "Bolt Executive Mesh Office Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Features</strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable seat depth (seat slider)</li>\n<li>Adjustable lumbar support</li>\n<li>Adjustable arms</li>\n<li>Auto weight tensioning</li>\n<li>Optional adjustable headrest</li>\n<li>Synchron mechanism with 3 locking positions</li>\n<li>670mm black nylon 5 star base</li>\n<li>Available in black only</li>\n<li>Suitable for indoor use only</li>\n<li>4 year warranty</li>\n<li>Weight limit is 120kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-34665",
+ "price_min": 315.0,
+ "price_max": 362.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Please Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62328,
+   "title": "Low / No Send in Box",
+   "options": [
+    "Low",
+    "No Send in Box"
+   ],
+   "price": 315.0,
+   "compare_at_price": 339.0,
+   "sku": "ROF00-34666",
+   "image": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62329,
+   "title": "Low / Yes Please Assemble",
+   "options": [
+    "Low",
+    "Yes Please Assemble"
+   ],
+   "price": 340.0,
+   "compare_at_price": 364.0,
+   "sku": "ROF00-34668",
+   "image": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62330,
+   "title": "High / No Send in Box",
+   "options": [
+    "High",
+    "No Send in Box"
+   ],
+   "price": 337.0,
+   "compare_at_price": 363.0,
+   "sku": "ROF00-34670",
+   "image": "/assets/images/products/2025/02/bolt-high-back-with-head-rest.webp",
+   "available": true
+  },
+  {
+   "id": 62331,
+   "title": "High / Yes Please Assemble",
+   "options": [
+    "High",
+    "Yes Please Assemble"
+   ],
+   "price": 362.0,
+   "compare_at_price": 388.0,
+   "sku": "ROF00-34672",
+   "image": "/assets/images/products/2025/02/bolt-high-back-with-head-rest.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-2-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-3-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-4-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-5-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-6-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bolt-executive-mesh-office-chair-7-300x300.png-300.webp",
+   "alt": "bolt executive mesh office chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Bolt Executive Mesh Office Chair – Adjustable Melbourne",
+  "description": "olt Executive Mesh Office Chair $339-$413 – adjustable height, lumbar support & headrest. 4-year warranty, fast delivery Australia-wide, in stock."
+ }
+}

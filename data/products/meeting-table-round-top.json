@@ -1,0 +1,484 @@
+{
+ "id": 66124,
+ "handle": "meeting-table-round-top",
+ "title": "Meeting Table Round Top",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The disc base has a base flush to the floor, which looks good and avoids a trip hazard. With 3 base colours to match your office as well as a variety of top colours.</p>\n<p>Available with 900 or 1200mm diameter and backed by a 5 year warranty.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Flush to the Floor Round Flat Disc Base</li>\n<li>E1 rated melamine board</li>\n<li>Available in 900mm or 1200mm Diameter Tops x 755mm H Overall</li>\n<li>Available in White or Black Powdercoated, or Stainless Steel Base</li>\n<li>Available in Natural Oak, Natural White, Beech and Cherry Top</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/estillo-round-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_cbt9_cbt12_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "kitchen-tables",
+  "meeting-tables",
+  "office-tables",
+  "round-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "kitchen-tables",
+   "title": "Kitchen Tables",
+   "url": "/product-category/tables/kitchen-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-39553",
+ "price_min": 235.0,
+ "price_max": 316.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mm Round Top",
+    "900mm Round Top"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "Cherry",
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black",
+    "Stainless Steel",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66138,
+   "title": "900mm Round Top / Natural Oak / White",
+   "options": [
+    "900mm Round Top",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39554",
+   "image": "/assets/images/products/2025/02/CBT9-NOWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66139,
+   "title": "900mm Round Top / Natural Oak / Black",
+   "options": [
+    "900mm Round Top",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39556",
+   "image": "/assets/images/products/2025/02/CBT9-NOBL-1-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66140,
+   "title": "900mm Round Top / Natural Oak / Stainless Steel",
+   "options": [
+    "900mm Round Top",
+    "Natural Oak",
+    "Stainless Steel"
+   ],
+   "price": 242.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39558",
+   "image": "/assets/images/products/2025/02/CBT9-NOSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66141,
+   "title": "900mm Round Top / White / White",
+   "options": [
+    "900mm Round Top",
+    "White",
+    "White"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39560",
+   "image": "/assets/images/products/2025/02/CBT9-NWWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66142,
+   "title": "900mm Round Top / White / Black",
+   "options": [
+    "900mm Round Top",
+    "White",
+    "Black"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39562",
+   "image": "/assets/images/products/2025/02/CBT9-NWBL-1-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66143,
+   "title": "900mm Round Top / White / Stainless Steel",
+   "options": [
+    "900mm Round Top",
+    "White",
+    "Stainless Steel"
+   ],
+   "price": 242.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39564",
+   "image": "/assets/images/products/2025/02/CBT9-NWSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66144,
+   "title": "900mm Round Top / Beech / White",
+   "options": [
+    "900mm Round Top",
+    "Beech",
+    "White"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39566",
+   "image": "/assets/images/products/2025/02/CBT9-BWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66145,
+   "title": "900mm Round Top / Beech / Black",
+   "options": [
+    "900mm Round Top",
+    "Beech",
+    "Black"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39568",
+   "image": "/assets/images/products/2025/02/CBT9-BBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66146,
+   "title": "900mm Round Top / Beech / Stainless Steel",
+   "options": [
+    "900mm Round Top",
+    "Beech",
+    "Stainless Steel"
+   ],
+   "price": 242.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39570",
+   "image": "/assets/images/products/2025/02/CBT9-BSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66147,
+   "title": "900mm Round Top / Cherry / White",
+   "options": [
+    "900mm Round Top",
+    "Cherry",
+    "White"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39572",
+   "image": "/assets/images/products/2025/02/CBT9-CWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66148,
+   "title": "900mm Round Top / Cherry / Black",
+   "options": [
+    "900mm Round Top",
+    "Cherry",
+    "Black"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39574",
+   "image": "/assets/images/products/2025/02/CBT9-CBL-1-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66149,
+   "title": "900mm Round Top / Cherry / Stainless Steel",
+   "options": [
+    "900mm Round Top",
+    "Cherry",
+    "Stainless Steel"
+   ],
+   "price": 242.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39576",
+   "image": "/assets/images/products/2025/02/CBT9-CSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66150,
+   "title": "1200mm Round Top / Natural Oak / White",
+   "options": [
+    "1200mm Round Top",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39578",
+   "image": "/assets/images/products/2025/02/CBT9-NOWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66151,
+   "title": "1200mm Round Top / Natural Oak / Black",
+   "options": [
+    "1200mm Round Top",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39580",
+   "image": "/assets/images/products/2025/02/CBT9-NOBL-1-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66152,
+   "title": "1200mm Round Top / Natural Oak / Stainless Steel",
+   "options": [
+    "1200mm Round Top",
+    "Natural Oak",
+    "Stainless Steel"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39582",
+   "image": "/assets/images/products/2025/02/CBT9-NOSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66153,
+   "title": "1200mm Round Top / White / White",
+   "options": [
+    "1200mm Round Top",
+    "White",
+    "White"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39584",
+   "image": "/assets/images/products/2025/02/CBT9-NWWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66154,
+   "title": "1200mm Round Top / White / Black",
+   "options": [
+    "1200mm Round Top",
+    "White",
+    "Black"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39586",
+   "image": "/assets/images/products/2025/02/CBT9-NWBL-1-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66155,
+   "title": "1200mm Round Top / White / Stainless Steel",
+   "options": [
+    "1200mm Round Top",
+    "White",
+    "Stainless Steel"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39588",
+   "image": "/assets/images/products/2025/02/CBT9-NWSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66156,
+   "title": "1200mm Round Top / Beech / White",
+   "options": [
+    "1200mm Round Top",
+    "Beech",
+    "White"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39590",
+   "image": "/assets/images/products/2025/02/CBT9-BWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66157,
+   "title": "1200mm Round Top / Beech / Black",
+   "options": [
+    "1200mm Round Top",
+    "Beech",
+    "Black"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39592",
+   "image": "/assets/images/products/2025/02/CBT9-BBL-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66158,
+   "title": "1200mm Round Top / Beech / Stainless Steel",
+   "options": [
+    "1200mm Round Top",
+    "Beech",
+    "Stainless Steel"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39594",
+   "image": "/assets/images/products/2025/02/CBT9-BSS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66159,
+   "title": "1200mm Round Top / Cherry / White",
+   "options": [
+    "1200mm Round Top",
+    "Cherry",
+    "White"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39596",
+   "image": "/assets/images/products/2025/02/CBT9-CWS-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66160,
+   "title": "1200mm Round Top / Cherry / Black",
+   "options": [
+    "1200mm Round Top",
+    "Cherry",
+    "Black"
+   ],
+   "price": 300.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39598",
+   "image": "/assets/images/products/2025/02/CBT9-CBL-1-1024x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 66161,
+   "title": "1200mm Round Top / Cherry / Stainless Steel",
+   "options": [
+    "1200mm Round Top",
+    "Cherry",
+    "Stainless Steel"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-39600",
+   "image": "/assets/images/products/2025/02/CBT9-CSS-1024x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CBT9-NOWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-NOWS-1024x1024-1-300.webp",
+   "alt": "CBT9-NOWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-NOBL-1-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-NOBL-1-1024x1024-1-300.webp",
+   "alt": "CBT9-NOBL-1-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-NOSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-NOSS-1024x1024-1-300.webp",
+   "alt": "CBT9-NOSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-NWWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-NWWS-1024x1024-1-300.webp",
+   "alt": "CBT9-NWWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-NWBL-1-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-NWBL-1-1024x1024-1-300.webp",
+   "alt": "CBT9-NWBL-1-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-NWSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-NWSS-1024x1024-1-300.webp",
+   "alt": "CBT9-NWSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-BWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-BWS-1024x1024-1-300.webp",
+   "alt": "CBT9-BWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-BBL-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-BBL-1024x1024-1-300.webp",
+   "alt": "CBT9-BBL-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-BSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-BSS-1024x1024-1-300.webp",
+   "alt": "CBT9-BSS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-CWS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-CWS-1024x1024-1-300.webp",
+   "alt": "CBT9-CWS-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-CBL-1-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-CBL-1-1024x1024-1-300.webp",
+   "alt": "CBT9-CBL-1-1024×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CBT9-CSS-1024x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/CBT9-CSS-1024x1024-1-300.webp",
+   "alt": "CBT9-CSS-1024×1024-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Meeting Table Round Top | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

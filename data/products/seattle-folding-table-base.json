@@ -1,0 +1,87 @@
+{
+ "id": 58807,
+ "handle": "seattle-folding-table-base",
+ "title": "Seattle Folding Table Base",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">A versatile and durable Table Base for commercial applications. With a black powder-coated finish, this table base offers a sleek and modern look. It features adjustable feet for stability on uneven surfaces and comes with a 2-year warranty for added peace of mind. Designed to accommodate table tops ranging from 600mm round to 800mm square and weighing up to 12kg, this table base is suitable for various tabletop sizes and weights. Standing at a standard caf? height of 720mm, it provides a comfortable seating experience. Assembly is required for this table base.</p>\n<p data-mce-fragment=\"1\"><strong>Product Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Alumnium Folding table base? 670?670</li>\n<li data-mce-fragment=\"1\">450?450 top cross</li>\n<li data-mce-fragment=\"1\">Pole Dia 67mm</li>\n<li data-mce-fragment=\"1\">Black powder coated</li>\n<li data-mce-fragment=\"1\">Adjustable feet</li>\n<li data-mce-fragment=\"1\">2-year warranty</li>\n<li data-mce-fragment=\"1\">For commercial application</li>\n<li data-mce-fragment=\"1\">Suitable for tops 600 Round to 800 Square</li>\n<li data-mce-fragment=\"1\">Suitable for tops up to 12kg? s</li>\n<li data-mce-fragment=\"1\">Standard caf? height? 720mm</li>\n<li data-mce-fragment=\"1\">Requires assembly</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-29535",
+ "price_min": 162.0,
+ "price_max": 184.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Castors",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74409,
+   "title": "No",
+   "options": [
+    "No"
+   ],
+   "price": 162.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29535",
+   "image": "/assets/images/products/2025/02/seattle-base14_1.webp",
+   "available": true
+  },
+  {
+   "id": 74410,
+   "title": "Yes",
+   "options": [
+    "Yes"
+   ],
+   "price": 184.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29535",
+   "image": "/assets/images/products/2025/02/seattle_folding_table_base_with_castors.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/seattle-base14_1-1.webp",
+   "thumb": "/assets/images/products/2025/02/seattle-base14_1-1-300.webp",
+   "alt": "seattle folding table base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/seattle_folding_table_base_with_castors-1.webp",
+   "thumb": "/assets/images/products/2025/02/seattle_folding_table_base_with_castors-1-300.webp",
+   "alt": "seattle folding table base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Seattle Folding Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

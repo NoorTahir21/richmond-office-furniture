@@ -1,0 +1,19 @@
+{
+ "handle": "event-conference-chairs",
+ "title": "Event & Conference Chairs",
+ "url": "/product-category/chairs/event-conference-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 32,
+ "image": "/assets/images/products/2026/01/event-conference-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Event & Conference Chairs - Richmond Office Furniture",
+  "description": "Shop Event & Conference Chairs at Richmond Office Furniture. Browse a wide range of Event & Conference Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

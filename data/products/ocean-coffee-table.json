@@ -1,0 +1,179 @@
+{
+ "id": 66844,
+ "handle": "ocean-coffee-table",
+ "title": "Ocean Coffee Table",
+ "type": "variable",
+ "body_html": "<p>The Siesta Ocean coffee table is made of durable weather-resistant resin. UV protected this table&#8217;s colours will not fade. Also, the non-metallic frame will ensure that this table will never rust or decay in any outdoor condition. This classy side table is suitable for indoor and outdoor commercial use.</p>\n<h3>Features</h3>\n<ul>\n<li>5 Year Warranty</li>\n<li>Available In: Black, Anthracite, Silver Grey, Taupe, White</li>\n<li>Brand: Siesta</li>\n<li>Dimensions: 900W x 450D 450H</li>\n<li>Made in Europe</li>\n<li>Made of UV stabilised polypropylene</li>\n<li>Minimum Order Quantity: 4</li>\n<li>Replaceable feet</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Supplied assembled</li>\n<li>Unit Weight: 2.8 kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40263",
+ "price_min": 137.0,
+ "price_max": 137.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Silver Grey",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66885,
+   "title": "Silver Grey",
+   "options": [
+    "Silver Grey"
+   ],
+   "price": 137.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40264",
+   "image": "/assets/images/products/2025/02/Ocean-Table-Silver-Grey-WYZWDL.webp",
+   "available": true
+  },
+  {
+   "id": 66886,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 137.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40266",
+   "image": "/assets/images/products/2025/02/Ocean-Table-White850832.webp",
+   "available": true
+  },
+  {
+   "id": 66887,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 137.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40268",
+   "image": "/assets/images/products/2025/02/Ocean-Table-Dove-GreyXJeVWO.webp",
+   "available": true
+  },
+  {
+   "id": 66888,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 137.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40270",
+   "image": "/assets/images/products/2025/02/Ocean-Table-Dark-GreyX3iy9F.webp",
+   "available": true
+  },
+  {
+   "id": 66889,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 137.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40272",
+   "image": "/assets/images/products/2025/02/Ocean-Table-Black-5o2hX0.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-Silver-Grey-WYZWDL.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-Silver-Grey-WYZWDL-300.webp",
+   "alt": "Ocean-Table-Silver-Grey-WYZWDL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-White850832.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-White850832-300.webp",
+   "alt": "Ocean-Table-White850832.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-Dove-GreyXJeVWO.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-Dove-GreyXJeVWO-300.webp",
+   "alt": "Ocean-Table-Dove-GreyXJeVWO.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-Dark-GreyX3iy9F.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-Dark-GreyX3iy9F-300x300.png-300.webp",
+   "alt": "Ocean-Table-Dark-GreyX3iy9F.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-Black-5o2hX0.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-Black-5o2hX0-300.webp",
+   "alt": "Ocean-Table-Black-5o2hX0.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-DimensionsWZ952N.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-DimensionsWZ952N-300.webp",
+   "alt": "Ocean-Table-DimensionsWZ952N.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ocean-Table-AmbianceF8XCiS.webp",
+   "thumb": "/assets/images/products/2025/02/Ocean-Table-AmbianceF8XCiS-300.webp",
+   "alt": "Ocean-Table-AmbianceF8XCiS.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/423_artemis_xl_ocean_tablerN8Vpx.webp",
+   "thumb": "/assets/images/products/2025/02/423_artemis_xl_ocean_tablerN8Vpx-300.webp",
+   "alt": "423_artemis_xl_ocean_tablerN8Vpx.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/421_artemis_xl_ocean_table_ocean_side_tableHFXv9X.webp",
+   "thumb": "/assets/images/products/2025/02/421_artemis_xl_ocean_table_ocean_side_tableHFXv9X-300.webp",
+   "alt": "421_artemis_xl_ocean_table_ocean_side_tableHFXv9X.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ocean Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

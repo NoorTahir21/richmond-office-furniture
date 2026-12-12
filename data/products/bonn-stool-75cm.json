@@ -1,0 +1,213 @@
+{
+ "id": 38115,
+ "handle": "bonn-stool-75cm",
+ "title": "Bonn Stool 75cm",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Rubberwood</p>\n<p>Colours: Walnut &amp; Light Oak stain</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 430 mm</p>\n<p>Height: 750 mm</p>\n<p>Depth: 430 mm</p>\n<p>Seat Height: 750 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 5.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Walnut, Light Oak</p>\n<p>Hand made &amp; crafted</p>\n<p>Coach bolt screws on legs</p>\n<p>Deep stain polyurethane process</p>\n<p>The warranty is voided for clients who assemble the product</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-43485",
+ "price_min": 175.0,
+ "price_max": 175.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Light Oak",
+    "Natural",
+    "Walnut"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38142,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 175.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43486",
+   "image": "/assets/images/products/2025/02/bonn-stool-75cm-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 38143,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 175.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43488",
+   "image": "/assets/images/products/2025/02/5_b53ca6b2-efd9-4d57-8b52-4b15c94feb9e.webp",
+   "available": true
+  },
+  {
+   "id": 38144,
+   "title": "Walnut",
+   "options": [
+    "Walnut"
+   ],
+   "price": 175.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43490",
+   "image": "/assets/images/products/2025/02/1_1886b619-f4f8-4a43-a3bd-e071328c6ff1.webp",
+   "available": true
+  },
+  {
+   "id": 38145,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43492",
+   "image": "/assets/images/products/2025/02/2_237ee5f0-2d23-46c5-89d7-da77bd41e2b9.webp",
+   "available": true
+  },
+  {
+   "id": 38146,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43494",
+   "image": "/assets/images/products/2025/02/3_aac4e337-073d-4285-8404-8006b95b6f98.webp",
+   "available": true
+  },
+  {
+   "id": 38147,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43496",
+   "image": "/assets/images/products/2025/02/4_e4d85242-d65e-42d2-99f1-0df43d8dd354.webp",
+   "available": true
+  },
+  {
+   "id": 38148,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43498",
+   "image": "/assets/images/products/2025/02/6_83394a1d-c357-4ad3-bd27-d5466fd389f6.webp",
+   "available": true
+  },
+  {
+   "id": 38149,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43500",
+   "image": "/assets/images/products/2025/02/7_dac824e3-78c7-4fd3-a44d-d39ffe0664a1.webp",
+   "available": true
+  },
+  {
+   "id": 38150,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43502",
+   "image": "/assets/images/products/2025/02/8_65835c78-b6ae-4b8d-91da-cafa262443fe.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-2-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-3-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/209-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/209-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-4-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-5-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/212-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/212-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-6-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  },
+  {
+   "src": "/assets/images/products/2025/02/bonn-stool-75cm-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/bonn-stool-75cm-7-300x300.png-300.webp",
+   "alt": "bonn stool 75cm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Bonn Stool 75cm – Stylish & Durable Melbourne",
+  "description": "Bonn Stool 75cm $175 – rubberwood frame with walnut & light oak finish. Handcrafted with foot glides. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

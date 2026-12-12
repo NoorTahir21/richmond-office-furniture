@@ -1,0 +1,19 @@
+{
+ "handle": "office-planters",
+ "title": "Office Planters",
+ "url": "/product-category/accessories/office-planters/",
+ "kind": "category",
+ "body_html": "",
+ "count": 2,
+ "image": "/assets/images/products/2026/01/office-planters-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Office Planters - Richmond Office Furniture",
+  "description": "Shop Office Planters at Richmond Office Furniture. Browse a wide range of Office Planters for all your office needs. Quality, style, and great prices."
+ }
+}

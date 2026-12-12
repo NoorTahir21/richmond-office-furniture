@@ -1,0 +1,138 @@
+{
+ "id": 32478,
+ "handle": "hera-breakout-chair",
+ "title": "Hera Breakout Chair",
+ "type": "variable",
+ "body_html": "<p>Crafted with a robust steel frame finished in sleek black powdercoat, the Hera Breakout &amp; Dining Chair exudes elegance. Its ergonomic design ensures comfort, with a plush backrest and seat upholstered in commercial grade PU leather.</p>\n<p>Greenguard Gold and ANSI/BIFMA X5.4 Certified.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Features</strong></p>\n<p>Hera Breakout &amp; Dining Chair</p>\n<p>PU Leather Finish</p>\n<p>640mm W x 570mm D x 780mm H</p>\n<p>Robust Steel Frame Finished In Black Powdercoat</p>\n<p>Back Rest: Steel Frame Inner; Molded Foam: TH:107mm/Hardness:(85)</p>\n<p>Density:(65)kg/m3/Fire Retardant</p>\n<p>Seat: Polywood Inner: 54.2CM*49.8CM*1.6CM; Cut Foam: Density:(35)kg/m3/L 54.6CM*W 50.2CM*H 7.5CM</p>\n<p>Martindale Test: 70,000 Cycles</p>\n<p>Greenguard Gold Certified</p>\n<p>ANSI/BIFMA X5.4 Certified</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/hera-breakout-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-1361",
+ "price_min": 267.0,
+ "price_max": 285.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Amber PU",
+    "French Navy PU"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32487,
+   "title": "Amber PU / No Send in Box",
+   "options": [
+    "Amber PU",
+    "No Send in Box"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1362",
+   "image": "/assets/images/products/2024/12/prod_images_hera_amb_2-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32488,
+   "title": "Amber PU / Yes Pre Assemble",
+   "options": [
+    "Amber PU",
+    "Yes Pre Assemble"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1364",
+   "image": "/assets/images/products/2024/12/prod_images_hera_amb_2-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32489,
+   "title": "French Navy PU / No Send in Box",
+   "options": [
+    "French Navy PU",
+    "No Send in Box"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1366",
+   "image": "/assets/images/products/2024/12/prod_images_hera_fn_5-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32490,
+   "title": "French Navy PU / Yes Pre Assemble",
+   "options": [
+    "French Navy PU",
+    "Yes Pre Assemble"
+   ],
+   "price": 285.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1368",
+   "image": "/assets/images/products/2024/12/prod_images_hera_fn_5-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_hera_amb_2-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_hera_amb_2-scaled-1-300.webp",
+   "alt": "prod_images_hera_amb_2-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_hera_amb_5-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_hera_amb_5-scaled-1-300.webp",
+   "alt": "prod_images_hera_amb_5-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_hera_fn_5-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_hera_fn_5-scaled-1-300.webp",
+   "alt": "prod_images_hera_fn_5-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_hera_fn_4-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_hera_fn_4-scaled-1-300.webp",
+   "alt": "prod_images_hera_fn_4-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Hera Breakout Chair - Visitor Chairs Melbourne",
+  "description": "The Hera Breakout Chair with its plush backrest & seat upholstered in commercial grade PU leather."
+ }
+}

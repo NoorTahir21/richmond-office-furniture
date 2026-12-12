@@ -1,0 +1,66 @@
+{
+ "id": 62364,
+ "handle": "marco-black-vinyl-chair",
+ "title": "Marco Black Vinyl Chair",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 450 mm</p>\n<p>Height: 760 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 470 mm</p>\n<p>Weight: 5.9 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Black vinyl colour VBK01</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Commercial vinyl rub tested 100000</p>\n<p>Tube 20mm dia x 1.8mm guage</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34715",
+ "price_min": 206.0,
+ "price_max": 206.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairBlackVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairBlackVinyl-300.webp",
+   "alt": "MarcoChairBlackVinyl.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairbackblackvinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairbackblackvinyl-300.webp",
+   "alt": "MarcoChairbackblackvinyl.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairsideblackvinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairsideblackvinyl-300x300.png-300.webp",
+   "alt": "MarcoChairsideblackvinyl.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Marco Black Vinyl Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

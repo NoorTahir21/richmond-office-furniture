@@ -1,0 +1,794 @@
+{
+ "id": 58730,
+ "handle": "halo-sit-stand-desk",
+ "title": "Halo+ Sit Stand Desk",
+ "type": "variable",
+ "body_html": "<p>The latest addition to our height adjustable range, the Halo+ sit stand desk boasts a designer round leg with options for privacy screens and tidy cable trays.</p>\n<p>With a digital control panel featuring three pre-set positions, an LED display panel, keypad safety lock, and reminder alarm setting, you can easily adjust your workstation to your preferred height with just the touch of a button.</p>\n<p>Our innovative anti-collision and anti-tilt technology ensures that your desk is protected from accidental damage, while operating quietly with a noise emission of less than 50DB.</p>\n<p>With a 10-year warranty, you can trust that the Halo+ is built to last and will enhance your workspace for years to come.</p>\n<p>Choose from single, corner and back to back configurations.</p>\n<p>AFRDI Blue Tick Approved</p>\n<p><strong>Product Features</strong></p>\n<p>Halo+ Single Sided Workstation<br>\n750mm D x 620mm 1270mm H<br>\nE0 Rated 25mm T Table Top With Rigid Edging &amp; 50mm D Scallop Cut Out To Rear<br>\n620mm 1270mm H (Per User) Overall Height AFFL including Optional Screen: 1330mm H<br>\nOptional Fully Ducted Cable Tray With Punchout For Power &amp; Data To be Fitted To Either External Or Internal Of Frame<br>\nOptional 900mm H x 30mm T Pinnable Privacy Screen With Matching Black P/C Extrusion<br>\nRound Leg Underframe<br>\nDigital Control Panel With 3 Preset Positions, LED Display Panel, Keypad Safety Lock &amp; Reminder Alarm Setting<br>\nAnti Collision &amp; Antitilt Technology<br>\nColumn Size: 70mm DIA<br>\nHeight Range: 595mm1245mm ( Without Table Top )<br>\nLifting Capacity: 120 Kg<br>\nMax Speed: 38mm Per Second<br>\nAdjustable Leveling Feet<br>\nDual Motor<br>\n10 Year Warranty<br>\nAFRDI Blue Tick Approved</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_halo_single_sided_workstation_pdf.pdf\" title=\"Assembly instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/halo-single-sided-desk/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "height-adjustable-workstation",
+  "office-desks",
+  "standing-desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "standing-desks",
+   "title": "Standing Desks",
+   "url": "/product-category/desks/standing-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-29397",
+ "price_min": 750.0,
+ "price_max": 1198.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200",
+    "1500",
+    "1800"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black Frame with Natural Oak top",
+    "Black Frame with White top",
+    "White Frame with Natural Oak top",
+    "White Frame with White top"
+   ]
+  },
+  {
+   "name": "Optional Extra",
+   "values": [
+    "Add Cable Tray",
+    "Add Cable Tray and Screen",
+    "Add Screen",
+    "No Optional Extra"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 76216,
+   "title": "1200 / White Frame with White top / No Optional Extra",
+   "options": [
+    "1200",
+    "White Frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 750.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76217,
+   "title": "1200 / White Frame with White top / Add Cable Tray",
+   "options": [
+    "1200",
+    "White Frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 875.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76218,
+   "title": "1200 / White Frame with White top / Add Screen",
+   "options": [
+    "1200",
+    "White Frame with White top",
+    "Add Screen"
+   ],
+   "price": 1005.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nwws-1000x750_1860d955-a809-4667-aec7-33641096fcc9.webp",
+   "available": true
+  },
+  {
+   "id": 76219,
+   "title": "1200 / White Frame with White top / Add Cable Tray and Screen",
+   "options": [
+    "1200",
+    "White Frame with White top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1099.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76220,
+   "title": "1200 / Black Frame with White top / No Optional Extra",
+   "options": [
+    "1200",
+    "Black Frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 750.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76221,
+   "title": "1200 / Black Frame with White top / Add Cable Tray",
+   "options": [
+    "1200",
+    "Black Frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 875.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76222,
+   "title": "1200 / Black Frame with White top / Add Screen",
+   "options": [
+    "1200",
+    "Black Frame with White top",
+    "Add Screen"
+   ],
+   "price": 1005.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nwbl-1000x750_5afef362-0304-44b8-9a56-76f356901fbe.webp",
+   "available": true
+  },
+  {
+   "id": 76223,
+   "title": "1200 / Black Frame with White top / Add Cable Tray and Screen",
+   "options": [
+    "1200",
+    "Black Frame with White top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1099.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76224,
+   "title": "1200 / White Frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1200",
+    "White Frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 750.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76225,
+   "title": "1200 / White Frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1200",
+    "White Frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 875.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76226,
+   "title": "1200 / White Frame with Natural Oak top / Add Screen",
+   "options": [
+    "1200",
+    "White Frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1005.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nows-1000x750_9ca1f8d8-7352-4fbc-aa4e-ae011be87fcc.webp",
+   "available": true
+  },
+  {
+   "id": 76227,
+   "title": "1200 / White Frame with Natural Oak top / Add Cable Tray and Screen",
+   "options": [
+    "1200",
+    "White Frame with Natural Oak top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1099.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76228,
+   "title": "1200 / Black Frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1200",
+    "Black Frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 750.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76229,
+   "title": "1200 / Black Frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1200",
+    "Black Frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 875.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76230,
+   "title": "1200 / Black Frame with Natural Oak top / Add Screen",
+   "options": [
+    "1200",
+    "Black Frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1005.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nobl-1000x750_6d4e4ee4-0375-47d8-ac74-536324275047.webp",
+   "available": true
+  },
+  {
+   "id": 76231,
+   "title": "1200 / Black Frame with Natural Oak top / Add Cable Tray and Screen",
+   "options": [
+    "1200",
+    "Black Frame with Natural Oak top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1099.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76232,
+   "title": "1500 / White Frame with White top / No Optional Extra",
+   "options": [
+    "1500",
+    "White Frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76233,
+   "title": "1500 / White Frame with White top / Add Cable Tray",
+   "options": [
+    "1500",
+    "White Frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 901.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76234,
+   "title": "1500 / White Frame with White top / Add Screen",
+   "options": [
+    "1500",
+    "White Frame with White top",
+    "Add Screen"
+   ],
+   "price": 1038.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nwws-1000x750_1860d955-a809-4667-aec7-33641096fcc9.webp",
+   "available": true
+  },
+  {
+   "id": 76235,
+   "title": "1500 / White Frame with White top / Add Cable Tray and Screen",
+   "options": [
+    "1500",
+    "White Frame with White top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76236,
+   "title": "1500 / Black Frame with White top / No Optional Extra",
+   "options": [
+    "1500",
+    "Black Frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76237,
+   "title": "1500 / Black Frame with White top / Add Cable Tray",
+   "options": [
+    "1500",
+    "Black Frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 901.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76238,
+   "title": "1500 / Black Frame with White top / Add Screen",
+   "options": [
+    "1500",
+    "Black Frame with White top",
+    "Add Screen"
+   ],
+   "price": 1038.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nwbl-1000x750_5afef362-0304-44b8-9a56-76f356901fbe.webp",
+   "available": true
+  },
+  {
+   "id": 76239,
+   "title": "1500 / Black Frame with White top / Add Cable Tray and Screen",
+   "options": [
+    "1500",
+    "Black Frame with White top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76240,
+   "title": "1500 / White Frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1500",
+    "White Frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76241,
+   "title": "1500 / White Frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1500",
+    "White Frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 901.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76242,
+   "title": "1500 / White Frame with Natural Oak top / Add Screen",
+   "options": [
+    "1500",
+    "White Frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1038.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nows-1000x750_9ca1f8d8-7352-4fbc-aa4e-ae011be87fcc.webp",
+   "available": true
+  },
+  {
+   "id": 76243,
+   "title": "1500 / White Frame with Natural Oak top / Add Cable Tray and Screen",
+   "options": [
+    "1500",
+    "White Frame with Natural Oak top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76244,
+   "title": "1500 / Black Frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1500",
+    "Black Frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 760.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76245,
+   "title": "1500 / Black Frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1500",
+    "Black Frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 901.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76246,
+   "title": "1500 / Black Frame with Natural Oak top / Add Screen",
+   "options": [
+    "1500",
+    "Black Frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1038.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nobl-1000x750_6d4e4ee4-0375-47d8-ac74-536324275047.webp",
+   "available": true
+  },
+  {
+   "id": 76247,
+   "title": "1500 / Black Frame with Natural Oak top / Add Cable Tray and Screen",
+   "options": [
+    "1500",
+    "Black Frame with Natural Oak top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1148.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76248,
+   "title": "1800 / White Frame with White top / No Optional Extra",
+   "options": [
+    "1800",
+    "White Frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 781.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76249,
+   "title": "1800 / White Frame with White top / Add Cable Tray",
+   "options": [
+    "1800",
+    "White Frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 937.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76250,
+   "title": "1800 / White Frame with White top / Add Screen",
+   "options": [
+    "1800",
+    "White Frame with White top",
+    "Add Screen"
+   ],
+   "price": 1074.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nwws-1000x750_1860d955-a809-4667-aec7-33641096fcc9.webp",
+   "available": true
+  },
+  {
+   "id": 76251,
+   "title": "1800 / White Frame with White top / Add Cable Tray and Screen",
+   "options": [
+    "1800",
+    "White Frame with White top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1198.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nwws-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76252,
+   "title": "1800 / Black Frame with White top / No Optional Extra",
+   "options": [
+    "1800",
+    "Black Frame with White top",
+    "No Optional Extra"
+   ],
+   "price": 781.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76253,
+   "title": "1800 / Black Frame with White top / Add Cable Tray",
+   "options": [
+    "1800",
+    "Black Frame with White top",
+    "Add Cable Tray"
+   ],
+   "price": 937.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76254,
+   "title": "1800 / Black Frame with White top / Add Screen",
+   "options": [
+    "1800",
+    "Black Frame with White top",
+    "Add Screen"
+   ],
+   "price": 1074.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nwbl-1000x750_5afef362-0304-44b8-9a56-76f356901fbe.webp",
+   "available": true
+  },
+  {
+   "id": 76255,
+   "title": "1800 / Black Frame with White top / Add Cable Tray and Screen",
+   "options": [
+    "1800",
+    "Black Frame with White top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1198.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nwbl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76256,
+   "title": "1800 / White Frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1800",
+    "White Frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 781.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76257,
+   "title": "1800 / White Frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1800",
+    "White Frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 937.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76258,
+   "title": "1800 / White Frame with Natural Oak top / Add Screen",
+   "options": [
+    "1800",
+    "White Frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1074.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nows-1000x750_9ca1f8d8-7352-4fbc-aa4e-ae011be87fcc.webp",
+   "available": true
+  },
+  {
+   "id": 76259,
+   "title": "1800 / White Frame with Natural Oak top / Add Cable Tray and Screen",
+   "options": [
+    "1800",
+    "White Frame with Natural Oak top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1198.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nows-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76260,
+   "title": "1800 / Black Frame with Natural Oak top / No Optional Extra",
+   "options": [
+    "1800",
+    "Black Frame with Natural Oak top",
+    "No Optional Extra"
+   ],
+   "price": 781.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1p1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76261,
+   "title": "1800 / Black Frame with Natural Oak top / Add Cable Tray",
+   "options": [
+    "1800",
+    "Black Frame with Natural Oak top",
+    "Add Cable Tray"
+   ],
+   "price": 937.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pct1875-nobl-1000x750-1.webp",
+   "available": true
+  },
+  {
+   "id": 76262,
+   "title": "1800 / Black Frame with Natural Oak top / Add Screen",
+   "options": [
+    "1800",
+    "Black Frame with Natural Oak top",
+    "Add Screen"
+   ],
+   "price": 1074.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pws1875-nobl-1000x750_6d4e4ee4-0375-47d8-ac74-536324275047.webp",
+   "available": true
+  },
+  {
+   "id": 76263,
+   "title": "1800 / Black Frame with Natural Oak top / Add Cable Tray and Screen",
+   "options": [
+    "1800",
+    "Black Frame with Natural Oak top",
+    "Add Cable Tray and Screen"
+   ],
+   "price": 1198.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29397",
+   "image": "/assets/images/products/2025/02/h1pwsct1875-nobl-1000x750-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/h1p1875-nwws-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/h1p1875-nwws-1000x750-1-300x300.png-300.webp",
+   "alt": "halo+ single sided workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/h1p1875-nwbl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/h1p1875-nwbl-1000x750-1-300.webp",
+   "alt": "halo+ single sided workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/h1p1875-nows-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/h1p1875-nows-1000x750-1-300x300.png-300.webp",
+   "alt": "halo+ single sided workstation"
+  },
+  {
+   "src": "/assets/images/products/2025/02/h1p1875-nobl-1000x750-1.webp",
+   "thumb": "/assets/images/products/2025/02/h1p1875-nobl-1000x750-1-300x300.png-300.webp",
+   "alt": "halo+ single sided workstation"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Halo+ Sit Stand Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

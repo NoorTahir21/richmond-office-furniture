@@ -1,0 +1,141 @@
+{
+ "id": 37917,
+ "handle": "coogee-arm-chair-castor-base",
+ "title": "Coogee Arm Chair Castor Base",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 660 mm</p>\n<p>Height: 760 mm</p>\n<p>Depth: 690 mm</p>\n<p>Seat Height: 420 mm</p>\n<p>Arm Height: 620 mm</p>\n<p>Weight: 12.3 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Detailed stitch line pattern in face of back</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Adjustable height 450 &#8211; 550mm</p>\n<p>Castors D60mm unhood twin wheel no brake</p>\n<p>Top plate 170 x 170 x 5mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "task-chairs",
+  "tub-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  }
+ ],
+ "sku": "ROF00-43315",
+ "price_min": 403.0,
+ "price_max": 403.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37960,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 403.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43316",
+   "image": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-403.00-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37961,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 403.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43318",
+   "image": "/assets/images/products/2025/02/Coogeecastordenim.webp",
+   "available": true
+  },
+  {
+   "id": 37962,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 403.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43320",
+   "image": "/assets/images/products/2025/02/Coogeecastornavy.webp",
+   "available": true
+  },
+  {
+   "id": 37963,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 403.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43322",
+   "image": "/assets/images/products/2025/02/Coogeecastorsteel.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-403.00-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-403.00-300x300.png-300.webp",
+   "alt": "coogee arm chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-300x300.png-300.webp",
+   "alt": "coogee arm chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-2-300x300.png-300.webp",
+   "alt": "coogee arm chair castor base"
+  },
+  {
+   "src": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/coogee-arm-chair-castor-base-3-300x300.png-300.webp",
+   "alt": "coogee arm chair castor base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Coogee Arm Chair Castor Base – Adjustable & Stylish Melbourne",
+  "description": "Coogee Arm Chair Castor Base $403 – high-density foam with commercial-grade fabric, adjustable height, and twin-wheel castors. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

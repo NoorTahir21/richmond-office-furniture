@@ -1,0 +1,214 @@
+{
+ "id": 67355,
+ "handle": "siesta-aruba-tub-chair",
+ "title": "Siesta Aruba Tub Chair",
+ "type": "variable",
+ "body_html": "<h2><span style=\"color: #555555;font-size: 14.4px\">The Siesta  Aruba Tub Chair is an injection moulded resin chair, the non-metalic frame will never unravel, rust or decay, with rattan look seat and back. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. The Aruba Tub Chair is stackable, designed for outdoor use, UV stable and weather proof, it will not fade or go brittle in Australia&#8217;s harsh outdoor conditions. Strong yet lightweight, this chair will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this chair is as charming as it is functional. Very easy to clean, just hose it down.</span></h2>\n<h3>Features</h3>\n<ul>\n<li>Stackable?4 to 6 high</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Seat: Beige cushion available at an extra cost &#8211; 50mm thick cushion covered with polyester fabric &amp; finished with piping, washable &amp; suitable for outdoor use</li>\n<li>Dimensions: 740W x 750D x 800H x 440 Seat Height</li>\n<li>Arm Height: 650 up to 750 H</li>\n<li>Unit Weight: 7.5kg, SWL: 150kg, Supplied assembled</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Stocked In: Anthracite, Chocolate &#8211; Special Order Colours: White</li>\n<li>Replaceable feet, CATAS Tested</li>\n<li>Matching Products: All Resin Rattan Range Products</li>\n<li>Made in Europe</li>\n<li>3 Month warranty on cushions</li>\n</ul>\n<p>Optional cushion available in Beige only &#8211; 50mm thick cushion covered with polyester fabric &amp; finished with piping &#8211; washable &amp; suitable for both indoor/outdoor use</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-40737",
+ "price_min": 238.0,
+ "price_max": 295.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  },
+  {
+   "name": "Add Seat Pad",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67397,
+   "title": "Anthracite / No",
+   "options": [
+    "Anthracite",
+    "No"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40738",
+   "image": "/assets/images/products/2025/02/009_aruba_darkgrey_front_sidePW7b3d.webp",
+   "available": true
+  },
+  {
+   "id": 67398,
+   "title": "Anthracite / Yes",
+   "options": [
+    "Anthracite",
+    "Yes"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40740",
+   "image": "/assets/images/products/2025/02/002_aruba_c_darkgrey_front_side08mnSO.webp",
+   "available": true
+  },
+  {
+   "id": 67399,
+   "title": "Chocolate / No",
+   "options": [
+    "Chocolate",
+    "No"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40742",
+   "image": "/assets/images/products/2025/02/004_aruba_brown_front_side7Hc4x1.webp",
+   "available": true
+  },
+  {
+   "id": 67400,
+   "title": "Chocolate / Yes",
+   "options": [
+    "Chocolate",
+    "Yes"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40744",
+   "image": "/assets/images/products/2025/02/001_aruba_c_brown_front_side52DO5q.webp",
+   "available": true
+  },
+  {
+   "id": 67401,
+   "title": "White / No",
+   "options": [
+    "White",
+    "No"
+   ],
+   "price": 238.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40746",
+   "image": "/assets/images/products/2025/02/014_aruba_white_front_sideZbg77S.webp",
+   "available": true
+  },
+  {
+   "id": 67402,
+   "title": "White / Yes",
+   "options": [
+    "White",
+    "Yes"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40748",
+   "image": "/assets/images/products/2025/02/003_aruba_c_white_front_sidecuXT4j.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/009_aruba_darkgrey_front_sidePW7b3d.webp",
+   "thumb": "/assets/images/products/2025/02/009_aruba_darkgrey_front_sidePW7b3d-300x300.png-300.webp",
+   "alt": "009_aruba_darkgrey_front_sidePW7b3d.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_aruba_brown_front_side7Hc4x1.webp",
+   "thumb": "/assets/images/products/2025/02/004_aruba_brown_front_side7Hc4x1-300x300.png-300.webp",
+   "alt": "004_aruba_brown_front_side7Hc4x1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_aruba_white_front_sideZbg77S.webp",
+   "thumb": "/assets/images/products/2025/02/014_aruba_white_front_sideZbg77S-300x300.png-300.webp",
+   "alt": "014_aruba_white_front_sideZbg77S.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/002_aruba_c_darkgrey_front_side08mnSO.webp",
+   "thumb": "/assets/images/products/2025/02/002_aruba_c_darkgrey_front_side08mnSO-300x300.png-300.webp",
+   "alt": "002_aruba_c_darkgrey_front_side08mnSO.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001_aruba_c_brown_front_side52DO5q.webp",
+   "thumb": "/assets/images/products/2025/02/001_aruba_c_brown_front_side52DO5q-300x300.png-300.webp",
+   "alt": "001_aruba_c_brown_front_side52DO5q.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003_aruba_c_white_front_sidecuXT4j.webp",
+   "thumb": "/assets/images/products/2025/02/003_aruba_c_white_front_sidecuXT4j-300x300.png-300.webp",
+   "alt": "003_aruba_c_white_front_sidecuXT4j.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Aruba-Chair-Dimensions0T4rOm.webp",
+   "thumb": "/assets/images/products/2025/02/Aruba-Chair-Dimensions0T4rOm-300.webp",
+   "alt": "Aruba-Chair-Dimensions0T4rOm.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_aruba_darkgrey_back_sideW5Huha.webp",
+   "thumb": "/assets/images/products/2025/02/007_aruba_darkgrey_back_sideW5Huha-300x300.png-300.webp",
+   "alt": "007_aruba_darkgrey_back_sideW5Huha.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/010_aruba_darkgrey_sideU0s5oM.webp",
+   "thumb": "/assets/images/products/2025/02/010_aruba_darkgrey_sideU0s5oM-300x300.png-300.webp",
+   "alt": "010_aruba_darkgrey_sideU0s5oM.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/017_aruba_ml_tablexc-Z-W.webp",
+   "thumb": "/assets/images/products/2025/02/017_aruba_ml_tablexc-Z-W-300.webp",
+   "alt": "017_aruba_ml_tablexc-Z-W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/018_aruba_ml_table_ml_side_table_hi.webp",
+   "thumb": "/assets/images/products/2025/02/018_aruba_ml_table_ml_side_table_hi-300.webp",
+   "alt": "018_aruba_ml_table_ml_side_table_hi.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/018_aruba_ml_table_ml_sidetable8U364a.webp",
+   "thumb": "/assets/images/products/2025/02/018_aruba_ml_table_ml_sidetable8U364a-300.webp",
+   "alt": "018_aruba_ml_table_ml_sidetable8U364a.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024_882riva_aruba7IK9Jh.webp",
+   "thumb": "/assets/images/products/2025/02/024_882riva_aruba7IK9Jh-300.webp",
+   "alt": "024_882riva_aruba7IK9Jh.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/034_aruba_ml_tableRTVqMx.webp",
+   "thumb": "/assets/images/products/2025/02/034_aruba_ml_tableRTVqMx-300.webp",
+   "alt": "034_aruba_ml_tableRTVqMx.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/100_arubaQ1KQ3b.webp",
+   "thumb": "/assets/images/products/2025/02/100_arubaQ1KQ3b-300.webp",
+   "alt": "100_arubaQ1KQ3b.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Aruba Tub Chair | Hospitality Furniture Melbourne",
+  "description": "The Siesta Aruba Tub Chair is an injection moulded resin chair. The non-metallic frame will never unravel rust or decay. Very easy to clean just hose it down."
+ }
+}

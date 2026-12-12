@@ -1,0 +1,281 @@
+{
+ "id": 37729,
+ "handle": "bronte-tub-chair-light-oak-timber-leg",
+ "title": "Bronte Tub Chair Light Oak Timber Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Solid ash timber</p>\n<p>Colours: Light oak stain</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 650 mm</p>\n<p>Height: 880 mm</p>\n<p>Depth: 650 mm</p>\n<p>Seat Height: 470 mm</p>\n<p>Arm Height: 600 mm</p>\n<p>Weight: 11.8 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Detailed stitch line pattern in face of back</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Corner block reinforced legs</p>\n<p>Taper legs top D50mm, bottom D38mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "tub-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  }
+ ],
+ "sku": "ROF00-43137",
+ "price_min": 453.0,
+ "price_max": 501.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Charcoal Vinyl",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37782,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 501.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43138",
+   "image": "/assets/images/products/2025/02/KTUBRTILOGSL.webp",
+   "available": true
+  },
+  {
+   "id": 37783,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 501.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43140",
+   "image": "/assets/images/products/2025/02/KTUBRTILOGST.webp",
+   "available": true
+  },
+  {
+   "id": 37784,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 501.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43142",
+   "image": "/assets/images/products/2025/02/KTUBRTILOGNY.webp",
+   "available": true
+  },
+  {
+   "id": 37785,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 501.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43144",
+   "image": "/assets/images/products/2025/02/Bronteoakdenim.webp",
+   "available": true
+  },
+  {
+   "id": 37786,
+   "title": "gravity-teal",
+   "options": [
+    "gravity-teal"
+   ],
+   "price": 501.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43146",
+   "image": "/assets/images/products/2025/02/Bronteoakdenim.webp",
+   "available": true
+  },
+  {
+   "id": 37787,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 496.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43148",
+   "image": "/assets/images/products/2025/02/KTUBRTILOVBK.webp",
+   "available": true
+  },
+  {
+   "id": 37788,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 496.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43150",
+   "image": "/assets/images/products/2025/02/KTUBRTILOVCC.webp",
+   "available": true
+  },
+  {
+   "id": 37789,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 453.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43152",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 37790,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 453.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43154",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 37791,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43156",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 37792,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43158",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageLightOakTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 37793,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43160",
+   "image": "/assets/images/products/2025/02/KTUBRTILOGTE.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTILOGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTILOGSL-300.webp",
+   "alt": "KTUBRTILOGSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTILOGST.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTILOGST-300.webp",
+   "alt": "KTUBRTILOGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTILOGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTILOGNY-300x300.png-300.webp",
+   "alt": "KTUBRTILOGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bronteoakcloud.webp",
+   "thumb": "/assets/images/products/2025/02/Bronteoakcloud-300x300.png-300.webp",
+   "alt": "Bronteoakcloud.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Bronteoakdenim.webp",
+   "thumb": "/assets/images/products/2025/02/Bronteoakdenim-300x300.png-300.webp",
+   "alt": "Bronteoakdenim.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTILOVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTILOVBK-300.webp",
+   "alt": "KTUBRTILOVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTILOVCC.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTILOVCC-300.webp",
+   "alt": "KTUBRTILOVCC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleJavaLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleJavaLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleJavaLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleNavyLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleOnyxLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleSageLightOakTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleSageLightOakTimberLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleSageLightOakTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRTILOGTE.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRTILOGTE-300x300.png-300.webp",
+   "alt": "KTUBRTILOGTE.png"
+  }
+ ],
+ "dimensions": "650 × 880 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Bronte Tub Chair Light Oak – Stylish & Durable Melbourne",
+  "description": "Bronte Tub Chair Light Oak Timber Leg $453-$501 – solid ash frame with high-density foam and commercial-grade fabric. 12-month warranty, fast delivery Australia-wide, in stock."
+ }
+}

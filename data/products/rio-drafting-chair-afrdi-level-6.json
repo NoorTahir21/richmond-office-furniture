@@ -1,0 +1,140 @@
+{
+ "id": 62326,
+ "handle": "rio-drafting-chair-afrdi-level-6",
+ "title": "Rio Drafting Chair AFRDI Level 6",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\"><u data-mce-fragment=\"1\">Rio Features</u></strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Adjustable seat height</li>\n<li data-mce-fragment=\"1\">Adjustable back height (ratchet)</li>\n<li data-mce-fragment=\"1\">Adjustable seat and back angle</li>\n<li data-mce-fragment=\"1\">Back available in two sizes</li>\n<li data-mce-fragment=\"1\">Moulded seat foam</li>\n<li data-mce-fragment=\"1\">Mesh back</li>\n<li data-mce-fragment=\"1\">3 Lever ergonomic mechanism</li>\n<li data-mce-fragment=\"1\">Optional adjustable arms</li>\n<li data-mce-fragment=\"1\">600mm Black nylon base</li>\n<li data-mce-fragment=\"1\">Available in Metro black only</li>\n<li data-mce-fragment=\"1\">Minor assembly required</li>\n<li data-mce-fragment=\"1\">AFRDI tested to level 6</li>\n<li data-mce-fragment=\"1\">7 Year warranty</li>\n<li data-mce-fragment=\"1\">Weight limit is 130kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "drafting-chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "drafting-chairs",
+   "title": "Drafting Chairs",
+   "url": "/product-category/chairs/drafting-chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-34701",
+ "price_min": 334.0,
+ "price_max": 367.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembled"
+   ]
+  },
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62357,
+   "title": "No Send in Box / Low",
+   "options": [
+    "No Send in Box",
+    "Low"
+   ],
+   "price": 334.0,
+   "compare_at_price": 360.0,
+   "sku": "ROF00-34702",
+   "image": "/assets/images/products/2025/02/Rio-Drafting-Chair-Low-Back.webp",
+   "available": true
+  },
+  {
+   "id": 62358,
+   "title": "Yes Pre Assembled / Low",
+   "options": [
+    "Yes Pre Assembled",
+    "Low"
+   ],
+   "price": 359.0,
+   "compare_at_price": 385.0,
+   "sku": "ROF00-34704",
+   "image": "/assets/images/products/2025/02/Rio-Drafting-Chair-Low-Back.webp",
+   "available": true
+  },
+  {
+   "id": 62359,
+   "title": "No Send in Box / High",
+   "options": [
+    "No Send in Box",
+    "High"
+   ],
+   "price": 342.0,
+   "compare_at_price": 383.0,
+   "sku": "ROF00-34706",
+   "image": "/assets/images/products/2025/02/rio-drafting-chair-afrdi-level-6-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62360,
+   "title": "Yes Pre Assembled / High",
+   "options": [
+    "Yes Pre Assembled",
+    "High"
+   ],
+   "price": 367.0,
+   "compare_at_price": 408.0,
+   "sku": "ROF00-34708",
+   "image": "/assets/images/products/2025/02/rio-drafting-chair-afrdi-level-6-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/rio-drafting-chair-afrdi-level-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-drafting-chair-afrdi-level-6-300x300.png-300.webp",
+   "alt": "rio drafting chair afrdi level 6"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rio-drafting-chair-afrdi-level-6-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rio-drafting-chair-afrdi-level-6-2-300x300.png-300.webp",
+   "alt": "rio drafting chair afrdi level 6"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rio Drafting Chair AFRDI Level 6 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

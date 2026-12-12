@@ -1,0 +1,19 @@
+{
+ "handle": "meeting-chairs",
+ "title": "Meeting Chairs",
+ "url": "/product-category/chairs/meeting-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 50,
+ "image": "/assets/images/products/2026/01/meeting-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Meeting Chairs - Richmond Office Furniture",
+  "description": "Shop Meeting Chairs at Richmond Office Furniture. Browse a wide range of Meeting Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

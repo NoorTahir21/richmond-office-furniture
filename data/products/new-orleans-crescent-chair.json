@@ -1,0 +1,600 @@
+{
+ "id": 80443,
+ "handle": "new-orleans-crescent-chair",
+ "title": "New Orleans Crescent Chair",
+ "type": "variable",
+ "body_html": "<p>The New Orleans Crescent Chair by Durafurn is very versatile offering welded steel legs, durable finishes, and commercial-grade foam with a 12-year warranty. It’s ideal for hospitality, residential, and commercial use.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWelded Aluminium Legs<br>\nRealistic, Textured Wood Look or Durable Powder Coat Finishes<br>\nHigh Density Commercial Foam<br>\n12 Year Warranty<br>\nSuitable for indoor commercial application<br>\nSupplied unassembled<br>\nSWL: 150kg<br>\nDimensions (with Legs): 910mm H x 490mm W x 625mm D<br>\nDimensions (Sled Base): 905mm H x 490mm W x 625mm D</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 291.0,
+ "price_max": 316.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame",
+   "values": [
+    "Black Round Legs",
+    "Oak Round Legs",
+    "Sled Base",
+    "Wenge Round Legs"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Charcoal Fabric",
+    "Mocha Fabric",
+    "Tan Fabric",
+    "Nougat Vinyl",
+    "Black Vinyl",
+    "Stone Vinyl",
+    "Anthracite Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80477,
+   "title": "Black Round Legs / Charcoal Fabric",
+   "options": [
+    "Black Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-420",
+   "image": "/assets/images/products/2026/01/fl-162-14178-420_crescentchair-charcoal-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80478,
+   "title": "Black Round Legs / Mocha Fabric",
+   "options": [
+    "Black Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-418",
+   "image": "/assets/images/products/2026/01/fl-162-14178-418_crescentchair-mocha-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80479,
+   "title": "Black Round Legs / Tan Fabric",
+   "options": [
+    "Black Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-416",
+   "image": "/assets/images/products/2026/01/fl-162-14178-416_crescentchair-tan-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80480,
+   "title": "Black Round Legs / Nougat Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-228",
+   "image": "/assets/images/products/2026/01/fl-162-14178-228_crescentchair-nougat-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80481,
+   "title": "Black Round Legs / Black Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-134",
+   "image": "/assets/images/products/2026/01/fl-162-14178-134_crescentchair-black-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80482,
+   "title": "Black Round Legs / Stone Vinyl",
+   "options": [
+    "Black Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-103",
+   "image": "/assets/images/products/2026/01/fl-162-14178-103_crescentchair-stone-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80483,
+   "title": "Black Round Legs / Anthracite Fabric",
+   "options": [
+    "Black Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14178-102",
+   "image": "/assets/images/products/2026/01/fl-162-14178-102_crescentchair-anthracitefabric-blacklegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80484,
+   "title": "Oak Round Legs / Charcoal Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-420",
+   "image": "/assets/images/products/2026/01/fl-162-14174-420_crescentchair-charcoal-naturallegs.webp",
+   "available": true
+  },
+  {
+   "id": 80485,
+   "title": "Oak Round Legs / Mocha Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-418",
+   "image": "/assets/images/products/2026/01/fl-162-14174-418_crescentchair-mocha-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80486,
+   "title": "Oak Round Legs / Tan Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-416",
+   "image": "/assets/images/products/2026/01/fl-162-14174-416_crescentchair-tan-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80487,
+   "title": "Oak Round Legs / Nougat Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-228",
+   "image": "/assets/images/products/2026/01/fl-162-14174-228_crescentchair-nougat-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80488,
+   "title": "Oak Round Legs / Black Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-134",
+   "image": "/assets/images/products/2026/01/fl-162-14174-134_crescentchair-black-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80489,
+   "title": "Oak Round Legs / Stone Vinyl",
+   "options": [
+    "Oak Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-103",
+   "image": "/assets/images/products/2026/01/fl-162-14174-103_crescentchair-stone-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80490,
+   "title": "Oak Round Legs / Anthracite Fabric",
+   "options": [
+    "Oak Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14174-102",
+   "image": "/assets/images/products/2026/01/fl-162-14174-102_crescentchair-anthracitefabric-naturallegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80491,
+   "title": "Sled Base / Charcoal Fabric",
+   "options": [
+    "Sled Base",
+    "Charcoal Fabric"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-420",
+   "image": "/assets/images/products/2026/01/fl-162-14179-420_crescentchair-sledbase-charcoalfabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80492,
+   "title": "Sled Base / Mocha Fabric",
+   "options": [
+    "Sled Base",
+    "Mocha Fabric"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-418",
+   "image": "/assets/images/products/2026/01/fl-162-14179-418_crescentchair-sledbase-mochafabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80493,
+   "title": "Sled Base / Tan Fabric",
+   "options": [
+    "Sled Base",
+    "Tan Fabric"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-416",
+   "image": "/assets/images/products/2026/01/fl-162-14179-416_crescentchair-sledbase-tanfabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80494,
+   "title": "Sled Base / Nougat Vinyl",
+   "options": [
+    "Sled Base",
+    "Nougat Vinyl"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-228",
+   "image": "/assets/images/products/2026/01/fl-162-14179-228_crescentchair-sledbase-nougatvinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80495,
+   "title": "Sled Base / Black Vinyl",
+   "options": [
+    "Sled Base",
+    "Black Vinyl"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-134",
+   "image": "/assets/images/products/2026/01/fl-162-14179-134_crescentchair-sledbase-blackvinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80496,
+   "title": "Sled Base / Stone Vinyl",
+   "options": [
+    "Sled Base",
+    "Stone Vinyl"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-103",
+   "image": "/assets/images/products/2026/01/fl-162-14179-103_crescentchair-sledbase-stonevinyl-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80497,
+   "title": "Sled Base / Anthracite Fabric",
+   "options": [
+    "Sled Base",
+    "Anthracite Fabric"
+   ],
+   "price": 291.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14179-102",
+   "image": "/assets/images/products/2026/01/fl-162-14179-102_crescentchair-sledbase-anthracitefabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80498,
+   "title": "Wenge Round Legs / Charcoal Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Charcoal Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-420",
+   "image": "/assets/images/products/2026/01/fl-162-14176-420_crescentchair-charcoal-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80499,
+   "title": "Wenge Round Legs / Mocha Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Mocha Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-418",
+   "image": "/assets/images/products/2026/01/fl-162-14176-418_crescentchair-mocha-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80500,
+   "title": "Wenge Round Legs / Tan Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Tan Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-416",
+   "image": "/assets/images/products/2026/01/fl-162-14176-416_crescentchair-tan-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80501,
+   "title": "Wenge Round Legs / Nougat Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Nougat Vinyl"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-228",
+   "image": "/assets/images/products/2026/01/fl-162-14176-228_crescentchair-nougat-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80502,
+   "title": "Wenge Round Legs / Black Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Black Vinyl"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-134",
+   "image": "/assets/images/products/2026/01/fl-162-14176-134_crescentchair-black-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80503,
+   "title": "Wenge Round Legs / Stone Vinyl",
+   "options": [
+    "Wenge Round Legs",
+    "Stone Vinyl"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-103",
+   "image": "/assets/images/products/2026/01/fl-162-14176-103_crescentchair-stone-wengelegs-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80504,
+   "title": "Wenge Round Legs / Anthracite Fabric",
+   "options": [
+    "Wenge Round Legs",
+    "Anthracite Fabric"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14176-102",
+   "image": "/assets/images/products/2026/01/fl-162-14176-102_crescentchair-anthracitefabric-wengelegs-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-416_crescentchair-tan-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-416_crescentchair-tan-naturallegs-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-420_crescentchair-charcoal-naturallegs.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-420_crescentchair-charcoal-naturallegs-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-418_crescentchair-mocha-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-418_crescentchair-mocha-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-416_crescentchair-tan-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-416_crescentchair-tan-naturallegs-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-228_crescentchair-nougat-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-228_crescentchair-nougat-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-134_crescentchair-black-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-134_crescentchair-black-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-103_crescentchair-stone-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-103_crescentchair-stone-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-134_crescentchair-black-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-134_crescentchair-black-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-228_crescentchair-nougat-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-228_crescentchair-nougat-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-416_crescentchair-tan-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-416_crescentchair-tan-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-418_crescentchair-mocha-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-418_crescentchair-mocha-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-420_crescentchair-charcoal-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-420_crescentchair-charcoal-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14174-102_crescentchair-anthracitefabric-naturallegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14174-102_crescentchair-anthracitefabric-naturallegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-103_crescentchair-stone-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-103_crescentchair-stone-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14176-102_crescentchair-anthracitefabric-wengelegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14176-102_crescentchair-anthracitefabric-wengelegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-420_crescentchair-charcoal-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-420_crescentchair-charcoal-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-418_crescentchair-mocha-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-418_crescentchair-mocha-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-416_crescentchair-tan-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-416_crescentchair-tan-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-228_crescentchair-nougat-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-228_crescentchair-nougat-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-103_crescentchair-stone-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-103_crescentchair-stone-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-134_crescentchair-black-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-134_crescentchair-black-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14178-102_crescentchair-anthracitefabric-blacklegs-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14178-102_crescentchair-anthracitefabric-blacklegs-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-416_crescentchair-sledbase-tanfabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-416_crescentchair-sledbase-tanfabric-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-418_crescentchair-sledbase-mochafabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-418_crescentchair-sledbase-mochafabric-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-134_crescentchair-sledbase-blackvinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-134_crescentchair-sledbase-blackvinyl-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-228_crescentchair-sledbase-nougatvinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-228_crescentchair-sledbase-nougatvinyl-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-103_crescentchair-sledbase-stonevinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-103_crescentchair-sledbase-stonevinyl-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-102_crescentchair-sledbase-anthracitefabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-102_crescentchair-sledbase-anthracitefabric-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-162-14179-420_crescentchair-sledbase-charcoalfabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/fl-162-14179-420_crescentchair-sledbase-charcoalfabric-300x300.webp-300.webp",
+   "alt": "new orleans crescent chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "New Orleans Crescent Chair - Hospitality Furniture Melbourne",
+  "description": "The New Orleans Crescent Chair is very versatile offering welded steel legs and commercial-grade foam. Ideal for hospitality, residential, and commercial use."
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": 60515,
+ "handle": "ares-outdoor-table-for-two-package",
+ "title": "Ares Outdoor Table for Two Package",
+ "type": "variable",
+ "body_html": "<p>Whether you are looking for a small dining setting for a balcony or something to setup poolside, the Ares Outdoor Table for two is the ideal couples dining package. Made in Europe by Siesta Furniture, it comes with an 80cm table and two chairs that are UV resistant, stackable, and suitable for indoor and outdoor commercial application.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5 year warranty<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nSupplied unassembled<br>\nPackage Includes 2x Ares Chair &amp; 1x Ares Table 80<br>\nCHAIRS</p>\n<p>Stocked In: Anthracite – Black – Chocolate – Silver Grey – Taupe – White<br>\nSWL: 150kg<br>\nDimensions: 820H x 580D x 480W x 450 Seat Height<br>\nUnit weight: 4.5kg<br>\nStackable<br>\nTABLE</p>\n<p>Stocked In: Anthracite – Black – Chocolate – White<br>\nDimensions: 750H x 800D x 800W<br>\nUnit Weight: 14kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32621",
+ "price_min": 686.0,
+ "price_max": 686.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Chocolate",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75001,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32621",
+   "image": "/assets/images/products/2025/07/outdoor-ares-chair-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75002,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32621",
+   "image": "/assets/images/products/2025/07/outdoor-ares-chair-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75003,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32621",
+   "image": "/assets/images/products/2025/07/outdoor-ares-chair-brown-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75004,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32621",
+   "image": "/assets/images/products/2025/07/outdoor-ares-chair-dovegrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 75005,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32621",
+   "image": "/assets/images/products/2025/07/outdoor-ares-chair-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/326-ares-ares80.webp",
+   "thumb": "/assets/images/products/2025/07/326-ares-ares80-300.webp",
+   "alt": "326 ares ares80"
+  },
+  {
+   "src": "/assets/images/products/2025/07/outdoor-ares-chair-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/outdoor-ares-chair-darkgrey-front-side-300.webp",
+   "alt": "outdoor ares chair darkgrey front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/005-ares-80-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/005-ares-80-darkgrey-front-side-300.webp",
+   "alt": "005 ares 80 darkgrey front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/outdoor-ares-chair-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/outdoor-ares-chair-black-front-side-300.webp",
+   "alt": "outdoor ares chair black front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/001-ares-80-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/001-ares-80-black-front-side-300.webp",
+   "alt": "001 ares 80 black front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/outdoor-ares-chair-brown-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/outdoor-ares-chair-brown-front-side-300.webp",
+   "alt": "outdoor ares chair brown front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/003-ares-80-brown-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/003-ares-80-brown-front-side-300.webp",
+   "alt": "003 ares 80 brown front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/outdoor-ares-chair-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/outdoor-ares-chair-white-front-side-300.webp",
+   "alt": "outdoor ares chair white front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/011-ares-80-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/011-ares-80-white-front-side-300.webp",
+   "alt": "011 ares 80 white front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/outdoor-ares-chair-dovegrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/outdoor-ares-chair-dovegrey-front-side-300.webp",
+   "alt": "outdoor ares chair dovegrey front side"
+  },
+  {
+   "src": "/assets/images/products/2025/07/007-ares-80-dovegrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/07/007-ares-80-dovegrey-front-side-300.webp",
+   "alt": "007 ares 80 dovegrey front side"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ares Outdoor Table for Two Package | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

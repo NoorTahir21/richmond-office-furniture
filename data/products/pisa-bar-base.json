@@ -1,0 +1,102 @@
+{
+ "id": 68282,
+ "handle": "pisa-bar-base",
+ "title": "Pisa Bar Base",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black matt &amp; Stainless Steel</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 150 mm</p>\n<p>Height: 1050 mm</p>\n<p>Depth: 150 mm</p>\n<p>Weight: 8.2 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Metal top plate 300 x 300 x 5mm</p>\n<p>Column D63mm</p>\n<p>Cover plate D150mm</p>\n<p>12mm dynabolts required for anchoring ( not provided )</p>\n<p>Suggested top dimensions &#8211; up to SQ700mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-41683",
+ "price_min": 95.0,
+ "price_max": 99.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Stainless Steel"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68315,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 95.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41684",
+   "image": "/assets/images/products/2025/02/BBPIBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 68316,
+   "title": "Stainless Steel",
+   "options": [
+    "Stainless Steel"
+   ],
+   "price": 99.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41686",
+   "image": "/assets/images/products/2025/02/chatgpt-image-jul-2-2025-04_29_06-pm.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BBPIBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/BBPIBK-scaled-300.webp",
+   "alt": "BBPIBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPISS_TN.webp",
+   "thumb": "/assets/images/products/2025/02/BBPISS_TN-300.webp",
+   "alt": "BBPISS_TN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPIBK03-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/BBPIBK03-scaled-300.webp",
+   "alt": "BBPIBK03.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPIBK01-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/BBPIBK01-scaled-300.webp",
+   "alt": "BBPIBK01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPISS01-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/BBPISS01-scaled-300.webp",
+   "alt": "BBPISS01.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Pisa Bar Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": 38347,
+ "handle": "danube-table-base-540mm-disc",
+ "title": "Danube Table Base 540mm Disc",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Danube table base 540mm Disc is a mild steel disc table base, powdercoat in a matt black finish. This table base is suitable for tops up to D1000mm.</p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black matt</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 540 mm</p>\n<p>Height: 700 mm &amp; 730 mm</p>\n<p>Depth: 540 mm</p>\n<p>Weight: 16.4 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Steel spider 600 x 600 x 20mm</p>\n<p>Column D76mm</p>\n<p>Adjustable foot glides to 6mm</p>\n<p>Suggested top dimensions &#8211; up to D1000mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43709",
+ "price_min": 125.0,
+ "price_max": 125.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "700mmH",
+    "730mmH"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38385,
+   "title": "700mmH",
+   "options": [
+    "700mmH"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43710",
+   "image": "/assets/images/products/2025/02/1_d3929a3d-d026-4689-bfff-463c4de30219.webp",
+   "available": true
+  },
+  {
+   "id": 38386,
+   "title": "730mmH",
+   "options": [
+    "730mmH"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43712",
+   "image": "/assets/images/products/2025/02/1_d3929a3d-d026-4689-bfff-463c4de30219.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_d3929a3d-d026-4689-bfff-463c4de30219.webp",
+   "thumb": "/assets/images/products/2025/02/1_d3929a3d-d026-4689-bfff-463c4de30219-300.webp",
+   "alt": "1_d3929a3d-d026-4689-bfff-463c4de30219.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_779fc69d-a715-4d4a-9266-a9aec30c8987.webp",
+   "thumb": "/assets/images/products/2025/02/2_779fc69d-a715-4d4a-9266-a9aec30c8987-300.webp",
+   "alt": "2_779fc69d-a715-4d4a-9266-a9aec30c8987.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Danube Table Base 540mm Disc | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "id": 63474,
+ "handle": "tempo-visitor-chair",
+ "title": "Tempo Visitor Chair",
+ "type": "variable",
+ "body_html": "<p>The Rapidline Tempo Visitor Chair is a comfortable conference and meeting chair, featuring a supportive upholstered back rest and seat, and sturdy powdercoated sled base.<br>\nStackable and linkable, and backed by a 5 year warranty.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Fabric Seat</li>\n<li>Powdercoated sled base</li>\n<li>Linking</li>\n<li>Stackable</li>\n<li>Overall Size &#8211; 820H x 550W x 570D</li>\n<li>Available in Black Fabric with Chrome base or Grey Fabric with Black base</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-35919",
+ "price_min": 159.0,
+ "price_max": 169.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black PU/Black Base",
+    "Black/White Frame",
+    "Grey/Black Frame"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63518,
+   "title": "Black/White Frame",
+   "options": [
+    "Black/White Frame"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35920",
+   "image": "/assets/images/products/2025/02/tempo-bl-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 63519,
+   "title": "Grey/Black Frame",
+   "options": [
+    "Grey/Black Frame"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35922",
+   "image": "/assets/images/products/2025/02/tempo-gr-5-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 63520,
+   "title": "Black PU/Black Base",
+   "options": [
+    "Black PU/Black Base"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35924",
+   "image": "/assets/images/products/2025/02/tempo-pu-1-scaled-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Tempochaircharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/Tempochaircharcoal-300.webp",
+   "alt": "Tempochaircharcoal.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/105-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/105-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/106-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/106-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/107-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/107-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/108-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/108-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/109-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/109-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/110-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/110-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/111-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/111-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/112-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/112-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/113-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/113-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/114-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/114-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/115-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/115-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/116-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/116-300x300.png-300.webp",
+   "alt": "tempo visitor chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Tempo Visitor Chair - Stacking Chairs Melbour",
+  "description": "The Tempo Visitor Chair is a comfortable conference & meeting chair, featuring a supportive upholstered back rest and seat, and sturdy powder coated sled base."
+ }
+}

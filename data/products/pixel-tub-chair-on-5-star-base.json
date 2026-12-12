@@ -1,0 +1,167 @@
+{
+ "id": 79303,
+ "handle": "pixel-tub-chair-on-5-star-base",
+ "title": "Pixel Tub Chair On 5 Star Base",
+ "type": "variable",
+ "body_html": "<p>Relax and unwind in style with the inviting and versatile Pixel Tub Chair. Sink into plush fabric upholstery and enjoy the gentle support of its ribbed stitching detail. The 5-star base and gas lift offer smooth height adjustment, allowing you to find your perfect position.</p>\n<p>Product Features</p>\n<p>Pixel Tub Chair On 5 Star Base<br>\n620mm W x 620mm D x 780mm-825mm H ( Overall )<br>\nCharcoal 457 Or Oilve Fabric Upholstery With Ribbed Stitching Detail<br>\n5 Star Base &amp; Gas Strut Finished In Black Or White P/C<br>\nGas Lift Height Stroke: 45mm<br>\nSeat Width: 420mm<br>\nSeat Depth: 400mm<br>\nBack Height: 300mm<br>\nBack Width: 450mm<br>\nSeat Height: 470mm-515mm<br>\n120 Kg Weight Rating<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "task-chairs",
+  "tub-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 280.0,
+ "price_max": 280.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Chair Colour",
+   "values": [
+    "Charcoal Fabric / Black Base",
+    "Charcoal Fabric / White Base",
+    "Olive Fabric / Black Base",
+    "Olive Fabric / White Base"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79313,
+   "title": "Charcoal Fabric / Black Base",
+   "options": [
+    "Charcoal Fabric / Black Base"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "PIXTUB5STA C457/BL",
+   "image": "/assets/images/products/2026/01/pixel-tub-chair-black-base-charcoal-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 79314,
+   "title": "Charcoal Fabric / White Base",
+   "options": [
+    "Charcoal Fabric / White Base"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "PIXTUB5STA C457/WS",
+   "image": "/assets/images/products/2026/01/pixel-tub-chair-white-base-charcoal-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 79315,
+   "title": "Olive Fabric / Black Base",
+   "options": [
+    "Olive Fabric / Black Base"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "PIXTUB5STA OL/BL",
+   "image": "/assets/images/products/2026/01/pixel-tub-chair-black-base-olive-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 79316,
+   "title": "Olive Fabric / White Base",
+   "options": [
+    "Olive Fabric / White Base"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "PIXTUB5STA OL/WS",
+   "image": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-2-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-3-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-4-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-5-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-6-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-7-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-tub-chair-on-5-star-base-8-300x300.png-300.webp",
+   "alt": "pixel tub chair on 5 star base"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Pixel Tub Chair On 5 Star Base - Visitor Chairs Melbourne",
+  "description": "The Pixel Tub Chair on 5 Star Base is a versatile Tub Chair. Sink into plush fabric upholstery & enjoy the gentle support of its ribbed stitching detail."
+ }
+}

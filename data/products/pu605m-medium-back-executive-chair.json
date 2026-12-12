@@ -1,0 +1,250 @@
+{
+ "id": 39223,
+ "handle": "pu605m-medium-back-executive-chair",
+ "title": "PU605M Medium Back Executive Chair",
+ "type": "variable",
+ "body_html": "<p>The PU605 medium executive chair is an ideal boardroom chair with stylish looks and chrome arm and base. The infinite tilt lock allows the user to recline in multiple positions.</p>\n<p>Upholstered in durable black or Tan PU and backed by a 5 year warranty.</p>\n<p>&nbsp;</p>\n<div><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_pu605m.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></div>\n<div></div>\n<div><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_pu605m_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></div>\n<div></div>\n<div><a href=\"https://rapidline.com.au/product/pu605m-executive-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></div>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "meeting-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  }
+ ],
+ "sku": "ROF00-44493",
+ "price_min": 316.0,
+ "price_max": 350.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black/Black Frame",
+    "Black/Chrome Frame",
+    "Tan/Black Frame"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39261,
+   "title": "Tan/Black Frame / No Send in Box",
+   "options": [
+    "Tan/Black Frame",
+    "No Send in Box"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44494",
+   "image": "/assets/images/products/2025/02/pu605m-t_b-1-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 39262,
+   "title": "Tan/Black Frame / Yes Pre Assemble",
+   "options": [
+    "Tan/Black Frame",
+    "Yes Pre Assemble"
+   ],
+   "price": 336.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44496",
+   "image": "/assets/images/products/2025/02/pu605m-t_b-1-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 39263,
+   "title": "Black/Black Frame / No Send in Box",
+   "options": [
+    "Black/Black Frame",
+    "No Send in Box"
+   ],
+   "price": 330.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44498",
+   "image": "/assets/images/products/2025/02/pu605m-bpu_bk-1.webp",
+   "available": true
+  },
+  {
+   "id": 39264,
+   "title": "Black/Black Frame / Yes Pre Assemble",
+   "options": [
+    "Black/Black Frame",
+    "Yes Pre Assemble"
+   ],
+   "price": 350.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44500",
+   "image": "/assets/images/products/2025/02/pu605m-bpu_bk-1.webp",
+   "available": true
+  },
+  {
+   "id": 39265,
+   "title": "Black/Chrome Frame / No Send in Box",
+   "options": [
+    "Black/Chrome Frame",
+    "No Send in Box"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44502",
+   "image": "/assets/images/products/2025/02/pu605m-3-1-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 39266,
+   "title": "Black/Chrome Frame / Yes Pre Assemble",
+   "options": [
+    "Black/Chrome Frame",
+    "Yes Pre Assemble"
+   ],
+   "price": 336.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44504",
+   "image": "/assets/images/products/2025/02/pu605m-3-1-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-2.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-2-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-t_b-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-t_b-1-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-1.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-1-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-t_b-5-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-t_b-5-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-t_b-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-t_b-4-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-t_b-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-t_b-3-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-t_b-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-t_b-2-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-6.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-6-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-5.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-5-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-4.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-4-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-3.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-3-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-2.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-2-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-12.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-12-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-11.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-11-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-bpu_bk-10.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-bpu_bk-10-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-5-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-5-1-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-4-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-4-1-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-3-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-3-1-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pu605m-2-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/pu605m-2-1-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/both-1-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/both-1-scaled-300.webp",
+   "alt": "pu605 medium executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "PU605M Medium Back Executive Chair - Office Chairs Melbourne",
+  "description": "The PU605M Medium Back Executive Chair is a stylish boardroom chair with modern appeal. The infinite tilt lock allows the user to recline in multiple positions."
+ }
+}

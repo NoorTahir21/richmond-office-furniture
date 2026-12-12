@@ -1,0 +1,19 @@
+{
+ "handle": "ottomans",
+ "title": "Ottomans",
+ "url": "/product-category/chairs/ottomans/",
+ "kind": "category",
+ "body_html": "",
+ "count": 7,
+ "image": "/assets/images/products/2026/01/ottomans-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Ottomans - Richmond Office Furniture",
+  "description": "Shop Ottomans at Richmond Office Furniture. Browse a wide range of Ottomans for all your office needs. Quality, style, and great prices."
+ }
+}

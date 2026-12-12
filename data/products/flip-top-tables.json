@@ -1,0 +1,230 @@
+{
+ "id": 39854,
+ "handle": "flip-top-tables",
+ "title": "Flip Top Tables",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidline flip top table has an adjustable width precious silver frame to accommodate different widths, with locking castors and a table top linking mechanism option to link multiple tables.</p>\n<p>Free up floor space and fold and store when not using.</p>\n<p>Backed by a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Adjustable Width Frame</li>\n<li>Locking Castors</li>\n<li>Easy flip top mechanism</li>\n<li>E1 rated melamine board</li>\n<li>Table Top Linking Mechanism Available</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/rapidline-flip-top-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_ftt_flip_top_table_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<div></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "flip-top-tables",
+  "meeting-tables",
+  "mobile-tables",
+  "office-tables",
+  "tables",
+  "training-tables"
+ ],
+ "categories": [
+  {
+   "handle": "flip-top-tables",
+   "title": "Flip Top Tables",
+   "url": "/product-category/tables/flip-top-tables/"
+  },
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "mobile-tables",
+   "title": "Mobile Tables",
+   "url": "/product-category/tables/mobile-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "training-tables",
+   "title": "Training Tables",
+   "url": "/product-category/tables/training-tables/"
+  }
+ ],
+ "sku": "ROF00-45129",
+ "price_min": 380.0,
+ "price_max": 398.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "Cherry",
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1500 x 750mm",
+    "1800 x 750mm"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39865,
+   "title": "Natural Oak / 1500 x 750mm",
+   "options": [
+    "Natural Oak",
+    "1500 x 750mm"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45130",
+   "image": "/assets/images/products/2025/02/FTT1575-NO-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 39866,
+   "title": "Natural Oak / 1800 x 750mm",
+   "options": [
+    "Natural Oak",
+    "1800 x 750mm"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45132",
+   "image": "/assets/images/products/2025/02/FTT1575-NO-1024x740-1.webp",
+   "available": true
+  },
+  {
+   "id": 39867,
+   "title": "White / 1500 x 750mm",
+   "options": [
+    "White",
+    "1500 x 750mm"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45134",
+   "image": "/assets/images/products/2025/02/FTT189_W_2_53068e8a-6180-4d5b-b0f1-20c09c9ca58e.webp",
+   "available": true
+  },
+  {
+   "id": 39868,
+   "title": "White / 1800 x 750mm",
+   "options": [
+    "White",
+    "1800 x 750mm"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45136",
+   "image": "/assets/images/products/2025/02/FTT189_W_2_53068e8a-6180-4d5b-b0f1-20c09c9ca58e.webp",
+   "available": true
+  },
+  {
+   "id": 39869,
+   "title": "Beech / 1500 x 750mm",
+   "options": [
+    "Beech",
+    "1500 x 750mm"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45138",
+   "image": "/assets/images/products/2025/02/FTT1875B_10555319-897e-4146-b08a-a50818339de2.webp",
+   "available": true
+  },
+  {
+   "id": 39870,
+   "title": "Beech / 1800 x 750mm",
+   "options": [
+    "Beech",
+    "1800 x 750mm"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45140",
+   "image": "/assets/images/products/2025/02/FTT1875B_10555319-897e-4146-b08a-a50818339de2.webp",
+   "available": true
+  },
+  {
+   "id": 39871,
+   "title": "Cherry / 1500 x 750mm",
+   "options": [
+    "Cherry",
+    "1500 x 750mm"
+   ],
+   "price": 380.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45142",
+   "image": "/assets/images/products/2025/02/FTT1875-C-1024x650-1.webp",
+   "available": true
+  },
+  {
+   "id": 39872,
+   "title": "Cherry / 1800 x 750mm",
+   "options": [
+    "Cherry",
+    "1800 x 750mm"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45144",
+   "image": "/assets/images/products/2025/02/FTT1875-C-1024x650-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/FTT1575-NO-1024x740-1.webp",
+   "thumb": "/assets/images/products/2025/02/FTT1575-NO-1024x740-1-300.webp",
+   "alt": "FTT1575-NO-1024×740-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT189_W_2_53068e8a-6180-4d5b-b0f1-20c09c9ca58e.webp",
+   "thumb": "/assets/images/products/2025/02/FTT189_W_2_53068e8a-6180-4d5b-b0f1-20c09c9ca58e-300.webp",
+   "alt": "FTT189_W_2_53068e8a-6180-4d5b-b0f1-20c09c9ca58e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT1875B_10555319-897e-4146-b08a-a50818339de2.webp",
+   "thumb": "/assets/images/products/2025/02/FTT1875B_10555319-897e-4146-b08a-a50818339de2-300.webp",
+   "alt": "FTT1875B_10555319-897e-4146-b08a-a50818339de2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT1875-C-1024x650-1.webp",
+   "thumb": "/assets/images/products/2025/02/FTT1875-C-1024x650-1-300.webp",
+   "alt": "FTT1875-C-1024×650-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT189-G-1024x848-1.webp",
+   "thumb": "/assets/images/products/2025/02/FTT189-G-1024x848-1-300.webp",
+   "alt": "FTT189-G-1024×848-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT189_W_4_64459e3e-a2c2-4b0f-845c-423e930c6838.webp",
+   "thumb": "/assets/images/products/2025/02/FTT189_W_4_64459e3e-a2c2-4b0f-845c-423e930c6838-300.webp",
+   "alt": "FTT189_W_4_64459e3e-a2c2-4b0f-845c-423e930c6838.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT189_W_7_f9753630-bcdc-423b-b3c9-60a1ea702fc2.webp",
+   "thumb": "/assets/images/products/2025/02/FTT189_W_7_f9753630-bcdc-423b-b3c9-60a1ea702fc2-300.webp",
+   "alt": "FTT189_W_7_f9753630-bcdc-423b-b3c9-60a1ea702fc2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FTT189_W_9_87165997-2e9a-4063-851d-abd114b96247.webp",
+   "thumb": "/assets/images/products/2025/02/FTT189_W_9_87165997-2e9a-4063-851d-abd114b96247-300.webp",
+   "alt": "FTT189_W_9_87165997-2e9a-4063-851d-abd114b96247.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Flip Top Tables | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

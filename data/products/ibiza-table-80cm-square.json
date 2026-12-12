@@ -1,0 +1,110 @@
+{
+ "id": 66715,
+ "handle": "ibiza-table-80cm-square",
+ "title": "Ibiza Table 80cm Square",
+ "type": "variable",
+ "body_html": "<h2>Description</h2>\n<p>Table with rattan leg with HPL compact laminated tops 12 mm available in Chocolate and Anthracite. For indoor and outdoor use. Can be disassembled.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor and outdoor commercial use*.</li>\n<li>Size: 800x800SQ</li>\n<li>Table height: 740mm</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, UV Stabilised</li>\n<li>Stocked In: Anthracite &amp; Chocolate</li>\n<li>Made in Europe</li>\n<li>Matching Products: All other products in the Resin Rattan Range</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40131",
+ "price_min": 690.0,
+ "price_max": 690.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66748,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 690.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40132",
+   "image": "/assets/images/products/2025/02/Ibiza-Table-Small-80-Chocolate-510x510-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 66749,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 690.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40134",
+   "image": "/assets/images/products/2025/02/Ibiza-Table-Small-80-Anthracite-510x510-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Ibiza-Table-Small-80-Chocolate-510x510-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Ibiza-Table-Small-80-Chocolate-510x510-1-300.webp",
+   "alt": "Ibiza-Table-Small-80-Chocolate-510×510-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ibiza-Table-Small-80-Anthracite-510x510-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/Ibiza-Table-Small-80-Anthracite-510x510-1-300.webp",
+   "alt": "Ibiza-Table-Small-80-Anthracite-510×510-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ibiza_table_80_anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/Ibiza_table_80_anthracite-300x300.png-300.webp",
+   "alt": "Ibiza_table_80_anthracite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ibiza_table_80_chocolate.webp",
+   "thumb": "/assets/images/products/2025/02/Ibiza_table_80_chocolate-300x300.png-300.webp",
+   "alt": "Ibiza_table_80_chocolate.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ibiza Table 80cm Square | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

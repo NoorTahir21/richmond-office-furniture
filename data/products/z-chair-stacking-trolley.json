@@ -1,0 +1,92 @@
+{
+ "id": 39124,
+ "handle": "z-chair-stacking-trolley",
+ "title": "Z Chair Stacking Trolley",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Move your conference and training chairs around easily with this trolley. Can be used with any sled base chair, for example Zing, Zola, PMVBK, Wimbledon. Black powder coated frame.</p>\n<p>Backed by a 3 year warranty</p>\n<div>\n<div></div>\n<p>&nbsp;</p>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "chair-accessories",
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "trolleys"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "chair-accessories",
+   "title": "Chair Accessories",
+   "url": "/product-category/accessories/chair-accessories/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "trolleys",
+   "title": "Trolleys",
+   "url": "/product-category/accessories/trolleys/"
+  }
+ ],
+ "sku": "ROF00-44383",
+ "price_min": 99.0,
+ "price_max": 99.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/z-chair-stacking-trolley-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/z-chair-stacking-trolley-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Z Chair Stacking Trolley - Stacking Chairs Melbourne",
+  "description": "The Z Chair Stacking Trolley can be used with any sled base chair, for example Zing, Zola, PMVBK, Wimbledon. Black powder coated frame."
+ }
+}

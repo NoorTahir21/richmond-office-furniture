@@ -1,0 +1,183 @@
+{
+ "id": 60588,
+ "handle": "durafurn-ottoman-round",
+ "title": "Durafurn Ottoman Round",
+ "type": "variable",
+ "body_html": "<p>The Ottoman &#8211; Round by Durafurn, meticulously crafted in Europe, features a solid timber frame and high-density foam with quality vinyl upholstery, offering a perfect blend of durability and comfort. With customisable fabric options and a 3-year warranty, it&#8217;s an ideal seating solution for various indoor commercial settings.</p>\n<p>Product Features</p>\n<p>Made in Europe<br>\nBrand: Durafurn<br>\nSolid timber frame<br>\nHigh quality foam &amp; vinyl<br>\nSWL: 120kg<br>\n3 year warranty<br>\nDimensions: 430D x 450 Seat Height<br>\nSuitable for indoor commercial application<br>\nStocked In: Black – Chocolate – Green – Orange – Red – White<br>\nExtensive selection of frame &amp; upholstery choices available for custom orders<br>\nReplaceable feet<br>\nSupplied assembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "ottomans",
+  "ottomans-sofas-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "ottomans",
+   "title": "Ottomans",
+   "url": "/product-category/chairs/ottomans/"
+  },
+  {
+   "handle": "ottomans-sofas-lounges",
+   "title": "Ottomans",
+   "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-32751",
+ "price_min": 195.0,
+ "price_max": 195.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Chocolate Vinyl",
+    "Green Vinyl",
+    "Orange Vinyl",
+    "Red Vinyl",
+    "White Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78331,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32751",
+   "image": "/assets/images/products/2025/02/durafurn-ottoman-round-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78332,
+   "title": "Chocolate Vinyl",
+   "options": [
+    "Chocolate Vinyl"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32751",
+   "image": "/assets/images/products/2025/02/roundottoman-chocolate.webp",
+   "available": true
+  },
+  {
+   "id": 78333,
+   "title": "Green Vinyl",
+   "options": [
+    "Green Vinyl"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32751",
+   "image": "/assets/images/products/2025/02/roundottoman-green.webp",
+   "available": true
+  },
+  {
+   "id": 78334,
+   "title": "Orange Vinyl",
+   "options": [
+    "Orange Vinyl"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32751",
+   "image": "/assets/images/products/2025/02/roundottoman-orange.webp",
+   "available": true
+  },
+  {
+   "id": 78335,
+   "title": "Red Vinyl",
+   "options": [
+    "Red Vinyl"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32751",
+   "image": "/assets/images/products/2025/02/roundottoman-red.webp",
+   "available": true
+  },
+  {
+   "id": 78336,
+   "title": "White Vinyl",
+   "options": [
+    "White Vinyl"
+   ],
+   "price": 195.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32751",
+   "image": "/assets/images/products/2025/02/roundottoman-white.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-round-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-round-300x300.png-300.webp",
+   "alt": "durafurn ottoman round"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-round-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-round-2-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-round-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-round-3-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-round-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-round-4-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-round-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-round-5-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/durafurn-ottoman-round-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/durafurn-ottoman-round-6-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Ottoman Round | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Ottoman Round, meticulously crafted in Europe, features a solid timber frame and high-density foam with quality vinyl upholstery,"
+ }
+}

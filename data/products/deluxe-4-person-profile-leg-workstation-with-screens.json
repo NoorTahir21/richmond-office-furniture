@@ -1,0 +1,276 @@
+{
+ "id": 64683,
+ "handle": "deluxe-4-person-profile-leg-workstation-with-screens",
+ "title": "Deluxe 4 Person Profile Leg Workstation with screens",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Maximise space and create an efficient working environment with Deluxe Rapid Infinity. 750mm deep Enviroboard tops, with cable access hole.</p>\n<p>White or oak tops, and black or white frames create a modern, clean look to your fit out. Configure multiple corner workstations together to create pods with or without screens for large workspaces.</p>\n<p>The 60 x 30 profile leg adds a minimalist look to each workstation.</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "4-person-workstation",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "4-person-workstation",
+   "title": "4 Person Workstation",
+   "url": "/product-category/workstations/4-person-workstation/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-37549",
+ "price_min": 2790.0,
+ "price_max": 3123.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500W x 1500W x 750mmD 4 Person",
+    "1800W x 1500W x 750mmD 4 person",
+    "1800W x 1800W x 750mmD 4 Person"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64712,
+   "title": "1500W x 1500W x 750mmD 4 Person / Natural Oak / Black",
+   "options": [
+    "1500W x 1500W x 750mmD 4 Person",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37550",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-BL.1-1024x817_61562250-cbca-4108-958e-a6727dfcf4cd.webp",
+   "available": true
+  },
+  {
+   "id": 64713,
+   "title": "1500W x 1500W x 750mmD 4 Person / Natural Oak / White",
+   "options": [
+    "1500W x 1500W x 750mmD 4 Person",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37552",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-WH.1-1024x817_9d7b71dc-47d4-472c-be2b-88a7f836dbe7.webp",
+   "available": true
+  },
+  {
+   "id": 64714,
+   "title": "1500W x 1500W x 750mmD 4 Person / White / Black",
+   "options": [
+    "1500W x 1500W x 750mmD 4 Person",
+    "White",
+    "Black"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37554",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-BL.1-1024x817_afee1f82-14b9-46e5-82b3-adde4c931e9a.webp",
+   "available": true
+  },
+  {
+   "id": 64715,
+   "title": "1500W x 1500W x 750mmD 4 Person / White / White",
+   "options": [
+    "1500W x 1500W x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37556",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-WH.1-1024x817_811719e4-ee49-43b9-a7e5-06a98894a4cb.webp",
+   "available": true
+  },
+  {
+   "id": 64716,
+   "title": "1800W x 1500W x 750mmD 4 person / Natural Oak / Black",
+   "options": [
+    "1800W x 1500W x 750mmD 4 person",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 2963.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37558",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181575-NO-BL.1-1024x817_3589c896-c186-4a3a-825b-deefb68ea55f.webp",
+   "available": true
+  },
+  {
+   "id": 64717,
+   "title": "1800W x 1500W x 750mmD 4 person / Natural Oak / White",
+   "options": [
+    "1800W x 1500W x 750mmD 4 person",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 2963.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37560",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181575-NO-WH.1-1024x817_51f3cad0-8fef-4a04-98f1-cac406597d90.webp",
+   "available": true
+  },
+  {
+   "id": 64718,
+   "title": "1800W x 1500W x 750mmD 4 person / White / Black",
+   "options": [
+    "1800W x 1500W x 750mmD 4 person",
+    "White",
+    "Black"
+   ],
+   "price": 2963.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37562",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181575-BW-BL.1-1024x817_fa28cc72-e530-42a9-aef8-15ca9815f183.webp",
+   "available": true
+  },
+  {
+   "id": 64719,
+   "title": "1800W x 1500W x 750mmD 4 person / White / White",
+   "options": [
+    "1800W x 1500W x 750mmD 4 person",
+    "White",
+    "White"
+   ],
+   "price": 2963.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37564",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-WH.1-1024x817_811719e4-ee49-43b9-a7e5-06a98894a4cb.webp",
+   "available": true
+  },
+  {
+   "id": 64720,
+   "title": "1800W x 1800W x 750mmD 4 Person / Natural Oak / Black",
+   "options": [
+    "1800W x 1800W x 750mmD 4 Person",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37566",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-BL.1-1024x817_61562250-cbca-4108-958e-a6727dfcf4cd.webp",
+   "available": true
+  },
+  {
+   "id": 64721,
+   "title": "1800W x 1800W x 750mmD 4 Person / Natural Oak / White",
+   "options": [
+    "1800W x 1800W x 750mmD 4 Person",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37568",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-WH.1-1024x817_9d7b71dc-47d4-472c-be2b-88a7f836dbe7.webp",
+   "available": true
+  },
+  {
+   "id": 64722,
+   "title": "1800W x 1800W x 750mmD 4 Person / White / Black",
+   "options": [
+    "1800W x 1800W x 750mmD 4 Person",
+    "White",
+    "Black"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37570",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-BL.1-1024x817_afee1f82-14b9-46e5-82b3-adde4c931e9a.webp",
+   "available": true
+  },
+  {
+   "id": 64723,
+   "title": "1800W x 1800W x 750mmD 4 Person / White / White",
+   "options": [
+    "1800W x 1800W x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37572",
+   "image": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-WH.1-1024x817_811719e4-ee49-43b9-a7e5-06a98894a4cb.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181575-NO-BL.1-1024x817_3589c896-c186-4a3a-825b-deefb68ea55f.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181575-NO-BL.1-1024x817_3589c896-c186-4a3a-825b-deefb68ea55f-300.webp",
+   "alt": "D-IPLCWS4P181575-NO-BL.1-1024x817_3589c896-c186-4a3a-825b-deefb68ea55f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-BL.1-1024x817_61562250-cbca-4108-958e-a6727dfcf4cd.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-BL.1-1024x817_61562250-cbca-4108-958e-a6727dfcf4cd-300.webp",
+   "alt": "D-IPLCWS4P181875-NO-BL.1-1024x817_61562250-cbca-4108-958e-a6727dfcf4cd.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181575-NO-WH.1-1024x817_51f3cad0-8fef-4a04-98f1-cac406597d90.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181575-NO-WH.1-1024x817_51f3cad0-8fef-4a04-98f1-cac406597d90-300.webp",
+   "alt": "D-IPLCWS4P181575-NO-WH.1-1024x817_51f3cad0-8fef-4a04-98f1-cac406597d90.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-WH.1-1024x817_9d7b71dc-47d4-472c-be2b-88a7f836dbe7.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181875-NO-WH.1-1024x817_9d7b71dc-47d4-472c-be2b-88a7f836dbe7-300.webp",
+   "alt": "D-IPLCWS4P181875-NO-WH.1-1024x817_9d7b71dc-47d4-472c-be2b-88a7f836dbe7.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181575-BW-BL.1-1024x817_fa28cc72-e530-42a9-aef8-15ca9815f183.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181575-BW-BL.1-1024x817_fa28cc72-e530-42a9-aef8-15ca9815f183-300.webp",
+   "alt": "D-IPLCWS4P181575-BW-BL.1-1024x817_fa28cc72-e530-42a9-aef8-15ca9815f183.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-BL.1-1024x817_afee1f82-14b9-46e5-82b3-adde4c931e9a.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-BL.1-1024x817_afee1f82-14b9-46e5-82b3-adde4c931e9a-300.webp",
+   "alt": "D-IPLCWS4P181875-BW-BL.1-1024x817_afee1f82-14b9-46e5-82b3-adde4c931e9a.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181575-BW-WH.1-1024x817_bb89fbd2-af1f-4654-81f7-10e358a20ff5.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181575-BW-WH.1-1024x817_bb89fbd2-af1f-4654-81f7-10e358a20ff5-300.webp",
+   "alt": "D-IPLCWS4P181575-BW-WH.1-1024x817_bb89fbd2-af1f-4654-81f7-10e358a20ff5.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-WH.1-1024x817_811719e4-ee49-43b9-a7e5-06a98894a4cb.webp",
+   "thumb": "/assets/images/products/2025/02/D-IPLCWS4P181875-BW-WH.1-1024x817_811719e4-ee49-43b9-a7e5-06a98894a4cb-300.webp",
+   "alt": "D-IPLCWS4P181875-BW-WH.1-1024x817_811719e4-ee49-43b9-a7e5-06a98894a4cb.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe 4 Person Profile Leg Workstation with screens | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

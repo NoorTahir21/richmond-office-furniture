@@ -1,0 +1,37 @@
+/* Design tokens measured from the original (Flatsome settings + computed styles @1440px). */
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url('/assets/fonts/open-sans-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans'; font-style: italic; font-weight: 300 800; font-display: swap; src: url('/assets/fonts/open-sans-italic-latin.woff2') format('woff2'); }
+
+:root {
+  --color-primary: #466060;
+  --color-primary-dark: #384c4c;
+  --color-success: #bdc0bd;
+  --color-alert: #b20000;
+  --color-text: #000;
+  --color-text-soft: #777;
+  --color-link-hover: #111;
+  --color-light-text: #f1f1f1;
+  --color-topbar: #f0f3f3;
+  --color-section-alt: #fcfcfc;
+  --color-section-alt-2: #fafafa;
+  --color-section-tint: rgba(70, 96, 96, 0.04);
+  --color-border: #ddd;
+
+  --font-body: 'Open Sans', sans-serif;
+
+  --container: 1270px;          /* incl. 15px gutters => 1240px content */
+  --gutter: 15px;
+  --gutter-small: 9.8px;        /* .row-small columns */
+
+  --topbar-h: 30px;
+  --header-h: 90px;
+  --header-h-sticky: 70px;
+  --header-h-mobile: 50px;
+  --nav-h: 50px;
+
+  --radius: 5px;
+  --shadow-card: 0 3px 6px -4px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+  --shadow-dropdown: 1px 1px 15px rgba(0, 0, 0, 0.15);
+  --drawer-w: 300px;
+  --ease: 0.3s;
+}

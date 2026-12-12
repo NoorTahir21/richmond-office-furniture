@@ -1,0 +1,290 @@
+{
+ "id": 68027,
+ "handle": "albury-arm-chair-walnut-timber-leg",
+ "title": "Albury Arm Chair Walnut Timber Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Solid ash timber<br>\nColours: Light walnut stain<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 600 mm<br>\nHeight: 840 mm<br>\nDepth: 660 mm<br>\nSeat Height: 480 mm<br>\nArm Height: 660 mm<br>\nWeight: 10.8 kg</p>\n<p><strong>Other Information</strong><br>\nHigh density foam seat<br>\nCorner block reinforced legs<br>\nTaper legs top D50mm, bottom D38mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41437",
+ "price_min": 400.0,
+ "price_max": 426.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81867,
+   "title": "Tan Vinyl",
+   "options": [
+    "Tan Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41437",
+   "image": "/assets/images/products/2025/02/albury-arm-tan-vinyl-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 68075,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41438",
+   "image": "/assets/images/products/2025/02/KACALTIWAGNY.webp",
+   "available": true
+  },
+  {
+   "id": 68076,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41440",
+   "image": "/assets/images/products/2025/02/KACALTIWAGSL.webp",
+   "available": true
+  },
+  {
+   "id": 68077,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41442",
+   "image": "/assets/images/products/2025/02/KACALTIWAGST.webp",
+   "available": true
+  },
+  {
+   "id": 68078,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41444",
+   "image": "/assets/images/products/2025/02/KACALTIWAGDE.webp",
+   "available": true
+  },
+  {
+   "id": 68079,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41446",
+   "image": "/assets/images/products/2025/02/KACALTIWAFSL.webp",
+   "available": true
+  },
+  {
+   "id": 68082,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41452",
+   "image": "/assets/images/products/2025/02/Alburyarmchairwalnutlegtan.webp",
+   "available": true
+  },
+  {
+   "id": 68083,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41454",
+   "image": "/assets/images/products/2025/02/KACALTIWAVBK.webp",
+   "available": true
+  },
+  {
+   "id": 68084,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41456",
+   "image": "/assets/images/products/2025/02/KACALTIWAVCC-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 68085,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41458",
+   "image": "/assets/images/products/2025/02/KACALTIWAVBL-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 68087,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 426.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41462",
+   "image": "/assets/images/products/2025/02/alburyArmPelleNavyLightWalnutTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 68089,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 426.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41466",
+   "image": "/assets/images/products/2025/02/AlburyArmPelleSageLightWalnutTimberLeg.webp",
+   "available": true
+  },
+  {
+   "id": 68090,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 426.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41468",
+   "image": "/assets/images/products/2025/02/AlburyArmChairPelleTanLightwalnuttimberleg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAGNY-300.webp",
+   "alt": "KACALTIWAGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAVCC-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAVCC-scaled-300.webp",
+   "alt": "KACALTIWAVCC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAVBL-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAVBL-scaled-300.webp",
+   "alt": "KACALTIWAVBL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmChairPelleTanLightwalnuttimberleg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmChairPelleTanLightwalnuttimberleg-300x300.png-300.webp",
+   "alt": "AlburyArmChairPelleTanLightwalnuttimberleg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmPelleJavaLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmPelleJavaLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyArmPelleJavaLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmPelleOnyxLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmPelleOnyxLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyArmPelleOnyxLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAGST.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAGST-300x300.png-300.webp",
+   "alt": "KACALTIWAGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAGDE-300x300.png-300.webp",
+   "alt": "KACALTIWAGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAFSL.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAFSL-300.webp",
+   "alt": "KACALTIWAFSL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburyarmchairwalnutlegtan.webp",
+   "thumb": "/assets/images/products/2025/02/Alburyarmchairwalnutlegtan-300x300.png-300.webp",
+   "alt": "Alburyarmchairwalnutlegtan.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACALTIWAVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KACALTIWAVBK-300.webp",
+   "alt": "KACALTIWAVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/alburyArmPelleNavyLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/alburyArmPelleNavyLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "alburyArmPelleNavyLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyArmPelleSageLightWalnutTimberLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyArmPelleSageLightWalnutTimberLeg-300x300.png-300.webp",
+   "alt": "AlburyArmPelleSageLightWalnutTimberLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-tan-vinyl-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-tan-vinyl-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Arm Chair Walnut Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

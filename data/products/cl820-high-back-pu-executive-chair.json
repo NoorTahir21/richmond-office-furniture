@@ -1,0 +1,87 @@
+{
+ "id": 39273,
+ "handle": "cl820-high-back-pu-executive-chair",
+ "title": "CL820 High Back PU Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The CL820 is a classic large executive chair with ample proportions. It features chrome base, upholstered arm rests and an infinite tilt lock to set the tilt at the desired position.</p>\n<p>Upholstered in soft, comfortable black PU and backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Back Height: 790mm</li>\n<li>Seat Depth: 540mm</li>\n<li>Seat Width: 540mm</li>\n<li>Gas Height Range: 430-520mm</li>\n<li>\n<div>Ideal for Big Person</div>\n</li>\n<li>\n<div>Soft Black PU Upholstery</div>\n</li>\n<li>\n<div>Chrome Arm and Base</div>\n</li>\n<li>\n<div>Infinite Tilt Lock</div>\n</li>\n<li>Warranty 5 Year</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_cl820-scaled.jpg\" title=\"Line Drawing with Measurment&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_cl820_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/cl820-high-back-pu-executive-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div></div>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  }
+ ],
+ "sku": "ROF00-44515",
+ "price_min": 369.0,
+ "price_max": 369.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39282,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 369.0,
+   "compare_at_price": 383.0,
+   "sku": "ROF00-44516",
+   "image": "/assets/images/products/2025/02/CL820_2.webp",
+   "available": true
+  },
+  {
+   "id": 39283,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 369.0,
+   "compare_at_price": 403.0,
+   "sku": "ROF00-44518",
+   "image": "/assets/images/products/2025/02/CL820_2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CL820_2.webp",
+   "thumb": "/assets/images/products/2025/02/CL820_2-300.webp",
+   "alt": "CL820_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CL820_ec9e0bd0-0c55-4529-9de5-db7c6099c87e.webp",
+   "thumb": "/assets/images/products/2025/02/CL820_ec9e0bd0-0c55-4529-9de5-db7c6099c87e-300.webp",
+   "alt": "CL820_ec9e0bd0-0c55-4529-9de5-db7c6099c87e.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "CL820 High Back PU Executive Chair - Office Chairs Melbourne",
+  "description": "The CL820 High Back PU Executive Chair is a classic chair with ample proportions. It features a chrome base, upholstered arm rests, and an infinite tilt lock."
+ }
+}

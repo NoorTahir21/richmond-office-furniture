@@ -1,0 +1,104 @@
+{
+ "id": 38166,
+ "handle": "iris-coffee-table",
+ "title": "Iris Coffee Table",
+ "type": "variable",
+ "body_html": "<p>&nbsp;</p>\n<div class=\"stk-desc-cont\">\n<div class=\"stk-desc\">\n<p class=\"pdethd\"><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black matt &amp; White</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 550 mm</p>\n<p>Height: 450 mm</p>\n<p>Depth: 550 mm</p>\n<p>Weight: 4.2 kg</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p>Tube 60 x 10mm</p>\n<p>Min. top dimensions D600mm</p>\n<p>Max. top dimensions D800mm</p>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43557",
+ "price_min": 114.0,
+ "price_max": 114.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38213,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 114.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43558",
+   "image": "/assets/images/products/2025/02/Iriscoffeetablebasewhite.webp",
+   "available": true
+  },
+  {
+   "id": 38214,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 114.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43560",
+   "image": "/assets/images/products/2025/02/BCIRBK02.webp",
+   "available": true
+  },
+  {
+   "id": 38215,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43562",
+   "image": "/assets/images/products/2025/02/BCIRBK01-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Iriscoffeetablebasewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Iriscoffeetablebasewhite-300.webp",
+   "alt": "Iriscoffeetablebasewhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BCIRBK02.webp",
+   "thumb": "/assets/images/products/2025/02/BCIRBK02-300.webp",
+   "alt": "BCIRBK02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BCIRBK01-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/BCIRBK01-scaled-300.webp",
+   "alt": "BCIRBK01.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Iris Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

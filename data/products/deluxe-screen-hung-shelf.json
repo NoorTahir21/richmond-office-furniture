@@ -1,0 +1,93 @@
+{
+ "id": 65646,
+ "handle": "deluxe-screen-hung-shelf",
+ "title": "Deluxe Screen Hung Shelf",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Keep your workstation top uncluttered by using a Rapid Infinity screen hung shelf. Powder coated frame with 18mm Enviroboard shelf matching the top colour.</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-infinity-screen-hung-shelf/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_ishelf600_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "desk-accessories",
+  "screen-accessories"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "screen-accessories",
+   "title": "Screen Accessories",
+   "url": "/product-category/accessories/screen-accessories/"
+  }
+ ],
+ "sku": "ROF00-38941",
+ "price_min": 79.0,
+ "price_max": 79.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65656,
+   "title": "Natural Oak",
+   "options": [
+    "Natural Oak"
+   ],
+   "price": 79.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38942",
+   "image": "/assets/images/products/2025/02/ISHELF600-NO.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65657,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 79.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38944",
+   "image": "/assets/images/products/2025/02/ISHELF600-BW.1-1024x817-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/ISHELF600-NO.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/ISHELF600-NO.1-1024x817-1-300.webp",
+   "alt": "ISHELF600-NO.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ISHELF600-BW.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/ISHELF600-BW.1-1024x817-1-300.webp",
+   "alt": "ISHELF600-BW.1-1024×817-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe Screen Hung Shelf | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

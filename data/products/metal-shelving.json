@@ -1,0 +1,62 @@
+{
+ "id": 39443,
+ "handle": "metal-shelving",
+ "title": "Metal Shelving",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidline shelving unit is perfect for general storage with shelves carrying up to 40kg per shelf.</p>\n<p>With metal shelves, a powder coated finish and easy, clip together assembly. Backed by a 10 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Clip Together for Easy Assembly</li>\n<li>Including 5 Adjustable Shelves</li>\n<li>40Kg Per Shelf Weight Rating</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/clip-together-steel-shelving/?print-products=pdf\" title=\"Clip Together Steel Shelving\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bookcases",
+  "metal-office-shelving",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "bookcases",
+   "title": "Bookcases",
+   "url": "/product-category/storage/bookcases/"
+  },
+  {
+   "handle": "metal-office-shelving",
+   "title": "Metal Office Shelving",
+   "url": "/product-category/storage/metal-office-shelving/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44689",
+ "price_min": 288.0,
+ "price_max": 288.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GSC9422_SG.webp",
+   "thumb": "/assets/images/products/2025/02/GSC9422_SG-300.webp",
+   "alt": "GSC9422_SG.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Metal Shelving | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

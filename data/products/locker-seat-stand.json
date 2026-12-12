@@ -1,0 +1,140 @@
+{
+ "id": 68739,
+ "handle": "locker-seat-stand",
+ "title": "Locker Seat Stand",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Locker Seat &amp; Stand – Provides a convenient and comfortable seating solution for locker rooms or changing areas. Adjustable leveling feet ensure stability on uneven surfaces, while the bolt-down provision allows for secure installation. Backed by a 3-year warranty.</p>\n<p><strong>Features</strong></p>\n<p>Locker Seat And Stand<br>\nBlack P/C Frame<br>\nTeak Coloured Mod Wood Timber Slats<br>\nAdjustable Leveling Feet With Bolt Down Provision<br>\n3 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/locker-seat-stand/?print-products=pdf\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_ssd61_30_tb.pdf\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_line_drawings_gss610_305_2_seater_locker_seat_and_stand.pdf\">Line Drawing</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "metal-lockers",
+  "other",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-42105",
+ "price_min": 356.0,
+ "price_max": 445.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "To Suit Bank Of 2 Lockers - 610mmW Overall",
+    "To Suit Bank Of 3 Lockers - 915mmW Overall"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68756,
+   "title": "To Suit Bank Of 2 Lockers - 610mmW Overall",
+   "options": [
+    "To Suit Bank Of 2 Lockers - 610mmW Overall"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "GSS610-305 TEAK/BK",
+   "image": "/assets/images/products/2025/02/gss610-305-teak_bk-2.webp",
+   "available": true
+  },
+  {
+   "id": 68757,
+   "title": "To Suit Bank Of 3 Lockers - 915mmW Overall",
+   "options": [
+    "To Suit Bank Of 3 Lockers - 915mmW Overall"
+   ],
+   "price": 445.0,
+   "compare_at_price": null,
+   "sku": "GSS915-305 TEAK/BK",
+   "image": "/assets/images/products/2025/02/gss915-305-teak_bk-2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/gss915-305-teak_bk-4.webp",
+   "thumb": "/assets/images/products/2025/02/gss915-305-teak_bk-4-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss915-305-teak_bk.webp",
+   "thumb": "/assets/images/products/2025/02/gss915-305-teak_bk-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss915-305-teak_bk-4.webp",
+   "thumb": "/assets/images/products/2025/02/gss915-305-teak_bk-4-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss915-305-teak_bk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/gss915-305-teak_bk-3-scaled-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss915-305-teak_bk-2.webp",
+   "thumb": "/assets/images/products/2025/02/gss915-305-teak_bk-2-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss610-305-teak_bk.webp",
+   "thumb": "/assets/images/products/2025/02/gss610-305-teak_bk-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss610-305-teak_bk-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/gss610-305-teak_bk-4-scaled-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss610-305-teak_bk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/gss610-305-teak_bk-3-scaled-300.webp",
+   "alt": "locker seat stand"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gss610-305-teak_bk-2.webp",
+   "thumb": "/assets/images/products/2025/02/gss610-305-teak_bk-2-300.webp",
+   "alt": "locker seat stand"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Locker Seat Stand | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

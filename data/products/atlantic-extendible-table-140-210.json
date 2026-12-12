@@ -1,0 +1,127 @@
+{
+ "id": 60982,
+ "handle": "atlantic-extendible-table-140-210",
+ "title": "Atlantic Extendible Table 140-210",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Atlantic table is a versatile piece of furniture designed for indoor and outdoor use. It has been constructed so it can be 140cm or 210cm long making it ideal for accommodating larger groups of people while its polypropylene table top and aluminium frame provide durability and weather-resistance. The table&#8217;s clean and modern design makes it a great addition to any space whether it be a dining room or a patio.</p>\n<p><strong>Product Features</strong></p>\n<p>Made in Europe by Siesta</p>\n<p>High quality polypropylene reinforced with glass fibre</p>\n<p>Aluminium Frame</p>\n<p>UV stabilised (will not fade)</p>\n<p>Weather resistant</p>\n<p>Produced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard</p>\n<p>5 year warranty</p>\n<p>Stocked In: Black &#8211; Taupe &#8211; White</p>\n<p>Suitable for indoor &amp; shaded outdoor commercial application</p>\n<p>Extendable from 1400 to 2100 long</p>\n<p>Dimensions: 1400/2100L x 1000W x760H</p>\n<p>Unit weight: 35kg</p>\n<p>Recyclable at end of life</p>\n<p>Supplied unassembled?</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-33357",
+ "price_min": 1425.0,
+ "price_max": 1425.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61015,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 1425.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33358",
+   "image": "/assets/images/products/2025/02/001_atlantic_table_K140_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61016,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 1425.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33360",
+   "image": "/assets/images/products/2025/02/004_atlantic_table_K140_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61017,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 1425.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33362",
+   "image": "/assets/images/products/2025/02/007_atlantic_table_K140_white_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/001_atlantic_table_K140_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/001_atlantic_table_K140_black_front_side-300.webp",
+   "alt": "001_atlantic_table_K140_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_atlantic_table_K140_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/004_atlantic_table_K140_taupe_front_side-300.webp",
+   "alt": "004_atlantic_table_K140_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_atlantic_table_K140_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/007_atlantic_table_K140_white_front_side-300.webp",
+   "alt": "007_atlantic_table_K140_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Atlantic_ext_table.webp",
+   "thumb": "/assets/images/products/2025/02/Atlantic_ext_table-300x300.png-300.webp",
+   "alt": "Atlantic_ext_table.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Atlantic_table_lifestyle.webp",
+   "thumb": "/assets/images/products/2025/02/Atlantic_table_lifestyle-300.webp",
+   "alt": "Atlantic_table_lifestyle.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Atlantic Extendible Table 140-210 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

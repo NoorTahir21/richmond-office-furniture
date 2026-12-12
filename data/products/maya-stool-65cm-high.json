@@ -1,0 +1,143 @@
+{
+ "id": 67002,
+ "handle": "maya-stool-65cm-high",
+ "title": "Maya Stool 65cm High",
+ "type": "variable",
+ "body_html": "<p>Maya stacking bar stool h.65 cm is produced with a single injection of polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use. Available in Black, Dark Grey, Taupe and White.</p>\n<h3>Features</h3>\n<ul>\n<li>Stackable</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: 440W x 500D x 980H x 650 Seat Height</li>\n<li>Unit Weight: 5kg</li>\n<li>SWL: 135 kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised</li>\n<li>Stocked in: Black, Anthracite, Taupe, White</li>\n<li>Matching product to the Maya Chair</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40403",
+ "price_min": 200.0,
+ "price_max": 200.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67036,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40404",
+   "image": "/assets/images/products/2025/02/009_maya65_darkgrey_front_sideD27BMD.webp",
+   "available": true
+  },
+  {
+   "id": 67037,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40406",
+   "image": "/assets/images/products/2025/02/004_maya65_black_front_side2VMGI5.webp",
+   "available": true
+  },
+  {
+   "id": 67038,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40408",
+   "image": "/assets/images/products/2025/02/014_maya65_taupe_front_sidevpmQl5.webp",
+   "available": true
+  },
+  {
+   "id": 67039,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 200.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40410",
+   "image": "/assets/images/products/2025/02/019_maya65_white_front_sideLbt2C0.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/004_maya65_black_front_side2VMGI5.webp",
+   "thumb": "/assets/images/products/2025/02/004_maya65_black_front_side2VMGI5-300.webp",
+   "alt": "004_maya65_black_front_side2VMGI5.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_maya65_darkgrey_front_sideD27BMD.webp",
+   "thumb": "/assets/images/products/2025/02/009_maya65_darkgrey_front_sideD27BMD-300.webp",
+   "alt": "009_maya65_darkgrey_front_sideD27BMD.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_maya65_taupe_front_sidevpmQl5.webp",
+   "thumb": "/assets/images/products/2025/02/014_maya65_taupe_front_sidevpmQl5-300x300.png-300.webp",
+   "alt": "014_maya65_taupe_front_sidevpmQl5.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_maya65_white_front_sideLbt2C0.webp",
+   "thumb": "/assets/images/products/2025/02/019_maya65_white_front_sideLbt2C0-300x300.png-300.webp",
+   "alt": "019_maya65_white_front_sideLbt2C0.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/020_maya65_white_side0q4HDo.webp",
+   "thumb": "/assets/images/products/2025/02/020_maya65_white_side0q4HDo-300x300.png-300.webp",
+   "alt": "020_maya65_white_side0q4HDo.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/017_maya65_white_back_sidej9D6J7.webp",
+   "thumb": "/assets/images/products/2025/02/017_maya65_white_back_sidej9D6J7-300x300.png-300.webp",
+   "alt": "017_maya65_white_back_sidej9D6J7.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/021_maya65_stack3d00Kx.webp",
+   "thumb": "/assets/images/products/2025/02/021_maya65_stack3d00Kx-300x300.png-300.webp",
+   "alt": "021_maya65_stack3d00Kx.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Maya-Barstool-65-Amb2-510x699-1.webp",
+   "thumb": "/assets/images/products/2025/02/Maya-Barstool-65-Amb2-510x699-1-300.webp",
+   "alt": "Maya-Barstool-65-Amb2-510×699-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Maya Stool 65cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

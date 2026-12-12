@@ -1,0 +1,144 @@
+{
+ "id": 39403,
+ "handle": "mobile-pedestal-metal",
+ "title": "Mobile Pedestal Metal",
+ "type": "variable",
+ "body_html": "<div><span style=\"font-size: 0.875rem\">The Rapidline mobile pedestal takes foolscap folders in a traditional side to side configuration.</span></div>\n<div>\n<p>Ball bearing runners, fifth wheel for stability and backed by a 10 year warranty.</p>\n</div>\n<div>Size: 460mmW x 472D x 610mmH</div>\n<div></div>\n<div></div>\n<div><a href=\"https://rapidline.com.au/product/go-mobile-pedestal-3-drawer/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></div>\n<div></div>\n<div></div>\n<div></div>\n<div><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_gmp3-scaled.jpg\" title=\"Line Drawing with Measurements\">Line Drawing with measurements</a></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-accessories",
+  "pedestal-drawer-units",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44675",
+ "price_min": 210.0,
+ "price_max": 210.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Satin",
+    "Graphite",
+    "Precious Grey",
+    "White China"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39447,
+   "title": "Black Satin",
+   "options": [
+    "Black Satin"
+   ],
+   "price": 210.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44676",
+   "image": "/assets/images/products/2025/02/GMP3-BL-946x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39448,
+   "title": "Graphite",
+   "options": [
+    "Graphite"
+   ],
+   "price": 210.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44678",
+   "image": "/assets/images/products/2025/02/GMP3-GR-e1493355256866-909x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39449,
+   "title": "White China",
+   "options": [
+    "White China"
+   ],
+   "price": 210.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44680",
+   "image": "/assets/images/products/2025/02/GMP3-WS-994x1024-1.webp",
+   "available": true
+  },
+  {
+   "id": 39450,
+   "title": "Precious Grey",
+   "options": [
+    "Precious Grey"
+   ],
+   "price": 210.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44682",
+   "image": "/assets/images/products/2025/02/GMP3-PS-1-856x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GMP3_BL_OPEN.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3_BL_OPEN-300.webp",
+   "alt": "GMP3_BL_OPEN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GMP3-BL-946x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3-BL-946x1024-1-300.webp",
+   "alt": "GMP3-BL-946×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GMP3-WS-994x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3-WS-994x1024-1-300.webp",
+   "alt": "GMP3-WS-994×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GMP3_GR.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3_GR-300.webp",
+   "alt": "GMP3_GR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GMP3_PS_OPEN.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3_PS_OPEN-300.webp",
+   "alt": "GMP3_PS_OPEN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GMP3-PS-1-856x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3-PS-1-856x1024-1-300.webp",
+   "alt": "GMP3-PS-1-856×1024-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GMP3-GR-e1493355256866-909x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GMP3-GR-e1493355256866-909x1024-1-300.webp",
+   "alt": "GMP3-GR-e1493355256866-909×1024-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mobile Pedestal Metal | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

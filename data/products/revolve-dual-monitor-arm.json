@@ -1,0 +1,79 @@
+{
+ "id": 65842,
+ "handle": "revolve-dual-monitor-arm",
+ "title": "Revolve Dual Monitor Arm",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Liberate your work top space and improve posture with a Revolve pole mounted dual monitor arm.</p>\n<p>With 360 degree horizontal adjustment and cable management within the pole, and backed by a 3 year warranty.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "desk-accessories",
+  "desks",
+  "monitor-arms",
+  "technology"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "monitor-arms",
+   "title": "Monitor Arms",
+   "url": "/product-category/desks/monitor-arms/"
+  },
+  {
+   "handle": "technology",
+   "title": "Technology",
+   "url": "/product-category/accessories/technology/"
+  }
+ ],
+ "sku": "ROF00-38381",
+ "price_min": 149.0,
+ "price_max": 149.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RMA2-BL-4-1024x689-1.webp",
+   "thumb": "/assets/images/products/2025/02/RMA2-BL-4-1024x689-1-300.webp",
+   "alt": "RMA2-BL-4-1024×689-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RMA2-Dimensional.webp",
+   "thumb": "/assets/images/products/2025/02/RMA2-Dimensional-300.webp",
+   "alt": "RMA2-Dimensional.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Revolve Dual Monitor Arm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

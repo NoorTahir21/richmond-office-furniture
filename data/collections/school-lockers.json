@@ -1,0 +1,19 @@
+{
+ "handle": "school-lockers",
+ "title": "School Lockers",
+ "url": "/product-category/other/school-lockers/",
+ "kind": "category",
+ "body_html": "",
+ "count": 9,
+ "image": "/assets/images/products/2026/01/school-lockers-150x150-1.webp",
+ "parent": {
+  "handle": "other",
+  "title": "Other",
+  "url": "/product-category/other/"
+ },
+ "children": [],
+ "seo": {
+  "title": "School Lockers - Richmond Office Furniture",
+  "description": "Shop School Lockers at Richmond Office Furniture. Browse a wide range of School Lockers for all your office needs. Quality, style, and great prices."
+ }
+}

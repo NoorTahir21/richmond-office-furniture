@@ -1,0 +1,440 @@
+{
+ "id": 32328,
+ "handle": "pixel-swivel-5-star-base-chair",
+ "title": "Pixel Swivel 5 Star Base Chair",
+ "type": "variable",
+ "body_html": "<p>A versatile seating solution for various settings, the Pixel Breakout &amp; Meeting Chair features ribbed stitching detail, and a 5 star base with gas strut for stability and elegance.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>**ASSEMBLED** Pixel 5 Star Breakout &amp; Meeting Chair<br>\n630mm W x 630mm D x 830mm-875mm H ( Overall )<br>\nAvailable In Amber Or French Navy PU Leather &amp; Light Grey Fabric Upholstery With Ribbed Stitching Detail<br>\n5 Star Base &amp; Gas Strut Finished In Black Or White P/C<br>\nGas Lift Height Stroke: 45mm<br>\nSeat Width: 450mm<br>\nSeat Depth: 420mm<br>\nBack Height: 380mm<br>\nBack Width: 450mm – 370mm<br>\nSeat Height: 470mm-515mm<br>\n120 Kg Weight Rating<br>\nMartindale Test: 70,000 Cycles<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/pixel-5-star-base-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_pixel_range.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "school-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "ROF00-1083",
+ "price_min": 189.0,
+ "price_max": 246.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Almond PU / Black Base",
+    "Almond PU / White Base",
+    "Amber PU / Black Base",
+    "Amber PU / White Base",
+    "French Navy PU / Black Base",
+    "French Navy PU / White Base",
+    "Light Grey Fabric / Black Base",
+    "Light Grey Fabric / White Base",
+    "Olive Fabric / Black Base",
+    "Olive Fabric / White Base"
+   ]
+  },
+  {
+   "name": "Optional Arms",
+   "values": [
+    "No Arms",
+    "With Arms"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79287,
+   "title": "Almond PU / Black Base / No Arms",
+   "options": [
+    "Almond PU / Black Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR ALM/BL",
+   "image": "/assets/images/products/2025/02/pixel-5-star-black-base-almond-pu.webp",
+   "available": true
+  },
+  {
+   "id": 79288,
+   "title": "Almond PU / Black Base / With Arms",
+   "options": [
+    "Almond PU / Black Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA ALM/BL",
+   "image": "/assets/images/products/2025/02/pixel-5-star-black-base-arms-almond-pu.webp",
+   "available": true
+  },
+  {
+   "id": 79289,
+   "title": "Almond PU / White Base / No Arms",
+   "options": [
+    "Almond PU / White Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR ALM/WS",
+   "image": "/assets/images/products/2025/02/pixel-5-star-white-base-almond-pu.webp",
+   "available": true
+  },
+  {
+   "id": 79290,
+   "title": "Almond PU / White Base / With Arms",
+   "options": [
+    "Almond PU / White Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA ALM/WS",
+   "image": "/assets/images/products/2025/02/pixel-5-star-white-base-arms-almond-pu.webp",
+   "available": true
+  },
+  {
+   "id": 79291,
+   "title": "Olive Fabric / Black Base / No Arms",
+   "options": [
+    "Olive Fabric / Black Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR OL/BL",
+   "image": "/assets/images/products/2025/02/pixel-5-star-black-base-olive-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 79292,
+   "title": "Olive Fabric / Black Base / With Arms",
+   "options": [
+    "Olive Fabric / Black Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA OL/BL",
+   "image": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 79293,
+   "title": "Olive Fabric / White Base / No Arms",
+   "options": [
+    "Olive Fabric / White Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR OL/WS",
+   "image": "/assets/images/products/2025/02/pixel-5-star-white-base-olive-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 79294,
+   "title": "Olive Fabric / White Base / With Arms",
+   "options": [
+    "Olive Fabric / White Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA OL/WS",
+   "image": "/assets/images/products/2025/02/pixel-5-star-white-base-arms-olive-fabric.webp",
+   "available": true
+  },
+  {
+   "id": 32330,
+   "title": "Amber PU / Black Base / No Arms",
+   "options": [
+    "Amber PU / Black Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR AMB/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_amb_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32332,
+   "title": "Amber PU / Black Base / With Arms",
+   "options": [
+    "Amber PU / Black Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA AMB/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_wa_amb_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32334,
+   "title": "Amber PU / White Base / No Arms",
+   "options": [
+    "Amber PU / White Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR AMB/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_amb_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32336,
+   "title": "Amber PU / White Base / With Arms",
+   "options": [
+    "Amber PU / White Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA AMB/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_wa_amb_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32338,
+   "title": "French Navy PU / Black Base / No Arms",
+   "options": [
+    "French Navy PU / Black Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR FN/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_fn_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32340,
+   "title": "French Navy PU / Black Base / With Arms",
+   "options": [
+    "French Navy PU / Black Base",
+    "With Arms"
+   ],
+   "price": 245.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA FN/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_wa_fn_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32342,
+   "title": "French Navy PU / White Base / No Arms",
+   "options": [
+    "French Navy PU / White Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR FN/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_fn_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32344,
+   "title": "French Navy PU / White Base / With Arms",
+   "options": [
+    "French Navy PU / White Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA FN/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_wa_fn_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32346,
+   "title": "Light Grey Fabric / Black Base / No Arms",
+   "options": [
+    "Light Grey Fabric / Black Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR LI/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_li_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32348,
+   "title": "Light Grey Fabric / Black Base / With Arms",
+   "options": [
+    "Light Grey Fabric / Black Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA LI/BL",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_wa_li_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32350,
+   "title": "Light Grey Fabric / White Base / No Arms",
+   "options": [
+    "Light Grey Fabric / White Base",
+    "No Arms"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR LI/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_li_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32352,
+   "title": "Light Grey Fabric / White Base / With Arms",
+   "options": [
+    "Light Grey Fabric / White Base",
+    "With Arms"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "PIX5STAR-WA LI/WS",
+   "image": "/assets/images/products/2024/12/prod_images_pix5star_wa_li_ws-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-2-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-3-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-4-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-5-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-6-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-7-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-8-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-9-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-10-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-11-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-12-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-13-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-14-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-15-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-16-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-17-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-18-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-18-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-19-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-19-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-20-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pixel-swivel-5-star-base-chair-20-300x300.png-300.webp",
+   "alt": "pixel swivel 5 star base chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "120 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Pixel Swivel 5 Star Base Chair - Office Chairs Melbourne",
+  "description": "Pixel swivel 5 star base chair is a versatile seating solution for various settings, the Pixel Breakout & Meeting Chair features ribbed stitching detail."
+ }
+}

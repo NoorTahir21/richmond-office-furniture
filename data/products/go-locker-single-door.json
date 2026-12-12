@@ -1,0 +1,132 @@
+{
+ "id": 39444,
+ "handle": "go-locker-single-door",
+ "title": "GO Locker Single Door",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>GO locker single door are built to last with a fully riveted construction and full length stiffeners fitted to every door for additional security. The single door locker is fitted with a hat shelf and coat rail and is backed by a 10 year warranty.</p>\n<p><strong>The lockers come fully assembled.</strong></p>\n<p>GLA305/1 &#8211; 305mm Width &#8211; White or Silver Grey</p>\n<p>GLA380/1 &#8211; 380mm Width &#8211; Silver Grey</p>\n<p><a href=\"https://rapidline.com.au/product/go-steel-1-door-locker/?print-products=pdf\" title=\"GO Steel 1 Door Locker\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "metal-lockers",
+  "other",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44691",
+ "price_min": 214.0,
+ "price_max": 232.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1800H x 305W x 455mmD",
+    "1800H x 380W x 455mmD"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Grey",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39459,
+   "title": "1800H x 305W x 455mmD / White",
+   "options": [
+    "1800H x 305W x 455mmD",
+    "White"
+   ],
+   "price": 214.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44692",
+   "image": "/assets/images/products/2025/02/GoLockersingledoorwhite.webp",
+   "available": true
+  },
+  {
+   "id": 39460,
+   "title": "1800H x 305W x 455mmD / Grey",
+   "options": [
+    "1800H x 305W x 455mmD",
+    "Grey"
+   ],
+   "price": 214.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44694",
+   "image": "/assets/images/products/2025/02/GoLockersingledoorsiler.webp",
+   "available": true
+  },
+  {
+   "id": 39461,
+   "title": "1800H x 380W x 455mmD / Grey",
+   "options": [
+    "1800H x 380W x 455mmD",
+    "Grey"
+   ],
+   "price": 232.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44696",
+   "image": "/assets/images/products/2025/02/GoLockersingledoorsiler.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GoLockersingledoorwhite.webp",
+   "thumb": "/assets/images/products/2025/02/GoLockersingledoorwhite-300.webp",
+   "alt": "GoLockersingledoorwhite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GoLockersingledoorsiler.webp",
+   "thumb": "/assets/images/products/2025/02/GoLockersingledoorsiler-300.webp",
+   "alt": "GoLockersingledoorsiler.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GL305-1-SG-OPEN-683x1024-1.webp",
+   "thumb": "/assets/images/products/2025/02/GL305-1-SG-OPEN-683x1024-1-300.webp",
+   "alt": "GL305-1-SG-OPEN-683×1024-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Locker Single Door | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

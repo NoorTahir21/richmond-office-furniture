@@ -1,0 +1,107 @@
+{
+ "id": 66271,
+ "handle": "pu900h-high-back-executive-chair",
+ "title": "PU900H High Back Executive Chair",
+ "type": "variable",
+ "body_html": "<div><span style=\"color: #555555\">The PU600H is an ideal high back executive chair or meeting chair. A classic design, featuring an upholstered seat and back, polished aluminium base and arm rests and single point lock, allowing the user to float or lock in an upright position.</span></div>\n<div>\n<p>Upholstered in durable black PU upholstery and backed by a 5 year warranty.</p>\n</div>\n<div><strong>Product Features</strong></div>\n<ul>\n<li>Rapidline High Back Meeting or Executive Chair</li>\n<li>Single Point Lock Mechanism</li>\n<li>Gas Height Adjustment</li>\n<li>Injected Foam PU Leather Finish</li>\n<li>Fixed Chrome Loop Arms</li>\n<li>Aluminium 5 Star Spider Base On Castors</li>\n<li>120kg Weight Rating</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_pu900h.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_pu900h_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/pu900h-high-back-executive-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  }
+ ],
+ "sku": "ROF00-39721",
+ "price_min": 456.0,
+ "price_max": 476.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66308,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 456.0,
+   "compare_at_price": 474.0,
+   "sku": "ROF00-39722",
+   "image": "/assets/images/products/2025/02/PU900H13-1024x1024-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 66309,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 476.0,
+   "compare_at_price": 494.0,
+   "sku": "ROF00-39724",
+   "image": "/assets/images/products/2025/02/PU900H10-1024x1024-1-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PU900H13-1024x1024-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/PU900H13-1024x1024-2-300.webp",
+   "alt": "PU900H13-1024×1024"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PU900H13-1024x1024-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/PU900H13-1024x1024-2-300.webp",
+   "alt": "PU900H13-1024×1024"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PU900H10-1024x1024-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/PU900H10-1024x1024-2-300x300.webp-300.webp",
+   "alt": "PU900H10-1024×1024"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PU900H11-1024x1024-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/PU900H11-1024x1024-2-300x300.webp-300.webp",
+   "alt": "PU900H11-1024×1024"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PU900H8-1024x1024-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/PU900H8-1024x1024-2-300x300.webp-300.webp",
+   "alt": "PU900H8-1024×1024"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PU900H9-1024x1024-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/PU900H9-1024x1024-2-300x300.webp-300.webp",
+   "alt": "PU900H9-1024×1024"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "PU900H High Back Executive Chair - Office Chairs Melbourne",
+  "description": "PU900H High Back Executive Chair is a quality chair with a classic design. Featuring an upholstered seat and back, polished aluminium base & arm rests."
+ }
+}

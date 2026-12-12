@@ -1,0 +1,94 @@
+{
+ "id": 51267,
+ "handle": "aria-event-chair",
+ "title": "Aria Event Chair",
+ "type": "simple",
+ "body_html": "<h3><strong>Features</strong></h3>\n<p><strong>. </strong>Optional arms<br>\n. Optional tablet arm<br>\n. Stackable<br>\n. Maximum 26 chairs on trolley<br>\n. Maximum 5 chairs on floor<br>\n. Not stackable with arms or tablet arm<br>\n. Optional black metal trolley, &#8211;<br>\n&#8211; easy to move when stacked<br>\n. Linkable without arms or tablet arm<br>\n. Metal frame<br>\n. Available in black only<br>\n. Suitable for indoor use only<br>\n. 4 year warranty<br>\n. Weight limit is 120kg</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-19305",
+ "price_min": 99.0,
+ "price_max": 99.0,
+ "compare_at_price": 106.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/aria-event-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-event-chair-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/aria-event-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-event-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/aria-event-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-event-chair-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/aria-event-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-event-chair-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/aria-event-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-event-chair-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Aria Event Chair – Comfortable & Stackable Melbourne",
+  "description": "Aria Event Chair $106 – stackable design with durable frame and padded seat. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

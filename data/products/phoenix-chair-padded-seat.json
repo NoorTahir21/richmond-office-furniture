@@ -1,0 +1,430 @@
+{
+ "id": 68783,
+ "handle": "phoenix-chair-padded-seat",
+ "title": "Phoenix Chair Padded Seat",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">The Phoenix chair padded seat are modern in design and packed with comfort. They are made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak. Both the chair and stool are recommended for indoor use and are not stackable.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: American oak</p>\n<p>Colours: Natural, Light Oak, Light Walnut, Black</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 450 mm</p>\n<p>Height: 830 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 470 mm</p>\n<p>Weight: 6 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Black colour VBK01</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Commercial vinyl rub tested 100,000</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-42157",
+ "price_min": 265.0,
+ "price_max": 275.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  },
+  {
+   "name": "Seat Pad Colour",
+   "values": [
+    "Black Vinyl",
+    "Eastwood Bordeaux",
+    "Gravity Navy",
+    "Pelle Sage",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78157,
+   "title": "Black / Black Vinyl",
+   "options": [
+    "Black",
+    "Black Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-black-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 78158,
+   "title": "Black / Eastwood Bordeaux",
+   "options": [
+    "Black",
+    "Eastwood Bordeaux"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-black-frame-eastwood-bordeaux.webp",
+   "available": true
+  },
+  {
+   "id": 78159,
+   "title": "Black / Gravity Navy",
+   "options": [
+    "Black",
+    "Gravity Navy"
+   ],
+   "price": 269.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-black-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 78160,
+   "title": "Black / Pelle Sage",
+   "options": [
+    "Black",
+    "Pelle Sage"
+   ],
+   "price": 274.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-black-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 78161,
+   "title": "Black / Tan Vinyl",
+   "options": [
+    "Black",
+    "Tan Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-black-frame-tan-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 78162,
+   "title": "Light Oak / Black Vinyl",
+   "options": [
+    "Light Oak",
+    "Black Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 78163,
+   "title": "Light Oak / Eastwood Bordeaux",
+   "options": [
+    "Light Oak",
+    "Eastwood Bordeaux"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-eastwood-bordeaux.webp",
+   "available": true
+  },
+  {
+   "id": 78164,
+   "title": "Light Oak / Gravity Navy",
+   "options": [
+    "Light Oak",
+    "Gravity Navy"
+   ],
+   "price": 269.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 78165,
+   "title": "Light Oak / Pelle Sage",
+   "options": [
+    "Light Oak",
+    "Pelle Sage"
+   ],
+   "price": 274.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 78166,
+   "title": "Light Oak / Tan Vinyl",
+   "options": [
+    "Light Oak",
+    "Tan Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-tan-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 78167,
+   "title": "Light Walnut / Black Vinyl",
+   "options": [
+    "Light Walnut",
+    "Black Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 78168,
+   "title": "Light Walnut / Eastwood Bordeaux",
+   "options": [
+    "Light Walnut",
+    "Eastwood Bordeaux"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-eastwood-bordeaux.webp",
+   "available": true
+  },
+  {
+   "id": 78169,
+   "title": "Light Walnut / Gravity Navy",
+   "options": [
+    "Light Walnut",
+    "Gravity Navy"
+   ],
+   "price": 269.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 78170,
+   "title": "Light Walnut / Pelle Sage",
+   "options": [
+    "Light Walnut",
+    "Pelle Sage"
+   ],
+   "price": 274.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 78171,
+   "title": "Light Walnut / Tan Vinyl",
+   "options": [
+    "Light Walnut",
+    "Tan Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-tan-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 78172,
+   "title": "Natural / Black Vinyl",
+   "options": [
+    "Natural",
+    "Black Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-min.webp",
+   "available": true
+  },
+  {
+   "id": 78173,
+   "title": "Natural / Eastwood Bordeaux",
+   "options": [
+    "Natural",
+    "Eastwood Bordeaux"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-natural-frame-eastwood-bordeaux.webp",
+   "available": true
+  },
+  {
+   "id": 78174,
+   "title": "Natural / Gravity Navy",
+   "options": [
+    "Natural",
+    "Gravity Navy"
+   ],
+   "price": 269.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-natural-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 78175,
+   "title": "Natural / Pelle Sage",
+   "options": [
+    "Natural",
+    "Pelle Sage"
+   ],
+   "price": 274.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-natural-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 78176,
+   "title": "Natural / Tan Vinyl",
+   "options": [
+    "Natural",
+    "Tan Vinyl"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42157",
+   "image": "/assets/images/products/2025/02/phoenix-chair-natural-frame-tan-vinyl.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-tan-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-tan-vinyl-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-gravity-navy-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-eastwood-bordeaux.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-eastwood-bordeaux-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-tan-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-tan-vinyl-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-min.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-min-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-black-vinyl-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-eastwood-bordeaux.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-eastwood-bordeaux-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-tan-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-tan-vinyl-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-black-vinyl-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-eastwood-bordeaux.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-eastwood-bordeaux-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-tan-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-tan-vinyl-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-black-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-black-frame-black-vinyl-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-black-frame-eastwood-bordeaux.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-black-frame-eastwood-bordeaux-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-black-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-black-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-black-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-black-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-black-frame-tan-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-black-frame-tan-vinyl-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Phoenix Chair Padded Seat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

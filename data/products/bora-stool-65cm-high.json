@@ -1,0 +1,156 @@
+{
+ "id": 38981,
+ "handle": "bora-stool-65cm-high",
+ "title": "Bora Stool 65cm High",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Bora stool 65cm high seat is sleek and contemporary in design and features a matt finish, recyclable resin body and frame.</p>\n<p><strong>Product Details</strong></p>\n<p>Origin: Italy</p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 475 mm</p>\n<p>Height: 865 mm</p>\n<p>Depth: 495 mm</p>\n<p>Seat Height: 650 mm</p>\n<p>Foot Rail Height: 240 mm</p>\n<p>Weight: 3.9 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Full injection mold</p>\n<p>Factory tested to 100kg</p>\n<p>Non slip rubber feet</p>\n<p>UV stabilised</p>\n<p>Reinforced with fibreglass</p>\n<p>Stackable 4 high free standing</p>\n<div>\n<div><strong></strong></div>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-44253",
+ "price_min": 158.0,
+ "price_max": 158.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38999,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44254",
+   "image": "/assets/images/products/2025/02/3_83cae4f2-ee1b-4200-b06c-dc3841df7523.webp",
+   "available": true
+  },
+  {
+   "id": 39000,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44256",
+   "image": "/assets/images/products/2025/02/STBO65TA.webp",
+   "available": true
+  },
+  {
+   "id": 39001,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 158.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44258",
+   "image": "/assets/images/products/2025/02/1_29b2b7c1-aee9-484a-83ed-e12a64f58baf.webp",
+   "available": true
+  },
+  {
+   "id": 39002,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44260",
+   "image": "/assets/images/products/2025/02/4_74f9ec70-d05d-40f5-aa4c-ed0862c688ec.webp",
+   "available": true
+  },
+  {
+   "id": 39003,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44262",
+   "image": "/assets/images/products/2025/02/6_02df45b6-c363-4e02-8c4b-0d6d6709f29d.webp",
+   "available": true
+  },
+  {
+   "id": 39004,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44264",
+   "image": "/assets/images/products/2025/02/5_a8cd27c4-6eb3-453e-993b-9965f5d00676.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/3_83cae4f2-ee1b-4200-b06c-dc3841df7523.webp",
+   "thumb": "/assets/images/products/2025/02/3_83cae4f2-ee1b-4200-b06c-dc3841df7523-300.webp",
+   "alt": "3_83cae4f2-ee1b-4200-b06c-dc3841df7523.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/STBO65TA.webp",
+   "thumb": "/assets/images/products/2025/02/STBO65TA-300.webp",
+   "alt": "STBO65TA.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1_29b2b7c1-aee9-484a-83ed-e12a64f58baf.webp",
+   "thumb": "/assets/images/products/2025/02/1_29b2b7c1-aee9-484a-83ed-e12a64f58baf-300.webp",
+   "alt": "1_29b2b7c1-aee9-484a-83ed-e12a64f58baf.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_74f9ec70-d05d-40f5-aa4c-ed0862c688ec.webp",
+   "thumb": "/assets/images/products/2025/02/4_74f9ec70-d05d-40f5-aa4c-ed0862c688ec-300.webp",
+   "alt": "4_74f9ec70-d05d-40f5-aa4c-ed0862c688ec.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/6_02df45b6-c363-4e02-8c4b-0d6d6709f29d.webp",
+   "thumb": "/assets/images/products/2025/02/6_02df45b6-c363-4e02-8c4b-0d6d6709f29d-300.webp",
+   "alt": "6_02df45b6-c363-4e02-8c4b-0d6d6709f29d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5_a8cd27c4-6eb3-453e-993b-9965f5d00676.webp",
+   "thumb": "/assets/images/products/2025/02/5_a8cd27c4-6eb3-453e-993b-9965f5d00676-300.webp",
+   "alt": "5_a8cd27c4-6eb3-453e-993b-9965f5d00676.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bora Stool 65cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": 32479,
+ "handle": "eros-breakout-chair",
+ "title": "Eros Breakout Chair",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>Designed for comfort and durability, The Eros Breakout Chair is the perfect addition to any space. Its sturdy steel 4 leg frame and carefully crafted backrest and seat ensure stability and support.</p>\n<p>GreenGuard Gold certified and backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Eros Breakout &amp; Dining Chair</p>\n<p>PU Leather Finish</p>\n<p>530mm W x 580mm D x 830mm H</p>\n<p>Robust Steel 4 leg Frame Finished In Black Powdercoat</p>\n<p>Back Rest: Inner Shell: PA66+GF30%; Molded Foam: TH:85mm/Hardness:(75?5)/Density:(65?5)kg/m3/Fire Retardant</p>\n<p>Seat: Inner shell: PP+GF20%; Polywood Inside: 43CM*42.5CM*0.8CM; Molded Foam: TH:50mm/Hardness:(55?5)/Density:(65?5)kg/m3/Fire Retardant</p>\n<p>Martindale Test: 70,000 Cycles</p>\n<p>Greenguard Gold Certified</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/eros-breakout-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/bitnami/wordpress/wp-content/uploads/line_draw_eros.pdf\" title=\"Line Drawing\">Line Drawing</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-1369",
+ "price_min": 215.0,
+ "price_max": 235.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Amber PU",
+    "French Navy PU"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32491,
+   "title": "Amber PU / No Send in Box",
+   "options": [
+    "Amber PU",
+    "No Send in Box"
+   ],
+   "price": 215.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1370",
+   "image": "/assets/images/products/2024/12/prod_images_eros_amb_5-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32492,
+   "title": "Amber PU / Yes Pre Assemble",
+   "options": [
+    "Amber PU",
+    "Yes Pre Assemble"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1372",
+   "image": "/assets/images/products/2024/12/prod_images_eros_amb_5-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32493,
+   "title": "French Navy PU / No Send in Box",
+   "options": [
+    "French Navy PU",
+    "No Send in Box"
+   ],
+   "price": 215.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1374",
+   "image": "/assets/images/products/2024/12/prod_images_eros_fn_5-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32494,
+   "title": "French Navy PU / Yes Pre Assemble",
+   "options": [
+    "French Navy PU",
+    "Yes Pre Assemble"
+   ],
+   "price": 235.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1376",
+   "image": "/assets/images/products/2024/12/prod_images_eros_fn_5-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_eros_amb_5-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_eros_amb_5-scaled-1-300.webp",
+   "alt": "prod_images_eros_amb_5-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_eros_fn_5-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_eros_fn_5-scaled-1-300.webp",
+   "alt": "prod_images_eros_fn_5-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Eros Breakout Chair – Visitor Chairs Melbourne",
+  "description": "The Eros Breakout Chair is the perfect addition to any space. Its sturdy steel 4 leg frame and carefully crafted backrest and seat ensure stability and support."
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "id": 38272,
+ "handle": "prague-table-base-450mm-disc-s-s",
+ "title": "Prague Table Base 450mm Disc S/S",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Prague table base 450mm Disc S/S finished in stainless steel and part of the Prague range of table bases designed for commercial venues, add any top to complete.</p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Stainless steel #201</p>\n<p>Colours: Brushed</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 450 mm</p>\n<p>Height: 700 mm &amp; 730 mm</p>\n<p>Depth: 450 mm</p>\n<p>Weight: 16.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Steel spider 500 x 500 x 20mm</p>\n<p>Column D63mm</p>\n<p>Adjustable foot glides to 6mm</p>\n<p>Suggested top dimensions &#8211; up to SQ800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43629",
+ "price_min": 125.0,
+ "price_max": 125.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "700mmH",
+    "730mmH"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38298,
+   "title": "700mmH",
+   "options": [
+    "700mmH"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43630",
+   "image": "/assets/images/products/2025/02/chatgpt-image-jul-2-2025-04_49_13-pm.webp",
+   "available": true
+  },
+  {
+   "id": 38299,
+   "title": "730mmH",
+   "options": [
+    "730mmH"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43632",
+   "image": "/assets/images/products/2025/02/chatgpt-image-jul-2-2025-04_49_13-pm.webp",
+   "available": true
+  },
+  {
+   "id": 38300,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43634",
+   "image": "/assets/images/products/2025/02/3_11f9e7a2-51ee-4d8f-900e-a38c172a0ba4.webp",
+   "available": true
+  },
+  {
+   "id": 38301,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43636",
+   "image": "/assets/images/products/2025/02/4_8d4ad846-445d-4b64-82db-ec0698e37714.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/ta2ewds-1.webp",
+   "thumb": "/assets/images/products/2025/02/ta2ewds-1-300.webp",
+   "alt": "prague table base 450mm disc s/s"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_80de0418-e059-4536-8899-d116d62c97b7.webp",
+   "thumb": "/assets/images/products/2025/02/2_80de0418-e059-4536-8899-d116d62c97b7-300.webp",
+   "alt": "2_80de0418-e059-4536-8899-d116d62c97b7.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_11f9e7a2-51ee-4d8f-900e-a38c172a0ba4.webp",
+   "thumb": "/assets/images/products/2025/02/3_11f9e7a2-51ee-4d8f-900e-a38c172a0ba4-300.webp",
+   "alt": "3_11f9e7a2-51ee-4d8f-900e-a38c172a0ba4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_8d4ad846-445d-4b64-82db-ec0698e37714.webp",
+   "thumb": "/assets/images/products/2025/02/4_8d4ad846-445d-4b64-82db-ec0698e37714-300.webp",
+   "alt": "4_8d4ad846-445d-4b64-82db-ec0698e37714.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Prague Table Base 450mm Disc S/S | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

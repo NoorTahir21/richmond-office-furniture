@@ -1,0 +1,861 @@
+{
+ "id": 63636,
+ "handle": "eternity-workstation",
+ "title": "Eternity Workstation",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Maximise space and create an efficient working environment with Rapid Eternity single sided workstations</p>\n<p>The stylish Eternity leg, in black or white, adds style to each workstation without being intrusive, while the recessed leg between joining workstations creates full leg access.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li class=\"p1\">Stylish 45 degree Eternity leg</li>\n<li class=\"p1\">Maximise office space</li>\n<li class=\"p1\">Large, medium or small desks</li>\n<li class=\"p2\">750mm Depth work top per user</li>\n</ul>\n<p><strong>Options</strong></p>\n<ul>\n<li class=\"p1\">Choose the number of persons required for your run of desks</li>\n<li class=\"p1\">Choose between 1200mm, 1500mm or 1800mm desks</li>\n<li class=\"p1\">Choose between black or white powdercoated frames and legs</li>\n<li class=\"p2\">Choose between natural oak or natural white scalloped top</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/manual_deluxe_infinity_range_catalogue_pdf.pdf\" title=\"Catalogue\">Catalogue</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_eternity_single_with_screen_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/eternity-single-sided-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-36127",
+ "price_min": 310.0,
+ "price_max": 1178.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Desk Top Size",
+   "values": [
+    "1200 x 750mmD",
+    "1200 x 750mmD 2 Person",
+    "1200 x 750mmD 3 Person",
+    "1200 x 750mmD 4 Person",
+    "1500 x 750mmD",
+    "1500 x 750mmD 2 Person",
+    "1500 x 750mmD 3 Person",
+    "1500 x 750mmD 4 Person",
+    "1800 x 750mmD",
+    "1800 x 750mmD 2 Person",
+    "1800 x 750mmD 3 Person",
+    "1800 x 750mmD 4 Person"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63693,
+   "title": "1200 x 750mmD / White / White",
+   "options": [
+    "1200 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 310.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36128",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63694,
+   "title": "1200 x 750mmD / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 310.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36130",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63695,
+   "title": "1200 x 750mmD / Black / White",
+   "options": [
+    "1200 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 310.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36132",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63696,
+   "title": "1200 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 310.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36134",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63697,
+   "title": "1500 x 750mmD / White / White",
+   "options": [
+    "1500 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 324.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36136",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63698,
+   "title": "1500 x 750mmD / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 324.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36138",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63699,
+   "title": "1500 x 750mmD / Black / White",
+   "options": [
+    "1500 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 324.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36140",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63700,
+   "title": "1500 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 324.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36142",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63701,
+   "title": "1800 x 750mmD / White / White",
+   "options": [
+    "1800 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36144",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63702,
+   "title": "1800 x 750mmD / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36146",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63703,
+   "title": "1800 x 750mmD / Black / White",
+   "options": [
+    "1800 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36148",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63704,
+   "title": "1800 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36150",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63705,
+   "title": "1200 x 750mmD 2 Person / White / White",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "White",
+    "White"
+   ],
+   "price": 554.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36152",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63706,
+   "title": "1200 x 750mmD 2 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 554.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36154",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63707,
+   "title": "1200 x 750mmD 2 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "Black",
+    "White"
+   ],
+   "price": 554.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36156",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63708,
+   "title": "1200 x 750mmD 2 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 2 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 554.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36158",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63709,
+   "title": "1500 x 750mmD 2 Person / White / White",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "White",
+    "White"
+   ],
+   "price": 581.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36160",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63710,
+   "title": "1500 x 750mmD 2 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 581.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36162",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63711,
+   "title": "1500 x 750mmD 2 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "Black",
+    "White"
+   ],
+   "price": 581.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36164",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63712,
+   "title": "1500 x 750mmD 2 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 2 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 581.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36166",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63713,
+   "title": "1800 x 750mmD 2 Person / White / White",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "White",
+    "White"
+   ],
+   "price": 622.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36168",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63714,
+   "title": "1800 x 750mmD 2 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 622.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36170",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63715,
+   "title": "1800 x 750mmD 2 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "Black",
+    "White"
+   ],
+   "price": 622.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36172",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63716,
+   "title": "1800 x 750mmD 2 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 2 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 622.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36174",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop2person.webp",
+   "available": true
+  },
+  {
+   "id": 63717,
+   "title": "1200 x 750mmD 3 Person / White / White",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "White",
+    "White"
+   ],
+   "price": 797.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36176",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63718,
+   "title": "1200 x 750mmD 3 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 797.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36178",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63719,
+   "title": "1200 x 750mmD 3 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "Black",
+    "White"
+   ],
+   "price": 797.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36180",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63720,
+   "title": "1200 x 750mmD 3 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 3 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 797.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36182",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63721,
+   "title": "1500 x 750mmD 3 Person / White / White",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "White",
+    "White"
+   ],
+   "price": 837.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36184",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63722,
+   "title": "1500 x 750mmD 3 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 837.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36186",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63724,
+   "title": "1500 x 750mmD 3 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "Black",
+    "White"
+   ],
+   "price": 837.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36188",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63725,
+   "title": "1500 x 750mmD 3 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 3 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 837.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36190",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63726,
+   "title": "1800 x 750mmD 3 Person / White / White",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "White",
+    "White"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36192",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63727,
+   "title": "1800 x 750mmD 3 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36194",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63728,
+   "title": "1800 x 750mmD 3 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "Black",
+    "White"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36196",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63729,
+   "title": "1800 x 750mmD 3 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 3 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 900.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36198",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop3person.webp",
+   "available": true
+  },
+  {
+   "id": 63730,
+   "title": "1200 x 750mmD 4 Person / White / White",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 1041.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36200",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63731,
+   "title": "1200 x 750mmD 4 Person / White / Natural Oak",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1041.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36202",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63732,
+   "title": "1200 x 750mmD 4 Person / Black / White",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1041.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36204",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63733,
+   "title": "1200 x 750mmD 4 Person / Black / Natural Oak",
+   "options": [
+    "1200 x 750mmD 4 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1041.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36206",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63734,
+   "title": "1500 x 750mmD 4 Person / White / White",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 1094.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36208",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63735,
+   "title": "1500 x 750mmD 4 Person / White / Natural Oak",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1094.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36210",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63736,
+   "title": "1500 x 750mmD 4 Person / Black / White",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1094.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36212",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63737,
+   "title": "1500 x 750mmD 4 Person / Black / Natural Oak",
+   "options": [
+    "1500 x 750mmD 4 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1094.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36214",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63738,
+   "title": "1800 x 750mmD 4 Person / White / White",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "White",
+    "White"
+   ],
+   "price": 1178.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36216",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63739,
+   "title": "1800 x 750mmD 4 Person / White / Natural Oak",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 1178.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36218",
+   "image": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63740,
+   "title": "1800 x 750mmD 4 Person / Black / White",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "Black",
+    "White"
+   ],
+   "price": 1178.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36220",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop4person.webp",
+   "available": true
+  },
+  {
+   "id": 63741,
+   "title": "1800 x 750mmD 4 Person / Black / Natural Oak",
+   "options": [
+    "1800 x 750mmD 4 Person",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 1178.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36222",
+   "image": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop4person.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop-300.webp",
+   "alt": "Eternityworkstationwhiteframeoaktop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop2person-300.webp",
+   "alt": "Eternityworkstationwhiteframeoaktop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop3person-300.webp",
+   "alt": "Eternityworkstationwhiteframeoaktop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktop4person-300.webp",
+   "alt": "Eternityworkstationwhiteframeoaktop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframeoaktopside-300.webp",
+   "alt": "Eternityworkstationwhiteframeoaktopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop-300.webp",
+   "alt": "Eternityworkstationblackframeoaktop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop2person-300.webp",
+   "alt": "Eternityworkstationblackframeoaktop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop3person-300.webp",
+   "alt": "Eternityworkstationblackframeoaktop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktop4person-300.webp",
+   "alt": "Eternityworkstationblackframeoaktop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframeoaktopside-300.webp",
+   "alt": "Eternityworkstationblackframeoaktopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop-300.webp",
+   "alt": "Eternityworkstationwhiteframewhitetop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop2person-300.webp",
+   "alt": "Eternityworkstationwhiteframewhitetop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop3person-300.webp",
+   "alt": "Eternityworkstationwhiteframewhitetop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetop4person-300.webp",
+   "alt": "Eternityworkstationwhiteframewhitetop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationwhiteframewhitetopside-300.webp",
+   "alt": "Eternityworkstationwhiteframewhitetopside.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop-300.webp",
+   "alt": "Eternityworkstationblackframewhitetop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop2person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop2person-300.webp",
+   "alt": "Eternityworkstationblackframewhitetop2person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop3person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop3person-300.webp",
+   "alt": "Eternityworkstationblackframewhitetop3person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop4person.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetop4person-300.webp",
+   "alt": "Eternityworkstationblackframewhitetop4person.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetopside.webp",
+   "thumb": "/assets/images/products/2025/02/Eternityworkstationblackframewhitetopside-300.webp",
+   "alt": "Eternityworkstationblackframewhitetopside.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

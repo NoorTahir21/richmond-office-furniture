@@ -1,0 +1,267 @@
+{
+ "id": 61558,
+ "handle": "durafurn-sorbet-chair-black-leg",
+ "title": "Durafurn Sorbet Chair Black Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Sorbet Chair is manufactured using a solid European wood frame. Choose from 2 different leg colours and a range of vinyl or fabrics. Designed for commercial use.</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Brand: Durafurn</li>\n<li data-mce-fragment=\"1\">Solid European beech wood frame</li>\n<li data-mce-fragment=\"1\">Quality foam and vinyl</li>\n<li data-mce-fragment=\"1\">Overall dimensions:</li>\n<li data-mce-fragment=\"1\">3 year warranty</li>\n<li data-mce-fragment=\"1\">SWL: 150kg</li>\n<li data-mce-fragment=\"1\">Suitable for indoor commercial application</li>\n<li data-mce-fragment=\"1\">Stocked in other colours</li>\n<li data-mce-fragment=\"1\">Huge range of frame colours &amp; fabric/vinyl options available for custom orders</li>\n<li data-mce-fragment=\"1\">RFU version available: Quality foam &#8211; 35kg Density Seat &amp; 25kg Density Backrest</li>\n<li data-mce-fragment=\"1\">Supplied Unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-33987",
+ "price_min": 429.0,
+ "price_max": 483.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Fabric",
+    "Anthracite Vinyl",
+    "Avocado Velvet",
+    "Black Vinyl",
+    "Charcoal Fabric",
+    "Denim Velvet",
+    "Light Grey Fabric",
+    "Mocha Fabric",
+    "Navy Fabric",
+    "Tan Fabric",
+    "Taupe Fabric",
+    "Taupe Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61613,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33988",
+   "image": "/assets/images/products/2025/02/SorbetChairblacklegblackvinyl.webp",
+   "available": true
+  },
+  {
+   "id": 61614,
+   "title": "Taupe Vinyl",
+   "options": [
+    "Taupe Vinyl"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33990",
+   "image": "/assets/images/products/2025/02/SorbetChairBlacklegTaupeVinyl.webp",
+   "available": true
+  },
+  {
+   "id": 61615,
+   "title": "Anthracite Vinyl",
+   "options": [
+    "Anthracite Vinyl"
+   ],
+   "price": 429.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33992",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-Anthracitevinyl.webp",
+   "available": true
+  },
+  {
+   "id": 61616,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33994",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-Lightgreywovenfabric.webp",
+   "available": true
+  },
+  {
+   "id": 61617,
+   "title": "Anthracite Fabric",
+   "options": [
+    "Anthracite Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33996",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-Anthracitewovenfabric.webp",
+   "available": true
+  },
+  {
+   "id": 61618,
+   "title": "Navy Fabric",
+   "options": [
+    "Navy Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33998",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-Navywovenfabric.webp",
+   "available": true
+  },
+  {
+   "id": 61619,
+   "title": "Taupe Fabric",
+   "options": [
+    "Taupe Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34000",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-Taupewovenfabric.webp",
+   "available": true
+  },
+  {
+   "id": 61620,
+   "title": "Tan Fabric",
+   "options": [
+    "Tan Fabric"
+   ],
+   "price": 483.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34002",
+   "image": "/assets/images/products/2025/02/SorbetChairBlackLegTanPremiumvinyl.webp",
+   "available": true
+  },
+  {
+   "id": 61621,
+   "title": "Mocha Fabric",
+   "options": [
+    "Mocha Fabric"
+   ],
+   "price": 483.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34004",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-mochapremiumvinyl.webp",
+   "available": true
+  },
+  {
+   "id": 61622,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 483.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34006",
+   "image": "/assets/images/products/2025/02/SorbetC-Black-CharcoalPremiumvinyl.webp",
+   "available": true
+  },
+  {
+   "id": 61623,
+   "title": "Denim Velvet",
+   "options": [
+    "Denim Velvet"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34008",
+   "image": "/assets/images/products/2025/02/FL-106-13396-536_05_fc2fcb49-f5e6-4266-9944-2941871f02a8.webp",
+   "available": true
+  },
+  {
+   "id": 61624,
+   "title": "Avocado Velvet",
+   "options": [
+    "Avocado Velvet"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34010",
+   "image": "/assets/images/products/2025/02/FL-106-13396-534_05_c935324a-1ea0-4f77-9ccc-b6e251deb77a.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/SorbetChairblacklegblackvinyl.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetChairblacklegblackvinyl-300.webp",
+   "alt": "SorbetChairblacklegblackvinyl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetChairBlacklegTaupeVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetChairBlacklegTaupeVinyl-300.webp",
+   "alt": "SorbetChairBlacklegTaupeVinyl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetChairBlackLegTanPremiumvinyl.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetChairBlackLegTanPremiumvinyl-300.webp",
+   "alt": "SorbetChairBlackLegTanPremiumvinyl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-Anthracitevinyl.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-Anthracitevinyl-300.webp",
+   "alt": "SorbetC-Black-Anthracitevinyl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-Lightgreywovenfabric.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-Lightgreywovenfabric-300.webp",
+   "alt": "SorbetC-Black-Lightgreywovenfabric.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-mochapremiumvinyl.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-mochapremiumvinyl-300.webp",
+   "alt": "SorbetC-Black-mochapremiumvinyl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-CharcoalPremiumvinyl.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-CharcoalPremiumvinyl-300.webp",
+   "alt": "SorbetC-Black-CharcoalPremiumvinyl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-Anthracitewovenfabric.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-Anthracitewovenfabric-300.webp",
+   "alt": "SorbetC-Black-Anthracitewovenfabric.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-Navywovenfabric.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-Navywovenfabric-300.webp",
+   "alt": "SorbetC-Black-Navywovenfabric.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/SorbetC-Black-Taupewovenfabric.webp",
+   "thumb": "/assets/images/products/2025/02/SorbetC-Black-Taupewovenfabric-300.webp",
+   "alt": "SorbetC-Black-Taupewovenfabric.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13396-536_05_fc2fcb49-f5e6-4266-9944-2941871f02a8.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13396-536_05_fc2fcb49-f5e6-4266-9944-2941871f02a8-300x300.png-300.webp",
+   "alt": "FL-106-13396-536_05_fc2fcb49-f5e6-4266-9944-2941871f02a8.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13396-534_05_c935324a-1ea0-4f77-9ccc-b6e251deb77a.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13396-534_05_c935324a-1ea0-4f77-9ccc-b6e251deb77a-300x300.png-300.webp",
+   "alt": "FL-106-13396-534_05_c935324a-1ea0-4f77-9ccc-b6e251deb77a.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Sorbet Chair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Sorbet Chair is manufactured using a solid European beech wood frame sourced in Germany. Choice of 3 vinyl colours and 2 leg finishes."
+ }
+}

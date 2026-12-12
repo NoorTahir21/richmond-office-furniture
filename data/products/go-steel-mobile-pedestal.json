@@ -1,0 +1,87 @@
+{
+ "id": 59840,
+ "handle": "go-steel-mobile-pedestal",
+ "title": "GO Steel Mobile Pedestal",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>The Rapidline 2 Drawer Steel Pedestal is a low height mobile pedestal which is designed for use with height adjustable workstations.</p>\n<p>Includes 1 stationery drawer and 1 filing drawer.</p>\n<p>10 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>1 Personal Drawer and 1 File Drawer<br data-mce-fragment=\"1\">Ball Bearing Runners and 5th Wheel For Added Stability<br data-mce-fragment=\"1\">Designed For Use With Height Adjustable Workstations That Meet AS/NZS 4442:2018 Height Range</p>\n<p><a href=\"https://rapidline.com.au/product/go-mobile-pedestal-2-drawer/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_gmp1d1f.png\" title=\"Line Drawing plus measurements\">Line Drawing plus measurements</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "pedestal-drawer-units",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-31395",
+ "price_min": 208.0,
+ "price_max": 208.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White China"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74614,
+   "title": "White China",
+   "options": [
+    "White China"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31395",
+   "image": "/assets/images/products/2025/02/gmp1d1f-wc-1-976x1000-1.webp",
+   "available": true
+  },
+  {
+   "id": 74613,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31395",
+   "image": "/assets/images/products/2025/02/gmp1d1f-bl-1-976x1000-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/gmp1d1f-wc-1000x1000-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/gmp1d1f-wc-1000x1000-1-300.webp",
+   "alt": "go steel mobile pedestal"
+  },
+  {
+   "src": "/assets/images/products/2025/02/gmp1d1f-wc-1-976x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/gmp1d1f-wc-1-976x1000-1-300.webp",
+   "alt": "go steel mobile pedestal"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Steel Mobile Pedestal | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

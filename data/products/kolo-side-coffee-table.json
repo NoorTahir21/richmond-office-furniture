@@ -1,0 +1,532 @@
+{
+ "id": 32419,
+ "handle": "kolo-side-coffee-table",
+ "title": "Kolo Side & Coffee Table",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>Elevate any space with the Kolo Side Table, an epitome of versatility and elegance. Featuring a 25mm T table top and a 4 leaf cross base underframe, this side table strikes the perfect balance between form and function. Pair different sizes to create nesting tables.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Kolo Side Table</p>\n<p>Choose From 500mm Or 600mm Dia Table Top</p>\n<p>Choose From 457mm H or 587mm H</p>\n<p>25mm T Table Top</p>\n<p>4 Leaf Cross Base Underframe Finished In Black Or White P/C</p>\n<p>Adjustable Leveling Feet</p>\n<p>E0 Enviroboard Melamine Worksurface</p>\n<p>Suite Different Size Coffee Tables Together To Create Table Nest</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/kolo-side-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_kolo_side_table.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "side-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "side-tables",
+   "title": "Side Tables",
+   "url": "/product-category/tables/side-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-1265",
+ "price_min": 172.0,
+ "price_max": 177.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "500mm Dia x 457mm H",
+    "500mm Dia x 587mm H",
+    "600mm Dia x 457mmH",
+    "600mm Dia x 587mm H"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Black",
+    "Natural Oak",
+    "Natural White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black P/C",
+    "White P/C"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32433,
+   "title": "500mm Dia x 457mm H / Black / Black P/C",
+   "options": [
+    "500mm Dia x 457mm H",
+    "Black",
+    "Black P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1266",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_457_blk_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32434,
+   "title": "500mm Dia x 457mm H / Black / White P/C",
+   "options": [
+    "500mm Dia x 457mm H",
+    "Black",
+    "White P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1268",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_457_blk_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32435,
+   "title": "500mm Dia x 457mm H / Natural Oak / Black P/C",
+   "options": [
+    "500mm Dia x 457mm H",
+    "Natural Oak",
+    "Black P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1270",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_587_no_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32436,
+   "title": "500mm Dia x 457mm H / Natural Oak / White P/C",
+   "options": [
+    "500mm Dia x 457mm H",
+    "Natural Oak",
+    "White P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1272",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_457_no_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32437,
+   "title": "500mm Dia x 457mm H / Natural White / Black P/C",
+   "options": [
+    "500mm Dia x 457mm H",
+    "Natural White",
+    "Black P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1274",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_457_nw_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32438,
+   "title": "500mm Dia x 457mm H / Natural White / White P/C",
+   "options": [
+    "500mm Dia x 457mm H",
+    "Natural White",
+    "White P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1276",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_nw_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32439,
+   "title": "500mm Dia x 587mm H / Black / Black P/C",
+   "options": [
+    "500mm Dia x 587mm H",
+    "Black",
+    "Black P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1278",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_blk_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32440,
+   "title": "500mm Dia x 587mm H / Black / White P/C",
+   "options": [
+    "500mm Dia x 587mm H",
+    "Black",
+    "White P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1280",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_blk_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32441,
+   "title": "500mm Dia x 587mm H / Natural Oak / Black P/C",
+   "options": [
+    "500mm Dia x 587mm H",
+    "Natural Oak",
+    "Black P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1282",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_no_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32442,
+   "title": "500mm Dia x 587mm H / Natural Oak / White P/C",
+   "options": [
+    "500mm Dia x 587mm H",
+    "Natural Oak",
+    "White P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1284",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_no_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32443,
+   "title": "500mm Dia x 587mm H / Natural White / Black P/C",
+   "options": [
+    "500mm Dia x 587mm H",
+    "Natural White",
+    "Black P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1286",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_nw_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32444,
+   "title": "500mm Dia x 587mm H / Natural White / White P/C",
+   "options": [
+    "500mm Dia x 587mm H",
+    "Natural White",
+    "White P/C"
+   ],
+   "price": 172.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1288",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_nw_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32445,
+   "title": "600mm Dia x 457mmH / Black / Black P/C",
+   "options": [
+    "600mm Dia x 457mmH",
+    "Black",
+    "Black P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1290",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_587_blk_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32446,
+   "title": "600mm Dia x 457mmH / Black / White P/C",
+   "options": [
+    "600mm Dia x 457mmH",
+    "Black",
+    "White P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1292",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_blk_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32447,
+   "title": "600mm Dia x 457mmH / Natural Oak / Black P/C",
+   "options": [
+    "600mm Dia x 457mmH",
+    "Natural Oak",
+    "Black P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1294",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_587_no_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32451,
+   "title": "600mm Dia x 457mmH / Natural Oak / White P/C",
+   "options": [
+    "600mm Dia x 457mmH",
+    "Natural Oak",
+    "White P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1296",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_no_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32452,
+   "title": "600mm Dia x 457mmH / Natural White / Black P/C",
+   "options": [
+    "600mm Dia x 457mmH",
+    "Natural White",
+    "Black P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1298",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_nw_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32453,
+   "title": "600mm Dia x 457mmH / Natural White / White P/C",
+   "options": [
+    "600mm Dia x 457mmH",
+    "Natural White",
+    "White P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1300",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_457_nw_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32454,
+   "title": "600mm Dia x 587mm H / Black / Black P/C",
+   "options": [
+    "600mm Dia x 587mm H",
+    "Black",
+    "Black P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1302",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_587_blk_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32455,
+   "title": "600mm Dia x 587mm H / Black / White P/C",
+   "options": [
+    "600mm Dia x 587mm H",
+    "Black",
+    "White P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1304",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_587_blk_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32456,
+   "title": "600mm Dia x 587mm H / Natural Oak / Black P/C",
+   "options": [
+    "600mm Dia x 587mm H",
+    "Natural Oak",
+    "Black P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1306",
+   "image": "/assets/images/products/2024/12/prod_images_kst500_587_no_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32457,
+   "title": "600mm Dia x 587mm H / Natural Oak / White P/C",
+   "options": [
+    "600mm Dia x 587mm H",
+    "Natural Oak",
+    "White P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1308",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_587_no_ws-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32458,
+   "title": "600mm Dia x 587mm H / Natural White / Black P/C",
+   "options": [
+    "600mm Dia x 587mm H",
+    "Natural White",
+    "Black P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1310",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_587_nw_bl-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32459,
+   "title": "600mm Dia x 587mm H / Natural White / White P/C",
+   "options": [
+    "600mm Dia x 587mm H",
+    "Natural White",
+    "White P/C"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1312",
+   "image": "/assets/images/products/2024/12/prod_images_kst600_587_nw_ws-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_blk_bl.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_blk_bl-300.webp",
+   "alt": "prod_images_kst500_457_blk_bl.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_blk_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_blk_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst500_457_blk_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_no_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_no_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst500_457_no_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_no_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_no_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst500_457_no_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_nw_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_nw_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst500_457_nw_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_nw_ws-scaled_1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_nw_ws-scaled_1-300.webp",
+   "alt": "prod_images_kst500_457_nw_ws-scaled_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_457_nw_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_457_nw_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst500_457_nw_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_587_blk_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_587_blk_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst500_587_blk_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_587_blk_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_587_blk_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst500_587_blk_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_587_no_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_587_no_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst500_587_no_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_587_no_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_587_no_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst500_587_no_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst500_587_nw_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst500_587_nw_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst500_587_nw_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_457_blk_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_457_blk_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst600_457_blk_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_457_blk_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_457_blk_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst600_457_blk_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_457_no_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_457_no_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst600_457_no_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_457_no_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_457_no_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst600_457_no_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_457_nw_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_457_nw_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst600_457_nw_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_457_nw_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_457_nw_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst600_457_nw_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_587_blk_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_587_blk_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst600_587_blk_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_587_blk_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_587_blk_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst600_587_blk_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_587_no_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_587_no_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst600_587_no_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_587_no_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_587_no_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst600_587_no_ws-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_587_nw_bl-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_587_nw_bl-scaled-1-300.webp",
+   "alt": "prod_images_kst600_587_nw_bl-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_kst600_587_nw_ws-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_kst600_587_nw_ws-scaled-1-300.webp",
+   "alt": "prod_images_kst600_587_nw_ws-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Kolo Side & Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "id": 59177,
+ "handle": "albury-xl-arm-chair-light-oak-timber-leg",
+ "title": "Albury XL Arm Chair Light Oak Timber Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Solid Ash Timber<br data-mce-fragment=\"1\">Colours: Light Oak<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 660 mm<br data-mce-fragment=\"1\">Height: 930 mm<br data-mce-fragment=\"1\">Depth: 720 mm<br data-mce-fragment=\"1\">Seat Height: 500 mm<br data-mce-fragment=\"1\">Arm Height: 670 mm<br data-mce-fragment=\"1\">Weight: 14 kg</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-30183",
+ "price_min": 530.0,
+ "price_max": 560.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75485,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 560.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilopny.webp",
+   "available": true
+  },
+  {
+   "id": 75486,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 560.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilopsa.webp",
+   "available": true
+  },
+  {
+   "id": 75487,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 560.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilopta.webp",
+   "available": true
+  },
+  {
+   "id": 75483,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilogsl.webp",
+   "available": true
+  },
+  {
+   "id": 75484,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilogst.webp",
+   "available": true
+  },
+  {
+   "id": 75482,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/07/kxltualtilogny.webp",
+   "available": true
+  },
+  {
+   "id": 75481,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 540.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilogde.webp",
+   "available": true
+  },
+  {
+   "id": 75479,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilofsl.webp",
+   "available": true
+  },
+  {
+   "id": 75480,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 550.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilofta.webp",
+   "available": true
+  },
+  {
+   "id": 75476,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 530.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilovbk.webp",
+   "available": true
+  },
+  {
+   "id": 75478,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 530.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilovcc.webp",
+   "available": true
+  },
+  {
+   "id": 75477,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 530.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30183",
+   "image": "/assets/images/products/2025/02/kxltualtilovbl.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilopny.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilopny-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilovcc.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilovcc-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilovbl.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilovbl-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilovbk.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilovbk-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilofta.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilofta-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilofsl.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilofsl-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilogst.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilogst-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilogde.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilogde-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilogsl.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilogsl-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilopta.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilopta-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kxltualtilopsa.webp",
+   "thumb": "/assets/images/products/2025/02/kxltualtilopsa-300.webp",
+   "alt": "albury xl arm chair light oak timber leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury XL Arm Chair Light Oak Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

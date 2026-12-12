@@ -1,0 +1,136 @@
+{
+ "id": 68822,
+ "handle": "dublin-stool",
+ "title": "Dublin Stool",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 350 mm</p>\n<p>Height: 1030 mm</p>\n<p>Depth: 430 mm</p>\n<p>Seat Height: 780 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 9.4 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Moulded foam seat 80mm</p>\n<p>Commercial grade vinyl rub tested 100,000</p>\n<p>Steel tube 25 x 25mm</p>\n<p>Tube gauge 1.5mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-42205",
+ "price_min": 208.0,
+ "price_max": 208.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Blue",
+    "Charcoal",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68868,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42206",
+   "image": "/assets/images/products/2025/02/dublin-stool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 68869,
+   "title": "Charcoal",
+   "options": [
+    "Charcoal"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42208",
+   "image": "/assets/images/products/2025/02/dublin-stool-charcoal.webp",
+   "available": true
+  },
+  {
+   "id": 68870,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42210",
+   "image": "/assets/images/products/2025/02/dublin-stool-white-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 68871,
+   "title": "Blue",
+   "options": [
+    "Blue"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42212",
+   "image": "/assets/images/products/2025/02/dublin-stool-blue-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/dublin-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/dublin-stool-300x300.png-300.webp",
+   "alt": "dublin stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/dublin-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/dublin-stool-300x300.png-300.webp",
+   "alt": "dublin stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/dublin-stool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/dublin-stool-3-300x300.png-300.webp",
+   "alt": "dublin stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/dublin-stool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/dublin-stool-4-300x300.png-300.webp",
+   "alt": "dublin stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/dublin-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/dublin-stool-5-300x300.png-300.webp",
+   "alt": "dublin stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Dublin Bar Stool Australia – Commercial Vinyl, Mild Steel",
+  "description": "The Dublin Stool is $211.00. Features commercial grade vinyl and a mild steel frame. Backed by a 12-Month warranty. Fast delivery. In stock."
+ }
+}

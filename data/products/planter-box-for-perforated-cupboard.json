@@ -1,0 +1,167 @@
+{
+ "id": 59833,
+ "handle": "planter-box-for-perforated-cupboard",
+ "title": "Planter box for Perforated Cupboard",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>The Go Planter Box sits perfectly on top of a GO Tambour Door Cupboard or GO Lateral Filing Cabinet to display greenery.</p>\n<p>The Planter Box holds a 200mm pot and has an integrated drip tray.</p>\n<p>Backed by a 10 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>ASSEMBLED ** Planter Box To Suit GO Perforated Sliding Door<br>\n4 x Plant Pot Holes</p>\n<p><a href=\"https://rapidline.com.au/product/go-planter-boxes/?print-products=pdf\" title=\"GO Planter Boxes\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "office-cupboards",
+  "office-planters",
+  "sliding-door-cabinets",
+  "stationery-cupboards",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "office-cupboards",
+   "title": "Office Cupboards",
+   "url": "/product-category/storage/office-cupboards/"
+  },
+  {
+   "handle": "office-planters",
+   "title": "Office Planters",
+   "url": "/product-category/accessories/office-planters/"
+  },
+  {
+   "handle": "sliding-door-cabinets",
+   "title": "Sliding Door Cabinets",
+   "url": "/product-category/storage/sliding-door-cabinets/"
+  },
+  {
+   "handle": "stationery-cupboards",
+   "title": "Stationery Cupboards",
+   "url": "/product-category/storage/stationery-cupboards/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-31383",
+ "price_min": 217.0,
+ "price_max": 245.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White China"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1200mm",
+    "1500mm",
+    "900mm"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75203,
+   "title": "White China / 900mm",
+   "options": [
+    "White China",
+    "900mm"
+   ],
+   "price": 217.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31383",
+   "image": "/assets/images/products/2025/02/pb1500-wc-1-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 75201,
+   "title": "White China / 1200mm",
+   "options": [
+    "White China",
+    "1200mm"
+   ],
+   "price": 233.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31383",
+   "image": "/assets/images/products/2025/02/pb1500-wc-1-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 75202,
+   "title": "White China / 1500mm",
+   "options": [
+    "White China",
+    "1500mm"
+   ],
+   "price": 245.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31383",
+   "image": "/assets/images/products/2025/02/pb1500-wc-1-1000x1000-1-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 75200,
+   "title": "Black / 900mm",
+   "options": [
+    "Black",
+    "900mm"
+   ],
+   "price": 217.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31383",
+   "image": "/assets/images/products/2025/02/pb1500-bl-1000x557-1.webp",
+   "available": true
+  },
+  {
+   "id": 75198,
+   "title": "Black / 1200mm",
+   "options": [
+    "Black",
+    "1200mm"
+   ],
+   "price": 233.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31383",
+   "image": "/assets/images/products/2025/02/pb1500-bl-1000x557-1.webp",
+   "available": true
+  },
+  {
+   "id": 75199,
+   "title": "Black / 1500mm",
+   "options": [
+    "Black",
+    "1500mm"
+   ],
+   "price": 245.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31383",
+   "image": "/assets/images/products/2025/02/pb1500-bl-1000x557-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/pb1500-wc-1-1000x1000-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/pb1500-wc-1-1000x1000-1-300.webp",
+   "alt": "planter box for perforated cupboard"
+  },
+  {
+   "src": "/assets/images/products/2025/02/pb1500-bl-1000x557-1.webp",
+   "thumb": "/assets/images/products/2025/02/pb1500-bl-1000x557-1-300.webp",
+   "alt": "planter box for perforated cupboard"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Planter box for Perforated Cupboard",
+  "description": "The Go Planter Box for perforated cupboard sits perfectly on top of a GO Tambour Door Cupboard or GO Lateral Filing Cabinet to display greenery."
+ }
+}

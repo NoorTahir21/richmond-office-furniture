@@ -1,0 +1,159 @@
+{
+ "id": 62412,
+ "handle": "doga-armless-chair",
+ "title": "Doga Armless Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p><span data-mce-fragment=\"1\">The Doga</span><span data-mce-fragment=\"1\">Armless Chair is fresh, light and ergonomic, perfect?for outdoor use and made of fiberglass resin. It is inspired by a slatted design given a contemporary twist. It&#8217;s handy to move and stackable.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Fibreglass polypropylene<br>\nOrigin: Italy<br>\nWarranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 530 mm<br>\nHeight: 825 mm<br>\nDepth: 550 mm<br>\nSeat Height: 475 mm<br>\nWeight: 4 kg</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p class=\"pdethd\">Manufactured by Nardi Italy<br>\nFull injection mold<br>\nNon slip rubber feet<br>\nUV stabilised<br>\nReinforced with fibreglass<br>\nStackable<br>\nEasily sanitized<br>\nSeat cushions available to order<br>\nCatas tested commercially rated</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34779",
+ "price_min": 145.0,
+ "price_max": 145.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Agave",
+    "Anthracite",
+    "Cappuccino",
+    "Menta.",
+    "Pera",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62441,
+   "title": "Agave",
+   "options": [
+    "Agave"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34780",
+   "image": "/assets/images/products/2025/02/DogaChairAgave.webp",
+   "available": true
+  },
+  {
+   "id": 62442,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34782",
+   "image": "/assets/images/products/2025/02/DogaChairAnthracite.webp",
+   "available": true
+  },
+  {
+   "id": 62443,
+   "title": "Cappuccino",
+   "options": [
+    "Cappuccino"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34784",
+   "image": "/assets/images/products/2025/02/DogaChairCappuccino.webp",
+   "available": true
+  },
+  {
+   "id": 62444,
+   "title": "Menta.",
+   "options": [
+    "Menta."
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34786",
+   "image": "/assets/images/products/2025/02/DogaChairMenta.webp",
+   "available": true
+  },
+  {
+   "id": 62446,
+   "title": "Pera",
+   "options": [
+    "Pera"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34788",
+   "image": "/assets/images/products/2025/02/DogaChairPera.webp",
+   "available": true
+  },
+  {
+   "id": 62447,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34790",
+   "image": "/assets/images/products/2025/02/DogaChairWhite.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/DogaChairAgave.webp",
+   "thumb": "/assets/images/products/2025/02/DogaChairAgave-300.webp",
+   "alt": "DogaChairAgave.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/DogaChairAnthracite.webp",
+   "thumb": "/assets/images/products/2025/02/DogaChairAnthracite-300.webp",
+   "alt": "DogaChairAnthracite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/DogaChairCappuccino.webp",
+   "thumb": "/assets/images/products/2025/02/DogaChairCappuccino-300x300.png-300.webp",
+   "alt": "DogaChairCappuccino.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/DogaChairMenta.webp",
+   "thumb": "/assets/images/products/2025/02/DogaChairMenta-300x300.png-300.webp",
+   "alt": "DogaChairMenta.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/DogaChairPera.webp",
+   "thumb": "/assets/images/products/2025/02/DogaChairPera-300x300.png-300.webp",
+   "alt": "DogaChairPera.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/DogaChairWhite.webp",
+   "thumb": "/assets/images/products/2025/02/DogaChairWhite-300x300.png-300.webp",
+   "alt": "DogaChairWhite.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Doga Armless Chair – Stackable, UV Stabilized, Fast Delivery",
+  "description": "Shop the Doga Armless Chair for $145. UV-stabilized, ergonomic, stackable. Made in Italy, 24-month warranty, perfect for outdoor use. Fast delivery."
+ }
+}

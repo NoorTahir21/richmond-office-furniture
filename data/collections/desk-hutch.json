@@ -1,0 +1,19 @@
+{
+ "handle": "desk-hutch",
+ "title": "Desk Hutch",
+ "url": "/product-category/storage/desk-hutch/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/desk-hutch-1-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Desk Hutch - Richmond Office Furniture",
+  "description": "Shop Desk Hutch at Richmond Office Furniture. Browse a wide range of Desk Hutch for all your office needs. Quality, style, and great prices."
+ }
+}

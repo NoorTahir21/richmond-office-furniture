@@ -1,0 +1,71 @@
+{
+ "id": 38542,
+ "handle": "bologna-table-base",
+ "title": "Bologna Table Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Cast aluminium</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 450 mm</p>\n<p>Height: 720 mm</p>\n<p>Depth: 450 mm</p>\n<p>Weight: 5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Alum. spider 500 x 500 x 10mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to SQ800mm</p>\n<p>This base is not suited for heavy tops ie. stone or heavy timber</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43941",
+ "price_min": 145.0,
+ "price_max": 145.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_c633c12e-cc9e-408b-9fc4-266aeb625077.webp",
+   "thumb": "/assets/images/products/2025/02/1_c633c12e-cc9e-408b-9fc4-266aeb625077-300.webp",
+   "alt": "1_c633c12e-cc9e-408b-9fc4-266aeb625077.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_69551ff3-76bf-46d2-a3f9-a73b8cb35577.webp",
+   "thumb": "/assets/images/products/2025/02/2_69551ff3-76bf-46d2-a3f9-a73b8cb35577-300.webp",
+   "alt": "2_69551ff3-76bf-46d2-a3f9-a73b8cb35577.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_8684d275-7545-455b-bb02-169c658bcf5b.webp",
+   "thumb": "/assets/images/products/2025/02/3_8684d275-7545-455b-bb02-169c658bcf5b-300.webp",
+   "alt": "3_8684d275-7545-455b-bb02-169c658bcf5b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_f2d16df9-db25-441c-b053-8331966835cc.webp",
+   "thumb": "/assets/images/products/2025/02/4_f2d16df9-db25-441c-b053-8331966835cc-300.webp",
+   "alt": "4_f2d16df9-db25-441c-b053-8331966835cc.jpg"
+  }
+ ],
+ "dimensions": "450 × 720 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bologna Table Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

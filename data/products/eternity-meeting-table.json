@@ -1,0 +1,282 @@
+{
+ "id": 64268,
+ "handle": "eternity-meeting-table",
+ "title": "Eternity Meeting Table",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Eternity meeting table features a stylish leg frame in black or white and a 900mm top, perfect for small meetings.</p>\n<p>Backed by a 5 year warranty</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>45 degree profile to leg</li>\n<li class=\"p1\">Powder coated base</li>\n<li class=\"p1\">Adjustable feet</li>\n<li class=\"p1\">Matches Eternity range</li>\n<li class=\"p1\">E0 Melamine board table top</li>\n<li>Use with round or square tops</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/eternity-meeting-table-round/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_d_emt9_t900_t1200_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "meeting-tables",
+  "round-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-36977",
+ "price_min": 304.0,
+ "price_max": 327.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mm Round",
+    "900mm Round",
+    "900mm Square"
+   ]
+  },
+  {
+   "name": "Leg Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64295,
+   "title": "900mm Round / Black / Natural Oak",
+   "options": [
+    "900mm Round",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36978",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 64296,
+   "title": "900mm Round / Black / White",
+   "options": [
+    "900mm Round",
+    "Black",
+    "White"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36980",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 64297,
+   "title": "900mm Round / White / Natural Oak",
+   "options": [
+    "900mm Round",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36982",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 64298,
+   "title": "900mm Round / White / White",
+   "options": [
+    "900mm Round",
+    "White",
+    "White"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36984",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundwhite.webp",
+   "available": true
+  },
+  {
+   "id": 64299,
+   "title": "900mm Square / Black / Natural Oak",
+   "options": [
+    "900mm Square",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36986",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtablesquareblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 64300,
+   "title": "900mm Square / Black / White",
+   "options": [
+    "900mm Square",
+    "Black",
+    "White"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36988",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtablesquareblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 64301,
+   "title": "900mm Square / White / Natural Oak",
+   "options": [
+    "900mm Square",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36990",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtablesquarewhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 64302,
+   "title": "900mm Square / White / White",
+   "options": [
+    "900mm Square",
+    "White",
+    "White"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36992",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtablesquarewhite.webp",
+   "available": true
+  },
+  {
+   "id": 64303,
+   "title": "1200mm Round / Black / Natural Oak",
+   "options": [
+    "1200mm Round",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 327.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36994",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundblackoak.webp",
+   "available": true
+  },
+  {
+   "id": 64304,
+   "title": "1200mm Round / Black / White",
+   "options": [
+    "1200mm Round",
+    "Black",
+    "White"
+   ],
+   "price": 327.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36996",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundblackwhite.webp",
+   "available": true
+  },
+  {
+   "id": 64305,
+   "title": "1200mm Round / White / Natural Oak",
+   "options": [
+    "1200mm Round",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 327.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36998",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundwhiteoak.webp",
+   "available": true
+  },
+  {
+   "id": 64306,
+   "title": "1200mm Round / White / White",
+   "options": [
+    "1200mm Round",
+    "White",
+    "White"
+   ],
+   "price": 327.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37000",
+   "image": "/assets/images/products/2025/02/Eternitymeetingtableroundwhite.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtableroundblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtableroundblackoak-300.webp",
+   "alt": "Eternitymeetingtableroundblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtablesquareblackoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtablesquareblackoak-300.webp",
+   "alt": "Eternitymeetingtablesquareblackoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtableroundwhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtableroundwhiteoak-300.webp",
+   "alt": "Eternitymeetingtableroundwhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtablesquarewhiteoak.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtablesquarewhiteoak-300.webp",
+   "alt": "Eternitymeetingtablesquarewhiteoak.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtableroundblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtableroundblackwhite-300.webp",
+   "alt": "Eternitymeetingtableroundblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtablesquareblackwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtablesquareblackwhite-300.webp",
+   "alt": "Eternitymeetingtablesquareblackwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtableroundwhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtableroundwhite-300.webp",
+   "alt": "Eternitymeetingtableroundwhite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternitymeetingtablesquarewhite.webp",
+   "thumb": "/assets/images/products/2025/02/Eternitymeetingtablesquarewhite-300.webp",
+   "alt": "Eternitymeetingtablesquarewhite.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Meeting Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

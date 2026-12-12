@@ -1,0 +1,195 @@
+{
+ "id": 59151,
+ "handle": "bronte-tub-chair-natural-timber-leg",
+ "title": "Bronte Tub Chair Natural Timber Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Solid ash timber<br>\nColours: Light oak stain<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 650 mm<br>\nHeight: 880 mm<br>\nDepth: 650 mm<br>\nSeat Height: 470 mm<br>\nArm Height: 600 mm<br>\nWeight: 11.8 kg</p>\n<p><strong>Other Information</strong><br>\nHigh density foam<br>\nDetailed stitch line pattern in face of back<br>\nCommercial grade fabric rub tested 50,000<br>\nCorner block reinforced legs<br>\nTaper legs top D50mm, bottom D38mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-30135",
+ "price_min": 553.0,
+ "price_max": 553.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Charcoal Vinyl",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74920,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinagsl.webp",
+   "available": true
+  },
+  {
+   "id": 74921,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinagst.webp",
+   "available": true
+  },
+  {
+   "id": 74919,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinagny.webp",
+   "available": true
+  },
+  {
+   "id": 74918,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinagde.webp",
+   "available": true
+  },
+  {
+   "id": 74916,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinavbk.webp",
+   "available": true
+  },
+  {
+   "id": 74917,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinavcc.webp",
+   "available": true
+  },
+  {
+   "id": 74922,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinapny.webp",
+   "available": true
+  },
+  {
+   "id": 74923,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 553.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30135",
+   "image": "/assets/images/products/2025/07/ktubrtinapsa.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinagsl.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinagsl-300.webp",
+   "alt": "ktubrtinagsl"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinapsa.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinapsa-300.webp",
+   "alt": "ktubrtinapsa"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinagny.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinagny-300x300.png-300.webp",
+   "alt": "ktubrtinagny"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinagsl.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinagsl-300.webp",
+   "alt": "ktubrtinagsl"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinagde.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinagde-300x300.png-300.webp",
+   "alt": "ktubrtinagde"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinagst.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinagst-300x300.png-300.webp",
+   "alt": "ktubrtinagst"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinavbk.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinavbk-300x300.png-300.webp",
+   "alt": "ktubrtinavbk"
+  },
+  {
+   "src": "/assets/images/products/2025/07/ktubrtinavcc.webp",
+   "thumb": "/assets/images/products/2025/07/ktubrtinavcc-300x300.png-300.webp",
+   "alt": "ktubrtinavcc"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bronte Tub Chair Natural Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

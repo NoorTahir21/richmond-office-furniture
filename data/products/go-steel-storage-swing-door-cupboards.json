@@ -1,0 +1,241 @@
+{
+ "id": 39445,
+ "handle": "go-steel-storage-swing-door-cupboards",
+ "title": "GO Steel Storage Swing Door Cupboards",
+ "type": "variable",
+ "body_html": "<p>GO swing door cupboards are available in 3 heights with doors opening to 180 degrees, a flush lock adjsutable shelves, and fully tested to British standards. Backed by a 10 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Flush Lock, Complete with 2 Keys</li>\n<li>Tested to British Standards</li>\n<li>180 Degree Door Opening Capacity</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/go-swing-door-cupboard/?print-products=pdf\" title=\"GO Swing Door Cupboard\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "metal-office-shelving",
+  "office-cupboards",
+  "stationery-cupboards",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "metal-office-shelving",
+   "title": "Metal Office Shelving",
+   "url": "/product-category/storage/metal-office-shelving/"
+  },
+  {
+   "handle": "office-cupboards",
+   "title": "Office Cupboards",
+   "url": "/product-category/storage/office-cupboards/"
+  },
+  {
+   "handle": "stationery-cupboards",
+   "title": "Stationery Cupboards",
+   "url": "/product-category/storage/stationery-cupboards/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44697",
+ "price_min": 294.0,
+ "price_max": 439.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Graphite Ripple",
+    "Silver Grey",
+    "White Satin"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1015H x 910W x 450mmD",
+    "1830H x 910W x 450mmD",
+    "2000H x 910W x 450mmD"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39474,
+   "title": "White Satin / 1015H x 910W x 450mmD",
+   "options": [
+    "White Satin",
+    "1015H x 910W x 450mmD"
+   ],
+   "price": 294.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44698",
+   "image": "/assets/images/products/2025/02/GCA10_SG.webp",
+   "available": true
+  },
+  {
+   "id": 39475,
+   "title": "White Satin / 1830H x 910W x 450mmD",
+   "options": [
+    "White Satin",
+    "1830H x 910W x 450mmD"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44700",
+   "image": "/assets/images/products/2025/02/GCA20-SG_1.webp",
+   "available": true
+  },
+  {
+   "id": 39476,
+   "title": "White Satin / 2000H x 910W x 450mmD",
+   "options": [
+    "White Satin",
+    "2000H x 910W x 450mmD"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44702",
+   "image": "/assets/images/products/2025/02/GCA18-SG_1.webp",
+   "available": true
+  },
+  {
+   "id": 39477,
+   "title": "Silver Grey / 1015H x 910W x 450mmD",
+   "options": [
+    "Silver Grey",
+    "1015H x 910W x 450mmD"
+   ],
+   "price": 294.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44704",
+   "image": "/assets/images/products/2025/02/GCA10WC.webp",
+   "available": true
+  },
+  {
+   "id": 39478,
+   "title": "Silver Grey / 1830H x 910W x 450mmD",
+   "options": [
+    "Silver Grey",
+    "1830H x 910W x 450mmD"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44706",
+   "image": "/assets/images/products/2025/02/GCA20WC.webp",
+   "available": true
+  },
+  {
+   "id": 39479,
+   "title": "Silver Grey / 2000H x 910W x 450mmD",
+   "options": [
+    "Silver Grey",
+    "2000H x 910W x 450mmD"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44708",
+   "image": "/assets/images/products/2025/02/GCA18WC.webp",
+   "available": true
+  },
+  {
+   "id": 39480,
+   "title": "Graphite Ripple / 1015H x 910W x 450mmD",
+   "options": [
+    "Graphite Ripple",
+    "1015H x 910W x 450mmD"
+   ],
+   "price": 294.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44710",
+   "image": "/assets/images/products/2025/02/GCA10_GR.webp",
+   "available": true
+  },
+  {
+   "id": 39481,
+   "title": "Graphite Ripple / 1830H x 910W x 450mmD",
+   "options": [
+    "Graphite Ripple",
+    "1830H x 910W x 450mmD"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44712",
+   "image": "/assets/images/products/2025/02/GCA20-GR_1.webp",
+   "available": true
+  },
+  {
+   "id": 39482,
+   "title": "Graphite Ripple / 2000H x 910W x 450mmD",
+   "options": [
+    "Graphite Ripple",
+    "2000H x 910W x 450mmD"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44714",
+   "image": "/assets/images/products/2025/02/GCA18-GR_1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GCA10_SG.webp",
+   "thumb": "/assets/images/products/2025/02/GCA10_SG-300.webp",
+   "alt": "GCA10_SG.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA10_GR.webp",
+   "thumb": "/assets/images/products/2025/02/GCA10_GR-300.webp",
+   "alt": "GCA10_GR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA10WC.webp",
+   "thumb": "/assets/images/products/2025/02/GCA10WC-300.webp",
+   "alt": "GCA10WC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA18WC.webp",
+   "thumb": "/assets/images/products/2025/02/GCA18WC-300.webp",
+   "alt": "GCA18WC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA20WC.webp",
+   "thumb": "/assets/images/products/2025/02/GCA20WC-300.webp",
+   "alt": "GCA20WC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA18-GR_1.webp",
+   "thumb": "/assets/images/products/2025/02/GCA18-GR_1-300.webp",
+   "alt": "GCA18-GR_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA18-SG_1.webp",
+   "thumb": "/assets/images/products/2025/02/GCA18-SG_1-300.webp",
+   "alt": "GCA18-SG_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA20-GR_1.webp",
+   "thumb": "/assets/images/products/2025/02/GCA20-GR_1-300.webp",
+   "alt": "GCA20-GR_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCA20-SG_1.webp",
+   "thumb": "/assets/images/products/2025/02/GCA20-SG_1-300.webp",
+   "alt": "GCA20-SG_1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GO_WARDROBE.webp",
+   "thumb": "/assets/images/products/2025/02/GO_WARDROBE-300.webp",
+   "alt": "GO_WARDROBE.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Steel Storage Swing Door Cupboards | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

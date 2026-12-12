@@ -1,0 +1,110 @@
+{
+ "id": 62272,
+ "handle": "orca-executive-chair",
+ "title": "Orca Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The ORCA executive chair is designed in a pure Scandinavian style that combines aesthetics and functionality. The backrest comes in 2 parts so that the lumbar support can be height adjusted according to different body heights to provide customised support and comfort.</p>\n<p>Contemporary designed Executive chair with Midnight blue frame and black Korean mesh. The chair moves with you and has 4 locking positions, with a seat slider to add extra depth to the seat, allowing the chair to be set to the users preference to further reinforce comfortability and support user-friendliness.</p>\n<p>Featuring a high-density black fabric seat, 3D adjustable armrests and a back five-star base.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Black Korean high elastic mesh backrest &amp; black fabric upholstered seat pan</li>\n<li>80mm thick moulded foam seat</li>\n<li class=\"p1\">Ratchet backrest adjustment which allows the lumbar to adjust in dual direction &#8211; lumbar &amp; backrest have an 80mm adjustment stroke</li>\n<li class=\"p1\">Black 5 star base with black 60/25 PU castors</li>\n<li class=\"p1\">Designed in Scandinavia</li>\n<li class=\"p1\">135kg weight rating</li>\n<li>Overall size 730mm W x 655mm D x 1030-1120mm H</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_orca_chair_line_drawing.png\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurements</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_orca_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instruction</a></p>\n<p><a href=\"https://rapidline.com.au/product/orca-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-34647",
+ "price_min": 570.0,
+ "price_max": 590.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62306,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 570.0,
+   "compare_at_price": 592.0,
+   "sku": "ROF00-34648",
+   "image": "/assets/images/products/2025/02/orca-executive-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62307,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 590.0,
+   "compare_at_price": 612.0,
+   "sku": "ROF00-34650",
+   "image": "/assets/images/products/2025/02/orca-executive-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62308,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34652",
+   "image": "/assets/images/products/2025/02/Orcaofficechairback.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/orca-executive-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/orca-executive-chair-300x300.png-300.webp",
+   "alt": "orca executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/orca-executive-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/orca-executive-chair-2-300x300.png-300.webp",
+   "alt": "orca executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/orca-executive-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/orca-executive-chair-3-300x300.png-300.webp",
+   "alt": "orca executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Orca Executive Chair - Office Chairs Melbourne",
+  "description": "The ORCA executive chair is designed to combine aesthetics & functionality. The backrest comes in 2 parts so that the lumbar support can be height adjusted"
+ }
+}

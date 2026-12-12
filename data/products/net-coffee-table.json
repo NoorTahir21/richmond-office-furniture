@@ -1,0 +1,156 @@
+{
+ "id": 37381,
+ "handle": "net-coffee-table",
+ "title": "Net Coffee Table",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 1000 mm</p>\n<p>Height: 400 mm</p>\n<p>Depth: 580 mm</p>\n<p>Weight: 6.3 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Suitable with Net, Net Relax &amp; Net bench</p>\n<p>Non slip foot</p>\n<p>Supplied in KD form</p>\n<p>Other colours available via indent</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-42791",
+ "price_min": 204.0,
+ "price_max": 204.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37404,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 204.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42792",
+   "image": "/assets/images/products/2025/02/CTNEAN-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37405,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 204.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42794",
+   "image": "/assets/images/products/2025/02/CTNEWH-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37406,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42796",
+   "image": "/assets/images/products/2025/02/CTNEAN03-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37407,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42798",
+   "image": "/assets/images/products/2025/02/CTNEAN01-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37408,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42800",
+   "image": "/assets/images/products/2025/02/CTNEWH01-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CTNEAN-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/CTNEAN-scaled-300.webp",
+   "alt": "CTNEAN.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CTNEWH-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/CTNEWH-scaled-300.webp",
+   "alt": "CTNEWH.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CTNEAN03-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/CTNEAN03-scaled-300.webp",
+   "alt": "CTNEAN03.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CTNEAN01-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/CTNEAN01-scaled-300.webp",
+   "alt": "CTNEAN01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CTNEWH01-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/CTNEWH01-scaled-300.webp",
+   "alt": "CTNEWH01.jpg"
+  }
+ ],
+ "dimensions": "1000 × 400 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Net Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

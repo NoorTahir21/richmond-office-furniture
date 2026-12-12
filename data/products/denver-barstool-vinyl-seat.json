@@ -1,0 +1,147 @@
+{
+ "id": 32647,
+ "handle": "denver-barstool-vinyl-seat",
+ "title": "Denver Barstool – Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p>Meet the Durafurn Denver Bar Stool, designed to meet the diverse needs of hospitality and residential spaces with a perfect blend of durability and aesthetic appeal. Crafted with a robust powder coated steel frame, this bar stool ensures stability and longevity, making it suitable for high-traffic areas like bars, restaurants, and modern homes. What sets the Denver Bar Stool apart is its customizable features: choose between a comfortable black vinyl seat pad and a backrest available in either vinyl or veneered plywood, allowing for personalized configurations that complement any interior decor.</p>\n<p>Backed by a comprehensive 3-year warranty, the Denver Bar Stool guarantees quality and reliability, providing peace of mind to furniture resellers serving discerning clients. Its stackable design and dimensions (1120mm H x 460mm W x 580mm D, seat height 750mm) make it practical for storage and handling, catering to the logistical needs of commercial environments without compromising on style or comfort. Whether you&#8217;re outfitting a chic bar or upgrading a modern kitchen island, the Denver Bar Stool promises versatility, durability, and a touch of sophistication that enhances any setting.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Brand: Durafurn</li>\n<li>Powder coated steel frame</li>\n<li>Black vinyl seat pad</li>\n<li>Vinyl or Veneered plywood backrest</li>\n<li>3 year warranty</li>\n<li>SWL: 150kg</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 1120mm H x 460mm W x 580mm D &#8211; SH 750mm</li>\n<li>Stackable</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-1675",
+ "price_min": 250.0,
+ "price_max": 250.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Ply",
+    "Black Vinyl",
+    "Dark Natural Ply",
+    "Natural Ply",
+    "Rustic Wood Ply"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32657,
+   "title": "Rustic Wood Ply",
+   "options": [
+    "Rustic Wood Ply"
+   ],
+   "price": 250.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1676",
+   "image": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32658,
+   "title": "Dark Natural Ply",
+   "options": [
+    "Dark Natural Ply"
+   ],
+   "price": 250.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1678",
+   "image": "/assets/images/products/2024/12/FL-100-13874-552_05-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 32659,
+   "title": "Natural Ply",
+   "options": [
+    "Natural Ply"
+   ],
+   "price": 250.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1680",
+   "image": "/assets/images/products/2024/12/FL-100-13874-186_05.webp",
+   "available": true
+  },
+  {
+   "id": 32660,
+   "title": "Black Ply",
+   "options": [
+    "Black Ply"
+   ],
+   "price": 250.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1682",
+   "image": "/assets/images/products/2024/12/Denver_20Barstool_20Black_20Vinyl_20Seat_20Black_20Ply_20Back05.webp",
+   "available": true
+  },
+  {
+   "id": 32661,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 250.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1684",
+   "image": "/assets/images/products/2024/12/FL-100-13874-134_05.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-300x300.png-300.webp",
+   "alt": "denver barstool vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-2-300x300.png-300.webp",
+   "alt": "denver barstool vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-3-300x300.png-300.webp",
+   "alt": "denver barstool vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-4-300x300.png-300.webp",
+   "alt": "denver barstool vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-vinyl-seat-5-300x300.png-300.webp",
+   "alt": "denver barstool vinyl seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Denver Barstool – Durable Vinyl Seat, Fast Shipping",
+  "description": "Shop the Denver Barstool. Vinyl seat, steel frame, stackable. 3-year warranty, ideal for bars & homes. Fast delivery available."
+ }
+}

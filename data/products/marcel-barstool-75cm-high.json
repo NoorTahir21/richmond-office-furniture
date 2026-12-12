@@ -1,0 +1,164 @@
+{
+ "id": 65989,
+ "handle": "marcel-barstool-75cm-high",
+ "title": "Marcel Barstool 75cm High",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">Marcel barstool 75cm high is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</span></p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Suitable for indoor or outdoor use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: W440 x D500 x H960 Seat Height 650</li>\n<li>Unit Weight: 4.7kg</li>\n<li>SWL: 135Kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-37345",
+ "price_min": 256.0,
+ "price_max": 256.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66038,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37346",
+   "image": "/assets/images/products/2025/02/019-marcel-bar-75-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66039,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37348",
+   "image": "/assets/images/products/2025/02/014-marcel-bar-75-olive-green-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66040,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37350",
+   "image": "/assets/images/products/2025/02/004-marcel-bar-65-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66041,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37352",
+   "image": "/assets/images/products/2025/02/009-marcel-bar-65-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66042,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37354",
+   "image": "/assets/images/products/2025/02/024-marcel-bar-65-white-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 66043,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 256.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37356",
+   "image": "/assets/images/products/2025/02/marcel_bar_75_marsala_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/019-marcel-bar-75-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/019-marcel-bar-75-taupe-front-side-300.webp",
+   "alt": "019-marcel-bar-75-taupe-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014-marcel-bar-75-olive-green-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/014-marcel-bar-75-olive-green-front-side-300.webp",
+   "alt": "014-marcel-bar-75-olive-green-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024-marcel-bar-75-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/024-marcel-bar-75-white-front-side-300.webp",
+   "alt": "024-marcel-bar-75-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004-marcel-bar-75-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/004-marcel-bar-75-black-front-side-300.webp",
+   "alt": "004-marcel-bar-75-black-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009-marcel-bar-75-darkgrey-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/009-marcel-bar-75-darkgrey-front-side-300.webp",
+   "alt": "009-marcel-bar-75-darkgrey-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marcel_bar_75_marsala_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/marcel_bar_75_marsala_front_side-300.webp",
+   "alt": "marcel_bar_75_marsala_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/787-marcel-bar-75-2500x1800-1.webp",
+   "thumb": "/assets/images/products/2025/02/787-marcel-bar-75-2500x1800-1-300.webp",
+   "alt": "787-marcel-bar-75-2500×1800-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Marcel Barstool 75cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

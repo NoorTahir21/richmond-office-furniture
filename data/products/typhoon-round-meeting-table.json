@@ -1,0 +1,144 @@
+{
+ "id": 32310,
+ "handle": "typhoon-round-meeting-table",
+ "title": "Typhoon Round Meeting Table",
+ "type": "variable",
+ "body_html": "<h3><strong>Descripton</strong></h3>\n<p>The Typhoon Meeting Table is a versatile and stylish addition to any meeting room or office setting. With durable 2mm thick steel used throughout the frame, and adjustable leveling feet, this meeting table provides strength and reliability.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Typhoon Large Round Meeting Table</p>\n<p>1500mm Dia. x 750mm H</p>\n<p>Choose From Natural White Or Natural Oak Table Tops</p>\n<p>Choose From Black P/C All Over Or Black &amp; Polished Aluminium Underframe</p>\n<p>2.0mm Steel Used Throughout Frame</p>\n<p>E0 Rated Melamine Board</p>\n<p>Adjustable Leveling Feet</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/typhoon-round-meeting-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_bttr1500.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "meeting-tables",
+  "office-tables",
+  "round-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "meeting-tables",
+   "title": "Meeting Tables",
+   "url": "/product-category/tables/meeting-tables/"
+  },
+  {
+   "handle": "office-tables",
+   "title": "Office Tables",
+   "url": "/product-category/tables/office-tables/"
+  },
+  {
+   "handle": "round-tables",
+   "title": "Round Tables",
+   "url": "/product-category/tables/round-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-1063",
+ "price_min": 572.0,
+ "price_max": 572.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Top Colour",
+   "values": [
+    "Natural Oak",
+    "Natural White"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black Base",
+    "Black With Polished Aluminium Base"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32316,
+   "title": "Natural Oak / Black Base",
+   "options": [
+    "Natural Oak",
+    "Black Base"
+   ],
+   "price": 572.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1064",
+   "image": "/assets/images/products/2024/12/prod_images_bttr1500_no_bl_bk-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32317,
+   "title": "Natural Oak / Black With Polished Aluminium Base",
+   "options": [
+    "Natural Oak",
+    "Black With Polished Aluminium Base"
+   ],
+   "price": 572.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1066",
+   "image": "/assets/images/products/2024/12/prod_images_ttr1500_no-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32318,
+   "title": "Natural White / Black Base",
+   "options": [
+    "Natural White",
+    "Black Base"
+   ],
+   "price": 572.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1068",
+   "image": "/assets/images/products/2024/12/prod_images_bttr1500_nw_bl_bk-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32319,
+   "title": "Natural White / Black With Polished Aluminium Base",
+   "options": [
+    "Natural White",
+    "Black With Polished Aluminium Base"
+   ],
+   "price": 572.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1070",
+   "image": "/assets/images/products/2024/12/prod_images_ttr1500_nw-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_bttr1500_no_bl_bk-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_bttr1500_no_bl_bk-scaled-1-300.webp",
+   "alt": "prod_images_bttr1500_no_bl_bk-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_bttr1500_nw_bl_bk-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_bttr1500_nw_bl_bk-scaled-1-300.webp",
+   "alt": "prod_images_bttr1500_nw_bl_bk-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_ttr1500_no-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_ttr1500_no-scaled-1-300.webp",
+   "alt": "prod_images_ttr1500_no-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_ttr1500_nw-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_ttr1500_nw-scaled-1-300.webp",
+   "alt": "prod_images_ttr1500_nw-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Typhoon Round Meeting Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

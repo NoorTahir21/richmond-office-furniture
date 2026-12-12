@@ -1,0 +1,176 @@
+{
+ "id": 39533,
+ "handle": "acoustic-screen",
+ "title": "Acoustic Screen",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Add extra privacy and noise reduction with Rapidline acoustic screens. A freestanding, robust screen, 50mm thick with stabilising feet.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>50mm Thick?Free Standing Dividing Office Panels</li>\n<li>Pinable</li>\n<li>Black PVC Edging</li>\n<li>Silver Feet</li>\n<li>Blue or Grey Fabric Choice</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/acoustic-screen-free-standing/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_acoustic_screens_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "acoustic-screens",
+  "other"
+ ],
+ "categories": [
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  }
+ ],
+ "sku": "ROF00-44819",
+ "price_min": 294.0,
+ "price_max": 356.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500W x 1500mmH",
+    "1500W x 1800mmH",
+    "1800W x 1500mmH",
+    "1800W x 1800mmH"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Blue",
+    "Grey"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39565,
+   "title": "1500W x 1500mmH / Grey",
+   "options": [
+    "1500W x 1500mmH",
+    "Grey"
+   ],
+   "price": 294.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44820",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Grey.webp",
+   "available": true
+  },
+  {
+   "id": 39566,
+   "title": "1500W x 1500mmH / Blue",
+   "options": [
+    "1500W x 1500mmH",
+    "Blue"
+   ],
+   "price": 294.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44822",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Blue.webp",
+   "available": true
+  },
+  {
+   "id": 39567,
+   "title": "1500W x 1800mmH / Grey",
+   "options": [
+    "1500W x 1800mmH",
+    "Grey"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44824",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Grey.webp",
+   "available": true
+  },
+  {
+   "id": 39568,
+   "title": "1500W x 1800mmH / Blue",
+   "options": [
+    "1500W x 1800mmH",
+    "Blue"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44826",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Blue.webp",
+   "available": true
+  },
+  {
+   "id": 39569,
+   "title": "1800W x 1500mmH / Grey",
+   "options": [
+    "1800W x 1500mmH",
+    "Grey"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44828",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Grey.webp",
+   "available": true
+  },
+  {
+   "id": 39570,
+   "title": "1800W x 1500mmH / Blue",
+   "options": [
+    "1800W x 1500mmH",
+    "Blue"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44830",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Blue.webp",
+   "available": true
+  },
+  {
+   "id": 39571,
+   "title": "1800W x 1800mmH / Grey",
+   "options": [
+    "1800W x 1800mmH",
+    "Grey"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44832",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Grey.webp",
+   "available": true
+  },
+  {
+   "id": 39572,
+   "title": "1800W x 1800mmH / Blue",
+   "options": [
+    "1800W x 1800mmH",
+    "Blue"
+   ],
+   "price": 356.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44834",
+   "image": "/assets/images/products/2025/02/Acoustic_Screen_Blue.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Acoustic_Screen_Blue.webp",
+   "thumb": "/assets/images/products/2025/02/Acoustic_Screen_Blue-300.webp",
+   "alt": "Acoustic_Screen_Blue.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Acoustic_Screen_Grey.webp",
+   "thumb": "/assets/images/products/2025/02/Acoustic_Screen_Grey-300.webp",
+   "alt": "Acoustic_Screen_Grey.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Acoustic Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

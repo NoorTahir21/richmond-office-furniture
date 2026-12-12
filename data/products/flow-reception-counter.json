@@ -1,0 +1,67 @@
+{
+ "id": 40081,
+ "handle": "flow-reception-counter",
+ "title": "Flow Reception Counter",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Flow suits a larger Reception area, with 3 pieces allowing a Full height unit at the front and a Glass top corner unit and return fitting either side.</p>\n<p>Traditional finish with beech melamine and a silver kick plate.</p>\n<p>Backed by a 5 year warranty</p>\n<p>Size: 2400mmW x 1600mmW x 1160mmH</p>\n<p><a href=\"https://rapidline.com.au/product/flow-reception-counter/?print-products=pdf\" title=\"Flow Reception Counter\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "l-shape-reception-desks",
+  "modular-reception-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shape-reception-desks",
+   "title": "L Shape Reception Desks",
+   "url": "/product-category/desks/l-shape-reception-desks/"
+  },
+  {
+   "handle": "modular-reception-desks",
+   "title": "Modular Reception Desks",
+   "url": "/product-category/desks/modular-reception-desks/"
+  }
+ ],
+ "sku": "ROF00-45403",
+ "price_min": 1199.0,
+ "price_max": 1199.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Flow_Reception_Counter_2.webp",
+   "thumb": "/assets/images/products/2025/02/Flow_Reception_Counter_2-300.webp",
+   "alt": "Flow_Reception_Counter_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Flow_Reception_Counter.webp",
+   "thumb": "/assets/images/products/2025/02/Flow_Reception_Counter-300.webp",
+   "alt": "Flow_Reception_Counter.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Flow Reception Counter | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "l-shaped-desks",
+ "title": "L-Shaped Desks",
+ "url": "/product-category/desks/l-shaped-desks/",
+ "kind": "category",
+ "body_html": "",
+ "count": 12,
+ "image": "/assets/images/products/2026/01/l-shape-desks-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "L-Shaped Desks - Richmond Office Furniture",
+  "description": "Shop L-Shaped Desks at Richmond Office Furniture. Browse a wide range of L-Shaped Desks for all your office needs. Quality, style, and great prices."
+ }
+}

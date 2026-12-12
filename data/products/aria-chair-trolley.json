@@ -1,0 +1,89 @@
+{
+ "id": 78821,
+ "handle": "aria-chair-trolley",
+ "title": "Aria Chair Trolley",
+ "type": "simple",
+ "body_html": "<p>Aria chair trolley for Aria chair range</p>\n<ul>\n<li>Maximum 26 chairs on trolley</li>\n<li>Black metal trolley, easy to move when stacked</li>\n<li>Available in black only</li>\n<li>Suitable for indoor use only</li>\n<li>4 year warranty</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chair-accessories",
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "trolleys"
+ ],
+ "categories": [
+  {
+   "handle": "chair-accessories",
+   "title": "Chair Accessories",
+   "url": "/product-category/accessories/chair-accessories/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "trolleys",
+   "title": "Trolleys",
+   "url": "/product-category/accessories/trolleys/"
+  }
+ ],
+ "sku": "aria-trl",
+ "price_min": 138.0,
+ "price_max": 138.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/aria-chair-trolley-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-chair-trolley-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/aria-chair-trolley-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-chair-trolley-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/aria-chair-trolley-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/aria-chair-trolley-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Aria chair trolley for Aria chair range Melbourne office Chairs",
+  "description": "Aria chair trolley for Aria chair range"
+ }
+}

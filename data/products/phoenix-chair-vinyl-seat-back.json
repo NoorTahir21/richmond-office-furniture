@@ -1,0 +1,128 @@
+{
+ "id": 68743,
+ "handle": "phoenix-chair-vinyl-seat-back",
+ "title": "Phoenix Chair Vinyl Seat & Back",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">The Phoenix chair vinyl seat &amp; back are modern in design and packed with comfort. They are made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak. Both the chair and stool are recommended for indoor use and are not stackable.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: American oak</p>\n<p>Colours: Light oak, Light Walnut, Black</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 450 mm</p>\n<p>Height: 830 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 470 mm</p>\n<p>Weight: 6 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Commercial vinyl rub tested 100,000</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-42143",
+ "price_min": 262.0,
+ "price_max": 262.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78130,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 262.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42143",
+   "image": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78128,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 262.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42143",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78129,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 262.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42143",
+   "image": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78127,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 262.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42143",
+   "image": "/assets/images/products/2025/02/phoenix-chair-black-frame-black-vinyl-seat-back.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-seat-back-300.webp",
+   "alt": "phoenix chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-walnut-frame-black-vinyl-seat-back-300.webp",
+   "alt": "phoenix chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-black-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-black-frame-black-vinyl-seat-back-300.webp",
+   "alt": "phoenix chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-natural-frame-black-vinyl-seat-back-300.webp",
+   "alt": "phoenix chair vinyl seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-black-vinyl-seat-back.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-chair-light-oak-frame-black-vinyl-seat-back-300x300.png-300.webp",
+   "alt": "phoenix chair vinyl seat & back"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Phoenix Chair Vinyl Seat & Back | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

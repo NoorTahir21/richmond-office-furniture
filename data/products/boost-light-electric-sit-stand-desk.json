@@ -1,0 +1,699 @@
+{
+ "id": 59930,
+ "handle": "boost-light-electric-sit-stand-desk",
+ "title": "Boost Light Electric Sit Stand Desk",
+ "type": "variable",
+ "body_html": "<p>Boost Electric Sit Stand Desk is an affordable alternative to our best seller workstation Boost+, the Boost Light features a single motor with 80kg lifting capacity, and 25mm per second height adjustment.</p>\n<p>Available as a straight open desk, with cable tray and privacy screen options.</p>\n<p>Desk Screen colours: White aluminium frame with black pinnable fabric &amp; Black<span data-mce-fragment=\"1\"> aluminium frame with grey pinnable fabric.</span></p>\n<p><strong>10 Year warranty</strong></p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Digital Control Panel With 3 Pre-Set Positions, LED Display Panel, Keypad Safety Lock &amp; Reminder Alarm Setting</li>\n<li>Anti- Collision &amp; Anti-Tilt Technology</li>\n<li>Column Size: 90mm x 60mm</li>\n<li>Height Range: 595mm-1245mm ( Without Table Top )</li>\n<li>Lifting Capacity: 80 Kg</li>\n<li>Max Speed: 25mm Per Second</li>\n<li>Adjustable Leveling Feet</li>\n<li>0 Rated 25mm T Table Top Finished In Natural Oaknor White With Rigid Edging &amp; 50mm D Scallop Cut Out To Rear</li>\n</ul>\n<p>&nbsp;</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/manual_boost_catalogue_pdf.pdf\" title=\"Catalogue\">Catalogue</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_boost_light_single_sided_workstation_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/boost-light-single-sided-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "height-adjustable-workstation",
+  "standing-desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "height-adjustable-workstation",
+   "title": "Height Adjustable Workstation",
+   "url": "/product-category/workstations/height-adjustable-workstation/"
+  },
+  {
+   "handle": "standing-desks",
+   "title": "Standing Desks",
+   "url": "/product-category/desks/standing-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-31561",
+ "price_min": 517.0,
+ "price_max": 983.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 750mm",
+    "1500 x 750mm",
+    "1800 x 750mm"
+   ]
+  },
+  {
+   "name": "Color",
+   "values": [
+    "Black frame with Natural Oak top",
+    "Black frame with White top",
+    "White frame with Natural Oak top",
+    "White frame with White top"
+   ]
+  },
+  {
+   "name": "Optional Extras",
+   "values": [
+    "No Optional Extras",
+    "With cable tray",
+    "With cable tray & screen"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75939,
+   "title": "1200 x 750mm / Black frame with Natural Oak top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "Black frame with Natural Oak top",
+    "No Optional Extras"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1200x750.webp",
+   "available": true
+  },
+  {
+   "id": 75940,
+   "title": "1200 x 750mm / Black frame with Natural Oak top / With cable tray",
+   "options": [
+    "1200 x 750mm",
+    "Black frame with Natural Oak top",
+    "With cable tray"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75941,
+   "title": "1200 x 750mm / Black frame with Natural Oak top / With cable tray & screen",
+   "options": [
+    "1200 x 750mm",
+    "Black frame with Natural Oak top",
+    "With cable tray & screen"
+   ],
+   "price": 884.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75942,
+   "title": "1200 x 750mm / Black frame with White top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "Black frame with White top",
+    "No Optional Extras"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1200x750.webp",
+   "available": true
+  },
+  {
+   "id": 75943,
+   "title": "1200 x 750mm / Black frame with White top / With cable tray",
+   "options": [
+    "1200 x 750mm",
+    "Black frame with White top",
+    "With cable tray"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75944,
+   "title": "1200 x 750mm / Black frame with White top / With cable tray & screen",
+   "options": [
+    "1200 x 750mm",
+    "Black frame with White top",
+    "With cable tray & screen"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75945,
+   "title": "1200 x 750mm / White frame with Natural Oak top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "White frame with Natural Oak top",
+    "No Optional Extras"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1200x750.webp",
+   "available": true
+  },
+  {
+   "id": 75946,
+   "title": "1200 x 750mm / White frame with Natural Oak top / With cable tray",
+   "options": [
+    "1200 x 750mm",
+    "White frame with Natural Oak top",
+    "With cable tray"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75947,
+   "title": "1200 x 750mm / White frame with Natural Oak top / With cable tray & screen",
+   "options": [
+    "1200 x 750mm",
+    "White frame with Natural Oak top",
+    "With cable tray & screen"
+   ],
+   "price": 884.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75948,
+   "title": "1200 x 750mm / White frame with White top / No Optional Extras",
+   "options": [
+    "1200 x 750mm",
+    "White frame with White top",
+    "No Optional Extras"
+   ],
+   "price": 517.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite.webp",
+   "available": true
+  },
+  {
+   "id": 75949,
+   "title": "1200 x 750mm / White frame with White top / With cable tray",
+   "options": [
+    "1200 x 750mm",
+    "White frame with White top",
+    "With cable tray"
+   ],
+   "price": 659.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75950,
+   "title": "1200 x 750mm / White frame with White top / With cable tray & screen",
+   "options": [
+    "1200 x 750mm",
+    "White frame with White top",
+    "With cable tray & screen"
+   ],
+   "price": 884.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75951,
+   "title": "1500 x 750mm / Black frame with Natural Oak top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "Black frame with Natural Oak top",
+    "No Optional Extras"
+   ],
+   "price": 528.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1500x750.webp",
+   "available": true
+  },
+  {
+   "id": 75952,
+   "title": "1500 x 750mm / Black frame with Natural Oak top / With cable tray",
+   "options": [
+    "1500 x 750mm",
+    "Black frame with Natural Oak top",
+    "With cable tray"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75953,
+   "title": "1500 x 750mm / Black frame with Natural Oak top / With cable tray & screen",
+   "options": [
+    "1500 x 750mm",
+    "Black frame with Natural Oak top",
+    "With cable tray & screen"
+   ],
+   "price": 933.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75954,
+   "title": "1500 x 750mm / Black frame with White top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "Black frame with White top",
+    "No Optional Extras"
+   ],
+   "price": 528.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1500x750.webp",
+   "available": true
+  },
+  {
+   "id": 75955,
+   "title": "1500 x 750mm / Black frame with White top / With cable tray",
+   "options": [
+    "1500 x 750mm",
+    "Black frame with White top",
+    "With cable tray"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75956,
+   "title": "1500 x 750mm / Black frame with White top / With cable tray & screen",
+   "options": [
+    "1500 x 750mm",
+    "Black frame with White top",
+    "With cable tray & screen"
+   ],
+   "price": 933.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75957,
+   "title": "1500 x 750mm / White frame with Natural Oak top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "White frame with Natural Oak top",
+    "No Optional Extras"
+   ],
+   "price": 528.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1500x750.webp",
+   "available": true
+  },
+  {
+   "id": 75958,
+   "title": "1500 x 750mm / White frame with Natural Oak top / With cable tray",
+   "options": [
+    "1500 x 750mm",
+    "White frame with Natural Oak top",
+    "With cable tray"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75959,
+   "title": "1500 x 750mm / White frame with Natural Oak top / With cable tray & screen",
+   "options": [
+    "1500 x 750mm",
+    "White frame with Natural Oak top",
+    "With cable tray & screen"
+   ],
+   "price": 933.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75960,
+   "title": "1500 x 750mm / White frame with White top / No Optional Extras",
+   "options": [
+    "1500 x 750mm",
+    "White frame with White top",
+    "No Optional Extras"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1500x750.webp",
+   "available": true
+  },
+  {
+   "id": 75961,
+   "title": "1500 x 750mm / White frame with White top / With cable tray",
+   "options": [
+    "1500 x 750mm",
+    "White frame with White top",
+    "With cable tray"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75962,
+   "title": "1500 x 750mm / White frame with White top / With cable tray & screen",
+   "options": [
+    "1500 x 750mm",
+    "White frame with White top",
+    "With cable tray & screen"
+   ],
+   "price": 933.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75963,
+   "title": "1800 x 750mm / Black frame with Natural Oak top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "Black frame with Natural Oak top",
+    "No Optional Extras"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1800x750.webp",
+   "available": true
+  },
+  {
+   "id": 75964,
+   "title": "1800 x 750mm / Black frame with Natural Oak top / With cable tray",
+   "options": [
+    "1800 x 750mm",
+    "Black frame with Natural Oak top",
+    "With cable tray"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75965,
+   "title": "1800 x 750mm / Black frame with Natural Oak top / With cable tray & screen",
+   "options": [
+    "1800 x 750mm",
+    "Black frame with Natural Oak top",
+    "With cable tray & screen"
+   ],
+   "price": 983.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75966,
+   "title": "1800 x 750mm / Black frame with White top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "Black frame with White top",
+    "No Optional Extras"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1800x750.webp",
+   "available": true
+  },
+  {
+   "id": 75967,
+   "title": "1800 x 750mm / Black frame with White top / With cable tray",
+   "options": [
+    "1800 x 750mm",
+    "Black frame with White top",
+    "With cable tray"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75968,
+   "title": "1800 x 750mm / Black frame with White top / With cable tray & screen",
+   "options": [
+    "1800 x 750mm",
+    "Black frame with White top",
+    "With cable tray & screen"
+   ],
+   "price": 983.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75969,
+   "title": "1800 x 750mm / White frame with Natural Oak top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "White frame with Natural Oak top",
+    "No Optional Extras"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1800x750.webp",
+   "available": true
+  },
+  {
+   "id": 75970,
+   "title": "1800 x 750mm / White frame with Natural Oak top / With cable tray",
+   "options": [
+    "1800 x 750mm",
+    "White frame with Natural Oak top",
+    "With cable tray"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75971,
+   "title": "1800 x 750mm / White frame with Natural Oak top / With cable tray & screen",
+   "options": [
+    "1800 x 750mm",
+    "White frame with Natural Oak top",
+    "With cable tray & screen"
+   ],
+   "price": 983.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletrayscreen.webp",
+   "available": true
+  },
+  {
+   "id": 75972,
+   "title": "1800 x 750mm / White frame with White top / No Optional Extras",
+   "options": [
+    "1800 x 750mm",
+    "White frame with White top",
+    "No Optional Extras"
+   ],
+   "price": 549.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1800x750.webp",
+   "available": true
+  },
+  {
+   "id": 75973,
+   "title": "1800 x 750mm / White frame with White top / With cable tray",
+   "options": [
+    "1800 x 750mm",
+    "White frame with White top",
+    "With cable tray"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray.webp",
+   "available": true
+  },
+  {
+   "id": 75974,
+   "title": "1800 x 750mm / White frame with White top / With cable tray & screen",
+   "options": [
+    "1800 x 750mm",
+    "White frame with White top",
+    "With cable tray & screen"
+   ],
+   "price": 983.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31561",
+   "image": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletrayscreen.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1200x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1200x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1500x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1500x750-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1800x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoak1800x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletray.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletray-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhiteoakcabletrayscreen-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1200x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1200x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1500x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1500x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1800x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackoak1800x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletray.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletray-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackoakcabletrayscreen-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1200x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1200x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1500x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1500x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1800x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhite1800x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletray.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletray-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskblackwhitecabletrayscreen-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1500x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1500x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1800x750.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhite1800x750-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletray-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  },
+  {
+   "src": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletrayscreen.webp",
+   "thumb": "/assets/images/products/2025/02/boostlightsitstanddeskwhitewhitecabletrayscreen-300x300.png-300.webp",
+   "alt": "boost light electric sit stand desk"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Boost Light Electric Sit Stand Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

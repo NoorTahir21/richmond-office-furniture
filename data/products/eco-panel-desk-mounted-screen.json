@@ -1,0 +1,230 @@
+{
+ "id": 37220,
+ "handle": "eco-panel-desk-mounted-screen",
+ "title": "Eco Panel Desk Mounted Screen",
+ "type": "variable",
+ "body_html": "<p>Add a modern eco screen to your workstation to offer privacy and noise reduction within the workplace.<br>\nThis popular privacy screen is frameless with radial corners.</p>\n<p>Fixed using additional clamps and available in 4 sizes.<br>\nBacked by a 3 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>Eco Panel Desk Mounted Screen<br>\n27mm T Polyester Fibre Panel with Pinnable Surface Radial Corners<br>\n3 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/desk-mounted-eco-panel-screen/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "acoustic-screens",
+  "desk-accessories",
+  "other",
+  "workstation-components",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "workstation-components",
+   "title": "Workstation Components",
+   "url": "/product-category/workstations/workstation-components/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-42661",
+ "price_min": 160.0,
+ "price_max": 267.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1190W x 400mH",
+    "1490W x 400mmH",
+    "1790W x 400mmH",
+    "740W x 400mH"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Light Grey"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37271,
+   "title": "740W x 400mH / Black",
+   "options": [
+    "740W x 400mH",
+    "Black"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42662",
+   "image": "/assets/images/products/2025/02/Deskmountscreenblack740.webp",
+   "available": true
+  },
+  {
+   "id": 37272,
+   "title": "740W x 400mH / Light Grey",
+   "options": [
+    "740W x 400mH",
+    "Light Grey"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42664",
+   "image": "/assets/images/products/2025/02/Deskmountscreengrey740.webp",
+   "available": true
+  },
+  {
+   "id": 37273,
+   "title": "1190W x 400mH / Black",
+   "options": [
+    "1190W x 400mH",
+    "Black"
+   ],
+   "price": 205.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42666",
+   "image": "/assets/images/products/2025/02/Deskmountscreenblack1190.webp",
+   "available": true
+  },
+  {
+   "id": 37274,
+   "title": "1190W x 400mH / Light Grey",
+   "options": [
+    "1190W x 400mH",
+    "Light Grey"
+   ],
+   "price": 205.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42668",
+   "image": "/assets/images/products/2025/02/Deskmountscreengrey1190.webp",
+   "available": true
+  },
+  {
+   "id": 37275,
+   "title": "1490W x 400mmH / Black",
+   "options": [
+    "1490W x 400mmH",
+    "Black"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42670",
+   "image": "/assets/images/products/2025/02/Deskmountscreenblack1490.webp",
+   "available": true
+  },
+  {
+   "id": 37276,
+   "title": "1490W x 400mmH / Light Grey",
+   "options": [
+    "1490W x 400mmH",
+    "Light Grey"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42672",
+   "image": "/assets/images/products/2025/02/Deskmountscreengrey1490.webp",
+   "available": true
+  },
+  {
+   "id": 37277,
+   "title": "1790W x 400mmH / Black",
+   "options": [
+    "1790W x 400mmH",
+    "Black"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42674",
+   "image": "/assets/images/products/2025/02/Deskmountscreenblack1790.webp",
+   "available": true
+  },
+  {
+   "id": 37278,
+   "title": "1790W x 400mmH / Light Grey",
+   "options": [
+    "1790W x 400mmH",
+    "Light Grey"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42676",
+   "image": "/assets/images/products/2025/02/Deskmountscreengrey1790.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreenblack740.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreenblack740-300.webp",
+   "alt": "Deskmountscreenblack740.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreenblack1190.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreenblack1190-300.webp",
+   "alt": "Deskmountscreenblack1190.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreenblack1490.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreenblack1490-300x300.png-300.webp",
+   "alt": "Deskmountscreenblack1490.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreenblack1790.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreenblack1790-300x300.png-300.webp",
+   "alt": "Deskmountscreenblack1790.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreengrey740.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreengrey740-300x300.png-300.webp",
+   "alt": "Deskmountscreengrey740.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreengrey1190.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreengrey1190-300x300.png-300.webp",
+   "alt": "Deskmountscreengrey1190.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreengrey1490.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreengrey1490-300x300.png-300.webp",
+   "alt": "Deskmountscreengrey1490.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Deskmountscreengrey1790.webp",
+   "thumb": "/assets/images/products/2025/02/Deskmountscreengrey1790-300x300.png-300.webp",
+   "alt": "Deskmountscreengrey1790.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eco Panel Desk Mounted Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,1038 @@
+{
+ "id": 65522,
+ "handle": "deluxe-loop-leg-desk",
+ "title": "Deluxe Loop Leg Desk",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Maximise space and create an efficient working environment with Deluxe Rapid Infinity. 750mm deep enviroboard tops, with scallop for cable access, and a recessed leg to create full leg access in long runs of workstations.</p>\n<p>The bevelled edge loop leg finishes each workstation run with a premium look.</p>\n<p>White or oak tops, with black or white frames create a modern, clean look to your fit out.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/manual_deluxe_infinity_range_catalogue_pdf.pdf\" title=\"Catalogue\">Catalogue</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_deluxe_loop_leg_single_sided_assembly_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/infinity-single-sided-loop-leg-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "office-desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-38815",
+ "price_min": 398.0,
+ "price_max": 1543.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1 Person 1200mmW",
+    "1 Person 1500mmW",
+    "1 Person 1800mm W",
+    "2 Person 1200mmW",
+    "2 Person 1500mmW",
+    "2 Person 1800mmW",
+    "3 Person 1200mmW",
+    "3 Person 1500mmW",
+    "3 Person 1800mmW",
+    "4 Person 1200mmW",
+    "4 Person 1500mmW",
+    "4 Person 1800mmW",
+    "5 Person 1200mmW",
+    "5 Person 1500mmW",
+    "5 Person 1800mmW"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65585,
+   "title": "1 Person 1200mmW / Natural Oak / Black",
+   "options": [
+    "1 Person 1200mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38816",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65586,
+   "title": "1 Person 1200mmW / Natural Oak / White",
+   "options": [
+    "1 Person 1200mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38818",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65587,
+   "title": "1 Person 1200mmW / White / Black",
+   "options": [
+    "1 Person 1200mmW",
+    "White",
+    "Black"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38820",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65588,
+   "title": "1 Person 1200mmW / White / White",
+   "options": [
+    "1 Person 1200mmW",
+    "White",
+    "White"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38822",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65589,
+   "title": "1 Person 1500mmW / Natural Oak / Black",
+   "options": [
+    "1 Person 1500mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38824",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65590,
+   "title": "1 Person 1500mmW / Natural Oak / White",
+   "options": [
+    "1 Person 1500mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38826",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65591,
+   "title": "1 Person 1500mmW / White / Black",
+   "options": [
+    "1 Person 1500mmW",
+    "White",
+    "Black"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38828",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65592,
+   "title": "1 Person 1500mmW / White / White",
+   "options": [
+    "1 Person 1500mmW",
+    "White",
+    "White"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38830",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65593,
+   "title": "1 Person 1800mm W / Natural Oak / Black",
+   "options": [
+    "1 Person 1800mm W",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 432.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38832",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65594,
+   "title": "1 Person 1800mm W / Natural Oak / White",
+   "options": [
+    "1 Person 1800mm W",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 432.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38834",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65595,
+   "title": "1 Person 1800mm W / White / Black",
+   "options": [
+    "1 Person 1800mm W",
+    "White",
+    "Black"
+   ],
+   "price": 432.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38836",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65596,
+   "title": "1 Person 1800mm W / White / White",
+   "options": [
+    "1 Person 1800mm W",
+    "White",
+    "White"
+   ],
+   "price": 432.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38838",
+   "image": "/assets/images/products/2025/02/D-ILLS1P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65597,
+   "title": "2 Person 1200mmW / Natural Oak / Black",
+   "options": [
+    "2 Person 1200mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 641.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38840",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65598,
+   "title": "2 Person 1200mmW / Natural Oak / White",
+   "options": [
+    "2 Person 1200mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 641.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38842",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65599,
+   "title": "2 Person 1200mmW / White / Black",
+   "options": [
+    "2 Person 1200mmW",
+    "White",
+    "Black"
+   ],
+   "price": 641.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38844",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65600,
+   "title": "2 Person 1200mmW / White / White",
+   "options": [
+    "2 Person 1200mmW",
+    "White",
+    "White"
+   ],
+   "price": 641.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38846",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65601,
+   "title": "2 Person 1500mmW / Natural Oak / Black",
+   "options": [
+    "2 Person 1500mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38848",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65602,
+   "title": "2 Person 1500mmW / Natural Oak / White",
+   "options": [
+    "2 Person 1500mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38850",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65603,
+   "title": "2 Person 1500mmW / White / Black",
+   "options": [
+    "2 Person 1500mmW",
+    "White",
+    "Black"
+   ],
+   "price": 668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38852",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65604,
+   "title": "2 Person 1500mmW / White / White",
+   "options": [
+    "2 Person 1500mmW",
+    "White",
+    "White"
+   ],
+   "price": 668.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38854",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65605,
+   "title": "2 Person 1800mmW / Natural Oak / Black",
+   "options": [
+    "2 Person 1800mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38856",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65606,
+   "title": "2 Person 1800mmW / Natural Oak / White",
+   "options": [
+    "2 Person 1800mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38858",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65607,
+   "title": "2 Person 1800mmW / White / Black",
+   "options": [
+    "2 Person 1800mmW",
+    "White",
+    "Black"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38860",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-BW-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65608,
+   "title": "2 Person 1800mmW / White / White",
+   "options": [
+    "2 Person 1800mmW",
+    "White",
+    "White"
+   ],
+   "price": 710.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38862",
+   "image": "/assets/images/products/2025/02/D-ILLS2P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65609,
+   "title": "3 Person 1200mmW / Natural Oak / Black",
+   "options": [
+    "3 Person 1200mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38864",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65610,
+   "title": "3 Person 1200mmW / Natural Oak / White",
+   "options": [
+    "3 Person 1200mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38866",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65611,
+   "title": "3 Person 1200mmW / White / Black",
+   "options": [
+    "3 Person 1200mmW",
+    "White",
+    "Black"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38868",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-BW-BL.1-1000x798_bd7bb9b7-1475-42a8-855a-06e8b1f5a768.webp",
+   "available": true
+  },
+  {
+   "id": 65612,
+   "title": "3 Person 1200mmW / White / White",
+   "options": [
+    "3 Person 1200mmW",
+    "White",
+    "White"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38870",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65613,
+   "title": "3 Person 1500mmW / Natural Oak / Black",
+   "options": [
+    "3 Person 1500mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 925.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38872",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65614,
+   "title": "3 Person 1500mmW / Natural Oak / White",
+   "options": [
+    "3 Person 1500mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 925.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38874",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65615,
+   "title": "3 Person 1500mmW / White / Black",
+   "options": [
+    "3 Person 1500mmW",
+    "White",
+    "Black"
+   ],
+   "price": 925.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38876",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-BW-BL.1-1000x798_bd7bb9b7-1475-42a8-855a-06e8b1f5a768.webp",
+   "available": true
+  },
+  {
+   "id": 65616,
+   "title": "3 Person 1500mmW / White / White",
+   "options": [
+    "3 Person 1500mmW",
+    "White",
+    "White"
+   ],
+   "price": 925.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38878",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65617,
+   "title": "3 Person 1800mmW / Natural Oak / Black",
+   "options": [
+    "3 Person 1800mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 987.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38880",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-NO-BL.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65618,
+   "title": "3 Person 1800mmW / Natural Oak / White",
+   "options": [
+    "3 Person 1800mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 987.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38882",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-NO-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65619,
+   "title": "3 Person 1800mmW / White / Black",
+   "options": [
+    "3 Person 1800mmW",
+    "White",
+    "Black"
+   ],
+   "price": 987.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38884",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-BW-BL.1-1000x798_bd7bb9b7-1475-42a8-855a-06e8b1f5a768.webp",
+   "available": true
+  },
+  {
+   "id": 65620,
+   "title": "3 Person 1800mmW / White / White",
+   "options": [
+    "3 Person 1800mmW",
+    "White",
+    "White"
+   ],
+   "price": 987.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38886",
+   "image": "/assets/images/products/2025/02/D-ILLS3P1875-BW-WH.1-1024x817-1.webp",
+   "available": true
+  },
+  {
+   "id": 65621,
+   "title": "4 Person 1200mmW / Natural Oak / Black",
+   "options": [
+    "4 Person 1200mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 1129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38888",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-NO-BL.1-1000x798_4132d364-5b92-4626-bc2e-be3841df9897.webp",
+   "available": true
+  },
+  {
+   "id": 65622,
+   "title": "4 Person 1200mmW / Natural Oak / White",
+   "options": [
+    "4 Person 1200mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 1129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38890",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-NO-WH.1-1000x798_cea7b538-147f-4c34-9f40-cb06c5b495e1.webp",
+   "available": true
+  },
+  {
+   "id": 65623,
+   "title": "4 Person 1200mmW / White / Black",
+   "options": [
+    "4 Person 1200mmW",
+    "White",
+    "Black"
+   ],
+   "price": 1129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38892",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-BW-BL.1-1000x798_5f113fbe-3c93-488e-ae70-c1f175e43129.webp",
+   "available": true
+  },
+  {
+   "id": 65624,
+   "title": "4 Person 1200mmW / White / White",
+   "options": [
+    "4 Person 1200mmW",
+    "White",
+    "White"
+   ],
+   "price": 1129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38894",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-BW-WH.1-1000x798_d6358fb1-8a09-4b62-a33d-9236feaf9c6d.webp",
+   "available": true
+  },
+  {
+   "id": 65625,
+   "title": "4 Person 1500mmW / Natural Oak / Black",
+   "options": [
+    "4 Person 1500mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 1182.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38896",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-NO-BL.1-1000x798_4132d364-5b92-4626-bc2e-be3841df9897.webp",
+   "available": true
+  },
+  {
+   "id": 65626,
+   "title": "4 Person 1500mmW / Natural Oak / White",
+   "options": [
+    "4 Person 1500mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 1182.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38898",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-NO-WH.1-1000x798_cea7b538-147f-4c34-9f40-cb06c5b495e1.webp",
+   "available": true
+  },
+  {
+   "id": 65627,
+   "title": "4 Person 1500mmW / White / Black",
+   "options": [
+    "4 Person 1500mmW",
+    "White",
+    "Black"
+   ],
+   "price": 1182.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38900",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-BW-BL.1-1000x798_5f113fbe-3c93-488e-ae70-c1f175e43129.webp",
+   "available": true
+  },
+  {
+   "id": 65628,
+   "title": "4 Person 1500mmW / White / White",
+   "options": [
+    "4 Person 1500mmW",
+    "White",
+    "White"
+   ],
+   "price": 1182.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38902",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-BW-WH.1-1000x798_d6358fb1-8a09-4b62-a33d-9236feaf9c6d.webp",
+   "available": true
+  },
+  {
+   "id": 65629,
+   "title": "4 Person 1800mmW / Natural Oak / Black",
+   "options": [
+    "4 Person 1800mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38904",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-NO-BL.1-1000x798_4132d364-5b92-4626-bc2e-be3841df9897.webp",
+   "available": true
+  },
+  {
+   "id": 65630,
+   "title": "4 Person 1800mmW / Natural Oak / White",
+   "options": [
+    "4 Person 1800mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38906",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-NO-WH.1-1000x798_cea7b538-147f-4c34-9f40-cb06c5b495e1.webp",
+   "available": true
+  },
+  {
+   "id": 65631,
+   "title": "4 Person 1800mmW / White / Black",
+   "options": [
+    "4 Person 1800mmW",
+    "White",
+    "Black"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38908",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-BW-BL.1-1000x798_5f113fbe-3c93-488e-ae70-c1f175e43129.webp",
+   "available": true
+  },
+  {
+   "id": 65632,
+   "title": "4 Person 1800mmW / White / White",
+   "options": [
+    "4 Person 1800mmW",
+    "White",
+    "White"
+   ],
+   "price": 1265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38910",
+   "image": "/assets/images/products/2025/02/D-ILLS4P1875-BW-WH.1-1000x798_d6358fb1-8a09-4b62-a33d-9236feaf9c6d.webp",
+   "available": true
+  },
+  {
+   "id": 65633,
+   "title": "5 Person 1200mmW / Natural Oak / Black",
+   "options": [
+    "5 Person 1200mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38912",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-NO-BL.1-1000x798_3a27c5ef-7dbb-4b04-a295-6ff58ac74f58.webp",
+   "available": true
+  },
+  {
+   "id": 65634,
+   "title": "5 Person 1200mmW / Natural Oak / White",
+   "options": [
+    "5 Person 1200mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38914",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-NO-WH.1-1000x798_346ebe55-27c7-4154-91ce-e0e55ed5dc40.webp",
+   "available": true
+  },
+  {
+   "id": 65635,
+   "title": "5 Person 1200mmW / White / Black",
+   "options": [
+    "5 Person 1200mmW",
+    "White",
+    "Black"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38916",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-BW-BL.1-1000x798_da9e249b-8933-4cf7-abfa-89141db7de98.webp",
+   "available": true
+  },
+  {
+   "id": 65636,
+   "title": "5 Person 1200mmW / White / White",
+   "options": [
+    "5 Person 1200mmW",
+    "White",
+    "White"
+   ],
+   "price": 1372.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38918",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-BW-WH.1-1000x798_5457bdb4-0f2a-46e3-855d-4590a1599091.webp",
+   "available": true
+  },
+  {
+   "id": 65637,
+   "title": "5 Person 1500mmW / Natural Oak / Black",
+   "options": [
+    "5 Person 1500mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 1439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38920",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-NO-BL.1-1000x798_3a27c5ef-7dbb-4b04-a295-6ff58ac74f58.webp",
+   "available": true
+  },
+  {
+   "id": 65638,
+   "title": "5 Person 1500mmW / Natural Oak / White",
+   "options": [
+    "5 Person 1500mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 1439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38922",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-NO-WH.1-1000x798_346ebe55-27c7-4154-91ce-e0e55ed5dc40.webp",
+   "available": true
+  },
+  {
+   "id": 65639,
+   "title": "5 Person 1500mmW / White / Black",
+   "options": [
+    "5 Person 1500mmW",
+    "White",
+    "Black"
+   ],
+   "price": 1439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38924",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-BW-BL.1-1000x798_da9e249b-8933-4cf7-abfa-89141db7de98.webp",
+   "available": true
+  },
+  {
+   "id": 65640,
+   "title": "5 Person 1500mmW / White / White",
+   "options": [
+    "5 Person 1500mmW",
+    "White",
+    "White"
+   ],
+   "price": 1439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38926",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-BW-WH.1-1000x798_5457bdb4-0f2a-46e3-855d-4590a1599091.webp",
+   "available": true
+  },
+  {
+   "id": 65641,
+   "title": "5 Person 1800mmW / Natural Oak / Black",
+   "options": [
+    "5 Person 1800mmW",
+    "Natural Oak",
+    "Black"
+   ],
+   "price": 1543.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38928",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-NO-BL.1-1000x798_3a27c5ef-7dbb-4b04-a295-6ff58ac74f58.webp",
+   "available": true
+  },
+  {
+   "id": 65642,
+   "title": "5 Person 1800mmW / Natural Oak / White",
+   "options": [
+    "5 Person 1800mmW",
+    "Natural Oak",
+    "White"
+   ],
+   "price": 1543.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38930",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-NO-WH.1-1000x798_346ebe55-27c7-4154-91ce-e0e55ed5dc40.webp",
+   "available": true
+  },
+  {
+   "id": 65643,
+   "title": "5 Person 1800mmW / White / Black",
+   "options": [
+    "5 Person 1800mmW",
+    "White",
+    "Black"
+   ],
+   "price": 1543.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38932",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-BW-BL.1-1000x798_da9e249b-8933-4cf7-abfa-89141db7de98.webp",
+   "available": true
+  },
+  {
+   "id": 65644,
+   "title": "5 Person 1800mmW / White / White",
+   "options": [
+    "5 Person 1800mmW",
+    "White",
+    "White"
+   ],
+   "price": 1543.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38934",
+   "image": "/assets/images/products/2025/02/D-ILLS5P1875-BW-WH.1-1000x798_5457bdb4-0f2a-46e3-855d-4590a1599091.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS1P1875-NO-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS1P1875-NO-BL.1-1024x817-1-300.webp",
+   "alt": "D-ILLS1P1875-NO-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS1P1875-NO-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS1P1875-NO-WH.1-1024x817-1-300.webp",
+   "alt": "D-ILLS1P1875-NO-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS1P1875-BW-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS1P1875-BW-BL.1-1024x817-1-300.webp",
+   "alt": "D-ILLS1P1875-BW-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS1P1875-BW-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS1P1875-BW-WH.1-1024x817-1-300.webp",
+   "alt": "D-ILLS1P1875-BW-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS2P1875-NO-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS2P1875-NO-BL.1-1024x817-1-300.webp",
+   "alt": "D-ILLS2P1875-NO-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS2P1875-NO-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS2P1875-NO-WH.1-1024x817-1-300.webp",
+   "alt": "D-ILLS2P1875-NO-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS2P1875-BW-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS2P1875-BW-BL.1-1024x817-1-300.webp",
+   "alt": "D-ILLS2P1875-BW-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS2P1875-BW-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS2P1875-BW-WH.1-1024x817-1-300.webp",
+   "alt": "D-ILLS2P1875-BW-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS3P1875-NO-BL.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS3P1875-NO-BL.1-1024x817-1-300.webp",
+   "alt": "D-ILLS3P1875-NO-BL.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS3P1875-NO-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS3P1875-NO-WH.1-1024x817-1-300.webp",
+   "alt": "D-ILLS3P1875-NO-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS3P1875-BW-BL.1-1000x798_bd7bb9b7-1475-42a8-855a-06e8b1f5a768.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS3P1875-BW-BL.1-1000x798_bd7bb9b7-1475-42a8-855a-06e8b1f5a768-300.webp",
+   "alt": "D-ILLS3P1875-BW-BL.1-1000x798_bd7bb9b7-1475-42a8-855a-06e8b1f5a768.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS3P1875-BW-WH.1-1024x817-1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS3P1875-BW-WH.1-1024x817-1-300.webp",
+   "alt": "D-ILLS3P1875-BW-WH.1-1024×817-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS4P1875-NO-BL.1-1000x798_4132d364-5b92-4626-bc2e-be3841df9897.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS4P1875-NO-BL.1-1000x798_4132d364-5b92-4626-bc2e-be3841df9897-300.webp",
+   "alt": "D-ILLS4P1875-NO-BL.1-1000x798_4132d364-5b92-4626-bc2e-be3841df9897.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS4P1875-NO-WH.1-1000x798_cea7b538-147f-4c34-9f40-cb06c5b495e1.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS4P1875-NO-WH.1-1000x798_cea7b538-147f-4c34-9f40-cb06c5b495e1-300.webp",
+   "alt": "D-ILLS4P1875-NO-WH.1-1000x798_cea7b538-147f-4c34-9f40-cb06c5b495e1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS4P1875-BW-BL.1-1000x798_5f113fbe-3c93-488e-ae70-c1f175e43129.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS4P1875-BW-BL.1-1000x798_5f113fbe-3c93-488e-ae70-c1f175e43129-300.webp",
+   "alt": "D-ILLS4P1875-BW-BL.1-1000x798_5f113fbe-3c93-488e-ae70-c1f175e43129.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS4P1875-BW-WH.1-1000x798_d6358fb1-8a09-4b62-a33d-9236feaf9c6d.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS4P1875-BW-WH.1-1000x798_d6358fb1-8a09-4b62-a33d-9236feaf9c6d-300.webp",
+   "alt": "D-ILLS4P1875-BW-WH.1-1000x798_d6358fb1-8a09-4b62-a33d-9236feaf9c6d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS5P1875-NO-BL.1-1000x798_3a27c5ef-7dbb-4b04-a295-6ff58ac74f58.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS5P1875-NO-BL.1-1000x798_3a27c5ef-7dbb-4b04-a295-6ff58ac74f58-300.webp",
+   "alt": "D-ILLS5P1875-NO-BL.1-1000x798_3a27c5ef-7dbb-4b04-a295-6ff58ac74f58.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS5P1875-NO-WH.1-1000x798_346ebe55-27c7-4154-91ce-e0e55ed5dc40.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS5P1875-NO-WH.1-1000x798_346ebe55-27c7-4154-91ce-e0e55ed5dc40-300.webp",
+   "alt": "D-ILLS5P1875-NO-WH.1-1000x798_346ebe55-27c7-4154-91ce-e0e55ed5dc40.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS5P1875-BW-BL.1-1000x798_da9e249b-8933-4cf7-abfa-89141db7de98.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS5P1875-BW-BL.1-1000x798_da9e249b-8933-4cf7-abfa-89141db7de98-300.webp",
+   "alt": "D-ILLS5P1875-BW-BL.1-1000x798_da9e249b-8933-4cf7-abfa-89141db7de98.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/D-ILLS5P1875-BW-WH.1-1000x798_5457bdb4-0f2a-46e3-855d-4590a1599091.webp",
+   "thumb": "/assets/images/products/2025/02/D-ILLS5P1875-BW-WH.1-1000x798_5457bdb4-0f2a-46e3-855d-4590a1599091-300.webp",
+   "alt": "D-ILLS5P1875-BW-WH.1-1000x798_5457bdb4-0f2a-46e3-855d-4590a1599091.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Deluxe Loop Leg Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

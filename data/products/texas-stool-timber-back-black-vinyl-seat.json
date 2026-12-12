@@ -1,0 +1,129 @@
+{
+ "id": 61345,
+ "handle": "texas-stool-timber-back-black-vinyl-seat",
+ "title": "Texas Stool Timber Back Black Vinyl seat",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild Steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 1130 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 770 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 8.75 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Natural, Light Oak, Light Walnut, Black timber colour THU-20</p>\n<p>Black Vinyl Colour VBK01</p>\n<p>Commercial vinyl rub tested 100000</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Tube 20mm dia x 1.8mm guage</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-33781",
+ "price_min": 244.0,
+ "price_max": 244.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61389,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33782",
+   "image": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61390,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33784",
+   "image": "/assets/images/products/2025/02/TexasStoolLightoakBlackVinylseat.webp",
+   "available": true
+  },
+  {
+   "id": 61391,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33786",
+   "image": "/assets/images/products/2025/02/TexasStoolLightWalnutBlackvinylseat.webp",
+   "available": true
+  },
+  {
+   "id": 61392,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 244.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33788",
+   "image": "/assets/images/products/2025/02/TexasStoolBlackveneerblackvinylseat.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-300x300.png-300.webp",
+   "alt": "texas stool timber back black vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-2-300x300.png-300.webp",
+   "alt": "texas stool timber back black vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-3-300x300.png-300.webp",
+   "alt": "texas stool timber back black vinyl seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/texas-stool-timber-back-black-vinyl-seat-4-300x300.png-300.webp",
+   "alt": "texas stool timber back black vinyl seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Texas Stool Timber Back Black Vinyl seat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

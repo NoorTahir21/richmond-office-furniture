@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# large generated/downloaded assets (re-create with tools/fetch-images.py)
+assets/images/products/
+assets/brochures/
+tools/source/html/
+docs/qa/

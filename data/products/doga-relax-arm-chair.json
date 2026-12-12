@@ -1,0 +1,74 @@
+{
+ "id": 62383,
+ "handle": "doga-relax-arm-chair",
+ "title": "Doga Relax Arm Chair",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong></p>\n<p data-mce-fragment=\"1\">Frame: Fibreglass polypropylene<br data-mce-fragment=\"1\">Origin: Italy<br data-mce-fragment=\"1\">Warranty: 24 Months</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong></p>\n<p data-mce-fragment=\"1\">Width: 700 mm<br data-mce-fragment=\"1\">Height: 760 mm<br data-mce-fragment=\"1\">Depth: 755 mm<br data-mce-fragment=\"1\">Seat Height: 415 mm<br data-mce-fragment=\"1\">Weight: 6 kg</p>\n<p class=\"pdethd\" data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong></p>\n<p class=\"pdethd\" data-mce-fragment=\"1\">Manufactured by Nardi Italy<br data-mce-fragment=\"1\">Full injection mold<br data-mce-fragment=\"1\">Non slip rubber feet<br data-mce-fragment=\"1\">UV stabilised<br data-mce-fragment=\"1\">Reinforced with fibreglass<br data-mce-fragment=\"1\">Stackable<br data-mce-fragment=\"1\">Easily sanitized<br data-mce-fragment=\"1\">Seat cushions available to order<br data-mce-fragment=\"1\">Catas tested commercially rated</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34755",
+ "price_min": 231.0,
+ "price_max": 231.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Agave",
+    "Anthracite",
+    "Cappuccino",
+    "Menta",
+    "Pera",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62419,
+   "title": "Pera",
+   "options": [
+    "Pera"
+   ],
+   "price": 231.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34764",
+   "image": "/assets/images/products/2025/02/DobeRelaxarmchairPera.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/DobeRelaxarmchairPera.webp",
+   "thumb": "/assets/images/products/2025/02/DobeRelaxarmchairPera-300x300.png-300.webp",
+   "alt": "DogeRelaxarmchairPera.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Doga Relax Arm Chair – Stackable, UV Stabilized, Fast Delivery",
+  "description": "Shop the Doga Relax Arm Chair for $231. UV-stabilized, stackable, ergonomic. Made in Italy, 24-month warranty, perfect for outdoor use. Fast delivery."
+ }
+}

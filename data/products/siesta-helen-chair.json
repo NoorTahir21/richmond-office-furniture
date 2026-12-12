@@ -1,0 +1,159 @@
+{
+ "id": 60947,
+ "handle": "siesta-helen-chair",
+ "title": "Siesta Helen Chair",
+ "type": "variable",
+ "body_html": "<p>Helen stacking chair is produced with a single injection of polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Made in Europe by Siesta</li>\n<li>High quality polypropylene reinforced with fibre glass</li>\n<li>UV stabilised (will not fade)</li>\n<li>Seat height 470mm</li>\n<li>Overall dimensions: 840h x 590d x 500w</li>\n<li>Stackable to 4-6 high</li>\n<li>Unit weight: 4.2kg</li>\n<li>CATAS tested</li>\n<li>5 year warranty</li>\n<li>SWL: 150kg</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n<li>Available in other colours</li>\n<li>Seat pad available</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-33327",
+ "price_min": 173.0,
+ "price_max": 173.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 60984,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33328",
+   "image": "/assets/images/products/2025/02/004_helen_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 60985,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33330",
+   "image": "/assets/images/products/2025/02/014_helen_olive_green_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 60986,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33332",
+   "image": "/assets/images/products/2025/02/019_helen_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 60987,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33334",
+   "image": "/assets/images/products/2025/02/024_helen_white_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 60988,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33336",
+   "image": "/assets/images/products/2025/02/031_helen_marsala_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 60989,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33338",
+   "image": "/assets/images/products/2025/02/009_helen_darkgrey_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/004_helen_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/004_helen_black_front_side-300.webp",
+   "alt": "004_helen_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_helen_olive_green_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/014_helen_olive_green_front_side-300.webp",
+   "alt": "014_helen_olive_green_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/019_helen_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/019_helen_taupe_front_side-300.webp",
+   "alt": "019_helen_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024_helen_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/024_helen_white_front_side-300.webp",
+   "alt": "024_helen_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/031_helen_marsala_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/031_helen_marsala_front_side-300.webp",
+   "alt": "031_helen_marsala_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_helen_darkgrey_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/009_helen_darkgrey_front_side-300x300.png-300.webp",
+   "alt": "009_helen_darkgrey_front_side.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Helen Chair - Hospitality Furniture Melbourne",
+  "description": "Helen stacking chair is produced with a single injection of polypropylene reinforced with glass fibre. Perfect for indoor and outdoor use."
+ }
+}

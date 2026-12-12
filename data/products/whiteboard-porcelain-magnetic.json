@@ -1,0 +1,215 @@
+{
+ "id": 68721,
+ "handle": "whiteboard-porcelain-magnetic",
+ "title": "Whiteboard Porcelain – Magnetic",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p><span id=\"u3208521\">Porcelain surface (or vitreous enamel) whiteboards are ideal for heavy duty use such as schools, higher education, conference centres and medical facilities. Incorporating concealed fixing points and a pen tray. Long Life 25 ye</span><span id=\"u3208521-2\">ar guarantee.</span></p>\n<p><strong>Product Features</strong></p>\n<p>Porcelain Whiteboard</p>\n<p>15mm D</p>\n<p>Heavy Duty Perfect for Commercial Use Porcelain / Vitreous Enamel (Polyvision E3 Ceramic Steel)</p>\n<p>Magnetic Whiteboard Surface</p>\n<p>Aluminium Frame with Concealed Wall Fittings</p>\n<p>25 Year Warranty</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "other",
+  "porcelain-whiteboard",
+  "whiteboards"
+ ],
+ "categories": [
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "porcelain-whiteboard",
+   "title": "Porcelain Whiteboard",
+   "url": "/product-category/other/porcelain-whiteboard/"
+  },
+  {
+   "handle": "whiteboards",
+   "title": "Whiteboards",
+   "url": "/product-category/other/whiteboards/"
+  }
+ ],
+ "sku": "ROF00-42079",
+ "price_min": 122.0,
+ "price_max": 695.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size (mm)",
+   "values": [
+    "1200W X 1200H",
+    "1200W X 900H",
+    "1500W x 1200H",
+    "1500W X 900H",
+    "1800W X 1200H",
+    "1800W X 900H",
+    "2100W x 1200H",
+    "2400W x 1200H",
+    "3000W X 1200H",
+    "900W X 600H",
+    "900W X 900H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68724,
+   "title": "900W X 600H",
+   "options": [
+    "900W X 600H"
+   ],
+   "price": 122.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42080",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68725,
+   "title": "900W X 900H",
+   "options": [
+    "900W X 900H"
+   ],
+   "price": 177.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42082",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68726,
+   "title": "1200W X 900H",
+   "options": [
+    "1200W X 900H"
+   ],
+   "price": 217.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42084",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68727,
+   "title": "1200W X 1200H",
+   "options": [
+    "1200W X 1200H"
+   ],
+   "price": 303.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42086",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68728,
+   "title": "1500W X 900H",
+   "options": [
+    "1500W X 900H"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42088",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68729,
+   "title": "1500W x 1200H",
+   "options": [
+    "1500W x 1200H"
+   ],
+   "price": 359.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42090",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68730,
+   "title": "1800W X 900H",
+   "options": [
+    "1800W X 900H"
+   ],
+   "price": 399.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42092",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68731,
+   "title": "1800W X 1200H",
+   "options": [
+    "1800W X 1200H"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42094",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68732,
+   "title": "2100W x 1200H",
+   "options": [
+    "2100W x 1200H"
+   ],
+   "price": 520.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42096",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68733,
+   "title": "2400W x 1200H",
+   "options": [
+    "2400W x 1200H"
+   ],
+   "price": 544.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42098",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  },
+  {
+   "id": 68734,
+   "title": "3000W X 1200H",
+   "options": [
+    "3000W X 1200H"
+   ],
+   "price": 695.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42100",
+   "image": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Whiteboardporcelainlarge.webp",
+   "thumb": "/assets/images/products/2025/02/Whiteboardporcelainlarge-300.webp",
+   "alt": "Whiteboardporcelainlarge.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Whiteboardporcelainangle.webp",
+   "thumb": "/assets/images/products/2025/02/Whiteboardporcelainangle-300.webp",
+   "alt": "Whiteboardporcelainangle.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Whiteboardporcelain.webp",
+   "thumb": "/assets/images/products/2025/02/Whiteboardporcelain-300.webp",
+   "alt": "Whiteboardporcelain.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Whiteboard Porcelain - Magnetic | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

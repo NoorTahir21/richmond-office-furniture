@@ -1,0 +1,256 @@
+{
+ "id": 81154,
+ "handle": "durafurn-atlanta-armchair-narrow-upholstered-backrest",
+ "title": "Durafurn Atlanta Armchair – Narrow Upholstered Backrest",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Atlanta Armchair with Upholstered Backrest combines a sleek wood grain aluminium frame with a luxurious upholstered backrest, offering durable, stylish seating for indoor commercial spaces. With a SWL of 150kg, stackable design, 12-year warranty, and comfortable dimensions, this armchair is an excellent choice, a high-quality, versatile solution for their customers.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWood Grain Alumnium Frame<br>\n2mm material thickness<br>\n12 Year Warranty<br>\nSWL: 150kg<br>\nSuitable for indoor commercial application<br>\nDimensions: 845mm H x 580mm W x 560mm D &#8211; SH 475mm &#8211; Arm H 660<br>\nStackable to 5 high<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "stacking-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 343.0,
+ "price_max": 343.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Oak",
+    "Wenge"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Navy Vinyl",
+    "Taupe Vinyl",
+    "Black Vinyl",
+    "Grey Fabric",
+    "Dark Grey Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81167,
+   "title": "Oak / Navy Vinyl",
+   "options": [
+    "Oak",
+    "Navy Vinyl"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14028-536",
+   "image": "/assets/images/products/2026/02/oak-navy-vinyl-5.webp",
+   "available": true
+  },
+  {
+   "id": 81168,
+   "title": "Oak / Taupe Vinyl",
+   "options": [
+    "Oak",
+    "Taupe Vinyl"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14028-228",
+   "image": "/assets/images/products/2026/02/oak-taupe-vinyl-5.webp",
+   "available": true
+  },
+  {
+   "id": 81169,
+   "title": "Oak / Black Vinyl",
+   "options": [
+    "Oak",
+    "Black Vinyl"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14028-116",
+   "image": "/assets/images/products/2026/02/oak-black-vinyl-5.webp",
+   "available": true
+  },
+  {
+   "id": 81170,
+   "title": "Oak / Grey Fabric",
+   "options": [
+    "Oak",
+    "Grey Fabric"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14028-164",
+   "image": "/assets/images/products/2026/02/oak-grey-fabric-5-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81171,
+   "title": "Oak / Dark Grey Fabric",
+   "options": [
+    "Oak",
+    "Dark Grey Fabric"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14028-158",
+   "image": "/assets/images/products/2026/02/oak-dark-grey-fabric-6.webp",
+   "available": true
+  },
+  {
+   "id": 81172,
+   "title": "Wenge / Navy Vinyl",
+   "options": [
+    "Wenge",
+    "Navy Vinyl"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14029-536",
+   "image": "/assets/images/products/2026/02/wenge-navy-vinyl-6-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81173,
+   "title": "Wenge / Taupe Vinyl",
+   "options": [
+    "Wenge",
+    "Taupe Vinyl"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14029-228",
+   "image": "/assets/images/products/2026/02/17-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 81174,
+   "title": "Wenge / Black Vinyl",
+   "options": [
+    "Wenge",
+    "Black Vinyl"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14029-116",
+   "image": "/assets/images/products/2026/02/wenge-black-vinyl-6.webp",
+   "available": true
+  },
+  {
+   "id": 81175,
+   "title": "Wenge / Grey Fabric",
+   "options": [
+    "Wenge",
+    "Grey Fabric"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14029-164",
+   "image": "/assets/images/products/2026/02/wenge-grey-fabric-7-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 81176,
+   "title": "Wenge / Dark Grey Fabric",
+   "options": [
+    "Wenge",
+    "Dark Grey Fabric"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14029-158",
+   "image": "/assets/images/products/2026/02/wenge-dark-grey-fabric-6.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/17-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/17-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/13-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/13-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/20-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/20-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/16-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/16-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/17-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/17-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/18-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/18-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/19-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/19-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/21-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/21-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/22-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/22-300x300.png-300.webp",
+   "alt": "durafurn atlanta armchair narrow upholstered backrest"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Atlanta Armchair | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Atlanta Armchair Narrow Upholstered Backrest combines a sleek wood grain aluminium frame offering durable, seating for commercial spaces."
+ }
+}

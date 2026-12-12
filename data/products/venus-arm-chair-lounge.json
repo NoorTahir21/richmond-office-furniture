@@ -1,0 +1,84 @@
+{
+ "id": 39086,
+ "handle": "venus-arm-chair-lounge",
+ "title": "Venus Arm Chair Lounge",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Elegant reception area arm chair with button finish to black PU, easy clean upholstery. Stainless steel underframe and legs.</p>\n<p>Backed by a 3 year warranty.</p>\n<div><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_venus1-scaled.jpg\" title=\"Line Drawing with Measurements\">Line Drawing with Measurement&#8217;s</a></div>\n<div></div>\n<div><a href=\"https://rapidline.com.au/product/venus-1-seater-sofa/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-44363",
+ "price_min": 626.0,
+ "price_max": 626.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Venus1_4045b11a-6b8f-4911-99ab-38e0f0d378b5.webp",
+   "thumb": "/assets/images/products/2025/02/Venus1_4045b11a-6b8f-4911-99ab-38e0f0d378b5-300.webp",
+   "alt": "Venus1_4045b11a-6b8f-4911-99ab-38e0f0d378b5.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/VENUS1-4-1024x924-1.webp",
+   "thumb": "/assets/images/products/2025/02/VENUS1-4-1024x924-1-300.webp",
+   "alt": "VENUS1-4-1024×924-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/VENUS1-3-1024x918-1.webp",
+   "thumb": "/assets/images/products/2025/02/VENUS1-3-1024x918-1-300.webp",
+   "alt": "VENUS1-3-1024×918-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Venus Arm Chair Lounge | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

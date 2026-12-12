@@ -1,0 +1,19 @@
+{
+ "handle": "school-chairs",
+ "title": "School Chairs",
+ "url": "/product-category/chairs/school-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 43,
+ "image": "/assets/images/products/2026/01/school-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "School Chairs - Richmond Office Furniture",
+  "description": "Shop School Chairs at Richmond Office Furniture. Browse a wide range of School Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": 62481,
+ "handle": "hugo-arm-chair-light-walnut-metal-leg",
+ "title": "Hugo Arm Chair Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours:<span data-mce-fragment=\"1\">Light walnut veneer</span><br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 650 mm<br data-mce-fragment=\"1\">Height: 900 mm<br data-mce-fragment=\"1\">Depth: 660 mm<br data-mce-fragment=\"1\">Seat Height: 490 mm<br data-mce-fragment=\"1\">Arm Height: 690 mm<br data-mce-fragment=\"1\">Weight: 12 kg</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Warwick fabrics Pelle range<br data-mce-fragment=\"1\">100% polyester<br data-mce-fragment=\"1\">Martindale rub test : (ISO 12947-2) 100,000 cycles<br data-mce-fragment=\"1\">Fiaa care label #3<br data-mce-fragment=\"1\">Fire tested<br data-mce-fragment=\"1\">Fully welded metal shell frame with moulded foam seat<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34861",
+ "price_min": 362.0,
+ "price_max": 377.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62518,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 377.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34862",
+   "image": "/assets/images/products/2025/02/HugoArmChairPelleSageLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62519,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 377.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34864",
+   "image": "/assets/images/products/2025/02/HugoArmChairPelleTanLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62520,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 377.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34866",
+   "image": "/assets/images/products/2025/02/HugoarmchairLightwalnutmetallegPelleNavy.webp",
+   "available": true
+  },
+  {
+   "id": 62521,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 362.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34868",
+   "image": "/assets/images/products/2025/02/KACHUMELWVBK.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/HugoArmChairPelleSageLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/HugoArmChairPelleSageLightWalnutMetalLeg-300.webp",
+   "alt": "HugoArmChairPelleSageLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/HugoArmChairPelleTanLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/HugoArmChairPelleTanLightWalnutMetalLeg-300.webp",
+   "alt": "HugoArmChairPelleTanLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/HugoarmchairLightwalnutmetallegPelleNavy.webp",
+   "thumb": "/assets/images/products/2025/02/HugoarmchairLightwalnutmetallegPelleNavy-300x300.png-300.webp",
+   "alt": "HugoarmchairLightwalnutmetallegPelleNavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACHUMELWVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KACHUMELWVBK-300x300.png-300.webp",
+   "alt": "KACHUMELWVBK.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Hugo Arm Chair Light Walnut Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

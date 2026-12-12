@@ -1,0 +1,123 @@
+{
+ "id": 62078,
+ "handle": "marco-chair-timber-back-black-vinyl-seat",
+ "title": "Marco Chair Timber Back Black Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Natural, Light Oak, Light Walnut, Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Width: 450 mm<br data-mce-fragment=\"1\">Height: 760 mm<br data-mce-fragment=\"1\">Depth: 530 mm<br data-mce-fragment=\"1\">Seat Height: 470 mm<br data-mce-fragment=\"1\">Weight: 5.9 kg</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p class=\"pdethd\">Black vinyl colour VBK01<br>Contemporary design<br>Highly durable<br>Commercial vinyl rub tested 100000</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34463",
+ "price_min": 207.0,
+ "price_max": 207.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Back Timber Colour Options",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62104,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34464",
+   "image": "/assets/images/products/2025/02/MarcoChairNaturalBlackVinyl.webp",
+   "available": true
+  },
+  {
+   "id": 62105,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34466",
+   "image": "/assets/images/products/2025/02/MarcoChairLightOakBlackVinyl.webp",
+   "available": true
+  },
+  {
+   "id": 62106,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34468",
+   "image": "/assets/images/products/2025/02/MarcoChairLightWalnutBlackVinyl.webp",
+   "available": true
+  },
+  {
+   "id": 62107,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34470",
+   "image": "/assets/images/products/2025/02/MarcoChairBlackBlackVinyl.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairNaturalBlackVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairNaturalBlackVinyl-300.webp",
+   "alt": "MarcoChairNaturalBlackVinyl.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairLightOakBlackVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairLightOakBlackVinyl-300.webp",
+   "alt": "MarcoChairLightOakBlackVinyl.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairLightWalnutBlackVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairLightWalnutBlackVinyl-300x300.png-300.webp",
+   "alt": "MarcoChairLightWalnutBlackVinyl.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/MarcoChairBlackBlackVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/MarcoChairBlackBlackVinyl-300x300.png-300.webp",
+   "alt": "MarcoChairBlackBlackVinyl.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Marco Chair Timber Back Black Vinyl Seat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "id": 58574,
+ "handle": "timber-table-top-light-walnut",
+ "title": "Timber Table Top Light Walnut",
+ "type": "variable",
+ "body_html": "<p>These tops are made of 28mm thick solid timber with a textured finish, they come with metal angle reinforcement to stop warping &amp; twisting &amp; polyurethane finish. These solid timber table tops are designed for commercial use.</p>\n<p><strong>Feature</strong></p>\n<ul>\n<li>Solid Timber 28mm thick</li>\n<li>Polyurethane finish</li>\n<li>Metal angle set in to under side</li>\n<li>Fix to any table base</li>\n<li>Many size options</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-29093",
+ "price_min": 199.0,
+ "price_max": 447.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size (mm)",
+   "values": [
+    "1200 x 700mm",
+    "1200 x 800mm",
+    "1500 x 700mm",
+    "1800 x 700mm",
+    "700 x 700mm",
+    "700mm Round",
+    "800 x 800mm",
+    "800mm Round"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73977,
+   "title": "700mm Round",
+   "options": [
+    "700mm Round"
+   ],
+   "price": 205.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigrrd70lw.webp",
+   "available": true
+  },
+  {
+   "id": 73979,
+   "title": "800mm Round",
+   "options": [
+    "800mm Round"
+   ],
+   "price": 278.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigrrd80lw.webp",
+   "available": true
+  },
+  {
+   "id": 73976,
+   "title": "700 x 700mm",
+   "options": [
+    "700 x 700mm"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigrsq70wa.webp",
+   "available": true
+  },
+  {
+   "id": 73978,
+   "title": "800 x 800mm",
+   "options": [
+    "800 x 800mm"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigrsq80lw.webp",
+   "available": true
+  },
+  {
+   "id": 73972,
+   "title": "1200 x 700mm",
+   "options": [
+    "1200 x 700mm"
+   ],
+   "price": 293.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigr12070lw.webp",
+   "available": true
+  },
+  {
+   "id": 73973,
+   "title": "1200 x 800mm",
+   "options": [
+    "1200 x 800mm"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigr12080lw.webp",
+   "available": true
+  },
+  {
+   "id": 73974,
+   "title": "1500 x 700mm",
+   "options": [
+    "1500 x 700mm"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigr15070lw.webp",
+   "available": true
+  },
+  {
+   "id": 73975,
+   "title": "1800 x 700mm",
+   "options": [
+    "1800 x 700mm"
+   ],
+   "price": 447.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29093",
+   "image": "/assets/images/products/2025/07/totigr18070lw.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/totigrrd70lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigrrd70lw-300.webp",
+   "alt": "totigrrd70lw"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigr18070lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigr18070lw-300.webp",
+   "alt": "totigr18070lw"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigr15070lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigr15070lw-300x300.png-300.webp",
+   "alt": "totigr15070lw"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigr12080lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigr12080lw-300x300.png-300.webp",
+   "alt": "totigr12080lw"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigrrd80lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigrrd80lw-300x300.png-300.webp",
+   "alt": "totigrrd80lw"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigrsq70wa.webp",
+   "thumb": "/assets/images/products/2025/07/totigrsq70wa-300x300.png-300.webp",
+   "alt": "totigrsq70wa"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigrsq80lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigrsq80lw-300x300.png-300.webp",
+   "alt": "totigrsq80lw"
+  },
+  {
+   "src": "/assets/images/products/2025/07/totigr12070lw.webp",
+   "thumb": "/assets/images/products/2025/07/totigr12070lw-300x300.png-300.webp",
+   "alt": "totigr12070lw"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Timber Table Top Light Walnut | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

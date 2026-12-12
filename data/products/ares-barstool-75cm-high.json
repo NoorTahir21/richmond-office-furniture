@@ -1,0 +1,156 @@
+{
+ "id": 67053,
+ "handle": "ares-barstool-75cm-high",
+ "title": "Ares Barstool 75cm High",
+ "type": "variable",
+ "body_html": "<p>The Ares Barstool 75cm high by Siesta is no ordinary plastic Stool. It&#8217;s extraordinary strength is due to the entire stool being one-piece injection moulded polypropylene, the legs reinforced with glass fibre for even more stability. The plastic is packed with UV stabiliser, so this stool will not fade or go brittle even in the sunniest weather conditions. Siesta&#8217;s Ares Barstool is built to last in busy commercial venues, indoor or outdoor.</p>\n<h3>Features</h3>\n<ul>\n<li>Stackable</li>\n<li>Suitable for indoor and outdoor commercial use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: 480W x 580D x 820H x 750 Seat Height</li>\n<li>Unit Weight: 6.2kg</li>\n<li>SWL: 135kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised &#8211; Will not fade under direct sunlight</li>\n<li>Stocked in: Anthracite, Black, White, Chocolate, Taupe</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40437",
+ "price_min": 212.0,
+ "price_max": 212.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Chocolate",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67072,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 212.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40438",
+   "image": "/assets/images/products/2025/02/ares-stool-anthracite-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 67073,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 212.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40440",
+   "image": "/assets/images/products/2025/02/ares-stool-black-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 67074,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 212.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40442",
+   "image": "/assets/images/products/2025/02/ares-stool-chocolate-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 67075,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 212.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40444",
+   "image": "/assets/images/products/2025/02/ares-stool-taupe-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 67076,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 212.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40446",
+   "image": "/assets/images/products/2025/02/ares-stool-white-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/019_ares75_taupe_front_sidebZT71m.webp",
+   "thumb": "/assets/images/products/2025/02/019_ares75_taupe_front_sidebZT71m-300.webp",
+   "alt": "019_ares75_taupe_front_sidebZT71m.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014_ares75_darkgrey_front_side7pKMpO.webp",
+   "thumb": "/assets/images/products/2025/02/014_ares75_darkgrey_front_side7pKMpO-300.webp",
+   "alt": "014_ares75_darkgrey_front_side7pKMpO.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_ares75_black_front_sideCsiZ51.webp",
+   "thumb": "/assets/images/products/2025/02/004_ares75_black_front_sideCsiZ51-300x300.png-300.webp",
+   "alt": "004_ares75_black_front_sideCsiZ51.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009_ares75_brown_front_sideiz7qYc.webp",
+   "thumb": "/assets/images/products/2025/02/009_ares75_brown_front_sideiz7qYc-300x300.png-300.webp",
+   "alt": "009_ares75_brown_front_sideiz7qYc.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024_ares75_white_front_side5IbgOy.webp",
+   "thumb": "/assets/images/products/2025/02/024_ares75_white_front_side5IbgOy-300x300.png-300.webp",
+   "alt": "024_ares75_white_front_side5IbgOy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/017_ares75_taupe_back_sideB3dqNx.webp",
+   "thumb": "/assets/images/products/2025/02/017_ares75_taupe_back_sideB3dqNx-300x300.png-300.webp",
+   "alt": "017_ares75_taupe_back_sideB3dqNx.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/026_ares75_stackWGClvQ.webp",
+   "thumb": "/assets/images/products/2025/02/026_ares75_stackWGClvQ-300x300.png-300.webp",
+   "alt": "026_ares75_stackWGClvQ.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Ares-Basrtool-75-amb1-510x766-1.webp",
+   "thumb": "/assets/images/products/2025/02/Ares-Basrtool-75-amb1-510x766-1-300.webp",
+   "alt": "Ares-Basrtool-75-amb1-510×766-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ares Barstool 75cm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

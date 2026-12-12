@@ -1,0 +1,174 @@
+{
+ "id": 79040,
+ "handle": "cast-stool-750h",
+ "title": "Cast Stool – 750H",
+ "type": "variable",
+ "body_html": "<p>Cast Stool &#8211; 750H, a modern perch designed for comfort and stability. With a 135kg weight rating and UV stabilisation, this stool is ready for anything. Choose from multiple colours to perfectly complement your style, and enjoy a 3-year warranty for added peace of mind. Make a statement with the Cast Stool!</p>\n<p>Product Feature</p>\n<p>Cast Stool – 750mm H<br>\n440mm W x 510mm D x 1060mm H<br>\nSeat Height: 750mm<br>\nUV Stabilised<br>\n135 Kg Weight Rating<br>\nColour: Black Or White<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "CASTHIGST750MS",
+ "price_min": 115.0,
+ "price_max": 115.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79044,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "CAST-H750ST BL",
+   "image": "/assets/images/products/2025/12/cast-h750st-bl-2.webp",
+   "available": true
+  },
+  {
+   "id": 79045,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "CAST-H750ST WH",
+   "image": "/assets/images/products/2026/01/cast-stool-–-750h-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-2-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-3-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-4-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-5-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-6-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-7-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-8-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-9-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-10-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-11-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-12-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/bar-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/bar-stool-5-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-13-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-14-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-15-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/cast-stool-–-750h-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cast-stool-–-750h-16-300x300.png-300.webp",
+   "alt": "cast stool – 750h"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Cast Stool – 750H - Bar Stools Melbourne",
+  "description": "Cast Stool - 750H, a modern perch designed for comfort and stability. With a 135kg weight rating and UV stabilisation, this stool is ready for anything."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "glass-board",
+ "title": "Glass Board",
+ "url": "/product-category/other/glass-board/",
+ "kind": "category",
+ "body_html": "",
+ "count": 1,
+ "image": "/assets/images/products/2026/01/glassboard-150x150-1.webp",
+ "parent": {
+  "handle": "other",
+  "title": "Other",
+  "url": "/product-category/other/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Glass Board - Richmond Office Furniture",
+  "description": "Shop Glass Board at Richmond Office Furniture. Browse a wide range of Glass Board for all your office needs. Quality, style, and great prices."
+ }
+}

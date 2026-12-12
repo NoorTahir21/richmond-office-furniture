@@ -1,0 +1,291 @@
+{
+ "id": 49013,
+ "handle": "durafurn-sorbet-chair-with-black-sled-base",
+ "title": "Durafurn Sorbet Chair with Black Sled Base",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Sorbet Chair with Sled Base, crafted in Europe, offers a stylish and sturdy seating solution for indoor commercial spaces. This chair features a 12mm zinc-coated steel wire frame, powder-coated in black for durability and elegance. Upholstered in quality foam and vinyl, it ensures comfort and durability.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Made in Europe</li>\n<li>Brand: Durafurn</li>\n<li>Frame: 12mm zinc coated steel wire powdercoated black</li>\n<li>High quality foam &amp; vinyl</li>\n<li>SWL:150kg</li>\n<li>3-year warranty</li>\n<li>Stocked in (upholstery): Anthracite, Black &amp; Taupe Vinyl &#8211; Anthracite, Light Grey &amp; Navy Woven Fabric &#8211; Tan, Mocha &amp; Charcoal Premium Vinyl &#8211; Avocado &amp; Denim Velvet</li>\n<li>Stocked in (leg frame): Black Metal Legs</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 570W x 600D x 830H &#8211; SH470</li>\n<li>Extensive selection of frame &amp; upholstery choices available for custom orders</li>\n<li>Supplied unassembled</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "tub-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  }
+ ],
+ "sku": "ROF00-14777",
+ "price_min": 386.0,
+ "price_max": 441.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite Fabric",
+    "Anthracite Vinyl",
+    "Avocado Velvet",
+    "Black Vinyl",
+    "Charcoal Fabric",
+    "Denim Velvet",
+    "Light Grey Fabric",
+    "Mocha Fabric",
+    "Navy Fabric",
+    "Tan Fabric",
+    "Taupe Fabric",
+    "Taupe Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 54729,
+   "title": "Taupe Vinyl",
+   "options": [
+    "Taupe Vinyl"
+   ],
+   "price": 386.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14778",
+   "image": "/assets/images/products/2025/02/FL-106-13808-228_05_43914be7-0433-43b0-b88a-5f53501d815a.webp",
+   "available": true
+  },
+  {
+   "id": 54730,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 386.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14780",
+   "image": "/assets/images/products/2025/02/FL-106-13808-116_05_eb33573f-5872-4852-b484-486c11bc9eda.webp",
+   "available": true
+  },
+  {
+   "id": 54731,
+   "title": "Anthracite Vinyl",
+   "options": [
+    "Anthracite Vinyl"
+   ],
+   "price": 386.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14782",
+   "image": "/assets/images/products/2025/02/FL-106-13808-102_05_11c5489c-661b-4488-8a1e-e1e5618d6e18.webp",
+   "available": true
+  },
+  {
+   "id": 54732,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14784",
+   "image": "/assets/images/products/2025/02/FL-106-13808-176_05_cf211353-e494-4bff-a1b8-4926b23a7c37.webp",
+   "available": true
+  },
+  {
+   "id": 54733,
+   "title": "Denim Velvet",
+   "options": [
+    "Denim Velvet"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14786",
+   "image": "/assets/images/products/2025/02/FL-106-13808-536_05_e9b874be-0be0-4c55-a19e-40f2cca98204.webp",
+   "available": true
+  },
+  {
+   "id": 54734,
+   "title": "Avocado Velvet",
+   "options": [
+    "Avocado Velvet"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14788",
+   "image": "/assets/images/products/2025/02/FL-106-13808-534_05_c6034e55-964c-4509-a2e4-4850965cc9cc.webp",
+   "available": true
+  },
+  {
+   "id": 54735,
+   "title": "Taupe Fabric",
+   "options": [
+    "Taupe Fabric"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14790",
+   "image": "/assets/images/products/2025/02/FL-106-13808-528_05_ad564096-e835-48da-a71a-64a369b31a0e.webp",
+   "available": true
+  },
+  {
+   "id": 54736,
+   "title": "Navy Fabric",
+   "options": [
+    "Navy Fabric"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14792",
+   "image": "/assets/images/products/2025/02/FL-106-13808-424_05_f6aee211-230c-4370-a7f2-0732c885e36c.webp",
+   "available": true
+  },
+  {
+   "id": 54737,
+   "title": "Anthracite Fabric",
+   "options": [
+    "Anthracite Fabric"
+   ],
+   "price": 408.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14794",
+   "image": "/assets/images/products/2025/02/FL-106-13808-422_05_bc8467a4-e4a7-4808-895f-3e853f2afc30.webp",
+   "available": true
+  },
+  {
+   "id": 54738,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 441.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14796",
+   "image": "/assets/images/products/2025/02/FL-106-13808-420_05_440d4b87-e46c-41f9-8795-dab4a084d493.webp",
+   "available": true
+  },
+  {
+   "id": 54742,
+   "title": "Mocha Fabric",
+   "options": [
+    "Mocha Fabric"
+   ],
+   "price": 441.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14798",
+   "image": "/assets/images/products/2025/02/FL-106-13808-418_05_8970acb8-0fe7-45c3-8ab0-39174ece32df.webp",
+   "available": true
+  },
+  {
+   "id": 54743,
+   "title": "Tan Fabric",
+   "options": [
+    "Tan Fabric"
+   ],
+   "price": 441.0,
+   "compare_at_price": null,
+   "sku": "ROF00-14800",
+   "image": "/assets/images/products/2025/02/FL-106-13808-416_05_67daae8f-5cb8-45db-9179-081e1bc4ae5e.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-418_05_8970acb8-0fe7-45c3-8ab0-39174ece32df.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-418_05_8970acb8-0fe7-45c3-8ab0-39174ece32df-300x300.png-300.webp",
+   "alt": "FL-106-13808-418_05_8970acb8-0fe7-45c3-8ab0-39174ece32df.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-416_05_67daae8f-5cb8-45db-9179-081e1bc4ae5e.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-416_05_67daae8f-5cb8-45db-9179-081e1bc4ae5e-300.webp",
+   "alt": "FL-106-13808-416_05_67daae8f-5cb8-45db-9179-081e1bc4ae5e.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-228_05_43914be7-0433-43b0-b88a-5f53501d815a.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-228_05_43914be7-0433-43b0-b88a-5f53501d815a-300x300.png-300.webp",
+   "alt": "FL-106-13808-228_05_43914be7-0433-43b0-b88a-5f53501d815a.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-176_05_cf211353-e494-4bff-a1b8-4926b23a7c37.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-176_05_cf211353-e494-4bff-a1b8-4926b23a7c37-300x300.png-300.webp",
+   "alt": "FL-106-13808-176_05_cf211353-e494-4bff-a1b8-4926b23a7c37.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-116_05_eb33573f-5872-4852-b484-486c11bc9eda.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-116_05_eb33573f-5872-4852-b484-486c11bc9eda-300x300.png-300.webp",
+   "alt": "FL-106-13808-116_05_eb33573f-5872-4852-b484-486c11bc9eda.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-102_05_11c5489c-661b-4488-8a1e-e1e5618d6e18.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-102_05_11c5489c-661b-4488-8a1e-e1e5618d6e18-300x300.png-300.webp",
+   "alt": "FL-106-13808-102_05_11c5489c-661b-4488-8a1e-e1e5618d6e18.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-536_05_e9b874be-0be0-4c55-a19e-40f2cca98204.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-536_05_e9b874be-0be0-4c55-a19e-40f2cca98204-300x300.png-300.webp",
+   "alt": "FL-106-13808-536_05_e9b874be-0be0-4c55-a19e-40f2cca98204.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-534_05_c6034e55-964c-4509-a2e4-4850965cc9cc.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-534_05_c6034e55-964c-4509-a2e4-4850965cc9cc-300x300.png-300.webp",
+   "alt": "FL-106-13808-534_05_c6034e55-964c-4509-a2e4-4850965cc9cc.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-528_05_ad564096-e835-48da-a71a-64a369b31a0e.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-528_05_ad564096-e835-48da-a71a-64a369b31a0e-300x300.png-300.webp",
+   "alt": "FL-106-13808-528_05_ad564096-e835-48da-a71a-64a369b31a0e.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-424_05_f6aee211-230c-4370-a7f2-0732c885e36c.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-424_05_f6aee211-230c-4370-a7f2-0732c885e36c-300x300.png-300.webp",
+   "alt": "FL-106-13808-424_05_f6aee211-230c-4370-a7f2-0732c885e36c.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-422_05_bc8467a4-e4a7-4808-895f-3e853f2afc30.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-422_05_bc8467a4-e4a7-4808-895f-3e853f2afc30-300x300.png-300.webp",
+   "alt": "FL-106-13808-422_05_bc8467a4-e4a7-4808-895f-3e853f2afc30.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/FL-106-13808-420_05_440d4b87-e46c-41f9-8795-dab4a084d493.webp",
+   "thumb": "/assets/images/products/2025/02/FL-106-13808-420_05_440d4b87-e46c-41f9-8795-dab4a084d493-300x300.png-300.webp",
+   "alt": "FL-106-13808-420_05_440d4b87-e46c-41f9-8795-dab4a084d493.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Sorbet Chair Black Sled Base | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Sorbet Chair with Sled Base, offers a stylish and sturdy seating solution for indoor commercial spaces."
+ }
+}

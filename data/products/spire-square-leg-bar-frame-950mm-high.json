@@ -1,0 +1,463 @@
+{
+ "id": 63906,
+ "handle": "spire-square-leg-bar-frame-950mm-high",
+ "title": "Spire Square Leg Bar Frame 950mm High",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Spire Square Leg 950 Bar Height Table base is perfect base for indoor and outdoor use. Featuring a nano ceramic pre paint treatment which provides extended weather resistance and reduces chipping of paint due to scratches, these bases are built tough for Australian conditions.</p>\n<h3 data-mce-fragment=\"1\">Features</h3>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Brand: Durafurn</li>\n<li data-mce-fragment=\"1\">Steel base with Nano-Ceramic coated surface</li>\n<li data-mce-fragment=\"1\">Salt spray tested &#8211; 720hrs</li>\n<li data-mce-fragment=\"1\">Adjustable feet | 5 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; outdoor commercial application</li>\n<li data-mce-fragment=\"1\">Supplied unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "hospitality-furniture",
+  "table-bases",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-36505",
+ "price_min": 405.0,
+ "price_max": 534.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1140 x 390 x 950mmH",
+    "1140 x 490 x 950mmH",
+    "1140 x 590 x 950mmH",
+    "1140 x 690 x 950mmH",
+    "1140 x 740 x 950mmH",
+    "1140 x 790 x 950mmH",
+    "1340 x 390 x 950mmH",
+    "1340 x 490 x 950mmH",
+    "1340 x 590 x 950mmH",
+    "1340 x 690 x 950mmH",
+    "1340 x 740 x 950mmH",
+    "1340 x 790 x 950mmH",
+    "1490 x 390 x 950mmH",
+    "1490 x 490 x 950mmH",
+    "1490 x 590 x 950mmH",
+    "1490 x 690 x 950mmH",
+    "1490 x 740 x 950mmH",
+    "1490 x 790 x 950mmH",
+    "1790 x 390 x 950mmH",
+    "1790 x 490 x 950mmH",
+    "1790 x 590 x 950mmH",
+    "1790 x 690 x 950mmH",
+    "1790 x 740 x 950mmH",
+    "1790 x 790 x 950mmH",
+    "990 x 390 x 950mmH",
+    "990 x 490 x 950mmH",
+    "990 x 590 x 950mmH",
+    "990 x 690 x 950mmH",
+    "990 x 740 x 950mmH",
+    "990 x 790 x 950mmH"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63922,
+   "title": "990 x 390 x 950mmH",
+   "options": [
+    "990 x 390 x 950mmH"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36506",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63923,
+   "title": "990 x 490 x 950mmH",
+   "options": [
+    "990 x 490 x 950mmH"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36508",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63924,
+   "title": "990 x 590 x 950mmH",
+   "options": [
+    "990 x 590 x 950mmH"
+   ],
+   "price": 427.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36510",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63925,
+   "title": "990 x 690 x 950mmH",
+   "options": [
+    "990 x 690 x 950mmH"
+   ],
+   "price": 440.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36512",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63926,
+   "title": "990 x 740 x 950mmH",
+   "options": [
+    "990 x 740 x 950mmH"
+   ],
+   "price": 452.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36514",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63927,
+   "title": "990 x 790 x 950mmH",
+   "options": [
+    "990 x 790 x 950mmH"
+   ],
+   "price": 462.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36516",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63928,
+   "title": "1140 x 390 x 950mmH",
+   "options": [
+    "1140 x 390 x 950mmH"
+   ],
+   "price": 414.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36518",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63929,
+   "title": "1140 x 490 x 950mmH",
+   "options": [
+    "1140 x 490 x 950mmH"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36520",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63930,
+   "title": "1140 x 590 x 950mmH",
+   "options": [
+    "1140 x 590 x 950mmH"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36522",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63931,
+   "title": "1140 x 690 x 950mmH",
+   "options": [
+    "1140 x 690 x 950mmH"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36524",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63932,
+   "title": "1140 x 740 x 950mmH",
+   "options": [
+    "1140 x 740 x 950mmH"
+   ],
+   "price": 460.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36526",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63933,
+   "title": "1140 x 790 x 950mmH",
+   "options": [
+    "1140 x 790 x 950mmH"
+   ],
+   "price": 470.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36528",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63934,
+   "title": "1340 x 390 x 950mmH",
+   "options": [
+    "1340 x 390 x 950mmH"
+   ],
+   "price": 432.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36530",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63935,
+   "title": "1340 x 490 x 950mmH",
+   "options": [
+    "1340 x 490 x 950mmH"
+   ],
+   "price": 440.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36532",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63936,
+   "title": "1340 x 590 x 950mmH",
+   "options": [
+    "1340 x 590 x 950mmH"
+   ],
+   "price": 454.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36534",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63937,
+   "title": "1340 x 690 x 950mmH",
+   "options": [
+    "1340 x 690 x 950mmH"
+   ],
+   "price": 468.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36536",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63939,
+   "title": "1340 x 740 x 950mmH",
+   "options": [
+    "1340 x 740 x 950mmH"
+   ],
+   "price": 479.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36538",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63940,
+   "title": "1340 x 790 x 950mmH",
+   "options": [
+    "1340 x 790 x 950mmH"
+   ],
+   "price": 489.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36540",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63941,
+   "title": "1490 x 390 x 950mmH",
+   "options": [
+    "1490 x 390 x 950mmH"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36542",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63942,
+   "title": "1490 x 490 x 950mmH",
+   "options": [
+    "1490 x 490 x 950mmH"
+   ],
+   "price": 459.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36544",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63943,
+   "title": "1490 x 590 x 950mmH",
+   "options": [
+    "1490 x 590 x 950mmH"
+   ],
+   "price": 472.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36546",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63944,
+   "title": "1490 x 690 x 950mmH",
+   "options": [
+    "1490 x 690 x 950mmH"
+   ],
+   "price": 486.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36548",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63945,
+   "title": "1490 x 740 x 950mmH",
+   "options": [
+    "1490 x 740 x 950mmH"
+   ],
+   "price": 496.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36550",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63946,
+   "title": "1490 x 790 x 950mmH",
+   "options": [
+    "1490 x 790 x 950mmH"
+   ],
+   "price": 507.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36552",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63947,
+   "title": "1790 x 390 x 950mmH",
+   "options": [
+    "1790 x 390 x 950mmH"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36554",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63948,
+   "title": "1790 x 490 x 950mmH",
+   "options": [
+    "1790 x 490 x 950mmH"
+   ],
+   "price": 486.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36556",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63949,
+   "title": "1790 x 590 x 950mmH",
+   "options": [
+    "1790 x 590 x 950mmH"
+   ],
+   "price": 499.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36558",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63950,
+   "title": "1790 x 690 x 950mmH",
+   "options": [
+    "1790 x 690 x 950mmH"
+   ],
+   "price": 514.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36560",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63951,
+   "title": "1790 x 740 x 950mmH",
+   "options": [
+    "1790 x 740 x 950mmH"
+   ],
+   "price": 524.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36562",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  },
+  {
+   "id": 63952,
+   "title": "1790 x 790 x 950mmH",
+   "options": [
+    "1790 x 790 x 950mmH"
+   ],
+   "price": 534.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36564",
+   "image": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/spirebarframesquareleg.webp",
+   "thumb": "/assets/images/products/2025/02/spirebarframesquareleg-300.webp",
+   "alt": "spirebarframesquareleg.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/spireframesquareleg950h.webp",
+   "thumb": "/assets/images/products/2025/02/spireframesquareleg950h-300.webp",
+   "alt": "spireframesquareleg950h.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Spire Square Leg Bar Frame 950mm High | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "id": 65961,
+ "handle": "timber-table-top-natural",
+ "title": "Timber Table Top Natural",
+ "type": "variable",
+ "body_html": "<p>These tops are made of 28mm thick solid timber, they come with metal angle reinforcement to stop warping &amp; twisting &amp; polyurethane finish. These solid timber table tops are designed for commercial use.</p>\n<p><strong>Feature</strong></p>\n<ul>\n<li>Solid Timber 28mm thick</li>\n<li>Polyurethane finish</li>\n<li>Metal angle set in to under side</li>\n<li>Fix to any table base</li>\n<li>Many size options</li>\n</ul>\n<p>/p&gt;</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-37291",
+ "price_min": 191.0,
+ "price_max": 427.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 700mm",
+    "1200 x 800mm",
+    "1500 x 700mm",
+    "1800 x 700mm",
+    "700 x 700mm",
+    "700mm Round",
+    "800 x 800mm",
+    "800mm Round"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 65978,
+   "title": "700mm Round",
+   "options": [
+    "700mm Round"
+   ],
+   "price": 196.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37292",
+   "image": "/assets/images/products/2025/02/Timbertabletop800.webp",
+   "available": true
+  },
+  {
+   "id": 65979,
+   "title": "800mm Round",
+   "options": [
+    "800mm Round"
+   ],
+   "price": 266.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37294",
+   "image": "/assets/images/products/2025/02/Timbertabletop800.webp",
+   "available": true
+  },
+  {
+   "id": 65980,
+   "title": "700 x 700mm",
+   "options": [
+    "700 x 700mm"
+   ],
+   "price": 191.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37296",
+   "image": "/assets/images/products/2025/02/Timbertabletopsquare.webp",
+   "available": true
+  },
+  {
+   "id": 65981,
+   "title": "800 x 800mm",
+   "options": [
+    "800 x 800mm"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37298",
+   "image": "/assets/images/products/2025/02/Timbertabletopsquare.webp",
+   "available": true
+  },
+  {
+   "id": 65982,
+   "title": "1200 x 700mm",
+   "options": [
+    "1200 x 700mm"
+   ],
+   "price": 280.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37300",
+   "image": "/assets/images/products/2025/02/Timbertabletop800x600.webp",
+   "available": true
+  },
+  {
+   "id": 65983,
+   "title": "1200 x 800mm",
+   "options": [
+    "1200 x 800mm"
+   ],
+   "price": 324.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37302",
+   "image": "/assets/images/products/2025/02/Timbertabletop800x600.webp",
+   "available": true
+  },
+  {
+   "id": 65984,
+   "title": "1500 x 700mm",
+   "options": [
+    "1500 x 700mm"
+   ],
+   "price": 381.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37304",
+   "image": "/assets/images/products/2025/02/Timbertabletop1500x700.webp",
+   "available": true
+  },
+  {
+   "id": 65985,
+   "title": "1800 x 700mm",
+   "options": [
+    "1800 x 700mm"
+   ],
+   "price": 427.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37306",
+   "image": "/assets/images/products/2025/02/Timbertabletop1800x700.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletopsquare.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletopsquare-300.webp",
+   "alt": "Timbertabletopsquare.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletop1200x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletop1200x700-300.webp",
+   "alt": "Timbertabletop1200x700.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletop800.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletop800-300.webp",
+   "alt": "Timbertabletop800.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletopback.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletopback-300.webp",
+   "alt": "Timbertabletopback.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletop800x600.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletop800x600-300.webp",
+   "alt": "Timbertabletop800x600.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletop1500x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletop1500x700-300.webp",
+   "alt": "Timbertabletop1500x700.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletop1800x700.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletop1800x700-300.webp",
+   "alt": "Timbertabletop1800x700.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Timbertabletop1800x700back.webp",
+   "thumb": "/assets/images/products/2025/02/Timbertabletop1800x700back-300.webp",
+   "alt": "Timbertabletop1800x700back.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Timber Table Top Natural | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

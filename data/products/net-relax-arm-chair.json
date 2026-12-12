@@ -1,0 +1,312 @@
+{
+ "id": 38826,
+ "handle": "net-relax-arm-chair",
+ "title": "Net Relax Arm Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Origin: Italy</p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 670 mm</p>\n<p>Height: 865 mm</p>\n<p>Depth: 710 mm</p>\n<p>Seat Height: 415 mm</p>\n<p>Arm Height: 660 mm</p>\n<p>Weight: 4.7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Full injection mold</p>\n<p>Factory tested to 110kg</p>\n<p>Non slip rubber feet</p>\n<p>UV stabilised</p>\n<p>Reinforced with fibreglass</p>\n<p>Stackable 8 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-44097",
+ "price_min": 203.0,
+ "price_max": 304.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Chair Colour",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  },
+  {
+   "name": "Chair Seat Pad",
+   "values": [
+    "Grey Seat Pad",
+    "No Seat Pad"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38844,
+   "title": "White / No Seat Pad",
+   "options": [
+    "White",
+    "No Seat Pad"
+   ],
+   "price": 203.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44098",
+   "image": "/assets/images/products/2025/02/5_a1323d88-d5eb-4838-9987-7ac046e126bf.webp",
+   "available": true
+  },
+  {
+   "id": 38845,
+   "title": "White / Grey Seat Pad",
+   "options": [
+    "White",
+    "Grey Seat Pad"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44100",
+   "image": "/assets/images/products/2025/02/Netrelaxwhitegrey.webp",
+   "available": true
+  },
+  {
+   "id": 38846,
+   "title": "Anthracite / No Seat Pad",
+   "options": [
+    "Anthracite",
+    "No Seat Pad"
+   ],
+   "price": 203.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44102",
+   "image": "/assets/images/products/2025/02/1_bca7a4cc-61b7-4580-9468-1d12ae5c5514.webp",
+   "available": true
+  },
+  {
+   "id": 38847,
+   "title": "Anthracite / Grey Seat Pad",
+   "options": [
+    "Anthracite",
+    "Grey Seat Pad"
+   ],
+   "price": 304.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44104",
+   "image": "/assets/images/products/2025/02/Netrelaxanthracitegrey.webp",
+   "available": true
+  },
+  {
+   "id": 38848,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44106",
+   "image": "/assets/images/products/2025/02/2_6d67fe4b-10c6-4a24-b0c4-17edffc43de1.webp",
+   "available": true
+  },
+  {
+   "id": 38849,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44108",
+   "image": "/assets/images/products/2025/02/3_9ccc47cd-71f5-43c3-95b9-89f0ac71791a.webp",
+   "available": true
+  },
+  {
+   "id": 38850,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44110",
+   "image": "/assets/images/products/2025/02/4_49a2fd6d-a6b1-450f-99e4-c5d32c3f8276.webp",
+   "available": true
+  },
+  {
+   "id": 38851,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44112",
+   "image": "/assets/images/products/2025/02/6_ca57f001-53bf-4e27-b579-22cfadb452b7.webp",
+   "available": true
+  },
+  {
+   "id": 38852,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44114",
+   "image": "/assets/images/products/2025/02/7_81e5b402-cc46-40c5-bbdc-3d3861a1ff9f.webp",
+   "available": true
+  },
+  {
+   "id": 38853,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44116",
+   "image": "/assets/images/products/2025/02/8_4b609aa9-0e9e-442a-9743-934ef295bca1.webp",
+   "available": true
+  },
+  {
+   "id": 38854,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44118",
+   "image": "/assets/images/products/2025/02/10_55443607-b8a6-4bec-bacb-efdd1fdbcd8b.webp",
+   "available": true
+  },
+  {
+   "id": 38855,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44120",
+   "image": "/assets/images/products/2025/02/11_6d2aed40-b631-44e5-8f79-a490666bddda.webp",
+   "available": true
+  },
+  {
+   "id": 38856,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44122",
+   "image": "/assets/images/products/2025/02/12_60c7470e-e933-4047-bd22-47de630bd51e.webp",
+   "available": true
+  },
+  {
+   "id": 38857,
+   "title": "Any / Any",
+   "options": [
+    null,
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44124",
+   "image": "/assets/images/products/2025/02/13_7f760d16-ffde-4568-8864-e2db313853dd.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/5_a1323d88-d5eb-4838-9987-7ac046e126bf.webp",
+   "thumb": "/assets/images/products/2025/02/5_a1323d88-d5eb-4838-9987-7ac046e126bf-300.webp",
+   "alt": "5_a1323d88-d5eb-4838-9987-7ac046e126bf.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netrelaxwhitegrey.webp",
+   "thumb": "/assets/images/products/2025/02/Netrelaxwhitegrey-300.webp",
+   "alt": "Netrelaxwhitegrey.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/1_bca7a4cc-61b7-4580-9468-1d12ae5c5514.webp",
+   "thumb": "/assets/images/products/2025/02/1_bca7a4cc-61b7-4580-9468-1d12ae5c5514-300.webp",
+   "alt": "1_bca7a4cc-61b7-4580-9468-1d12ae5c5514.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Netrelaxanthracitegrey.webp",
+   "thumb": "/assets/images/products/2025/02/Netrelaxanthracitegrey-300x300.png-300.webp",
+   "alt": "Netrelaxanthracitegrey.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_6d67fe4b-10c6-4a24-b0c4-17edffc43de1.webp",
+   "thumb": "/assets/images/products/2025/02/2_6d67fe4b-10c6-4a24-b0c4-17edffc43de1-300.webp",
+   "alt": "2_6d67fe4b-10c6-4a24-b0c4-17edffc43de1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_9ccc47cd-71f5-43c3-95b9-89f0ac71791a.webp",
+   "thumb": "/assets/images/products/2025/02/3_9ccc47cd-71f5-43c3-95b9-89f0ac71791a-300.webp",
+   "alt": "3_9ccc47cd-71f5-43c3-95b9-89f0ac71791a.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_49a2fd6d-a6b1-450f-99e4-c5d32c3f8276.webp",
+   "thumb": "/assets/images/products/2025/02/4_49a2fd6d-a6b1-450f-99e4-c5d32c3f8276-300.webp",
+   "alt": "4_49a2fd6d-a6b1-450f-99e4-c5d32c3f8276.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/6_ca57f001-53bf-4e27-b579-22cfadb452b7.webp",
+   "thumb": "/assets/images/products/2025/02/6_ca57f001-53bf-4e27-b579-22cfadb452b7-300.webp",
+   "alt": "6_ca57f001-53bf-4e27-b579-22cfadb452b7.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/7_81e5b402-cc46-40c5-bbdc-3d3861a1ff9f.webp",
+   "thumb": "/assets/images/products/2025/02/7_81e5b402-cc46-40c5-bbdc-3d3861a1ff9f-300.webp",
+   "alt": "7_81e5b402-cc46-40c5-bbdc-3d3861a1ff9f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/8_4b609aa9-0e9e-442a-9743-934ef295bca1.webp",
+   "thumb": "/assets/images/products/2025/02/8_4b609aa9-0e9e-442a-9743-934ef295bca1-300.webp",
+   "alt": "8_4b609aa9-0e9e-442a-9743-934ef295bca1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/10_55443607-b8a6-4bec-bacb-efdd1fdbcd8b.webp",
+   "thumb": "/assets/images/products/2025/02/10_55443607-b8a6-4bec-bacb-efdd1fdbcd8b-300.webp",
+   "alt": "10_55443607-b8a6-4bec-bacb-efdd1fdbcd8b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/11_6d2aed40-b631-44e5-8f79-a490666bddda.webp",
+   "thumb": "/assets/images/products/2025/02/11_6d2aed40-b631-44e5-8f79-a490666bddda-300.webp",
+   "alt": "11_6d2aed40-b631-44e5-8f79-a490666bddda.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/12_60c7470e-e933-4047-bd22-47de630bd51e.webp",
+   "thumb": "/assets/images/products/2025/02/12_60c7470e-e933-4047-bd22-47de630bd51e-300.webp",
+   "alt": "12_60c7470e-e933-4047-bd22-47de630bd51e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/13_7f760d16-ffde-4568-8864-e2db313853dd.webp",
+   "thumb": "/assets/images/products/2025/02/13_7f760d16-ffde-4568-8864-e2db313853dd-300.webp",
+   "alt": "13_7f760d16-ffde-4568-8864-e2db313853dd.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Net Relax Arm Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

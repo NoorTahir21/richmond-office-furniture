@@ -1,0 +1,136 @@
+{
+ "id": 39043,
+ "handle": "mobile-whiteboard-magnetic",
+ "title": "Mobile Whiteboard – Magnetic",
+ "type": "variable",
+ "body_html": "<p>The Rapidline mobile whiteboard has a lacquered steel double sided whiteboard surface with galvanised steel backing and a low density fibreboard core.</p>\n<p>The mobile frame is double sided and pivoting with locking castors.</p>\n<p>Backed by an 8 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>Standard Mobile Whiteboard</p>\n<p>Double Sided Pivoting</p>\n<p>Heavy Duty Mobile Stand with Pen Tray</p>\n<p>Magnetic Surface with Magnets</p>\n<p>Included Locking Castors</p>\n<p>8 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "",
+ "vendor_handle": "",
+ "tags": [],
+ "collections": [
+  "other",
+  "whiteboards"
+ ],
+ "categories": [
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "whiteboards",
+   "title": "Whiteboards",
+   "url": "/product-category/other/whiteboards/"
+  }
+ ],
+ "sku": "ROF00-44335",
+ "price_min": 307.0,
+ "price_max": 477.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 900mm",
+    "1500 x 1200mm",
+    "1500 x 900mm",
+    "1800 x 1200mm",
+    "1800 X 900MM"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39093,
+   "title": "1200 x 900mm",
+   "options": [
+    "1200 x 900mm"
+   ],
+   "price": 307.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44336",
+   "image": "/assets/images/products/2025/02/Mobile-WhiteBoard-1-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39094,
+   "title": "1500 x 900mm",
+   "options": [
+    "1500 x 900mm"
+   ],
+   "price": 387.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44338",
+   "image": "/assets/images/products/2025/02/Mobile-WhiteBoard-2-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39095,
+   "title": "1800 X 900MM",
+   "options": [
+    "1800 X 900MM"
+   ],
+   "price": 437.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44340",
+   "image": "/assets/images/products/2025/02/Mobile_whiteboard.webp",
+   "available": true
+  },
+  {
+   "id": 39096,
+   "title": "1500 x 1200mm",
+   "options": [
+    "1500 x 1200mm"
+   ],
+   "price": 407.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44342",
+   "image": "/assets/images/products/2025/02/Mobile-WhiteBoard-2-1000x664-1.webp",
+   "available": true
+  },
+  {
+   "id": 39097,
+   "title": "1800 x 1200mm",
+   "options": [
+    "1800 x 1200mm"
+   ],
+   "price": 477.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44344",
+   "image": "/assets/images/products/2025/02/Mobile_whiteboard.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Mobile_whiteboard.webp",
+   "thumb": "/assets/images/products/2025/02/Mobile_whiteboard-300.webp",
+   "alt": "Mobile_whiteboard.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Mobile-WhiteBoard-2-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/Mobile-WhiteBoard-2-1000x664-1-300.webp",
+   "alt": "Mobile-WhiteBoard-2-1000×664-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Mobile-WhiteBoard-1-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/Mobile-WhiteBoard-1-1000x664-1-300.webp",
+   "alt": "Mobile-WhiteBoard-1-1000×664-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Mobile-WhiteBoard-4-1000x664-1.webp",
+   "thumb": "/assets/images/products/2025/02/Mobile-WhiteBoard-4-1000x664-1-300.webp",
+   "alt": "Mobile-WhiteBoard-4-1000×664-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mobile Whiteboard - Magnetic | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

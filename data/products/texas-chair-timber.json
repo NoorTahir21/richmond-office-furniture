@@ -1,0 +1,123 @@
+{
+ "id": 62040,
+ "handle": "texas-chair-timber",
+ "title": "Texas Chair Timber",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 475 mm<br>Height: 830 mm<br>Depth: 460 mm<br>Seat Height: 450 mm</p>\n<p class=\"pdethd\"><strong>Other Information</strong></p>\n<p>Timber colour THU-20<br>Contemporary design<br>Highly durable<br>Seat thickness 15mm back thickness 13mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34431",
+ "price_min": 206.0,
+ "price_max": 206.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Veneer",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62067,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 206.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34432",
+   "image": "/assets/images/products/2025/02/TexaschairNaturalBlackFrame.webp",
+   "available": true
+  },
+  {
+   "id": 62068,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 206.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34434",
+   "image": "/assets/images/products/2025/02/TexaschairLightOakBlackFrame.webp",
+   "available": true
+  },
+  {
+   "id": 62069,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 206.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34436",
+   "image": "/assets/images/products/2025/02/TexaschairLigthWalnutBlackframe.webp",
+   "available": true
+  },
+  {
+   "id": 62070,
+   "title": "Black Veneer",
+   "options": [
+    "Black Veneer"
+   ],
+   "price": 206.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34438",
+   "image": "/assets/images/products/2025/02/TexaschairBlackBlackframe.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/TexaschairNaturalBlackFrame.webp",
+   "thumb": "/assets/images/products/2025/02/TexaschairNaturalBlackFrame-300.webp",
+   "alt": "TexaschairNaturalBlackFrame.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TexaschairLightOakBlackFrame.webp",
+   "thumb": "/assets/images/products/2025/02/TexaschairLightOakBlackFrame-300.webp",
+   "alt": "TexaschairLightOakBlackFrame.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TexaschairLigthWalnutBlackframe.webp",
+   "thumb": "/assets/images/products/2025/02/TexaschairLigthWalnutBlackframe-300x300.png-300.webp",
+   "alt": "TexaschairLigthWalnutBlackframe.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TexaschairBlackBlackframe.webp",
+   "thumb": "/assets/images/products/2025/02/TexaschairBlackBlackframe-300x300.png-300.webp",
+   "alt": "TexaschairBlackBlackframe.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Texas Chair Timber | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": 39813,
+ "handle": "rapid-span-desk-with-c-leg",
+ "title": "Rapid Span Desk With C Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Workstation C leg has a heavy duty frame and adjustable feet. Easy access when running soft wiring cables between workstations.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>E1 Enviroboard</p>\n<p>Sturdy, Heavy Duty Leg</p>\n<p>Easy to Use with Softwiring</p>\n<p>Adjustable Feet</p>\n<p>Perforated Metal Modesty Panel</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-c-leg-desk/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desks",
+  "office-desks",
+  "straight-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  }
+ ],
+ "sku": "ROF00-45117",
+ "price_min": 223.0,
+ "price_max": 257.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 700",
+    "1500 x 700",
+    "1800 x 700"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39847,
+   "title": "White / 1200 x 700",
+   "options": [
+    "White",
+    "1200 x 700"
+   ],
+   "price": 223.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45118",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Desk-with-CLEG-2-RCLD127-W-1000x566-1.webp",
+   "available": true
+  },
+  {
+   "id": 39848,
+   "title": "White / 1500 x 700",
+   "options": [
+    "White",
+    "1500 x 700"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45120",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Desk-with-CLEG-2-RCLD127-W-1000x566-1.webp",
+   "available": true
+  },
+  {
+   "id": 39849,
+   "title": "White / 1800 x 700",
+   "options": [
+    "White",
+    "1800 x 700"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45122",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Desk-with-CLEG-2-RCLD127-W-1000x566-1.webp",
+   "available": true
+  },
+  {
+   "id": 39850,
+   "title": "Beech / 1200 x 700",
+   "options": [
+    "Beech",
+    "1200 x 700"
+   ],
+   "price": 223.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45124",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_With_C_Leg_Beech_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39851,
+   "title": "Beech / 1500 x 700",
+   "options": [
+    "Beech",
+    "1500 x 700"
+   ],
+   "price": 236.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45126",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_With_C_Leg_Beech_Top.webp",
+   "available": true
+  },
+  {
+   "id": 39852,
+   "title": "Beech / 1800 x 700",
+   "options": [
+    "Beech",
+    "1800 x 700"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45128",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Desk_With_C_Leg_Beech_Top.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Desk-with-CLEG-2-RCLD127-W-1000x566-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Desk-with-CLEG-2-RCLD127-W-1000x566-1-300.webp",
+   "alt": "Rapid-Span-Desk-with-CLEG-2-RCLD127-W-1000×566-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Desk_With_C_Leg_Beech_Top.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Desk_With_C_Leg_Beech_Top-300.webp",
+   "alt": "Rapid_Span_Desk_With_C_Leg_Beech_Top.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rapid Span Desk With C Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

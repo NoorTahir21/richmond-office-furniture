@@ -1,0 +1,318 @@
+{
+ "id": 38052,
+ "handle": "albury-chair-sled-base",
+ "title": "Albury Chair Sled Base",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Weight: 10 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Steel rod D12mm with fitted plastic foot caps</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-43421",
+ "price_min": 287.0,
+ "price_max": 305.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38083,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43422",
+   "image": "/assets/images/products/2025/02/KSCALSLBKGNY.webp",
+   "available": true
+  },
+  {
+   "id": 38084,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43424",
+   "image": "/assets/images/products/2025/02/KSCALSLBKGST.webp",
+   "available": true
+  },
+  {
+   "id": 38085,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43426",
+   "image": "/assets/images/products/2025/02/KSCALSLBKGSL.webp",
+   "available": true
+  },
+  {
+   "id": 38086,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43428",
+   "image": "/assets/images/products/2025/02/KSCALSLBKGDE.webp",
+   "available": true
+  },
+  {
+   "id": 38087,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 298.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43430",
+   "image": "/assets/images/products/2025/02/Alburysledtan.webp",
+   "available": true
+  },
+  {
+   "id": 38088,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 298.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43432",
+   "image": "/assets/images/products/2025/02/KSCALSLBKFSL.webp",
+   "available": true
+  },
+  {
+   "id": 38090,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43436",
+   "image": "/assets/images/products/2025/02/KSCALSLBKVBK.webp",
+   "available": true
+  },
+  {
+   "id": 88435,
+   "title": "Tan Vinyl",
+   "options": [
+    "Tan Vinyl"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "KSCALSLBKVTA",
+   "image": "/assets/images/products/2025/02/albury-chair-tan-vinyl-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 38091,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43438",
+   "image": "/assets/images/products/2025/02/KSCALSLBKVCC-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 38092,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 287.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43440",
+   "image": "/assets/images/products/2025/02/Alburysledblue.webp",
+   "available": true
+  },
+  {
+   "id": 38094,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 305.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43444",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleNavySledBase.webp",
+   "available": true
+  },
+  {
+   "id": 38096,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43448",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleSageSledBase.webp",
+   "available": true
+  },
+  {
+   "id": 38097,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 292.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43450",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleTanSledBase.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKGNY-300.webp",
+   "alt": "KSCALSLBKGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKGST.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKGST-300.webp",
+   "alt": "KSCALSLBKGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKGSL-300x300.png-300.webp",
+   "alt": "KSCALSLBKGSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKGDE.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKGDE-300x300.png-300.webp",
+   "alt": "KSCALSLBKGDE.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburysledtan.webp",
+   "thumb": "/assets/images/products/2025/02/Alburysledtan-300x300.png-300.webp",
+   "alt": "Alburysledtan.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKFBI.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKFBI-300.webp",
+   "alt": "KSCALSLBKFBI.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKFSL.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKFSL-300.webp",
+   "alt": "KSCALSLBKFSL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKFDO.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKFDO-300.webp",
+   "alt": "KSCALSLBKFDO.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKVBK-300.webp",
+   "alt": "KSCALSLBKVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALSLBKVCC-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALSLBKVCC-scaled-300.webp",
+   "alt": "KSCALSLBKVCC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Alburysledblue.webp",
+   "thumb": "/assets/images/products/2025/02/Alburysledblue-300x300.png-300.webp",
+   "alt": "Alburysledblue.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleJavaSledBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleJavaSledBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleJavaSledBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleNavySledBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleNavySledBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleNavySledBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleOnyxSledBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleOnyxSledBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleOnyxSledBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleSageSledBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleSageSledBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleSageSledBase.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleTanSledBase.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleTanSledBase-300x300.png-300.webp",
+   "alt": "AlburyChairPelleTanSledBase.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Chair Sled Base – Durable Comfort Melbourne",
+  "description": "Albury Chair Sled Base $287‑$305 – steel frame & foam seat on sled base with plastic foot caps. Fast delivery Australia‑wide, 12‑month warranty, in stock"
+ }
+}

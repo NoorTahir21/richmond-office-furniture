@@ -1,0 +1,103 @@
+{
+ "id": 59925,
+ "handle": "accord-medium-back-executive-chair",
+ "title": "Accord Medium Back Executive Chair",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>The Rapidline Accord is a quality executive chair made from genuine black leather. Featuring a stylish aluminium 5 star base for added stability and longevity, a heavy duty tilt mechanism and adjustable tilt tension control.</p>\n<p>10 Year Warranty</p>\n<h3><strong>Features</strong></h3>\n<p>Accord genuine leather medium back executive chair<br>\nEasy adjust tilt tension control<br>\nHeavy duty tilt mechanism<br>\nPolished aluminium 5 star base on castors<br>\nBlack genuine leather</p>\n<h3>Specifications</h3>\n<p>Height Width Depth<br>\n1010 &#8211; 1110mm 680mm 720mm</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_accord_mb-scaled.jpg\" title=\"Line Drawing with Measurment&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_accord_mb_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/accord-medium-back-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "leather-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "leather-chairs",
+   "title": "Leather Chairs",
+   "url": "/product-category/chairs/leather-chairs/"
+  }
+ ],
+ "sku": "ROF00-31553",
+ "price_min": 522.0,
+ "price_max": 542.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74896,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 522.0,
+   "compare_at_price": 542.0,
+   "sku": "ROF00-31553",
+   "image": "/assets/images/products/2025/02/accord-medium-back-executive-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 74897,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 542.0,
+   "compare_at_price": 562.0,
+   "sku": "ROF00-31553",
+   "image": "/assets/images/products/2025/02/accord-medium-back-executive-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/accord-medium-back-executive-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/accord-medium-back-executive-chair-300x300.png-300.webp",
+   "alt": "accord medium back executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/accord-medium-back-executive-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/accord-medium-back-executive-chair-2-300x300.png-300.webp",
+   "alt": "accord medium back executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/accord-medium-back-executive-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/accord-medium-back-executive-chair-3-300x300.png-300.webp",
+   "alt": "accord medium back executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/accord-medium-back-executive-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/accord-medium-back-executive-chair-4-300x300.png-300.webp",
+   "alt": "accord medium back executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Accord Medium Back Executive Chair – Office Chairs Melbourne",
+  "description": "The Accord Medium Back Executive Chair is an executive chair, crafted from genuine black leather & a heavy-duty tilt mechanism & adjustable tilt tension."
+ }
+}

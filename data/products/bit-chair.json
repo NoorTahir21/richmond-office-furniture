@@ -1,0 +1,259 @@
+{
+ "id": 38939,
+ "handle": "bit-chair",
+ "title": "Bit Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Bit chair is sleek &amp; contemporary in design &amp; features a matt finish, recyclable resin frame. It is UV resistant &amp; available in a range of colours for your hospitality space.</p>\n<p><strong>Product Details</strong></p>\n<p>Origin: Italy</p>\n<p>Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 550 mm</p>\n<p>Seat Height: 470 mm</p>\n<p>Weight: 3.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi, Italy</p>\n<p>Full injection mold</p>\n<p>Factory tested to 110kg</p>\n<p>Non slip rubber feet</p>\n<p>UV stabilised</p>\n<p>Reinforced with fibreglass</p>\n<p>Stackable 8 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-44229",
+ "price_min": 141.0,
+ "price_max": 141.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Mint Green",
+    "Mustard",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38977,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 141.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44230",
+   "image": "/assets/images/products/2025/02/1_b3da2205-6f85-4f52-8012-025663da7d33.webp",
+   "available": true
+  },
+  {
+   "id": 38978,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 141.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44232",
+   "image": "/assets/images/products/2025/02/9_62036829-1af0-4464-97b4-b710376e16bd.webp",
+   "available": true
+  },
+  {
+   "id": 38979,
+   "title": "Mustard",
+   "options": [
+    "Mustard"
+   ],
+   "price": 141.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44234",
+   "image": "/assets/images/products/2025/02/15_f20ac989-cd09-4db9-be43-5073de1bae0d.webp",
+   "available": true
+  },
+  {
+   "id": 38980,
+   "title": "Mint Green",
+   "options": [
+    "Mint Green"
+   ],
+   "price": 141.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44236",
+   "image": "/assets/images/products/2025/02/18.webp",
+   "available": true
+  },
+  {
+   "id": 38985,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44238",
+   "image": "/assets/images/products/2025/02/10_d4c0a249-7a07-435b-bd80-21f6972264ab.webp",
+   "available": true
+  },
+  {
+   "id": 38986,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44240",
+   "image": "/assets/images/products/2025/02/12_41339ab3-9c3f-46c4-be8f-e886364050f6.webp",
+   "available": true
+  },
+  {
+   "id": 38987,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44242",
+   "image": "/assets/images/products/2025/02/13_b5ba98d5-07c2-42a8-b5cf-364623eac5e8.webp",
+   "available": true
+  },
+  {
+   "id": 38988,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44244",
+   "image": "/assets/images/products/2025/02/15_f20ac989-cd09-4db9-be43-5073de1bae0d.webp",
+   "available": true
+  },
+  {
+   "id": 38989,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44246",
+   "image": "/assets/images/products/2025/02/16.webp",
+   "available": true
+  },
+  {
+   "id": 38990,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44248",
+   "image": "/assets/images/products/2025/02/18.webp",
+   "available": true
+  },
+  {
+   "id": 38991,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44250",
+   "image": "/assets/images/products/2025/02/19.webp",
+   "available": true
+  },
+  {
+   "id": 38992,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44252",
+   "image": "/assets/images/products/2025/02/5_63d3ece3-b3ca-4788-a26a-746a3db74c1d.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_b3da2205-6f85-4f52-8012-025663da7d33.webp",
+   "thumb": "/assets/images/products/2025/02/1_b3da2205-6f85-4f52-8012-025663da7d33-300.webp",
+   "alt": "1_b3da2205-6f85-4f52-8012-025663da7d33.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_e3801c51-14e4-4013-9c2a-b9f053ac9e36.webp",
+   "thumb": "/assets/images/products/2025/02/2_e3801c51-14e4-4013-9c2a-b9f053ac9e36-300.webp",
+   "alt": "2_e3801c51-14e4-4013-9c2a-b9f053ac9e36.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_51c555e8-af34-4911-bba0-07ba22c5cfd8.webp",
+   "thumb": "/assets/images/products/2025/02/4_51c555e8-af34-4911-bba0-07ba22c5cfd8-300.webp",
+   "alt": "4_51c555e8-af34-4911-bba0-07ba22c5cfd8.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/9_62036829-1af0-4464-97b4-b710376e16bd.webp",
+   "thumb": "/assets/images/products/2025/02/9_62036829-1af0-4464-97b4-b710376e16bd-300.webp",
+   "alt": "9_62036829-1af0-4464-97b4-b710376e16bd.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/10_d4c0a249-7a07-435b-bd80-21f6972264ab.webp",
+   "thumb": "/assets/images/products/2025/02/10_d4c0a249-7a07-435b-bd80-21f6972264ab-300.webp",
+   "alt": "10_d4c0a249-7a07-435b-bd80-21f6972264ab.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/12_41339ab3-9c3f-46c4-be8f-e886364050f6.webp",
+   "thumb": "/assets/images/products/2025/02/12_41339ab3-9c3f-46c4-be8f-e886364050f6-300.webp",
+   "alt": "12_41339ab3-9c3f-46c4-be8f-e886364050f6.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/13_b5ba98d5-07c2-42a8-b5cf-364623eac5e8.webp",
+   "thumb": "/assets/images/products/2025/02/13_b5ba98d5-07c2-42a8-b5cf-364623eac5e8-300.webp",
+   "alt": "13_b5ba98d5-07c2-42a8-b5cf-364623eac5e8.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/15_f20ac989-cd09-4db9-be43-5073de1bae0d.webp",
+   "thumb": "/assets/images/products/2025/02/15_f20ac989-cd09-4db9-be43-5073de1bae0d-300.webp",
+   "alt": "15_f20ac989-cd09-4db9-be43-5073de1bae0d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/16.webp",
+   "thumb": "/assets/images/products/2025/02/16-300.webp",
+   "alt": "16.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/18.webp",
+   "thumb": "/assets/images/products/2025/02/18-300.webp",
+   "alt": "18.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/19.webp",
+   "thumb": "/assets/images/products/2025/02/19-300.webp",
+   "alt": "19.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5_63d3ece3-b3ca-4788-a26a-746a3db74c1d.webp",
+   "thumb": "/assets/images/products/2025/02/5_63d3ece3-b3ca-4788-a26a-746a3db74c1d-300.webp",
+   "alt": "5_63d3ece3-b3ca-4788-a26a-746a3db74c1d.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Bit Chair – Sleek Design & Stackable Melbourne",
+  "description": "Bit Chair $141 – UV-resistant recyclable resin frame, stackable, and reinforced with fiberglass. Fast delivery Australia-wide, 24-month warranty, in stock."
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": 37402,
+ "handle": "rialto-chair",
+ "title": "Rialto Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p><span data-mce-fragment=\"1\">The Rialto chair are modern in design and made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak. Both the chair and stool are recommended for indoor use and are not stackable.</span></p>\n<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: American oak<br data-mce-fragment=\"1\">Colours: Natural, Light Oak, Light Walnut, Black Stain<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 450 mm<br data-mce-fragment=\"1\">Height: 760 mm<br data-mce-fragment=\"1\">Depth: 530 mm<br data-mce-fragment=\"1\">Seat Height: 450 mm<br data-mce-fragment=\"1\">Weight: 6.2 kg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">Light walnut timber colour THU-18<br data-mce-fragment=\"1\">Contemporary design<br data-mce-fragment=\"1\">Highly durable<br data-mce-fragment=\"1\">Seat thickness 15mm back thickness 13mm<br data-mce-fragment=\"1\">Foot glides attached</p>\n<div class=\"stk-techsheets-cont\">\n<div class=\"stk-techsheets\">\n<div class=\"stk-techsheet\"></div>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-42825",
+ "price_min": 263.0,
+ "price_max": 277.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  },
+  {
+   "name": "Vinyl Seat",
+   "values": [
+    "No",
+    "Yes"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37444,
+   "title": "Black / No",
+   "options": [
+    "Black",
+    "No"
+   ],
+   "price": 277.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42826",
+   "image": "/assets/images/products/2025/02/KSCRIBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37445,
+   "title": "Black / Yes",
+   "options": [
+    "Black",
+    "Yes"
+   ],
+   "price": 263.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42828",
+   "image": "/assets/images/products/2025/02/KSCRIBKVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37446,
+   "title": "Light Walnut / No",
+   "options": [
+    "Light Walnut",
+    "No"
+   ],
+   "price": 277.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42830",
+   "image": "/assets/images/products/2025/02/KSCRILW-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37447,
+   "title": "Light Walnut / Yes",
+   "options": [
+    "Light Walnut",
+    "Yes"
+   ],
+   "price": 263.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42832",
+   "image": "/assets/images/products/2025/02/KSCRILWVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37448,
+   "title": "Light Oak / No",
+   "options": [
+    "Light Oak",
+    "No"
+   ],
+   "price": 277.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42834",
+   "image": "/assets/images/products/2025/02/KSCRILO-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37449,
+   "title": "Light Oak / Yes",
+   "options": [
+    "Light Oak",
+    "Yes"
+   ],
+   "price": 263.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42836",
+   "image": "/assets/images/products/2025/02/KSCRILOVBK-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37450,
+   "title": "Natural / No",
+   "options": [
+    "Natural",
+    "No"
+   ],
+   "price": 277.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42838",
+   "image": "/assets/images/products/2025/02/KSCRINA.webp",
+   "available": true
+  },
+  {
+   "id": 37451,
+   "title": "Natural / Yes",
+   "options": [
+    "Natural",
+    "Yes"
+   ],
+   "price": 263.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42840",
+   "image": "/assets/images/products/2025/02/KSCRINAVBK.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KSCRIBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRIBK-scaled-300.webp",
+   "alt": "KSCRIBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRILW-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRILW-scaled-300.webp",
+   "alt": "KSCRILW.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRILO-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRILO-scaled-300.webp",
+   "alt": "KSCRILO.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRIBKVBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRIBKVBK-scaled-300.webp",
+   "alt": "KSCRIBKVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRILWVBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRILWVBK-scaled-300.webp",
+   "alt": "KSCRILWVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRILOVBK-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRILOVBK-scaled-300.webp",
+   "alt": "KSCRILOVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRINA.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRINA-300x300.png-300.webp",
+   "alt": "KSCRINA.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCRINAVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KSCRINAVBK-300x300.png-300.webp",
+   "alt": "KSCRINAVBK.png"
+  }
+ ],
+ "dimensions": "450 × 760 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rialto Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

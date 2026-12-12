@@ -1,0 +1,71 @@
+{
+ "id": 63403,
+ "handle": "prague-bar-base-450mm-disc",
+ "title": "Prague Bar Base 450mm Disc",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Prague bar base 450mm Disc is part of the Prague range of table bases, finished in stainless steel.</p>\n<p><strong>Product Details</strong><br>\nFrame: Stainless steel #201<br>\nColours: Brushed<br>\nOrigin: China<br>\nWarranty: 12 Months)</p>\n<p><strong>Dimensions</strong><br>\nWidth: 450 mm<br>\nHeight: 1050 mm<br>\nDepth: 450 mm<br>\nWeight: 15.5 kg</p>\n<p><strong>Other Information</strong><br>\nSteel spider 500 x 500 x 20mm<br>\nColumn D76mm<br>\nAdjustable foot glides to 6mm<br>\nSuggested top dimensions &#8211; up to SQ800mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-35835",
+ "price_min": 135.0,
+ "price_max": 135.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_c8e163cc-a170-40c5-b60b-135a46a14b4e.webp",
+   "thumb": "/assets/images/products/2025/02/1_c8e163cc-a170-40c5-b60b-135a46a14b4e-300.webp",
+   "alt": "1_c8e163cc-a170-40c5-b60b-135a46a14b4e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPRDI54SS03_c45a08f6-9771-4bf5-a5b2-45f4230d521b.webp",
+   "thumb": "/assets/images/products/2025/02/BBPRDI54SS03_c45a08f6-9771-4bf5-a5b2-45f4230d521b-300.webp",
+   "alt": "BBPRDI54SS03_c45a08f6-9771-4bf5-a5b2-45f4230d521b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPRDI54SS02_c2fd7369-ad2d-45db-80ea-613795f385fd.webp",
+   "thumb": "/assets/images/products/2025/02/BBPRDI54SS02_c2fd7369-ad2d-45db-80ea-613795f385fd-300.webp",
+   "alt": "BBPRDI54SS02_c2fd7369-ad2d-45db-80ea-613795f385fd.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BBPRDI54SS01_3d0288a2-fd72-4e96-bcc1-e66a434377ac.webp",
+   "thumb": "/assets/images/products/2025/02/BBPRDI54SS01_3d0288a2-fd72-4e96-bcc1-e66a434377ac-300.webp",
+   "alt": "BBPRDI54SS01_3d0288a2-fd72-4e96-bcc1-e66a434377ac.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Prague Bar Base 450mm Disc | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

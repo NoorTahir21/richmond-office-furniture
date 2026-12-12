@@ -1,0 +1,290 @@
+{
+ "id": 68107,
+ "handle": "albury-arm-chair-black-metal-leg",
+ "title": "Albury Arm Chair Black Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black semi gloss</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 600 mm</p>\n<p>Height: 840 mm</p>\n<p>Depth: 660 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Arm Height: 660 mm</p>\n<p>Weight: 11.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam seat</p>\n<p>Taper legs top D38mm, bottom D20mm</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-41501",
+ "price_min": 295.0,
+ "price_max": 316.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68141,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41502",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 68142,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41504",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 68143,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41506",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 68144,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 295.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41508",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-denim.webp",
+   "available": true
+  },
+  {
+   "id": 81864,
+   "title": "Tan Vinyl",
+   "options": [
+    "Tan Vinyl"
+   ],
+   "price": 299.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41501",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-tan-vinyl-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 68145,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 299.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41510",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-black-vinyl-min.webp",
+   "available": true
+  },
+  {
+   "id": 68146,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 299.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41512",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 68147,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 299.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41514",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-blue-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 68148,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 305.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41516",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-eastwood-slate-min.webp",
+   "available": true
+  },
+  {
+   "id": 68151,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 305.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41522",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-eastwood-tan.webp",
+   "available": true
+  },
+  {
+   "id": 68153,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41526",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 68155,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41530",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 68156,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 316.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41532",
+   "image": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-slate-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-tan-vinyl-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-tan-vinyl-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-blue-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-blue-vinyl-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-charcoal-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-charcoal-vinyl-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-eastwood-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-eastwood-tan-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-denim.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-denim-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-slate-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-gravity-steel-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-navy-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-sage.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-sage-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-pelle-tan-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-black-vinyl-min.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-black-vinyl-min-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-chair-black-frame-eastwood-slate-min.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-chair-black-frame-eastwood-slate-min-300x300.png-300.webp",
+   "alt": "albury arm chair black metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Arm Chair Black Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

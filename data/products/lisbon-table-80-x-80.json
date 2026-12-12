@@ -1,0 +1,133 @@
+{
+ "id": 60003,
+ "handle": "lisbon-table-80-x-80",
+ "title": "Lisbon Table 80 x 80",
+ "type": "variable",
+ "body_html": "<p>The Lisbon 80&#215;80 Table by Durafurn? offers sleek sophistication and durable performance with its powder-coated aluminum frame, ideal for indoor or outdoor commercial settings. With a compact yet spacious design, it provides ample room for guests to dine comfortably while boasting easy assembly and a 1-year warranty for peace of mind.</p>\n<h3>Features</h3>\n<p>Brand: Durafurn?<br data-mce-fragment=\"1\">Black powder coated aluminium frame<br data-mce-fragment=\"1\">Lightweight<br data-mce-fragment=\"1\">Sleek, sophisticated polished finish<br data-mce-fragment=\"1\">3 year warranty<br data-mce-fragment=\"1\">Suitable for indoor &amp; outdoor commercial application<br data-mce-fragment=\"1\">Available in other colours<br data-mce-fragment=\"1\">Dimensions: 750mm H x 800mm W x 800mm D<br data-mce-fragment=\"1\">Supplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-31695",
+ "price_min": 449.0,
+ "price_max": 449.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Blue",
+    "Olive Green",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75576,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31695",
+   "image": "/assets/images/products/2025/02/lisbon_8080_black.webp",
+   "available": true
+  },
+  {
+   "id": 75577,
+   "title": "Blue",
+   "options": [
+    "Blue"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31695",
+   "image": "/assets/images/products/2025/02/lisbon_8080_blue.webp",
+   "available": true
+  },
+  {
+   "id": 75579,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31695",
+   "image": "/assets/images/products/2025/02/lisbon_8080_white.webp",
+   "available": true
+  },
+  {
+   "id": 75578,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 449.0,
+   "compare_at_price": null,
+   "sku": "ROF00-31695",
+   "image": "/assets/images/products/2025/02/lisbon_8080_olive_green.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/lisbon_8080_black.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon_8080_black-300x300.webp-300.webp",
+   "alt": "lisbon table 80 x 80"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon_8080_blue.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon_8080_blue-300.webp",
+   "alt": "lisbon table 80 x 80"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon_8080_white.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon_8080_white-300x300.webp-300.webp",
+   "alt": "lisbon table 80 x 80"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-table-80-black-1.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-table-80-black-1-300.webp",
+   "alt": "lisbon table 80 x 80"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon_8080_olive_green.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon_8080_olive_green-300x300.webp-300.webp",
+   "alt": "lisbon table 80 x 80"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lisbon-table-80-black-2.webp",
+   "thumb": "/assets/images/products/2025/02/lisbon-table-80-black-2-300.webp",
+   "alt": "lisbon table 80 x 80"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lisbon Table 80 x 80 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

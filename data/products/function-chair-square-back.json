@@ -1,0 +1,104 @@
+{
+ "id": 78287,
+ "handle": "function-chair-square-back",
+ "title": "Function Chair Square Back",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Function Chair square back is a premium commercial-grade seating solution designed for high-volume hospitality and event environments. Built with a heavy-duty steel frame and stackable up to 12 high.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nHeavy duty 25mm square steel tube frame<br>\nSeat &amp; Back: Cushion made with high resiliency foam<br>\nSWL: 150kg<br>\nFor indoor commercial application<br>\nStackable to 12 high<br>\nDimensions: 930H x 440W x 530D x 460 Seat Height<br>\nUnit Weight: 7kg<br>\nReplaceable feet<br>\nSupplied assembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 120.0,
+ "price_max": 120.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Fabric Colour",
+   "values": [
+    "Black Fabric",
+    "Black Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78292,
+   "title": "Black Fabric",
+   "options": [
+    "Black Fabric"
+   ],
+   "price": 120.0,
+   "compare_at_price": null,
+   "sku": "FL-142-14066-130",
+   "image": "/assets/images/products/2026/01/squarebackfunctionchair-blackfabric-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 78293,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 120.0,
+   "compare_at_price": null,
+   "sku": "FL-142-14066-134",
+   "image": "/assets/images/products/2026/01/squarebackfunctionchair-blackvinyl-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/squarebackfunctionchair-blackfabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/squarebackfunctionchair-blackfabric-300.webp",
+   "alt": "square back function chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/squarebackfunctionchair-blackfabric-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/squarebackfunctionchair-blackfabric-300.webp",
+   "alt": "square back function chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/squarebackfunctionchair-blackvinyl-800x800.webp.webp",
+   "thumb": "/assets/images/products/2026/01/squarebackfunctionchair-blackvinyl-300x300.webp-300.webp",
+   "alt": "square back function chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Function Chair Square Back | Hospitality Furniture Melbourne",
+  "description": "Durafurn Square Back Function Chair is a premium commercial-grade seating solution designed for hospitality & event environments. Heavy-duty steel frame stack"
+ }
+}

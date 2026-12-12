@@ -1,0 +1,19 @@
+{
+ "handle": "whiteboards",
+ "title": "Whiteboards",
+ "url": "/product-category/other/whiteboards/",
+ "kind": "category",
+ "body_html": "",
+ "count": 3,
+ "image": "/assets/images/products/2026/01/whiteboards-magnetic-150x150-1.webp",
+ "parent": {
+  "handle": "other",
+  "title": "Other",
+  "url": "/product-category/other/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Whiteboards - Richmond Office Furniture",
+  "description": "Shop Whiteboards at Richmond Office Furniture. Browse a wide range of Whiteboards for all your office needs. Quality, style, and great prices."
+ }
+}

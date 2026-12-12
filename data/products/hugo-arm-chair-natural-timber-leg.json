@@ -1,0 +1,178 @@
+{
+ "id": 59259,
+ "handle": "hugo-arm-chair-natural-timber-leg",
+ "title": "Hugo Arm Chair Natural Timber Leg",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\">Frame: <span data-mce-fragment=\"1\">Solid ash timber</span><br data-mce-fragment=\"1\">Colours: Natural <span data-mce-fragment=\"1\">stain</span><br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\">Width: 650 mm<br data-mce-fragment=\"1\">Height: 900 mm<br data-mce-fragment=\"1\">Depth: 660 mm<br data-mce-fragment=\"1\">Seat Height: 490 mm<br data-mce-fragment=\"1\">Arm Height: 690 mm<br data-mce-fragment=\"1\">Weight: 12 kg</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\">Warwick fabrics pelle range<br data-mce-fragment=\"1\">100% polyester<br data-mce-fragment=\"1\">Martindale rub test : (ISO 12947-2) 100,000 cycles<br data-mce-fragment=\"1\">Fiaa care label #3<br data-mce-fragment=\"1\">Fire tested<br data-mce-fragment=\"1\">Fully welded metal shell frame with moulded foam seat<br data-mce-fragment=\"1\">Taper legs top D50mm bottom D38mm<br data-mce-fragment=\"1\">Corner block reinforced legs</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-30337",
+ "price_min": 484.0,
+ "price_max": 500.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black Vinyl",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74660,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 484.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30337",
+   "image": "/assets/images/products/2025/02/kachutinavbk_tn.webp",
+   "available": true
+  },
+  {
+   "id": 74661,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 500.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30337",
+   "image": "/assets/images/products/2025/02/kachutinapny_tn.webp",
+   "available": true
+  },
+  {
+   "id": 74662,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 500.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30337",
+   "image": "/assets/images/products/2025/02/kachutinapsa_tn-1.webp",
+   "available": true
+  },
+  {
+   "id": 74663,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 500.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30337",
+   "image": "/assets/images/products/2025/02/kachutinapta_tn.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/kachutinapny01.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapny01-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapny_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapny_tn-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapny02.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapny02-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapsa_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapsa_tn-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapsa_tn-1.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapsa_tn-1-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapsa01.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapsa01-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapsa02.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapsa02-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapsa03.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapsa03-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapta_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapta_tn-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapta01.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapta01-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapta02.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapta02-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinapta03.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinapta03-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinavbk_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinavbk_tn-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinavbk01.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinavbk01-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kachutinavbk02.webp",
+   "thumb": "/assets/images/products/2025/02/kachutinavbk02-300x300.png-300.webp",
+   "alt": "hugo arm chair natural timber leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Hugo Arm Chair Natural Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

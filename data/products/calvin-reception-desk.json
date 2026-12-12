@@ -1,0 +1,175 @@
+{
+ "id": 38983,
+ "handle": "calvin-reception-desk",
+ "title": "Calvin Reception Desk",
+ "type": "variable",
+ "body_html": "<p>Stylish contemporary design with quality materials and fittings. Counter body in metallic grey with feature matt white panel and aluminium trim. Matt teak or white desk top, jade white stone hob and stainless steel kick plate. Available in Left or Right hand side.</p>\n<h4>Benefits:</h4>\n<ul>\n<li>Jade White Stone Hob Top</li>\n<li>Polished chrome metal rods to support Hob</li>\n<li>Metal graphite painted finish</li>\n<li>Tile lines add a unique corporate look</li>\n<li>Counter Body &#8211; Metallic grey tile look with jade white feature panel 2 Pack finish with aluminium trim lines and stainless steel kick plate</li>\n<li>Desk Top &#8211; Matt teak or white melamine desktop with left and right desktop cable entry and capping</li>\n<li>Modern Corporate Design</li>\n</ul>\n<p>Sizes:</p>\n<p>2100W x 950D x 1150mmH</p>\n<p>2500W x 950D x 1150mmH</p>\n<p>3200W x 950D x 1150mmH</p>",
+ "short_description": "",
+ "vendor": "General Office Products",
+ "vendor_handle": "gop",
+ "tags": [],
+ "collections": [
+  "desks",
+  "modular-reception-desks",
+  "straight-reception-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "modular-reception-desks",
+   "title": "Modular Reception Desks",
+   "url": "/product-category/desks/modular-reception-desks/"
+  },
+  {
+   "handle": "straight-reception-desks",
+   "title": "Straight Reception Desks",
+   "url": "/product-category/desks/straight-reception-desks/"
+  }
+ ],
+ "sku": "ROF00-44275",
+ "price_min": 3100.0,
+ "price_max": 5077.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "2100mm Wide",
+    "2500mm Wide",
+    "3200mm Wide"
+   ]
+  },
+  {
+   "name": "Style",
+   "values": [
+    "Left Hand",
+    "Right Hand"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39021,
+   "title": "2100mm Wide / Left Hand",
+   "options": [
+    "2100mm Wide",
+    "Left Hand"
+   ],
+   "price": 3100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44276",
+   "image": "/assets/images/products/2025/02/Calvin_LHS.webp",
+   "available": true
+  },
+  {
+   "id": 39022,
+   "title": "2100mm Wide / Right Hand",
+   "options": [
+    "2100mm Wide",
+    "Right Hand"
+   ],
+   "price": 3100.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44278",
+   "image": "/assets/images/products/2025/02/GOP-CALVIN-RHS-Teak.webp",
+   "available": true
+  },
+  {
+   "id": 39023,
+   "title": "2500mm Wide / Left Hand",
+   "options": [
+    "2500mm Wide",
+    "Left Hand"
+   ],
+   "price": 3365.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44280",
+   "image": "/assets/images/products/2025/02/Calvin_LHS.webp",
+   "available": true
+  },
+  {
+   "id": 39024,
+   "title": "2500mm Wide / Right Hand",
+   "options": [
+    "2500mm Wide",
+    "Right Hand"
+   ],
+   "price": 3365.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44282",
+   "image": "/assets/images/products/2025/02/GOP-CALVIN-RHS-Teak.webp",
+   "available": true
+  },
+  {
+   "id": 39025,
+   "title": "3200mm Wide / Left Hand",
+   "options": [
+    "3200mm Wide",
+    "Left Hand"
+   ],
+   "price": 5077.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44284",
+   "image": "/assets/images/products/2025/02/Calvin_LHS.webp",
+   "available": true
+  },
+  {
+   "id": 39026,
+   "title": "3200mm Wide / Right Hand",
+   "options": [
+    "3200mm Wide",
+    "Right Hand"
+   ],
+   "price": 5077.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44286",
+   "image": "/assets/images/products/2025/02/GOP-CALVIN-RHS-Teak.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CALVIN-RHS.webp",
+   "thumb": "/assets/images/products/2025/02/CALVIN-RHS-300.webp",
+   "alt": "CALVIN-RHS.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/CALVIN-RHS_9b2201da-77f9-4785-9a29-c097e48076cd.webp",
+   "thumb": "/assets/images/products/2025/02/CALVIN-RHS_9b2201da-77f9-4785-9a29-c097e48076cd-300.webp",
+   "alt": "CALVIN-RHS_9b2201da-77f9-4785-9a29-c097e48076cd.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Calvin_LHS.webp",
+   "thumb": "/assets/images/products/2025/02/Calvin_LHS-300.webp",
+   "alt": "Calvin_LHS.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Calvin_front.webp",
+   "thumb": "/assets/images/products/2025/02/Calvin_front-300.webp",
+   "alt": "Calvin_front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Calvin_top.webp",
+   "thumb": "/assets/images/products/2025/02/Calvin_top-300.webp",
+   "alt": "Calvin_top.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GOP-CALVIN-RHS-Teak.webp",
+   "thumb": "/assets/images/products/2025/02/GOP-CALVIN-RHS-Teak-300.webp",
+   "alt": "GOP-CALVIN-RHS-Teak.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Calvin Reception Desk | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

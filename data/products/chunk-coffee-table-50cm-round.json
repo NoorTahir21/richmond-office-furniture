@@ -1,0 +1,142 @@
+{
+ "id": 37129,
+ "handle": "chunk-coffee-table-50cm-round",
+ "title": "Chunk Coffee Table 50cm Round",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Rubberwood</p>\n<p>Colours: Light oak, Walnut stain, Natural</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 500 mm</p>\n<p>Height: 460 mm</p>\n<p>Depth: 500 mm</p>\n<p>Weight: 11 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Light Oak THU-11</p>\n<p>Hand made &amp; crafted</p>\n<p>65 x 37mm solid legs</p>\n<p>Deep stain polyurethane process</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "hospitality-furniture",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-42551",
+ "price_min": 275.0,
+ "price_max": 275.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Light Oak",
+    "Natural",
+    "Walnut"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37152,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42556",
+   "image": "/assets/images/products/2025/02/TCCHU50NA01.webp",
+   "available": true
+  },
+  {
+   "id": 37150,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42552",
+   "image": "/assets/images/products/2025/02/TCCHU50LO02-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 37151,
+   "title": "Walnut",
+   "options": [
+    "Walnut"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42554",
+   "image": "/assets/images/products/2025/02/TCCHU50WA01.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50LO02-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50LO02-scaled-300.webp",
+   "alt": "TCCHU50LO02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50WA01.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50WA01-300.webp",
+   "alt": "TCCHU50WA01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50LO01.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50LO01-300.webp",
+   "alt": "TCCHU50LO01.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50WA02.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50WA02-300.webp",
+   "alt": "TCCHU50WA02.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50NA_TN.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50NA_TN-300x300.png-300.webp",
+   "alt": "TCCHU50NA_TN.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50NA01.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50NA01-300x300.png-300.webp",
+   "alt": "TCCHU50NA01.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50NA02.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50NA02-300x300.png-300.webp",
+   "alt": "TCCHU50NA02.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TCCHU50NA03.webp",
+   "thumb": "/assets/images/products/2025/02/TCCHU50NA03-300x300.png-300.webp",
+   "alt": "TCCHU50NA03.png"
+  }
+ ],
+ "dimensions": "500 × 460 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chunk Coffee Table 50cm Round | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

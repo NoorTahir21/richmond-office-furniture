@@ -1,0 +1,71 @@
+{
+ "id": 78676,
+ "handle": "cad-saddle-seat-stool",
+ "title": "Cad Saddle Seat Stool",
+ "type": "simple",
+ "body_html": "<p>The CAD is a functional Saddle seat stool, comes with adjustable height and seat angle &amp; is a great option for labs and many other applications, upholstered in easy to clean black vinyl.</p>\n<p>Adjustable seat height<br>\nAdjustable seat angle<br>\nOptional drafting kit<br>\nOptional glides or brake castors<br>\nSaddle seat<br>\nNylon castors<br>\n640mm black nylon base<br>\nAvailable in black PU only<br>\nMinor assembly required<br>\nSuitable for indoor use only<br>\n5 year warranty<br>\nWeight limit is 120kg</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "lab-chairs-stools",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "lab-chairs-stools",
+   "title": "Lab Chairs & Stools",
+   "url": "/product-category/chairs/lab-chairs-stools/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "CAD",
+ "price_min": 223.0,
+ "price_max": 223.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/cad-saddle-seat-stool-223.00-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/cad-saddle-seat-stool-223.00-300x300.png-300.webp",
+   "alt": "cad saddle seat stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/drafting-chairs-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/drafting-chairs-1-300x300.png-300.webp",
+   "alt": "cad saddle seat stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/drafting-chairs-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/drafting-chairs-300x300.png-300.webp",
+   "alt": "cad saddle seat stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cad Saddle Seat Stool | Melbourne - Richmond Office Furniture",
+  "description": "The CAD is a functional Saddle seat stool, comes with adjustable height & seat angle & is a great option for labs and many other applications."
+ }
+}

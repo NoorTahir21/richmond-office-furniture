@@ -1,0 +1,436 @@
+{
+ "id": 68782,
+ "handle": "phoenix-stool-paded-seat",
+ "title": "Phoenix Stool Padded Seat",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">The Phoenix stool padded seat are modern in design and packed with comfort. They are made from American Oak in solid wood and veneer (excludes Black frames). This product features clear staining that protects and accentuates the natural grain of the American Oak. Both the chair and stool are recommended for indoor use and are not stackable.</span></p>\n<p><strong>Product Details</strong></p>\n<p>Frame: American oak</p>\n<p>Colours: Natural, Light oak, Light Walnut, Black</p>\n<p>Seat Pad: Black Vinyl, Tan Vinyl, Navy Fabric</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 520 mm</p>\n<p>Height: 1130 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 770 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 8.5 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Commercial grade vinyl rub tested 100,000</p>\n<p>Alum. footrail protector</p>\n<p>Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-42149",
+ "price_min": 410.0,
+ "price_max": 419.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  },
+  {
+   "name": "Seat Pad Colour",
+   "values": [
+    "Black Vinyl",
+    "Bordeaux Fabric",
+    "Navy Fabric",
+    "Sage Fabric",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 77494,
+   "title": "Black / Black Vinyl",
+   "options": [
+    "Black",
+    "Black Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-black-frame-black-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77495,
+   "title": "Black / Bordeaux Fabric",
+   "options": [
+    "Black",
+    "Bordeaux Fabric"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-black-frame-bordeaux-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77496,
+   "title": "Black / Navy Fabric",
+   "options": [
+    "Black",
+    "Navy Fabric"
+   ],
+   "price": 413.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-black-frame-navy-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77497,
+   "title": "Black / Sage Fabric",
+   "options": [
+    "Black",
+    "Sage Fabric"
+   ],
+   "price": 418.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-black-frame-sage-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77498,
+   "title": "Black / Tan Vinyl",
+   "options": [
+    "Black",
+    "Tan Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-black-frame-tan-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77499,
+   "title": "Light Oak / Black Vinyl",
+   "options": [
+    "Light Oak",
+    "Black Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-oak-frame-black-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77500,
+   "title": "Light Oak / Bordeaux Fabric",
+   "options": [
+    "Light Oak",
+    "Bordeaux Fabric"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-oak-frame-bordeaux-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77501,
+   "title": "Light Oak / Navy Fabric",
+   "options": [
+    "Light Oak",
+    "Navy Fabric"
+   ],
+   "price": 413.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-oak-frame-navy-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77502,
+   "title": "Light Oak / Sage Fabric",
+   "options": [
+    "Light Oak",
+    "Sage Fabric"
+   ],
+   "price": 418.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-oak-frame-sage-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77503,
+   "title": "Light Oak / Tan Vinyl",
+   "options": [
+    "Light Oak",
+    "Tan Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-oak-frame-tan-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77504,
+   "title": "Light Walnut / Black Vinyl",
+   "options": [
+    "Light Walnut",
+    "Black Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-walnut-frame-black-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77505,
+   "title": "Light Walnut / Bordeaux Fabric",
+   "options": [
+    "Light Walnut",
+    "Bordeaux Fabric"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-walnut-frame-boreaux-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77506,
+   "title": "Light Walnut / Navy Fabric",
+   "options": [
+    "Light Walnut",
+    "Navy Fabric"
+   ],
+   "price": 413.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-walnut-frame-navy-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77507,
+   "title": "Light Walnut / Sage Fabric",
+   "options": [
+    "Light Walnut",
+    "Sage Fabric"
+   ],
+   "price": 418.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-walnut-frame-sage-fabric-seat.png.webp",
+   "available": true
+  },
+  {
+   "id": 77508,
+   "title": "Light Walnut / Tan Vinyl",
+   "options": [
+    "Light Walnut",
+    "Tan Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-light-walnut-frame-tan-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77509,
+   "title": "Natural / Black Vinyl",
+   "options": [
+    "Natural",
+    "Black Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-natural-frame-black-vinyl-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77510,
+   "title": "Natural / Bordeaux Fabric",
+   "options": [
+    "Natural",
+    "Bordeaux Fabric"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-natural-frame-bordeaux-fabric-seat.png.webp",
+   "available": true
+  },
+  {
+   "id": 77511,
+   "title": "Natural / Navy Fabric",
+   "options": [
+    "Natural",
+    "Navy Fabric"
+   ],
+   "price": 413.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-natural-frame-navy-fabric-seat.webp",
+   "available": true
+  },
+  {
+   "id": 77512,
+   "title": "Natural / Sage Fabric",
+   "options": [
+    "Natural",
+    "Sage Fabric"
+   ],
+   "price": 418.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-natural-frame-sage-fabric-seat.png.webp",
+   "available": true
+  },
+  {
+   "id": 77513,
+   "title": "Natural / Tan Vinyl",
+   "options": [
+    "Natural",
+    "Tan Vinyl"
+   ],
+   "price": 410.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42149",
+   "image": "/assets/images/products/2025/02/phoenix-stool-padded-seat-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-2-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-3-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-4-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-5-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-6-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-7-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-8-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-9-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-10-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-11-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-12-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-13-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-14-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-15-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-16-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-17-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-18-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-18-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-19-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-19-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-20-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-20-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/phoenix-stool-padded-seat-21-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/phoenix-stool-padded-seat-21-300x300.png-300.webp",
+   "alt": "phoenix stool padded seat"
+  }
+ ],
+ "dimensions": "520 × 1130 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Phoenix Stool Padded Seat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

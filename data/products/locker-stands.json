@@ -1,0 +1,120 @@
+{
+ "id": 68738,
+ "handle": "locker-stands",
+ "title": "Locker Stands",
+ "type": "variable",
+ "body_html": "<p>The Locker Stand is a sturdy and practical base designed to support a bank of two or three lockers. Constructed with a powder-coated steel frame and adjustable levelling feet, this stand offers a secure and level foundation. It includes a bolt-down provision for added stability.</p>\n<p><strong>Product Features</strong></p>\n<p>Locker Stand Only<br>\nBlack P/C Frame<br>\nAdjustable Leveling Feet With Bolt Down Provision<br>\n3 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/locker-stand/?print-products=pdf\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_std61_30_tb.pdf\">Assembly Instructions</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lockers",
+  "metal-lockers",
+  "other",
+  "school-lockers",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "lockers",
+   "title": "Lockers",
+   "url": "/product-category/storage/lockers/"
+  },
+  {
+   "handle": "metal-lockers",
+   "title": "Metal Lockers",
+   "url": "/product-category/other/metal-lockers/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "school-lockers",
+   "title": "School Lockers",
+   "url": "/product-category/other/school-lockers/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-42101",
+ "price_min": 223.0,
+ "price_max": 290.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "To Suit Bank Of 2 Lockers - 610mmW Overall",
+    "To Suit Bank Of 3 Lockers - 915mmW Overall"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 68746,
+   "title": "To Suit Bank Of 2 Lockers - 610mmW Overall",
+   "options": [
+    "To Suit Bank Of 2 Lockers - 610mmW Overall"
+   ],
+   "price": 223.0,
+   "compare_at_price": null,
+   "sku": "GLST610-305 BL",
+   "image": "/assets/images/products/2025/02/glst610-305-bl-2.webp",
+   "available": true
+  },
+  {
+   "id": 68747,
+   "title": "To Suit Bank Of 3 Lockers - 915mmW Overall",
+   "options": [
+    "To Suit Bank Of 3 Lockers - 915mmW Overall"
+   ],
+   "price": 290.0,
+   "compare_at_price": null,
+   "sku": "GLST915-305 BL",
+   "image": "/assets/images/products/2025/02/locker-stand-for-3-lockers.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/locker-stand-for-3-lockers.webp",
+   "thumb": "/assets/images/products/2025/02/locker-stand-for-3-lockers-300.webp",
+   "alt": "locker stands"
+  },
+  {
+   "src": "/assets/images/products/2025/02/glst915-305-bl.webp",
+   "thumb": "/assets/images/products/2025/02/glst915-305-bl-300.webp",
+   "alt": "locker stands"
+  },
+  {
+   "src": "/assets/images/products/2025/02/glst915-305-bl-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/02/glst915-305-bl-2-scaled-300.webp",
+   "alt": "locker stands"
+  },
+  {
+   "src": "/assets/images/products/2025/02/glst610-305-bl.webp",
+   "thumb": "/assets/images/products/2025/02/glst610-305-bl-300.webp",
+   "alt": "locker stands"
+  },
+  {
+   "src": "/assets/images/products/2025/02/glst610-305-bl-2.webp",
+   "thumb": "/assets/images/products/2025/02/glst610-305-bl-2-300.webp",
+   "alt": "locker stands"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Locker Stands | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

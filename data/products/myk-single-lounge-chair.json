@@ -1,0 +1,129 @@
+{
+ "id": 32390,
+ "handle": "myk-single-lounge-chair",
+ "title": "Myk Single Lounge Chair",
+ "type": "variable",
+ "body_html": "<p>The Rapidline Myk Lounge Chair exudes comfort and simplicity. Its elegant design, black leather feature strap and premium fabric make it a must have piece for any relaxation setting.</p>\n<p>Backed by a 5 year warranty.</p>\n<p><strong>Product Features</strong></p>\n<p>Myk Single Lounge Chair<br>\n650mm W x 710mm D x 800mm H<br>\nBlack Leather Feature Strap Sewn Into Of Lounge Chair<br>\nUpholstered In Soft Commercial Grade Fabric<br>\nComposition: 100% Polyester<br>\nColour Fastness To Wash(Discoloration): =4.0<br>\nColour Fastness To Wash(Staining): =3-4<br>\nColour Fastness To Light: =4.0<br>\nColour Fastness To Rubbing: Dry=4.0 Wet=3-4<br>\nPilling: 4.0@(5000rubs)<br>\nMartindale Test: &gt;40,000 Rubs<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/myk-single-lounge-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "breakout-seating-sofas-lounges",
+  "chairs",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-1213",
+ "price_min": 450.0,
+ "price_max": 450.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Light Grey Fabric",
+    "Olive Fabric",
+    "Rust Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78937,
+   "title": "Rust Fabric",
+   "options": [
+    "Rust Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "MYK RUST",
+   "image": "/assets/images/products/2025/02/myk_rust.webp",
+   "available": true
+  },
+  {
+   "id": 32404,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "MYK OLIVE",
+   "image": "/assets/images/products/2024/12/prod_images_myk_olive-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32405,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 450.0,
+   "compare_at_price": null,
+   "sku": "MYK LG",
+   "image": "/assets/images/products/2024/12/prod_images_myk_lg-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_myk_olive-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_myk_olive-scaled-1-300.webp",
+   "alt": "prod_images_myk_olive-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_myk_lg-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_myk_lg-scaled-1-300.webp",
+   "alt": "prod_images_myk_lg-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/myk_rust.webp",
+   "thumb": "/assets/images/products/2025/02/myk_rust-300.webp",
+   "alt": "myk single lounge chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Myk Single Lounge Chair - Reception Lounges Melbourne",
+  "description": "The Myk Single Lounge Chair exudes comfort & simplicity. Its elegant design, black leather feature hand strap & premium fabric."
+ }
+}

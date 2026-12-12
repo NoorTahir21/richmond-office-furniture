@@ -1,0 +1,19 @@
+{
+ "handle": "standing-desks",
+ "title": "Standing Desks",
+ "url": "/product-category/desks/standing-desks/",
+ "kind": "category",
+ "body_html": "",
+ "count": 11,
+ "image": "/assets/images/products/2026/01/standing-desks-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Standing Desks - Richmond Office Furniture",
+  "description": "Shop Standing Desks at Richmond Office Furniture. Browse a wide range of Standing Desks for all your office needs. Quality, style, and great prices."
+ }
+}

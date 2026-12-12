@@ -1,0 +1,87 @@
+{
+ "id": 37323,
+ "handle": "aries-bar-stool",
+ "title": "Aries Bar Stool",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>With a sturdy black powder coated frame and polypropylene seat this stool is ideal for breakout and kitchen areas.</p>\n<p>Ideal for use with the Rapidline high bar table and backed by a 3 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/product/aries-bar-stool/?print-products=pdf\" title=\"Aries Bar Stool\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  }
+ ],
+ "sku": "ROF00-42727",
+ "price_min": 92.0,
+ "price_max": 92.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Grey"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37331,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 92.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42728",
+   "image": "/assets/images/products/2025/02/aries-bar-stool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37332,
+   "title": "Grey",
+   "options": [
+    "Grey"
+   ],
+   "price": 92.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42730",
+   "image": "/assets/images/products/2025/02/Metal-leg-Stool-GR-811x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/aries-bar-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/aries-bar-stool-300x300.png-300.webp",
+   "alt": "aries bar stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/aries-bar-stool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/aries-bar-stool-2-300x300.png-300.webp",
+   "alt": "aries bar stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Aries Bar Stool – Bar Stools Melbourne",
+  "description": "Aries Bar Stool $92 – sturdy frame with comfortable seat for bar areas. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

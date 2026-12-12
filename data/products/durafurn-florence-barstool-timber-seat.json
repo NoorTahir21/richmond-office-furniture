@@ -1,0 +1,98 @@
+{
+ "id": 66952,
+ "handle": "durafurn-florence-barstool-timber-seat",
+ "title": "Durafurn Florence Barstool Timber Seat",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Florence Barstool Timber Seat is manufactured using a solid European beech wood frame sourced in Germany. It is a stool designed to withstand commercial use.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat: Stain finish solid European beech</li>\n<li>Frame: Quality stain finish solid European beech</li>\n<li>Dimensions: 440W x 440D x 1100H x 750 Seat Height</li>\n<li>Unit Weight: 10kg</li>\n<li>SWL: 120kg</li>\n<li>Chair frame comes assembled &#8211; seat is to be installed with screws supplied<br>\n(Chair can be supplied assembled at extra cost)</li>\n<li>Stocked In: Chocolate, Natural</li>\n<li>Matching Products: Florence Chair &#8211; Timber Seat</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-40357",
+ "price_min": 327.0,
+ "price_max": 327.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Chocolate",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66982,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 327.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40358",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Chocolate-Timber-Seat-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 66983,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 327.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40360",
+   "image": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Natural-Timber-Seat-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Chocolate-Timber-Seat-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Chocolate-Timber-Seat-510x510-1-300.webp",
+   "alt": "KIT-A-B-Florence-Barstool-Chocolate-Timber-Seat-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Natural-Timber-Seat-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/KIT-A-B-Florence-Barstool-Natural-Timber-Seat-510x510-1-300.webp",
+   "alt": "KIT-A-B-Florence-Barstool-Natural-Timber-Seat-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Florence-Barstool-Timber-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/Florence-Barstool-Timber-510x510-1-300.webp",
+   "alt": "Florence-Barstool-Timber-510×510-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Florence Barstool Timber Seat",
+  "description": "The Durafurn Florence Barstool Timber Seat is manufactured using a solid European beech wood frame sourced in Germany. It is a stool designed to withstand commercial use."
+ }
+}

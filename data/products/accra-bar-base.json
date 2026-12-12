@@ -1,0 +1,71 @@
+{
+ "id": 38403,
+ "handle": "accra-bar-base",
+ "title": "Accra Bar Base",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Cast Iron</p>\n<p>Colours: Black textured</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 470 mm</p>\n<p>Height: 1050 mm</p>\n<p>Depth: 470 mm</p>\n<p>Weight: 13.2 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Cast iron spider 460 x 460 x 7mm</p>\n<p>Column D76mm</p>\n<p>Adjustable foot glides</p>\n<p>Suggested top dimensions &#8211; up to D700mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-43763",
+ "price_min": 114.0,
+ "price_max": 114.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/1_dda3f7ac-4c88-405e-be8f-c4e99c6ed19d.webp",
+   "thumb": "/assets/images/products/2025/02/1_dda3f7ac-4c88-405e-be8f-c4e99c6ed19d-300.webp",
+   "alt": "1_dda3f7ac-4c88-405e-be8f-c4e99c6ed19d.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/2_dbd0ec27-9551-43a8-96a6-b643d6de8b5c.webp",
+   "thumb": "/assets/images/products/2025/02/2_dbd0ec27-9551-43a8-96a6-b643d6de8b5c-300.webp",
+   "alt": "2_dbd0ec27-9551-43a8-96a6-b643d6de8b5c.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_fc3b923d-d62b-4574-9de2-8dc7f3141c8e.webp",
+   "thumb": "/assets/images/products/2025/02/3_fc3b923d-d62b-4574-9de2-8dc7f3141c8e-300.webp",
+   "alt": "3_fc3b923d-d62b-4574-9de2-8dc7f3141c8e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_c1f4b4c0-154c-4561-99b8-75952d3e2100.webp",
+   "thumb": "/assets/images/products/2025/02/4_c1f4b4c0-154c-4561-99b8-75952d3e2100-300.webp",
+   "alt": "4_c1f4b4c0-154c-4561-99b8-75952d3e2100.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Accra Bar Base | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

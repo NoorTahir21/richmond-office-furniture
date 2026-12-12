@@ -1,0 +1,87 @@
+{
+ "id": 58947,
+ "handle": "doga-coffee-table",
+ "title": "Doga Coffee Table",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Fiberglass polypropylene<br data-mce-fragment=\"1\">Colours: Anthracite<br data-mce-fragment=\"1\">Origin: Italy<br data-mce-fragment=\"1\">Warranty: 24 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 500 mm<br>\nHeight: 395 mm<br>\nDepth: 500 mm<br>\nWeight: 2.4 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Manufactured by Nardi Italy<br>\nReinforced with fibreglass<br>\nNon slip rubber feet<br>\nStackable<br>\nUV stabilised<br>\nOther colours available via indent<br>\nCatas tested</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-29777",
+ "price_min": 115.0,
+ "price_max": 115.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73955,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29777",
+   "image": "/assets/images/products/2025/02/ctdoan.webp",
+   "available": true
+  },
+  {
+   "id": 73956,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-29777",
+   "image": "/assets/images/products/2025/02/ctdowh-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/ctdoan.webp",
+   "thumb": "/assets/images/products/2025/02/ctdoan-300.webp",
+   "alt": "doga coffee table"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ctdowh-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/ctdowh-300.webp",
+   "alt": "doga coffee table"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Doga Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": 53692,
+ "handle": "rover-executive-chair",
+ "title": "Rover Executive Chair",
+ "type": "variable",
+ "body_html": "<h3><strong>Rover Features</strong></h3>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable back height (ratchet)</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable weight tension</li>\n<li>Adjustable arms</li>\n<li>Available in high and low back</li>\n<li>Moulded seat and back foam</li>\n<li>4 lever ergonomic mechanism</li>\n<li>700mm black nylon base</li>\n<li>Available in black leather only</li>\n<li>Minor assembly required</li>\n<li>Suitable for indoor use only</li>\n<li>10 year warranty and Weight limit is 140kg</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "heavy-duty-chairs",
+  "leather-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "heavy-duty-chairs",
+   "title": "Heavy Duty Chairs",
+   "url": "/product-category/chairs/heavy-duty-chairs/"
+  },
+  {
+   "handle": "leather-chairs",
+   "title": "Leather Chairs",
+   "url": "/product-category/chairs/leather-chairs/"
+  }
+ ],
+ "sku": "ROF00-22001",
+ "price_min": 520.0,
+ "price_max": 555.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 53697,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 520.0,
+   "compare_at_price": 562.0,
+   "sku": "ROF00-22002",
+   "image": "/assets/images/products/2025/02/rover-executive-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 53698,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 555.0,
+   "compare_at_price": 587.0,
+   "sku": "ROF00-22004",
+   "image": "/assets/images/products/2025/02/rover-executive-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/rover-executive-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rover-executive-chair-300x300.png-300.webp",
+   "alt": "rover executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rover-executive-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/rover-executive-chair-2-300x300.png-300.webp",
+   "alt": "rover executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rover Executive Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

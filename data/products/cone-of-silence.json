@@ -1,0 +1,75 @@
+{
+ "id": 42338,
+ "handle": "cone-of-silence",
+ "title": "Cone Of Silence",
+ "type": "variable",
+ "body_html": "<p>Sonik Acoustic Wall Hanging Booth Sizes may vary on application</p>\n<p><strong>Specification</strong></p>\n<p>24mm Thick Accoustic Panels</p>\n<p><strong>What can be customized</strong></p>\n<p>Size</p>\n<p>Colour</p>\n<p><strong>Lead Time</strong></p>\n<p>Made to Order: 5-6 weeks*</p>\n<p>(Subject to Change)</p>\n<p>ROF may be able to accommodate shorter lead times for particular made items please contact us for more current lead times</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "",
+ "vendor_handle": "",
+ "tags": [],
+ "collections": [
+  "acoustic-pods",
+  "acoustics",
+  "other"
+ ],
+ "categories": [
+  {
+   "handle": "acoustic-pods",
+   "title": "Acoustic Pods",
+   "url": "/product-category/other/acoustic-pods/"
+  },
+  {
+   "handle": "acoustics",
+   "title": "Acoustics",
+   "url": "/product-category/other/acoustics/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  }
+ ],
+ "sku": "ROF00-25993",
+ "price_min": 1073.0,
+ "price_max": 1073.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "800W x 800H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 42352,
+   "title": "800W x 800H",
+   "options": [
+    "800W x 800H"
+   ],
+   "price": 1073.0,
+   "compare_at_price": null,
+   "sku": "ROF00-25994",
+   "image": "/assets/images/products/2025/02/Cone-of-Silence.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Cone-of-Silence.webp",
+   "thumb": "/assets/images/products/2025/02/Cone-of-Silence-300.webp",
+   "alt": "Cone-of-Silence.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cone Of Silence | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

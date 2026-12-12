@@ -1,0 +1,150 @@
+{
+ "id": 62041,
+ "handle": "primavera-chair",
+ "title": "Primavera Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Aluminium<br data-mce-fragment=\"1\">Colours: White<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Width: 540 mm<br data-mce-fragment=\"1\">Height: 834 mm<br data-mce-fragment=\"1\">Depth: 536 mm<br data-mce-fragment=\"1\">Seat Height: 456 mm<br data-mce-fragment=\"1\">Weight: 3.7 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Highly durable powder coat<br>\nMatt finish<br>\nReinforced welds<br>\nStackable 4 high free standing</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34439",
+ "price_min": 207.0,
+ "price_max": 207.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62081,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34440",
+   "image": "/assets/images/products/2025/02/chatgpt-image-jul-2-2025-03_56_22-pm.webp",
+   "available": true
+  },
+  {
+   "id": 62082,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 207.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34442",
+   "image": "/assets/images/products/2025/02/chatgpt-image-jul-2-2025-03_52_53-pm.webp",
+   "available": true
+  },
+  {
+   "id": 62083,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34444",
+   "image": "/assets/images/products/2025/02/Primaverachairanthracite3.webp",
+   "available": true
+  },
+  {
+   "id": 62084,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34446",
+   "image": "/assets/images/products/2025/02/Primaverachairanthracite4.webp",
+   "available": true
+  },
+  {
+   "id": 62085,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34448",
+   "image": "/assets/images/products/2025/02/Primaverachairwhite1.webp",
+   "available": true
+  },
+  {
+   "id": 62086,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34450",
+   "image": "/assets/images/products/2025/02/Primaverachairwhite2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Primaverachairanthracite4-1.webp",
+   "thumb": "/assets/images/products/2025/02/Primaverachairanthracite4-1-300.webp",
+   "alt": "Primaverachairanthracite4"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Primaverachairanthracite2-1.webp",
+   "thumb": "/assets/images/products/2025/02/Primaverachairanthracite2-1-300.webp",
+   "alt": "Primaverachairanthracite2"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Primaverachairanthracite3-1.webp",
+   "thumb": "/assets/images/products/2025/02/Primaverachairanthracite3-1-300x300.webp-300.webp",
+   "alt": "Primaverachairanthracite3"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Primaverachairanthracite4-1.webp",
+   "thumb": "/assets/images/products/2025/02/Primaverachairanthracite4-1-300.webp",
+   "alt": "Primaverachairanthracite4"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Primaverachairwhite2-1.webp",
+   "thumb": "/assets/images/products/2025/02/Primaverachairwhite2-1-300x300.webp-300.webp",
+   "alt": "Primaverachairwhite2"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Primavera Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

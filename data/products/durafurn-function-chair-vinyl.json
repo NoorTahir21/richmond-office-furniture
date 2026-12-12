@@ -1,0 +1,144 @@
+{
+ "id": 67139,
+ "handle": "durafurn-function-chair-vinyl",
+ "title": "Durafurn Function Chair Vinyl",
+ "type": "variable",
+ "body_html": "<p>The Function Chair is built for strength and comfort, this chair will enhance the interior of any commercial venue. The contemporary style will never date, and it&#8217;s functional stacking ability will always prove an asset. The super strong welded steel frame will ensure these chairs will never bend out of shape or snap, and the commercial upholstery ensures easy cleaning, an important feature for any busy venue.</p>\n<h3>Features</h3>\n<ul>\n<li>Stackable</li>\n<li>Suitable for indoor commercial use only</li>\n<li>Seat &amp; Back: Cushion made with high resiliency foam. Quality fire retardant vinyl</li>\n<li>Heavy duty 25mm square steel tube frame</li>\n<li>Dimensions: 440W x 530D x 930H x 460 Seat Height</li>\n<li>Unit Weight: 7kg</li>\n<li>SWL: 150kg</li>\n<li>Supplied assembled</li>\n<li>Chair trolley available</li>\n<li>Stocked In: Black Vinyl with Silver or Black Frame</li>\n<li>Replaceable feet</li>\n<li>Made in China</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-40511",
+ "price_min": 96.0,
+ "price_max": 96.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 67154,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 96.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40512",
+   "image": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-3-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-4-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-5-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-6-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-7-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-8-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-9-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/durafurn-function-chair-vinyl-10-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Function Chair Vinyl | Hospitality Furniture Melbourne",
+  "description": "The Durafurn Function Chair vinyl Features commercial-grade vinyl, a strong steel frame, and 150kg SWL. Stackable for busy venues."
+ }
+}

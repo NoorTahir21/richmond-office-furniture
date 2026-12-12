@@ -1,0 +1,19 @@
+{
+ "handle": "storage-organisers",
+ "title": "Storage Organisers",
+ "url": "/product-category/storage/storage-organisers/",
+ "kind": "category",
+ "body_html": "",
+ "count": 9,
+ "image": "/assets/images/products/2026/01/storage-organisers-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Storage Organisers - Richmond Office Furniture",
+  "description": "Shop Storage Organisers at Richmond Office Furniture. Browse a wide range of Storage Organisers for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": 62327,
+ "handle": "lugano-chair-black-vinyl",
+ "title": "Lugano Chair Black Vinyl",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 535 mm<br>\nHeight: 800 mm<br>\nDepth: 530 mm<br>\nSeat Height: 470 mm<br>\nWeight: 6.6 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Black vinyl colour VBK01<br>\nContemporary design<br>\nHighly durable<br>\nCommercial vinyl rub tested 100000<br>\nTube 20mm dia x 1.8mm guage</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34709",
+ "price_min": 214.0,
+ "price_max": 214.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/LuganoChairBlackVinyl.webp",
+   "thumb": "/assets/images/products/2025/02/LuganoChairBlackVinyl-300.webp",
+   "alt": "LuganoChairBlackVinyl.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LuganoChairBlackVinylBack.webp",
+   "thumb": "/assets/images/products/2025/02/LuganoChairBlackVinylBack-300.webp",
+   "alt": "LuganoChairBlackVinylBack.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LuganoChairBlackVinylside.webp",
+   "thumb": "/assets/images/products/2025/02/LuganoChairBlackVinylside-300x300.png-300.webp",
+   "alt": "LuganoChairBlackVinylside.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lugano Chair Black Vinyl | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

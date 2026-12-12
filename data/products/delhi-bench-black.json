@@ -1,0 +1,64 @@
+{
+ "id": 59143,
+ "handle": "delhi-bench-black",
+ "title": "Delhi Bench Black",
+ "type": "simple",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Timber<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 1150 mm<br>\nHeight: 450 mm<br>\nDepth: 400 mm<br>\nSeat Height: 450 mm<br>\nWeight: 12 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam<br>\nCommercial grade vinyl rub tested 100000<br>\nPlastic button feet</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ottomans"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ottomans",
+   "title": "Ottomans",
+   "url": "/product-category/chairs/ottomans/"
+  }
+ ],
+ "sku": "ROF00-30123",
+ "price_min": 292.0,
+ "price_max": 292.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/delhi-bench-black-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/delhi-bench-black-4-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/delhi-bench-black-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/delhi-bench-black-2-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/delhi-bench-black-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/delhi-bench-black-3-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  },
+  {
+   "src": "/assets/images/products/2025/02/delhi-bench-black-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/delhi-bench-black-300x300.png-300.webp",
+   "alt": "connect 2 ottoman"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Delhi Bench Black – Stylish & Durable Melbourne",
+  "description": "Delhi Bench Black $292 – high-density foam with commercial-grade vinyl. 12-month warranty, fast delivery Australia-wide, in stock."
+ }
+}

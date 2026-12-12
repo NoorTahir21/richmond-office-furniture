@@ -1,0 +1,19 @@
+{
+ "handle": "ottomans-sofas-lounges",
+ "title": "Ottomans",
+ "url": "/product-category/sofas-lounges/ottomans-sofas-lounges/",
+ "kind": "category",
+ "body_html": "",
+ "count": 5,
+ "image": "/assets/images/products/2026/01/ottomans-2-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Ottomans - Richmond Office Furniture",
+  "description": "Shop Ottomans at Richmond Office Furniture. Browse a wide range of Ottomans for all your office needs. Quality, style, and great prices."
+ }
+}

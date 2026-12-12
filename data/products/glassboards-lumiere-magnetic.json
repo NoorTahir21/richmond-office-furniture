@@ -1,0 +1,219 @@
+{
+ "id": 37270,
+ "handle": "glassboards-lumiere-magnetic",
+ "title": "Glassboards Lumiere Magnetic",
+ "type": "variable",
+ "body_html": "<h2 class=\"H2\" id=\"u3002711-2\">WHAT YOU NEED TO KNOW ABOUT LUMI?RE MAGNETIC GLASSBOARDS</h2>\n<p class=\"Paragraph--Small\" id=\"u3002711-4\">PURE White on Starphire Glass is Low-Iron Glass allowing non-tinted transmission through the glass of the white finish. Standard glass has mineral traces that result in a slight green tint.</p>\n<p class=\"Paragraph--Small\" id=\"u3002711-6\">You should choose Lumi?re Starphire Glass boards if you want a PURE Brilliant White or true colour finishes.</p>\n<h5 class=\"h5\" id=\"u3002711-9\">HERE&#8217;S WHAT YOU&#8217;LL LOVE:</h5>\n<ul class=\"list0 nls-None\" id=\"u3002711-34\">\n<li class=\"Bullet-text\" id=\"u3002711-11\">Toughened 4.5mm Magnetic Safety glass</li>\n<li class=\"Bullet-text\" id=\"u3002711-17\">Conforms to:AS/NZS 2208:1996Safety Glazing Materials In Buildings Standard</li>\n<li class=\"Bullet-text\" id=\"u3002711-19\">Polished edge and 6mm rounded corners</li>\n<li class=\"Bullet-text\" id=\"u3002711-21\">12mm holes for fixing are space 35mm from edges</li>\n<li class=\"Bullet-text\" id=\"u3002711-23\">Includes clear acrylic pen tray</li>\n<li class=\"Bullet-text\" id=\"u3002711-25\">Includes 5 super strong glassboard magnets</li>\n<li class=\"Bullet-text\" id=\"u3002711-27\">50 Year warranty on erasing surface</li>\n<li class=\"Bullet-text\" id=\"u3002711-29\">Sizes up to 1500x900mm have 4 holes with 4 fittings</li>\n<li class=\"Bullet-text\" id=\"u3002711-31\">Sizes 1500x1200mm or more have 6 holes with 6 fittings</li>\n<li class=\"Bullet-text\" id=\"u3002711-33\">Size 2400x1200mm have 8 holes with 8 fittings</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "glass-board",
+  "other"
+ ],
+ "categories": [
+  {
+   "handle": "glass-board",
+   "title": "Glass Board",
+   "url": "/product-category/other/glass-board/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  }
+ ],
+ "sku": "ROF00-42705",
+ "price_min": 228.0,
+ "price_max": 995.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200 x 1200mm",
+    "1200 x 600mm",
+    "1200 x 600mm Black",
+    "1200 x 900mm",
+    "1500 x 1200mm",
+    "1500 x 900mm",
+    "1800 x 1200mm",
+    "1800 x 1200mm Black",
+    "2100 x 1200mm",
+    "2400 x 1200mm",
+    "900 x 600mm"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37311,
+   "title": "900 x 600mm",
+   "options": [
+    "900 x 600mm"
+   ],
+   "price": 228.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42706",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37312,
+   "title": "1200 x 600mm",
+   "options": [
+    "1200 x 600mm"
+   ],
+   "price": 350.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42708",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37313,
+   "title": "1200 x 900mm",
+   "options": [
+    "1200 x 900mm"
+   ],
+   "price": 483.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42710",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37314,
+   "title": "1200 x 1200mm",
+   "options": [
+    "1200 x 1200mm"
+   ],
+   "price": 620.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42712",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37315,
+   "title": "1500 x 900mm",
+   "options": [
+    "1500 x 900mm"
+   ],
+   "price": 580.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42714",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37316,
+   "title": "1500 x 1200mm",
+   "options": [
+    "1500 x 1200mm"
+   ],
+   "price": 689.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42716",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37317,
+   "title": "1800 x 1200mm",
+   "options": [
+    "1800 x 1200mm"
+   ],
+   "price": 763.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42718",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37318,
+   "title": "2100 x 1200mm",
+   "options": [
+    "2100 x 1200mm"
+   ],
+   "price": 873.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42720",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37319,
+   "title": "2400 x 1200mm",
+   "options": [
+    "2400 x 1200mm"
+   ],
+   "price": 995.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42722",
+   "image": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "available": true
+  },
+  {
+   "id": 37320,
+   "title": "1200 x 600mm Black",
+   "options": [
+    "1200 x 600mm Black"
+   ],
+   "price": 376.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42724",
+   "image": "/assets/images/products/2025/02/lumiere_20glassboard_20black_201s96x72.webp",
+   "available": true
+  },
+  {
+   "id": 37321,
+   "title": "1800 x 1200mm Black",
+   "options": [
+    "1800 x 1200mm Black"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42726",
+   "image": "/assets/images/products/2025/02/lumiere_20glassboard_20black_201s96x72.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.webp",
+   "thumb": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide-300.webp",
+   "alt": "lumiere_20magnetic_20glass_20white_20fittings_20etched_20wide.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lumiere_20white_20corner-crop-u2130869.webp",
+   "thumb": "/assets/images/products/2025/02/lumiere_20white_20corner-crop-u2130869-300.webp",
+   "alt": "lumiere_20white_20corner-crop-u2130869.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20black_20new_20fittings-150x150.png.webp",
+   "thumb": "/assets/images/products/2025/02/lumiere_20magnetic_20glass_20white_20black_20new_20fittings-300x300.png-300.webp",
+   "alt": "lumiere_20magnetic_20glass_20white_20black_20new_20fittings.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lumiere_20glassboard_203s96x72.webp",
+   "thumb": "/assets/images/products/2025/02/lumiere_20glassboard_203s96x72-300.webp",
+   "alt": "lumiere_20glassboard_203s96x72.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lumiere_20glassboard_20black_201s96x72.webp",
+   "thumb": "/assets/images/products/2025/02/lumiere_20glassboard_20black_201s96x72-300.webp",
+   "alt": "lumiere_20glassboard_20black_201s96x72.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Glassboards Lumiere Magnetic | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

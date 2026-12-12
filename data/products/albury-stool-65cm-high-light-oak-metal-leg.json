@@ -1,0 +1,344 @@
+{
+ "id": 62701,
+ "handle": "albury-stool-65cm-high-light-oak-metal-leg",
+ "title": "Albury Stool 65cm High Light Oak Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong data-mce-fragment=\"1\">Product Details</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame: Mild steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Colours: Light Oak Veneer</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Warranty: 12 Months</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Dimensions</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Width: 510 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Height: 1020 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Depth: 620 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Seat Height: 660 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot Rail Height: 200 mm</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Weight: 10.7 kg</span><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Other Information</strong><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">High density foam</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Commercial grade fabric rub tested 50,000</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Reinforced welds top cross bars</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Foot rail in polished stainless steel</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Frame carton supplied with 2 frames per carton &#8211; 1 with footrail attached &amp; 1 without footrail attached</span></p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-35053",
+ "price_min": 333.0,
+ "price_max": 352.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Donkey",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Java",
+    "Pelle Navy",
+    "Pelle Onyx",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62735,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35054",
+   "image": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 62736,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35056",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmGravitySlateLightOakMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62737,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35058",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmGravityDenimLightOakmetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62738,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 338.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35060",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmGravityNavyLightoakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62739,
+   "title": "Eastwood Donkey",
+   "options": [
+    "Eastwood Donkey"
+   ],
+   "price": 336.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35062",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodDonkeyLightOakMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62740,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35064",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodTanLightOakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62741,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 344.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35066",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmEastwoodSlateLightOakMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62742,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35068",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlackVinylLightoakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62743,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35070",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmCharcoalVinylLightOakmetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62744,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 333.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35072",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlueVinylLightOakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62745,
+   "title": "Pelle Java",
+   "options": [
+    "Pelle Java"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35074",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmBlueVinylLightOakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62746,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35076",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyLightOakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62747,
+   "title": "Pelle Onyx",
+   "options": [
+    "Pelle Onyx"
+   ],
+   "price": 339.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35078",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleNavyLightOakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62748,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35080",
+   "image": "/assets/images/products/2025/02/Alburystool65cmPelleSageLightOakmetalleg.webp",
+   "available": true
+  },
+  {
+   "id": 62749,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35082",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleTanLightOakmetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62750,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35084",
+   "image": "/assets/images/products/2025/02/AlburyStool65cmPelleTanLightOakmetalLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-2-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-3-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-4-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-5-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-6-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-7-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-8-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-9-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-10-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-11-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-12-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-13-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-14-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-15-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-stool-65cm-high-light-oak-metal-leg-16-300x300.png-300.webp",
+   "alt": "albury stool 65cm high light oak metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Stool 65cm High – Light Oak Metal Leg Melbourne",
+  "description": "Albury Stool 65cm High Light Oak $333-$352 – steel frame with light oak veneer and foam seat. Fast delivery Australia-wide, 12-month warranty, in stock."
+ }
+}

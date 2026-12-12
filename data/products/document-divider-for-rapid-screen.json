@@ -1,0 +1,68 @@
+{
+ "id": 39371,
+ "handle": "document-divider-for-rapid-screen",
+ "title": "Document Divider For Rapid Screen",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Document divider for Rapid Screen system, hangs from top rail, store files and other documents within easy reach from your seated position.</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "acoustic-screens",
+  "other",
+  "screen-accessories"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "screen-accessories",
+   "title": "Screen Accessories",
+   "url": "/product-category/accessories/screen-accessories/"
+  }
+ ],
+ "sku": "ROF00-44633",
+ "price_min": 62.0,
+ "price_max": 62.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Screen_4_Space_Document_Divider_SCDOC_DIVIDE_b1e6bd56-4d3d-4525-9b96-6ac71a35ecc8.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Screen_4_Space_Document_Divider_SCDOC_DIVIDE_b1e6bd56-4d3d-4525-9b96-6ac71a35ecc8-300.webp",
+   "alt": "Rapid_Screen_4_Space_Document_Divider_SCDOC_DIVIDE_b1e6bd56-4d3d-4525-9b96-6ac71a35ecc8.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Document Divider For Rapid Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

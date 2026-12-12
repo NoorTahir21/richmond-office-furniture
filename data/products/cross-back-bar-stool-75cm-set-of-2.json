@@ -1,0 +1,141 @@
+{
+ "id": 61530,
+ "handle": "cross-back-bar-stool-75cm-set-of-2",
+ "title": "Cross Back Bar Stool 75cm",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Cross bar stool h.75 cm is produced with a single injection of polypropylene reinforced with glass fibre obtained by means of the latest generation of air moulding technology with neutral tones. For indoor use only.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Suitable for indoor use only</li>\n<li data-mce-fragment=\"1\">Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li data-mce-fragment=\"1\">Dimensions: W450 x D520 x H1060 Seat Height 750</li>\n<li data-mce-fragment=\"1\">Unit Weight: 4.8kg</li>\n<li data-mce-fragment=\"1\">SWL: 135Kg</li>\n<li data-mce-fragment=\"1\">Supplied unassembled &#8211; easy to assemble</li>\n<li data-mce-fragment=\"1\">Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li data-mce-fragment=\"1\">Made in Europe</li>\n<li data-mce-fragment=\"1\">Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "ROF00-33953",
+ "price_min": 243.0,
+ "price_max": 243.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61569,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 243.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33954",
+   "image": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61570,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 243.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33956",
+   "image": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_white_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61571,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 243.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33958",
+   "image": "/assets/images/products/2025/07/polypropylene-bar-cross-barstool-75-darkgrey-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61572,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 243.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33960",
+   "image": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_olive_green_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61573,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 243.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33962",
+   "image": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_taupe_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_black_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_black_front_side-300.webp",
+   "alt": "Polypropylene_Bar_Cross_Barstool_75_black_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_white_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_white_front_side-300.webp",
+   "alt": "Polypropylene_Bar_Cross_Barstool_75_white_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-bar-cross-barstool-75-darkgrey-front-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-bar-cross-barstool-75-darkgrey-front-side-2-300.webp",
+   "alt": "polypropylene-bar-cross-barstool-75-darkgrey-front-side-2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_olive_green_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_olive_green_front_side-300.webp",
+   "alt": "Polypropylene_Bar_Cross_Barstool_75_olive_green_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/Polypropylene_Bar_Cross_Barstool_75_taupe_front_side-300.webp",
+   "alt": "Polypropylene_Bar_Cross_Barstool_75_taupe_front_side.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Cross Back Bar Stool 75cm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

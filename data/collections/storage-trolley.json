@@ -1,0 +1,19 @@
+{
+ "handle": "storage-trolley",
+ "title": "Storage Trolley",
+ "url": "/product-category/storage/storage-trolley/",
+ "kind": "category",
+ "body_html": "",
+ "count": 2,
+ "image": "/assets/images/products/2026/01/storage-trolley-150x150-1.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Storage Trolley - Richmond Office Furniture",
+  "description": "Shop Storage Trolley at Richmond Office Furniture. Browse a wide range of Storage Trolley for all your office needs. Quality, style, and great prices."
+ }
+}

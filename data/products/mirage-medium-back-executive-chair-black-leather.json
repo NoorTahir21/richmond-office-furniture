@@ -1,0 +1,109 @@
+{
+ "id": 32391,
+ "handle": "mirage-medium-back-executive-chair-black-leather",
+ "title": "Mirage Medium Back Executive Chair Black Leather",
+ "type": "variable",
+ "body_html": "<p>Command your workspace with the Mirage Executive Medium Back chair, black leather. Experience superior comfort with soft, genuine leather upholstery and adjustable tilt tension control. Built with a heavy-duty mechanism and a polished aluminum base, this chair offers exceptional support. Backed by a 10-year warranty, the Mirage is designed for lasting performance.</p>\n<p>Product Features</p>\n<p>Mirage Executive Medium Back<br>\n620mm W x 680mm D x 960mm-1020mm H<br>\nSeat And Back Rest Upholstered In Soft Genuine Tan Or Black Leather<br>\n700mm Dia Polished Aluminium 5 Star Base On Castors<br>\nEasy Adjust Tilt Tension Control<br>\nHeavy Duty Tilt Mechanism<br>\nSleek Fixed Height Aluminium Arm Rest Finished In Hard Wearing Black Vinyl</p>\n<p>Overall Height: 960mm-1020mm<br>\nOverall Width: 620mm<br>\nOverall Depth: 660mm<br>\nSeat Height: 430mm – 490mm<br>\nFloor To Top Of Arm Height: 620mm – 680mm<br>\n120 Kg Weight Rating<br>\n10 Year Warranty</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "leather-chairs",
+  "meeting-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "leather-chairs",
+   "title": "Leather Chairs",
+   "url": "/product-category/chairs/leather-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  }
+ ],
+ "sku": "MIRAGE MB GBL",
+ "price_min": 665.0,
+ "price_max": 690.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32406,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 665.0,
+   "compare_at_price": 690.0,
+   "sku": "ROF00-1218",
+   "image": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32407,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 690.0,
+   "compare_at_price": 715.0,
+   "sku": "ROF00-1220",
+   "image": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-300x300.png-300.webp",
+   "alt": "mirage medium back executive chair black leather"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-2-300x300.png-300.webp",
+   "alt": "mirage medium back executive chair black leather"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-3-300x300.png-300.webp",
+   "alt": "mirage medium back executive chair black leather"
+  },
+  {
+   "src": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/mirage-medium-back-executive-chair-black-leather-4-300x300.png-300.webp",
+   "alt": "mirage medium back executive chair black leather"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "120 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Mirage Medium Back Executive Chair Black Leather - Office Chairs Melbourne",
+  "description": "The Mirage Executive Medium Back chair Black Leather offers crafted supple genuine leather upholstery, a polished aluminium base & effortless adjustability."
+ }
+}

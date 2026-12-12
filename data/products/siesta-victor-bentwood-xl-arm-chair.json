@@ -1,0 +1,171 @@
+{
+ "id": 64582,
+ "handle": "siesta-victor-bentwood-xl-arm-chair",
+ "title": "Siesta Victor Bentwood XL Arm Chair",
+ "type": "variable",
+ "body_html": "<p><span data-mce-fragment=\"1\">The Siesta Victor Bentwood XL Arm Chair is produced with a single injection of polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology with neutral tones. For indoor and outdoor use.</span></p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Stackable: 4 to 6 high</li>\n<li>Suitable for indoor or outdoor use</li>\n<li>Made of UV stabilised polypropylene reinforced with glass fibre</li>\n<li>Dimensions: W570 x D520 x H850 Seat Height 440</li>\n<li>Unit Weight: 4kg</li>\n<li>SWL: 150Kg</li>\n<li>Supplied assembled</li>\n<li>Weather resistant, UV Stabilised, Glass fibre reinforced</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-37451",
+ "price_min": 169.0,
+ "price_max": 169.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64611,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37452",
+   "image": "/assets/images/products/2025/02/019-victor-xl-taupe-front-side-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 64612,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37454",
+   "image": "/assets/images/products/2025/02/024-victor-xl-white-front-side-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 64613,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37456",
+   "image": "/assets/images/products/2025/02/014-victor-xl-olive-green-front-side-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 64614,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37458",
+   "image": "/assets/images/products/2025/02/009-victor-xl-darkgrey-front-side-510x510-1.webp",
+   "available": true
+  },
+  {
+   "id": 64615,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37460",
+   "image": "/assets/images/products/2025/02/004-victor-xl-black-front-side-510x510-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/019-victor-xl-taupe-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/019-victor-xl-taupe-front-side-510x510-1-300.webp",
+   "alt": "019-victor-xl-taupe-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/024-victor-xl-white-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/024-victor-xl-white-front-side-510x510-1-300.webp",
+   "alt": "024-victor-xl-white-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014-victor-xl-olive-green-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/014-victor-xl-olive-green-front-side-510x510-1-300.webp",
+   "alt": "014-victor-xl-olive-green-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/009-victor-xl-darkgrey-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/009-victor-xl-darkgrey-front-side-510x510-1-300.webp",
+   "alt": "009-victor-xl-darkgrey-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004-victor-xl-black-front-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/004-victor-xl-black-front-side-510x510-1-300.webp",
+   "alt": "004-victor-xl-black-front-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/003-victor-xl-black-front-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/003-victor-xl-black-front-510x510-1-300.webp",
+   "alt": "003-victor-xl-black-front-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/002-victor-xl-black-back-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/002-victor-xl-black-back-side-510x510-1-300.webp",
+   "alt": "002-victor-xl-black-back-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/001-victor-xl-black-back-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/001-victor-xl-black-back-510x510-1-300.webp",
+   "alt": "001-victor-xl-black-back-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/005-victor-xl-black-side-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/005-victor-xl-black-side-510x510-1-300.webp",
+   "alt": "005-victor-xl-black-side-510×510-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/778-victor-xl-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/778-victor-xl-510x388-1-300.webp",
+   "alt": "778-victor-xl-510×388-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/026-victor-xl-stack-510x510-1.webp",
+   "thumb": "/assets/images/products/2025/02/026-victor-xl-stack-510x510-1-300.webp",
+   "alt": "026-victor-xl-stack-510×510-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Victor Bentwood XL Arm Chair - Hospitality Furniture Melb",
+  "description": "The Siesta Victor XL Bentwood armchair is produced with a single injection of polypropylene reinforced with glass fibre For indoor and outdoor use."
+ }
+}

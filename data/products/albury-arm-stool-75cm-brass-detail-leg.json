@@ -1,0 +1,296 @@
+{
+ "id": 68408,
+ "handle": "albury-arm-stool-75cm-brass-detail-leg",
+ "title": "Albury Arm Stool 75cm Brass Detail Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Mild steel</p>\n<p>Colours: Black brass caps</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 600 mm</p>\n<p>Height: 1120 mm</p>\n<p>Depth: 660 mm</p>\n<p>Seat Height: 760 mm</p>\n<p>Arm Height: 960 mm</p>\n<p>Foot Rail Height: 300 mm</p>\n<p>Weight: 13.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam</p>\n<p>Commercial grade fabric rub tested 50,000</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-41805",
+ "price_min": 393.0,
+ "price_max": 419.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan",
+    "Tan Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 81858,
+   "title": "Tan Vinyl",
+   "options": [
+    "Tan Vinyl"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41805",
+   "image": "/assets/images/products/2025/02/albury-arm-tan-vinyl-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 68449,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 409.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41806",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-eastwood-slate.webp",
+   "available": true
+  },
+  {
+   "id": 68450,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 409.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41808",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 68452,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41812",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-gravity-denim.webp",
+   "available": true
+  },
+  {
+   "id": 68453,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41814",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 68454,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41816",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 68455,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 398.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41818",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 68456,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41820",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 68457,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41822",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 68458,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 393.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41824",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-navy-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 68460,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41828",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 68462,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41832",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-pelle-sage.webp",
+   "available": true
+  },
+  {
+   "id": 68463,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 419.0,
+   "compare_at_price": null,
+   "sku": "ROF00-41834",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-75-black-brass-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-2-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-3-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-4-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-5-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-6-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-7-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-8-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-9-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-10-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-11-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-12-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-13-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-75cm-brass-detail-leg-14-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm brass detail leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Albury Arm Stool 75cm – Steel & Brass Detail Melbourne",
+  "description": "Albury Arm Stool 75cm Brass Detail Leg $393‑$419 – steel frame, foam seat & brass details. Fast delivery Australia‑wide, 12‑month warranty, in stock"
+ }
+}

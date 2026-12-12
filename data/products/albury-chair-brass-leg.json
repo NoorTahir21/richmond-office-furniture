@@ -1,0 +1,272 @@
+{
+ "id": 64792,
+ "handle": "albury-chair-brass-leg",
+ "title": "Albury Chair Brass Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Stainless steel #201</p>\n<p>Colours: Brass brushed</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 510 mm</p>\n<p>Height: 8300 mm</p>\n<p>Depth: 620 mm</p>\n<p>Seat Height: 480 mm</p>\n<p>Weight: 9.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>High density foam seat</p>\n<p>Taper legs top D40mm, bottom D20mm</p>\n<p>Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-38125",
+ "price_min": 332.0,
+ "price_max": 351.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64858,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38126",
+   "image": "/assets/images/products/2025/02/KSCALMEBRGSL.webp",
+   "available": true
+  },
+  {
+   "id": 64859,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38128",
+   "image": "/assets/images/products/2025/02/KSCALMEBRGDE.webp",
+   "available": true
+  },
+  {
+   "id": 64860,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38130",
+   "image": "/assets/images/products/2025/02/KSCALMEBRGNY.webp",
+   "available": true
+  },
+  {
+   "id": 64861,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 337.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38132",
+   "image": "/assets/images/products/2025/02/KSCALMEBRGST.webp",
+   "available": true
+  },
+  {
+   "id": 64862,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38134",
+   "image": "/assets/images/products/2025/02/KSCALMEBRFSL.webp",
+   "available": true
+  },
+  {
+   "id": 64865,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 343.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38140",
+   "image": "/assets/images/products/2025/02/alburybrasstan.webp",
+   "available": true
+  },
+  {
+   "id": 64866,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38142",
+   "image": "/assets/images/products/2025/02/KSCALMEBRVBK.webp",
+   "available": true
+  },
+  {
+   "id": 64867,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38144",
+   "image": "/assets/images/products/2025/02/alburybrasscharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 64868,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 332.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38146",
+   "image": "/assets/images/products/2025/02/alburybrassblue.webp",
+   "available": true
+  },
+  {
+   "id": 64870,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 351.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38150",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleNavyBrassLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64872,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 351.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38154",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleSageBrassLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64873,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 351.0,
+   "compare_at_price": null,
+   "sku": "ROF00-38156",
+   "image": "/assets/images/products/2025/02/AlburyChairPelleTanBrassLeg.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/KSCALMEBRGSL.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALMEBRGSL-300x300.png-300.webp",
+   "alt": "KSCALMEBRGSL.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/alburybrassblue.webp",
+   "thumb": "/assets/images/products/2025/02/alburybrassblue-300x300.png-300.webp",
+   "alt": "alburybrassblue.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleJavaBrassLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleJavaBrassLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleJavaBrassLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleOnyxBrassLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleOnyxBrassLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleOnyxBrassLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleTanBrassLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleTanBrassLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleTanBrassLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALMEBRGNY.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALMEBRGNY-300x300.png-300.webp",
+   "alt": "KSCALMEBRGNY.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALMEBRGST.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALMEBRGST-300x300.png-300.webp",
+   "alt": "KSCALMEBRGST.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALMEBRFSL.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALMEBRFSL-300.webp",
+   "alt": "KSCALMEBRFSL.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/alburybrasstan.webp",
+   "thumb": "/assets/images/products/2025/02/alburybrasstan-300x300.png-300.webp",
+   "alt": "alburybrasstan.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KSCALMEBRVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KSCALMEBRVBK-300.webp",
+   "alt": "KSCALMEBRVBK.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/alburybrasscharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/alburybrasscharcoal-300x300.png-300.webp",
+   "alt": "alburybrasscharcoal.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleNavyBrassLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleNavyBrassLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleNavyBrassLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/AlburyChairPelleSageBrassLeg.webp",
+   "thumb": "/assets/images/products/2025/02/AlburyChairPelleSageBrassLeg-300x300.png-300.webp",
+   "alt": "AlburyChairPelleSageBrassLeg.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Chair Brass Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "id": 85574,
+ "handle": "arlo-chair-american-oak",
+ "title": "Arlo Chair – American Oak",
+ "type": "simple",
+ "body_html": "<p>Bring natural warmth and understated style to commercial spaces with the Arlo Chair. Crafted from FSC-certified American Oak timber, it delivers a refined, timeless aesthetic while offering the durability needed for everyday use in meeting, breakout, hospitality, and shared environments.</p>\n<p>With overall dimensions of 470mm W x 468mm D x 760mm H, a 460mm seat height, 453mm seat width, 300mm back height, and 470mm back width, the Arlo Chair is designed for comfortable, practical seating. Supported by a 160kg weight rating and backed by a 3-year warranty, it is a dependable choice for professional interiors.</p>\n<p><strong>Features</strong></p>\n<p>Arlo Chair – Natural Finish<br>\n470mm W x 468mm D x 760mm H<br>\nMade From FSC Certified American Oak Timber<br>\nNatural Finish<br>\nSeat Height: 460mm<br>\nSeat Width: 453mm<br>\nBack Height: 300mm<br>\nBack Width: 470mm<br>\n160kg Weight Rating<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ARLOCH NF",
+ "price_min": 280.0,
+ "price_max": 280.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/08/arlo-chair-american-oak.webp",
+   "thumb": "/assets/images/products/2026/08/arlo-chair-american-oak-300.webp",
+   "alt": "arlo chair american oak"
+  },
+  {
+   "src": "/assets/images/products/2026/08/arlo-chair-american-oak-2.webp",
+   "thumb": "/assets/images/products/2026/08/arlo-chair-american-oak-2-300.webp",
+   "alt": "arlo chair american oak"
+  },
+  {
+   "src": "/assets/images/products/2026/08/arlo-chair-american-oak-3.webp",
+   "thumb": "/assets/images/products/2026/08/arlo-chair-american-oak-3-300.webp",
+   "alt": "arlo chair american oak"
+  },
+  {
+   "src": "/assets/images/products/2026/08/arlo-chair-american-oak-4.webp",
+   "thumb": "/assets/images/products/2026/08/arlo-chair-american-oak-4-300.webp",
+   "alt": "arlo chair american oak"
+  },
+  {
+   "src": "/assets/images/products/2026/08/arlo-chair-american-oak-5.webp",
+   "thumb": "/assets/images/products/2026/08/arlo-chair-american-oak-5-300.webp",
+   "alt": "arlo chair american oak"
+  },
+  {
+   "src": "/assets/images/products/2026/08/arlo-chair-american-oak.webp",
+   "thumb": "/assets/images/products/2026/08/arlo-chair-american-oak-300.webp",
+   "alt": "arlo chair american oak"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Arlo Chair - American Oak - Meeting Chairs Melbourne",
+  "description": "The Arlo Chair-American Oak, delivers a refined, timeless aesthetic while offering the durability needed for everyday use in meeting, breakout, hospitality."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": 39127,
+ "handle": "zola-stacking-chair",
+ "title": "Zola Stacking Chair",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>Value for money slim line, stacking visitor, training or conference chair. Generous size plastic back and seat with chrome sled base.</p>\n<p>Backed by a 3 year warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2019/01/ZOLA-Chair-min.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Specification Sheet</a></p>\n<div></div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-44401",
+ "price_min": 55.0,
+ "price_max": 55.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/zola-stacking-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/zola-stacking-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Zola Stacking Chair - Stacking Chairs Melbourne",
+  "description": "The Zola Stacking Chair is a slim line stacking visitor, training or conference chair. Great size plastic back & seat with chrome sled base."
+ }
+}

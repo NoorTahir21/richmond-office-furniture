@@ -1,0 +1,255 @@
+{
+ "id": 80934,
+ "handle": "durafurn-atlanta-barstool-narrow-upholstered-backrest",
+ "title": "Durafurn Atlanta Barstool – Narrow Upholstered Backrest",
+ "type": "variable",
+ "body_html": "<p>The Durafurn Atlanta Barstool with Narrow Upholstered Backrest features a durable wood grain aluminium frame and a comfortable upholstered backrest, making it a stylish and practical seating solution for commercial spaces. With a SWL of 150kg, and 12-year warranty, this barstool is a high-quality, long-lasting option for indoor.</p>\n<p><strong>Features</strong></p>\n<p>Brand: Durafurn<br>\nWood Grain Alumnium Frame<br>\n2mm material thickness<br>\n12 Year Warranty<br>\nSWL: 150kg<br>\nSuitable for indoor commercial application<br>\nDimensions: 1085mm H x 460mm W x 550mm D &#8211; SH 745mm<br>\nSupplied unassembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "",
+ "price_min": 354.0,
+ "price_max": 354.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Oak",
+    "Wenge"
+   ]
+  },
+  {
+   "name": "Upholstery",
+   "values": [
+    "Grey Fabric",
+    "Dark Grey Fabric",
+    "Taupe Vinyl",
+    "Black Vinyl",
+    "Navy Vinyl"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80937,
+   "title": "Oak / Grey Fabric",
+   "options": [
+    "Oak",
+    "Grey Fabric"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14032-164",
+   "image": "/assets/images/products/2026/02/oak-grey-fabric-stool-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80938,
+   "title": "Oak / Dark Grey Fabric",
+   "options": [
+    "Oak",
+    "Dark Grey Fabric"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14032-158",
+   "image": "/assets/images/products/2026/02/oak-dark-grey-fabric-3-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80939,
+   "title": "Oak / Taupe Vinyl",
+   "options": [
+    "Oak",
+    "Taupe Vinyl"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14032-228",
+   "image": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 80940,
+   "title": "Oak / Black Vinyl",
+   "options": [
+    "Oak",
+    "Black Vinyl"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14032-116",
+   "image": "/assets/images/products/2026/02/oak-black-vinyl-3.webp",
+   "available": true
+  },
+  {
+   "id": 80941,
+   "title": "Oak / Navy Vinyl",
+   "options": [
+    "Oak",
+    "Navy Vinyl"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14032-536",
+   "image": "/assets/images/products/2026/02/oak-navy-vinyl-2-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80942,
+   "title": "Wenge / Grey Fabric",
+   "options": [
+    "Wenge",
+    "Grey Fabric"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14033-164",
+   "image": "/assets/images/products/2026/02/wenge-grey-fabric-stool-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80943,
+   "title": "Wenge / Dark Grey Fabric",
+   "options": [
+    "Wenge",
+    "Dark Grey Fabric"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14033-158",
+   "image": "/assets/images/products/2026/02/wenge-dark-grey-fabric-stool-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80944,
+   "title": "Wenge / Taupe Vinyl",
+   "options": [
+    "Wenge",
+    "Taupe Vinyl"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14033-228",
+   "image": "/assets/images/products/2026/02/wenge-taupe-vinyl-stool-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80945,
+   "title": "Wenge / Black Vinyl",
+   "options": [
+    "Wenge",
+    "Black Vinyl"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14033-116",
+   "image": "/assets/images/products/2026/02/wenge-black-vinyl-stool-800x800.webp.webp",
+   "available": true
+  },
+  {
+   "id": 80946,
+   "title": "Wenge / Navy Vinyl",
+   "options": [
+    "Wenge",
+    "Navy Vinyl"
+   ],
+   "price": 354.0,
+   "compare_at_price": null,
+   "sku": "FL-162-14033-536",
+   "image": "/assets/images/products/2026/02/wenge-navy-vinyl-stool-800x800.webp.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-2-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-3-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-4-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-5-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-6-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-7-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-8-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-9-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  },
+  {
+   "src": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/02/durafurn-atlanta-barstool-–-narrow-upholstered-backrest-10-300x300.png-300.webp",
+   "alt": "durafurn atlanta barstool narrow upholstered backrest"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Durafurn Atlanta Barstool - Melbourne - Richmond Office Furniture",
+  "description": "The Durafurn Atlanta Barstool with Narrow Upholstered Backrest features a durable wood grain aluminium frame, this barstool is a high-quality option for indoor."
+ }
+}

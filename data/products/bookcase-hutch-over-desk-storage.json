@@ -1,0 +1,164 @@
+{
+ "id": 39605,
+ "handle": "bookcase-hutch-over-desk-storage",
+ "title": "Bookcase Hutch Over Desk Storage",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Rapid Span Storage range comes in a choice of solid White or Beech and is constructed of environmentally friendly melamine.</p>\n<p>Strong and durable and backed by a 5 year warranty.</p>\n<p>The hutch comes with adjustable shelves and a space for a monitor under the shelves to maximise desk space, and clear clutter from the desk top.</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-hutch/?print-products=pdf\" title=\"Rapid Span Hutch\">Download Brochure</a></p>\n<div>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-accessories",
+  "desk-hutch",
+  "metal-office-shelving",
+  "storage"
+ ],
+ "categories": [
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "desk-hutch",
+   "title": "Desk Hutch",
+   "url": "/product-category/storage/desk-hutch/"
+  },
+  {
+   "handle": "metal-office-shelving",
+   "title": "Metal Office Shelving",
+   "url": "/product-category/storage/metal-office-shelving/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  }
+ ],
+ "sku": "ROF00-44893",
+ "price_min": 248.0,
+ "price_max": 319.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1200W x 315D x 1070H",
+    "1800W x 315D x 1070H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39643,
+   "title": "White / 1200W x 315D x 1070H",
+   "options": [
+    "White",
+    "1200W x 315D x 1070H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44894",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Hutch_-_SPH12_W.webp",
+   "available": true
+  },
+  {
+   "id": 39644,
+   "title": "White / 1800W x 315D x 1070H",
+   "options": [
+    "White",
+    "1800W x 315D x 1070H"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44896",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Hutch_-_SPH12_W.webp",
+   "available": true
+  },
+  {
+   "id": 39645,
+   "title": "Beech / 1200W x 315D x 1070H",
+   "options": [
+    "Beech",
+    "1200W x 315D x 1070H"
+   ],
+   "price": 248.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44898",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_2.webp",
+   "available": true
+  },
+  {
+   "id": 39649,
+   "title": "Beech / 1800W x 315D x 1070H",
+   "options": [
+    "Beech",
+    "1800W x 315D x 1070H"
+   ],
+   "price": 319.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44900",
+   "image": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_2.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W-300.webp",
+   "alt": "Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_2.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_2-300.webp",
+   "alt": "Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_3.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_3-300.webp",
+   "alt": "Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B_3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B-300.webp",
+   "alt": "Rapid_Span_Credenz_Beech_with_Hutch_-_SPC12_B_with_SPH12_B.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Hutch_-_SPH12_W_2.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Hutch_-_SPH12_W_2-300.webp",
+   "alt": "Rapid_Span_Hutch_-_SPH12_W_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W_2.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W_2-300.webp",
+   "alt": "Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid_span_hutch_-_sph12_w-1024x1024-1-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/rapid_span_hutch_-_sph12_w-1024x1024-1-300x300.webp-300.webp",
+   "alt": "bookcase hutch over desk storage"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W-300.webp",
+   "alt": "Rapid_Span_Hutch_with_Desk_-_SPH12_W_with_CDK126_W.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bookcase Hutch Over Desk Storage | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

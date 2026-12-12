@@ -1,0 +1,75 @@
+{
+ "id": 62039,
+ "handle": "lugano-stool-black-vinyl",
+ "title": "Lugano Stool Black Vinyl",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild Steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 535 mm</p>\n<p>Height: 1150 mm</p>\n<p>Depth: 530 mm</p>\n<p>Seat Height: 770 mm</p>\n<p>Weight: 5.9 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Black vinyl colour VBK01</p>\n<p>Commercial vinyl rub tested 100000</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Tube 20mm dia x 1.8mm guage</p>\n<p class=\"pdethd\">",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-34429",
+ "price_min": 265.0,
+ "price_max": 265.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62062,
+   "title": "Default Title",
+   "options": [
+    "Default Title"
+   ],
+   "price": 265.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34430",
+   "image": "/assets/images/products/2025/02/lugano-stool-black-vinyl-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/lugano-stool-black-vinyl-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lugano-stool-black-vinyl-300x300.png-300.webp",
+   "alt": "lugano stool black vinyl"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Vinyl Bar Stool Melbourne – Commercial, 100k Rub Test",
+  "description": "The Lugano Black Vinyl Stool is $265.00. Highly durable with commercial 100,000 rub tested vinyl and a mild steel frame. Backed by a 12-month warranty. Fast delivery. In stock."
+ }
+}

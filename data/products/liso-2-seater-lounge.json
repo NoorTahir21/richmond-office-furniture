@@ -1,0 +1,88 @@
+{
+ "id": 78922,
+ "handle": "liso-2-seater-lounge",
+ "title": "Liso 2 Seater Lounge",
+ "type": "simple",
+ "body_html": "<p>The Liso 2 Seater Lounge offers a comfortable and inviting seating option. Upholstered in high-quality commercial-grade PU leather with a 70,000 Martindale rating, it is designed for both style and longevity. Featuring a sleek frame with polished black anodised aluminum feet, this lounge adds a touch of sophistication to any space. Includes a 3-year warranty.</p>\n<p>Product Features</p>\n<p>Liso Two Seater Lounge – Forest Green<br>\n1310mm W x 720mm D x 700mm H<br>\nUpholstered In Commercial Grade PU Leather – 70,000 Martindale Rating<br>\nSeat Width: 1040mm<br>\nSeat Depth: 510mm<br>\nSeat Height: 440mm<br>\nBack Width: 1040mm<br>\nBack Height: 300mm<br>\nPolished Black Anodised Aluminium Feet<br>\n3 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "breakout-seating",
+  "breakout-seating-sofas-lounges",
+  "chairs",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "LISO-2 FG",
+ "price_min": 765.0,
+ "price_max": 765.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_2_fg_2.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_2_fg_2-300.webp",
+   "alt": "liso 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_2_fg.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_2_fg-300.webp",
+   "alt": "liso 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_2_fg_2.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_2_fg_2-300.webp",
+   "alt": "liso 2 seater lounge"
+  },
+  {
+   "src": "/assets/images/products/2026/01/liso_lounge_liso_2_fg_3.webp",
+   "thumb": "/assets/images/products/2026/01/liso_lounge_liso_2_fg_3-300.webp",
+   "alt": "liso 2 seater lounge"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Liso 2 Seater Lounge - Reception Furniture Melbourne",
+  "description": "The Liso 2 Seater Lounge upholstered in high-quality commercial-grade PU leathe, designed for both style and longevity."
+ }
+}

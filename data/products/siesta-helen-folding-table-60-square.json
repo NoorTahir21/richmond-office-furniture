@@ -1,0 +1,200 @@
+{
+ "id": 79768,
+ "handle": "siesta-helen-folding-table-60-square",
+ "title": "Siesta Helen Folding Table 60 Square",
+ "type": "variable",
+ "body_html": "<p>The Siesta Helen Folding Table 60 square is a durable, European made, weather resistant resin table, featuring a simple folding design, great for indoor/outdoor commercial use.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with fibre glass<br>\nUV stabilised (will not fade)<br>\nOverall dimensions: 740h x 600d x 600w |Unit weight: 5.5kg<br>\nCATAS tested<br>\n5 year warranty |Suitable for indoor &amp; outdoor commercial application<br>\nAvailable in other colours</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "folding-tables",
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "folding-tables",
+   "title": "Folding Tables",
+   "url": "/product-category/tables/folding-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "",
+ "price_min": 222.0,
+ "price_max": 222.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Marsala",
+    "Olive Green",
+    "Opaline Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79782,
+   "title": "Opaline Green",
+   "options": [
+    "Opaline Green"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-578",
+   "image": "/assets/images/products/2026/01/fl-118-13992-578_opaline-green-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79780,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-532",
+   "image": "/assets/images/products/2026/01/fl-118-13992-532_marsala-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79784,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-254",
+   "image": "/assets/images/products/2026/01/fl-118-13992-254_white-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79783,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-228",
+   "image": "/assets/images/products/2026/01/fl-118-13992-228_taupe-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79781,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-196",
+   "image": "/assets/images/products/2026/01/fl-118-13992-196_olive-green-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79778,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-158",
+   "image": "/assets/images/products/2026/01/fl-118-13992-158_anthracite-front_side.webp",
+   "available": true
+  },
+  {
+   "id": 79779,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 222.0,
+   "compare_at_price": null,
+   "sku": "FL-118-13992-116",
+   "image": "/assets/images/products/2026/01/fl-118-13992-116_black-front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-228_taupe-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-228_taupe-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-116_black-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-116_black-front_side-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-158_anthracite-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-158_anthracite-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-196_olive-green-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-196_olive-green-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-228_taupe-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-228_taupe-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-254_white-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-254_white-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-532_marsala-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-532_marsala-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-13992-578_opaline-green-front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-13992-578_opaline-green-front_side-300x300.webp-300.webp",
+   "alt": "siesta helen folding table 60 square"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Siesta Helen Folding Table 60 Square | Melbourne - Richmond Office Furniture",
+  "description": "The Siesta Helen Folding Table 60 square is a durable, weather resistant resin table, featuring a folding design, great for indoor/outdoor commercial use."
+ }
+}

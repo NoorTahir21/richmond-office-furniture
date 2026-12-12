@@ -1,0 +1,118 @@
+{
+ "id": 51216,
+ "handle": "ram-lounge-chair",
+ "title": "Ram Lounge Chair",
+ "type": "simple",
+ "body_html": "<h3><strong>Features</strong></h3>\n<ul>\n<li>Fully Upholstered</li>\n<li>High density foam</li>\n<li>Plywood structure</li>\n<li>Available in black PU only</li>\n<li>Minor assembly required</li>\n<li>Suitable for indoor use only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "breakout-seating",
+  "chairs",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges",
+  "tub-chairs",
+  "tub-chairs-sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  },
+  {
+   "handle": "tub-chairs",
+   "title": "Tub Chairs",
+   "url": "/product-category/chairs/tub-chairs/"
+  },
+  {
+   "handle": "tub-chairs-sofas-lounges",
+   "title": "Tub Chairs",
+   "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-19265",
+ "price_min": 379.0,
+ "price_max": 379.0,
+ "compare_at_price": 408.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/df38a5ff-54ff-4eec-b24f-e8a5ef92293d-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/df38a5ff-54ff-4eec-b24f-e8a5ef92293d-300.webp",
+   "alt": "ram lounge chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ram-front-view.webp",
+   "thumb": "/assets/images/products/2025/02/ram-front-view-300.webp",
+   "alt": "ram lounge chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ram-back-side-view.webp",
+   "thumb": "/assets/images/products/2025/02/ram-back-side-view-300.webp",
+   "alt": "ram lounge chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ram-side-view.webp",
+   "thumb": "/assets/images/products/2025/02/ram-side-view-300.webp",
+   "alt": "ram lounge chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/ram-with-dimension.webp",
+   "thumb": "/assets/images/products/2025/02/ram-with-dimension-300.webp",
+   "alt": "ram lounge chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Ram Lounge Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

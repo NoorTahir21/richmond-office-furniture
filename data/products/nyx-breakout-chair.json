@@ -1,0 +1,113 @@
+{
+ "id": 32359,
+ "handle": "nyx-breakout-chair",
+ "title": "Nyx Breakout Chair",
+ "type": "variable",
+ "body_html": "<p>The sleek and stylish Nyx Breakout and Dining Chair features a robust steel frame finished in black powdercoat, adding a touch of sophistication. Upholstered in high quality PU leather, this chair offers comfort and elegance.</p>\n<p>BIFMA tested, GreenGuard GOLD certified and backed by a 5 year warranty.</p>\n<p>Features</p>\n<p>Nyx Breakout &amp; Dining Chair</p>\n<p>490mm W x 520mm D x 760mm H</p>\n<p>Robust Steel 4 leg Frame Finished In Black Powdercoat</p>\n<p>Back Rest: Inner Shell: PA66+GF30%; Molded Foam: TH:85mm/Hardness:(75?5)/Density:(65?5)kg/m3/Fire Retardant</p>\n<p>Seat: Inner shell: PP+GF20%; Plywood Inside: 43CM*42.5CM*0.8CM; Molded Foam: TH:50mm/Hardness:(55?5)/Density:(65?5)kg/m3/Fire Retardant</p>\n<p>Martindale Test: 70,000 Cycles</p>\n<p>BIFMA X5.4</p>\n<p>Greenguard Gold Certified</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/nyx-breakout-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "ROF00-1179",
+ "price_min": 167.0,
+ "price_max": 167.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Amber PU",
+    "French Navy PU"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32381,
+   "title": "Amber PU",
+   "options": [
+    "Amber PU"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1180",
+   "image": "/assets/images/products/2024/12/prod_images_nyx_amb-scaled-1.webp",
+   "available": true
+  },
+  {
+   "id": 32383,
+   "title": "French Navy PU",
+   "options": [
+    "French Navy PU"
+   ],
+   "price": 167.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1184",
+   "image": "/assets/images/products/2024/12/prod_images_nyx_fn-scaled-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nyx_amb_2-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nyx_amb_2-scaled-1-300.webp",
+   "alt": "prod_images_nyx_amb_2-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nyx_amb_3-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nyx_amb_3-scaled-1-300.webp",
+   "alt": "prod_images_nyx_amb_3-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nyx_amb-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nyx_amb-scaled-1-300.webp",
+   "alt": "prod_images_nyx_amb-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nyx_fn_4-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nyx_fn_4-scaled-1-300.webp",
+   "alt": "prod_images_nyx_fn_4-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nyx_fn_5-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nyx_fn_5-scaled-1-300.webp",
+   "alt": "prod_images_nyx_fn_5-scaled-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nyx_fn-scaled-1.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nyx_fn-scaled-1-300.webp",
+   "alt": "prod_images_nyx_fn-scaled-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Nyx Breakout Chair - Visitor Chairs Melbourne",
+  "description": "The Nyx Breakout Chair features a robust steel frame finished in black powder coat, adding a touch of sophistication. Upholstered in high quality PU leather."
+ }
+}

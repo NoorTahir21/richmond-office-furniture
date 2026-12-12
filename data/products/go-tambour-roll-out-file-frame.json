@@ -1,0 +1,133 @@
+{
+ "id": 37382,
+ "handle": "go-tambour-roll-out-file-frame",
+ "title": "GO Tambour Roll Out File Frame",
+ "type": "variable",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Go Tambour door cupboard needs no space to open doors, saving valuable floor space and can fit easily into a workstation layout with a range of heights and 2 widths to choose from.</p>\n<p>A range of accessories allows a full range of filing solutions. Fully riveted construction backed by a 10 year warranty.</p>\n<p>The Go Roll out filing frame will house one row of Foolscap files in a 900mm wide model and 2 rows in a 1200mm wide model.</p>\n<p><a href=\"https://rapidline.com.au/product/go-tambour-roll-out-file-frame/?print-products=pdf\" title=\"GO Tambour Roll Out File Frame\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "storage",
+  "storage-accessories",
+  "tambour-cabinets"
+ ],
+ "categories": [
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-accessories",
+   "title": "Storage Accessories",
+   "url": "/product-category/accessories/storage-accessories/"
+  },
+  {
+   "handle": "tambour-cabinets",
+   "title": "Tambour Cabinets",
+   "url": "/product-category/storage/tambour-cabinets/"
+  }
+ ],
+ "sku": "ROF00-42801",
+ "price_min": 251.0,
+ "price_max": 281.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1200mmW",
+    "900mmW"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37412,
+   "title": "900mmW / White",
+   "options": [
+    "900mmW",
+    "White"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42802",
+   "image": "/assets/images/products/2025/02/GO_roll_out_file_frame.webp",
+   "available": true
+  },
+  {
+   "id": 37413,
+   "title": "900mmW / Black",
+   "options": [
+    "900mmW",
+    "Black"
+   ],
+   "price": 251.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42804",
+   "image": "/assets/images/products/2025/02/Tambourrolloutfileframeblack.webp",
+   "available": true
+  },
+  {
+   "id": 37414,
+   "title": "1200mmW / White",
+   "options": [
+    "1200mmW",
+    "White"
+   ],
+   "price": 281.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42806",
+   "image": "/assets/images/products/2025/02/GO_roll_out_file_frame.webp",
+   "available": true
+  },
+  {
+   "id": 37415,
+   "title": "1200mmW / Black",
+   "options": [
+    "1200mmW",
+    "Black"
+   ],
+   "price": 281.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42808",
+   "image": "/assets/images/products/2025/02/Tambourrolloutfileframeblack.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GO_roll_out_file_frame.webp",
+   "thumb": "/assets/images/products/2025/02/GO_roll_out_file_frame-300.webp",
+   "alt": "GO_roll_out_file_frame.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tambourrolloutfileframeblack.webp",
+   "thumb": "/assets/images/products/2025/02/Tambourrolloutfileframeblack-300.webp",
+   "alt": "Tambourrolloutfileframeblack.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GG12FF-ROLL-OUT-FRAME-2-1000x667-1.webp",
+   "thumb": "/assets/images/products/2025/02/GG12FF-ROLL-OUT-FRAME-2-1000x667-1-300.webp",
+   "alt": "GG12FF-ROLL-OUT-FRAME-2-1000×667-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop GO Tambour Roll Out File Frame | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

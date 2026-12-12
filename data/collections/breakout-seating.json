@@ -1,0 +1,19 @@
+{
+ "handle": "breakout-seating",
+ "title": "Breakout Seating",
+ "url": "/product-category/chairs/breakout-seating/",
+ "kind": "category",
+ "body_html": "",
+ "count": 45,
+ "image": "/assets/images/products/2026/01/breakout-seating-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Breakout Seating - Richmond Office Furniture",
+  "description": "Shop Breakout Seating at Richmond Office Furniture. Browse a wide range of Breakout Seating for all your office needs. Quality, style, and great prices."
+ }
+}

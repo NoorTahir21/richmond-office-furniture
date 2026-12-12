@@ -1,0 +1,2019 @@
+{
+ "id": 79819,
+ "handle": "halo-static-single-sided-desk-range",
+ "title": "Halo Static Single Sided Desk Range",
+ "type": "variable",
+ "body_html": "<p>Elevate your workspace with the Halo Static Single Sided Workstation, built for productivity and comfort. Featuring a robust design and a generous scallop cut out for cable management, this workstation offers a practical and organised work area. customise your setup with optional accessories like a cable tray and privacy screen. Backed by a 10-year warranty, the Halo Workstation is a smart investment for your workspace.</p>\n<p><strong>Product Features</strong></p>\n<p>Halo Static Single Sided Workstation<br>\nE0 Rated 25mm T Table Top With Rigid Edging &amp; 50mm D Scallop Cut Out To Rear<br>\nUnderframe Finished In Black Satin Or White Satin Powder Coat<br>\nOptional Fully Ducted Cable Tray With Punchout For Power &amp; Data To be Fitted To Either External Or Internal Of Frame<br>\nOptional 900mm H x 30mm T Pinnable Upholstered Privacy Screen With Matching P/C Extrusion<br>\nColumn Size: 70mm Dia<br>\nFrame Height: 705mm ( Without Table Top )<br>\nAdjustable Levelling Feet<br>\nFoot Size: 700mm<br>\nDesk Mounting Top Plate Size: 500mm<br>\nSteel Gauge: 3.0mm, 2.0mm &amp; 1.5mm Used Throughout<br>\n10 Year Warranty</p>\n<p>Additional Items Also Available Include:<br>\nCable Tray Bridge ( B2-SSBR )<br>\nFlexible Cable Snake ( BH-HDSNAKE )</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "1-person-workstation",
+  "desks",
+  "office-desks",
+  "partition-workstations",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "1-person-workstation",
+   "title": "1 Person Workstation",
+   "url": "/product-category/workstations/1-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "partition-workstations",
+   "title": "Partition Workstations",
+   "url": "/product-category/workstations/partition-workstations/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "",
+ "price_min": 430.0,
+ "price_max": 1020.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Desk Top Size",
+   "values": [
+    "1200 x 750mmD",
+    "1500 x 750mmD",
+    "1800 x 750mmD"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Natural Oak Top & Black Satin Frame",
+    "Natural Oak Top & White Satin Frame",
+    "Natural White Top Black Satin Frame",
+    "Natural White Top White Satin Frame"
+   ]
+  },
+  {
+   "name": "Cable Tray",
+   "values": [
+    "With Cable Tray",
+    "Without Cable Tray"
+   ]
+  },
+  {
+   "name": "Divider Screen Type",
+   "values": [
+    "Without Screen",
+    "Eco Panel Screen Black PET",
+    "Eco Panel Screen Marble Grey",
+    "Shush30 Aluminium Framed Screen Black Fabric",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 80390,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 555.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1275 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pct1275-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80391,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 OBB",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-obb.webp",
+   "available": true
+  },
+  {
+   "id": 80392,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 OBG",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-obg.webp",
+   "available": true
+  },
+  {
+   "id": 80394,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 780.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1275 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pwsct1275-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80395,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "HS1P1275 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1p1275-no-bl.webp",
+   "available": true
+  },
+  {
+   "id": 80396,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 OBB",
+   "image": "/assets/images/products/2026/01/hs1pep1275-obb.webp",
+   "available": true
+  },
+  {
+   "id": 80397,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 OBG",
+   "image": "/assets/images/products/2026/01/hs1pep1575-obg.webp",
+   "available": true
+  },
+  {
+   "id": 80399,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1275 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pws1275-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80400,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 555.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1275 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pct1275-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80401,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 OWB",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-owb.webp",
+   "available": true
+  },
+  {
+   "id": 80402,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 OWG",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-owg.webp",
+   "available": true
+  },
+  {
+   "id": 80403,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 780.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1275 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pwsct1275-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80405,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "HS1P1275 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1p1275-no-ws.webp",
+   "available": true
+  },
+  {
+   "id": 80406,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 OWB",
+   "image": "/assets/images/products/2026/01/hs1pep1275-owb.webp",
+   "available": true
+  },
+  {
+   "id": 80408,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1275 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pws1275-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80407,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 OWG",
+   "image": "/assets/images/products/2026/01/hs1pep1275-owg.webp",
+   "available": true
+  },
+  {
+   "id": 80410,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 555.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1275 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pct1275-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80411,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 WBB",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-wbb.webp",
+   "available": true
+  },
+  {
+   "id": 80412,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 WBG",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-wbg.webp",
+   "available": true
+  },
+  {
+   "id": 80414,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 780.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1275 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pwsct1275-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80415,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "HS1P1275 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1p1275-nw-bl.webp",
+   "available": true
+  },
+  {
+   "id": 80416,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 WBB",
+   "image": "/assets/images/products/2026/01/hs1pep1275-wbb.webp",
+   "available": true
+  },
+  {
+   "id": 80417,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 WBG",
+   "image": "/assets/images/products/2026/01/hs1pep1275-wbg.webp",
+   "available": true
+  },
+  {
+   "id": 80419,
+   "title": "1200 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1275 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pws1275-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80420,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 555.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1275 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pct1275-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80421,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 WWB",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-wwb.webp",
+   "available": true
+  },
+  {
+   "id": 80422,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 795.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1275 WWG",
+   "image": "/assets/images/products/2026/01/hs1pepct1275-wwg.webp",
+   "available": true
+  },
+  {
+   "id": 80423,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 780.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1275 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pwsct1275-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80425,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "HS1P1275 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1p1575-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80426,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 WWB",
+   "image": "/assets/images/products/2026/01/hs1pep1275-wwb.webp",
+   "available": true
+  },
+  {
+   "id": 80427,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 700.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1275 WWG",
+   "image": "/assets/images/products/2026/01/hs1pep1275-wwg.webp",
+   "available": true
+  },
+  {
+   "id": 80428,
+   "title": "1200 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 686.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1275 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pws1275-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80350,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 885.0,
+   "compare_at_price": null,
+   "sku": "B+1PCT1875 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pct1575-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80351,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 OBB",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-obb.webp",
+   "available": true
+  },
+  {
+   "id": 80352,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 OBG",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-obg.webp",
+   "available": true
+  },
+  {
+   "id": 80354,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 828.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1575 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pwsct1575-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80355,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 440.0,
+   "compare_at_price": null,
+   "sku": "HS1P1575 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1p1575-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80356,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 OBB",
+   "image": "/assets/images/products/2026/01/hs1pep1575-obb.webp",
+   "available": true
+  },
+  {
+   "id": 80357,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 OBG",
+   "image": "/assets/images/products/2026/01/hs1pep1575-obg.webp",
+   "available": true
+  },
+  {
+   "id": 80359,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 719.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1575 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pws1575-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80360,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 582.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1575 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pct1575-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80361,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 OWB",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-owb.webp",
+   "available": true
+  },
+  {
+   "id": 80362,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 OWG",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-owg.webp",
+   "available": true
+  },
+  {
+   "id": 80363,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 828.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1575 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pwsct1575-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80365,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 440.0,
+   "compare_at_price": null,
+   "sku": "HS1P1575 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1p1575-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80366,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 OWB",
+   "image": "/assets/images/products/2026/01/hs1pep1575-owb.webp",
+   "available": true
+  },
+  {
+   "id": 80367,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 OWG",
+   "image": "/assets/images/products/2026/01/hs1pep1575-owg.webp",
+   "available": true
+  },
+  {
+   "id": 80368,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 719.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1575 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pws1575-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80370,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 582.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1575 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pct1875-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80371,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 WBB",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-wbb.webp",
+   "available": true
+  },
+  {
+   "id": 80372,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 WBG",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-wbg.webp",
+   "available": true
+  },
+  {
+   "id": 80374,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 828.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1575 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pwsct1575-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80375,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 440.0,
+   "compare_at_price": null,
+   "sku": "HS1P1575 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1p1575-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80376,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 WBB",
+   "image": "/assets/images/products/2026/01/hs1pep1575-wbb.webp",
+   "available": true
+  },
+  {
+   "id": 80377,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 WBG",
+   "image": "/assets/images/products/2026/01/hs1pep1575-wbg.webp",
+   "available": true
+  },
+  {
+   "id": 80379,
+   "title": "1500 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 719.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1575 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pws1575-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80380,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 582.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1575 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pct1575-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80381,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 WWB",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-wwb.webp",
+   "available": true
+  },
+  {
+   "id": 80382,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 880.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1575 WWG",
+   "image": "/assets/images/products/2026/01/hs1pepct1575-wwg.webp",
+   "available": true
+  },
+  {
+   "id": 80383,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 828.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1575 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pwsct1575-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80385,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 440.0,
+   "compare_at_price": null,
+   "sku": "HS1P1575 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1p1575-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80386,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 WWB",
+   "image": "/assets/images/products/2026/01/hs1pep1575-wwb.webp",
+   "available": true
+  },
+  {
+   "id": 80387,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 770.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1575 WWG",
+   "image": "/assets/images/products/2026/01/hs1pep1575-wwg.webp",
+   "available": true
+  },
+  {
+   "id": 80388,
+   "title": "1500 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 719.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1575 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pws1575-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80310,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 618.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1875 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pct1875-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80311,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 OBB",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-obb.webp",
+   "available": true
+  },
+  {
+   "id": 80312,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 OBG",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-obg.webp",
+   "available": true
+  },
+  {
+   "id": 80314,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 879.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1875 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pwsct1875-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80315,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 462.0,
+   "compare_at_price": null,
+   "sku": "HS1P1875 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1p1875-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80316,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 OBB",
+   "image": "/assets/images/products/2026/01/hs1pep1875-obb.webp",
+   "available": true
+  },
+  {
+   "id": 80317,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 OBG",
+   "image": "/assets/images/products/2026/01/hs1pep1875-obg.webp",
+   "available": true
+  },
+  {
+   "id": 80319,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 754.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1875 NO/BL",
+   "image": "/assets/images/products/2026/01/hs1pws1875-nobl.webp",
+   "available": true
+  },
+  {
+   "id": 80320,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 618.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1875 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pct1875-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80321,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 OWB",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-owb.webp",
+   "available": true
+  },
+  {
+   "id": 80322,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 OWG",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-owg.webp",
+   "available": true
+  },
+  {
+   "id": 80323,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 879.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1875 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pwsct1875-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80325,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 462.0,
+   "compare_at_price": null,
+   "sku": "HS1P1875 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1p1875-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80326,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 OWB",
+   "image": "/assets/images/products/2026/01/hs1pep1875-owb.webp",
+   "available": true
+  },
+  {
+   "id": 80327,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 OWG",
+   "image": "/assets/images/products/2026/01/hs1pep1875-owg.webp",
+   "available": true
+  },
+  {
+   "id": 80328,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 754.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1875 NO/WS",
+   "image": "/assets/images/products/2026/01/hs1pws1875-nows.webp",
+   "available": true
+  },
+  {
+   "id": 80330,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 618.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1875 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pct1875-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80331,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 WBB",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-wbb.webp",
+   "available": true
+  },
+  {
+   "id": 80332,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 WBG",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-wbg.webp",
+   "available": true
+  },
+  {
+   "id": 80334,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 879.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1875 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pwsct1875-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80335,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 462.0,
+   "compare_at_price": null,
+   "sku": "HS1P1875 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1p1575-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80336,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 WBB",
+   "image": "/assets/images/products/2026/01/hs1pep1875-wbb.webp",
+   "available": true
+  },
+  {
+   "id": 80337,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 WBG",
+   "image": "/assets/images/products/2026/01/hs1pep1875-wbg.webp",
+   "available": true
+  },
+  {
+   "id": 80339,
+   "title": "1800 x 750mmD / Natural White Top Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 754.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1875 NW/BL",
+   "image": "/assets/images/products/2026/01/hs1pws1875-nwbl.webp",
+   "available": true
+  },
+  {
+   "id": 80340,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 618.0,
+   "compare_at_price": null,
+   "sku": "HS1PCT1875 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pct1875-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80341,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 WWB",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-wwb.webp",
+   "available": true
+  },
+  {
+   "id": 80342,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 1020.0,
+   "compare_at_price": null,
+   "sku": "HS1PEPCT1875 WWG",
+   "image": "/assets/images/products/2026/01/hs1pepct1875-wwg.webp",
+   "available": true
+  },
+  {
+   "id": 80343,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 879.0,
+   "compare_at_price": null,
+   "sku": "HS1PWSCT1875 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pwsct1875-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80345,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 462.0,
+   "compare_at_price": null,
+   "sku": "HS1P1875 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1p1575-nwws.webp",
+   "available": true
+  },
+  {
+   "id": 80346,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 WWB",
+   "image": "/assets/images/products/2026/01/hs1pep1875-wwb.webp",
+   "available": true
+  },
+  {
+   "id": 80347,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey"
+   ],
+   "price": 895.0,
+   "compare_at_price": null,
+   "sku": "HS1PEP1875 WWG",
+   "image": "/assets/images/products/2026/01/hs1pep1875-wwg.webp",
+   "available": true
+  },
+  {
+   "id": 80348,
+   "title": "1800 x 750mmD / Natural White Top White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 754.0,
+   "compare_at_price": null,
+   "sku": "HS1PWS1875 NW/WS",
+   "image": "/assets/images/products/2026/01/hs1pws1875-nwws.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1275-no-bl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1275-no-bl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1275-no-ws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1275-no-ws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1275-nw-bl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1275-nw-bl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1275-nw-ws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1275-nw-ws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1575-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1575-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1575-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1575-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1575-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1575-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1575-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1575-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1875-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1875-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1875-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1875-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1p1875-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1p1875-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1275-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1275-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1275-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1275-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1275-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1275-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1275-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1275-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1575-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1575-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1575-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1575-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1575-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1575-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1875-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1875-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1875-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1875-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1875-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1875-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pct1875-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pct1875-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-obb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-obb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-obg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-obg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-owb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-owb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-wbb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-wbb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-wbg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-wbg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-wwb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-wwb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1275-wwg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1275-wwg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-obb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-obb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-obg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-obg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-owb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-owb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-wbb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-wbb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-wbg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-wbg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-wwb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-wwb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1575-wwg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1575-wwg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-obb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-obb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-obg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-obg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-owb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-owb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-wbb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-wbb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-wbg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-wbg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-wwb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-wwb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pep1875-wwg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pep1875-wwg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-obb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-obb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-obg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-obg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-owb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-owb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-wbb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-wbb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-wbg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-wbg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-wwb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-wwb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1275-wwg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1275-wwg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-obb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-obb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-obg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-obg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-owb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-owb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-wbb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-wbb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-wbg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-wbg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-wwb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-wwb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1575-wwg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1575-wwg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-obb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-obb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-obg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-obg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-owb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-owb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-owg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-owg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-wbb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-wbb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-wbg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-wbg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-wwb.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-wwb-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pepct1875-wwg.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pepct1875-wwg-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1275-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1275-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1275-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1275-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1275-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1275-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1275-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1275-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1575-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1575-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1575-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1575-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1575-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1575-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1575-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1575-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1875-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1875-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1875-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1875-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1875-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1875-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pws1875-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pws1875-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1275-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1275-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1275-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1275-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1275-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1275-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1275-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1275-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1575-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1575-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1575-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1575-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1575-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1575-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1575-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1575-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1875-nobl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1875-nobl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1875-nows.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1875-nows-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1875-nwbl.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1875-nwbl-300.webp",
+   "alt": "halo static single sided desk range"
+  },
+  {
+   "src": "/assets/images/products/2026/01/hs1pwsct1875-nwws.webp",
+   "thumb": "/assets/images/products/2026/01/hs1pwsct1875-nwws-300.webp",
+   "alt": "halo static single sided desk range"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Halo Static Single Sided Desk Range - Office Desks Melbourne",
+  "description": "Halo Static Single Desk, featuring a robust design, scallop cut out for cable management, customise with accessories like cable tray and privacy screen."
+ }
+}

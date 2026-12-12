@@ -1,0 +1,19 @@
+{
+ "handle": "corner-desks",
+ "title": "Corner Desks",
+ "url": "/product-category/desks/corner-desks/",
+ "kind": "category",
+ "body_html": "",
+ "count": 14,
+ "image": "/assets/images/products/2026/01/d-illcws1p181875-no-wh.1-1024x817-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Corner Desks - Richmond Office Furniture",
+  "description": "Shop Corner Desks at Richmond Office Furniture. Browse a wide range of Corner Desks for all your office needs. Quality, style, and great prices."
+ }
+}

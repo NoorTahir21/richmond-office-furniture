@@ -1,0 +1,256 @@
+{
+ "id": 63634,
+ "handle": "eternity-corner-workstation-4-person",
+ "title": "Eternity Corner Workstation 4 Person",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Maximise space and create an efficient working environment with Rapid Eternity corner workstations, creating large work spaces.</p>\n<p>The stylish eternity leg, in black or white, adds style to each workstation without being intrusive, with a full underframe creating full support.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li class=\"p1\">Stylish 45 degree Eternity leg</li>\n<li class=\"p1\">Maximise office space</li>\n<li class=\"p1\">Large, medium or small desks</li>\n<li class=\"p2\">750mm Depth work top per user</li>\n</ul>\n<p><strong>Options</strong></p>\n<ul>\n<li class=\"p1\">Choose the number of persons required for your run of desks</li>\n<li class=\"p1\">Choose between 1200mm, 1500mm or 1800mm desks</li>\n<li class=\"p1\">Choose between black or white powdercoated frames and legs</li>\n<li class=\"p1\">Choose between natural oak or natural white scalloped top</li>\n<li class=\"p1\">4- Person pod Comes with 500mm high x 30mm thick fabric screens</li>\n<li class=\"p2\">Choose between black fabric screen with white frame or grey fabric screen with black frame</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "4-person-workstation",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "4-person-workstation",
+   "title": "4 Person Workstation",
+   "url": "/product-category/workstations/4-person-workstation/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-36079",
+ "price_min": 2790.0,
+ "price_max": 3123.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Desk Top Size",
+   "values": [
+    "1500 x 1500 x 750mmD",
+    "1800 x 1500 x 750mmD",
+    "1800 x 1800 x 750mmD"
+   ]
+  },
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "White"
+   ]
+  },
+  {
+   "name": "Desk Top Colour",
+   "values": [
+    "Natural Oak",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 63641,
+   "title": "1500 x 1500 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1500 x 1500 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36080",
+   "image": "/assets/images/products/2025/02/Eternity4personblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63642,
+   "title": "1500 x 1500 x 750mmD / Black / White",
+   "options": [
+    "1500 x 1500 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36082",
+   "image": "/assets/images/products/2025/02/Eternity4personblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63643,
+   "title": "1500 x 1500 x 750mmD / White / Natural Oak",
+   "options": [
+    "1500 x 1500 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36084",
+   "image": "/assets/images/products/2025/02/Eternity4personwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63644,
+   "title": "1500 x 1500 x 750mmD / White / White",
+   "options": [
+    "1500 x 1500 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 2790.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36086",
+   "image": "/assets/images/products/2025/02/Eternity4personwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63645,
+   "title": "1800 x 1500 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1800 x 1500 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 2962.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36088",
+   "image": "/assets/images/products/2025/02/Eternity4personblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63646,
+   "title": "1800 x 1500 x 750mmD / Black / White",
+   "options": [
+    "1800 x 1500 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 2962.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36090",
+   "image": "/assets/images/products/2025/02/Eternity4personblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63647,
+   "title": "1800 x 1500 x 750mmD / White / Natural Oak",
+   "options": [
+    "1800 x 1500 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 2962.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36092",
+   "image": "/assets/images/products/2025/02/Eternity4personwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63648,
+   "title": "1800 x 1500 x 750mmD / White / White",
+   "options": [
+    "1800 x 1500 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 2962.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36094",
+   "image": "/assets/images/products/2025/02/Eternity4personwhiteframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63649,
+   "title": "1800 x 1800 x 750mmD / Black / Natural Oak",
+   "options": [
+    "1800 x 1800 x 750mmD",
+    "Black",
+    "Natural Oak"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36096",
+   "image": "/assets/images/products/2025/02/Eternity4personblackframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63650,
+   "title": "1800 x 1800 x 750mmD / Black / White",
+   "options": [
+    "1800 x 1800 x 750mmD",
+    "Black",
+    "White"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36098",
+   "image": "/assets/images/products/2025/02/Eternity4personblackframewhitetop.webp",
+   "available": true
+  },
+  {
+   "id": 63651,
+   "title": "1800 x 1800 x 750mmD / White / Natural Oak",
+   "options": [
+    "1800 x 1800 x 750mmD",
+    "White",
+    "Natural Oak"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36100",
+   "image": "/assets/images/products/2025/02/Eternity4personwhiteframeoaktop.webp",
+   "available": true
+  },
+  {
+   "id": 63652,
+   "title": "1800 x 1800 x 750mmD / White / White",
+   "options": [
+    "1800 x 1800 x 750mmD",
+    "White",
+    "White"
+   ],
+   "price": 3123.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36102",
+   "image": "/assets/images/products/2025/02/Eternity4personwhiteframewhitetop.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Eternity4personblackframeoaktop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternity4personblackframeoaktop-300.webp",
+   "alt": "Eternity4personblackframeoaktop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternity4personblackframewhitetop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternity4personblackframewhitetop-300.webp",
+   "alt": "Eternity4personblackframewhitetop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternity4personwhiteframeoaktop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternity4personwhiteframeoaktop-300.webp",
+   "alt": "Eternity4personwhiteframeoaktop.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Eternity4personwhiteframewhitetop.webp",
+   "thumb": "/assets/images/products/2025/02/Eternity4personwhiteframewhitetop-300.webp",
+   "alt": "Eternity4personwhiteframewhitetop.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Eternity Corner Workstation 4 Person | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

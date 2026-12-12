@@ -1,0 +1,129 @@
+{
+ "id": 32648,
+ "handle": "denver-barstool-ply-seat",
+ "title": "Denver Barstool – Ply Seat",
+ "type": "variable",
+ "body_html": "<p>Meet the Durafurn Denver Bar Stool, designed to meet the diverse needs of hospitality and residential spaces with a perfect blend of durability and aesthetic appeal. Crafted with a robust powder coated steel frame, this bar stool ensures stability and longevity, making it suitable for high-traffic areas like bars, restaurants, and modern homes. What sets the Denver Bar Stool apart is its customizable features: choose between a comfortable black vinyl seat pad and a backrest available in either vinyl or veneered plywood, allowing for personalized configurations that complement any interior d?cor.</p>\n<p>Backed by a comprehensive 3-year warranty, the Denver Bar Stool guarantees quality and reliability, providing peace of mind to furniture resellers serving discerning clients. Its stackable design and dimensions (1120mm H x 460mm W x 580mm D, seat height 750mm) make it practical for storage and handling, catering to the logistical needs of commercial environments without compromising on style or comfort. Whether you&#8217;re outfitting a chic bar or upgrading a modern kitchen island, the Denver Bar Stool promises versatility, durability, and a touch of sophistication that enhances any setting.</p>\n<h3><strong>Features</strong></h3>\n<ul>\n<li>Brand: Durafurn</li>\n<li>Powder coated steel frame</li>\n<li>Veneered plywood seat pad &amp; backrest</li>\n<li>3 year warranty</li>\n<li>SWL: 150kg</li>\n<li>Suitable for indoor commercial application</li>\n<li>Dimensions: 1120mm H x 460mm W x 580mm D &#8211; SH 750mm</li>\n<li>Stackable</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-1685",
+ "price_min": 267.0,
+ "price_max": 267.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Ply",
+    "Dark Natural Ply",
+    "Natural Ply",
+    "Rustic Wood Ply"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32662,
+   "title": "Rustic Wood Ply",
+   "options": [
+    "Rustic Wood Ply"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1686",
+   "image": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32663,
+   "title": "Dark Natural Ply",
+   "options": [
+    "Dark Natural Ply"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1688",
+   "image": "/assets/images/products/2024/12/FL-100-13876-552_05-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 32664,
+   "title": "Natural Ply",
+   "options": [
+    "Natural Ply"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1690",
+   "image": "/assets/images/products/2024/12/FL-100-13876-186_05.webp",
+   "available": true
+  },
+  {
+   "id": 32665,
+   "title": "Black Ply",
+   "options": [
+    "Black Ply"
+   ],
+   "price": 267.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1692",
+   "image": "/assets/images/products/2024/12/FL-100-13876-116_05.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-300x300.png-300.webp",
+   "alt": "denver barstool ply seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-2-300x300.png-300.webp",
+   "alt": "denver barstool ply seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-3-300x300.png-300.webp",
+   "alt": "denver barstool ply seat"
+  },
+  {
+   "src": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/denver-barstool-–-ply-seat-4-300x300.png-300.webp",
+   "alt": "denver barstool ply seat"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Denver Barstool – Durable & Stylish Melbourne",
+  "description": "Denver Barstool – Ply Seat – powder-coated steel frame with veneered plywood seat & backrest. 3-year warranty, fast delivery Australia-wide, in stock."
+ }
+}

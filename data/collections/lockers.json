@@ -1,0 +1,19 @@
+{
+ "handle": "lockers",
+ "title": "Lockers",
+ "url": "/product-category/storage/lockers/",
+ "kind": "category",
+ "body_html": "",
+ "count": 15,
+ "image": "/assets/images/products/2026/01/metal-lockers-150x150-2.webp",
+ "parent": {
+  "handle": "storage",
+  "title": "Storage",
+  "url": "/product-category/storage/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Lockers - Richmond Office Furniture",
+  "description": "Shop Lockers at Richmond Office Furniture. Browse a wide range of Lockers for all your office needs. Quality, style, and great prices."
+ }
+}

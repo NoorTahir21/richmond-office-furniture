@@ -1,0 +1,19 @@
+{
+ "handle": "outdoor-tables",
+ "title": "Outdoor Tables",
+ "url": "/product-category/tables/outdoor-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 44,
+ "image": "/assets/images/products/2026/01/outdoor-tables-150x150-1.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Outdoor Tables - Richmond Office Furniture",
+  "description": "Shop Outdoor Tables at Richmond Office Furniture. Browse a wide range of Outdoor Tables for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": 76649,
+ "handle": "air-mesh-back-training-chair",
+ "title": "Air Mesh Back Training Chair",
+ "type": "simple",
+ "body_html": "<p>The Air Mesh Back Training Chair is a versatile and durable solution for any training or meeting environment. The breathable mesh back and comfortable fabric seat provide long-lasting support, while the foldable design with nesting capabilities maximises space efficiency. Ideal for frequent setups and breakdowns, this chair offers excellent value and a 5-year warranty for peace of mind.</p>\n<div class=\"elementor-tabs-wrapper\" role=\"tablist\">\n<div aria-controls=\"elementor-tab-content-1221\" aria-expanded=\"true\" class=\"elementor-tab-title elementor-tab-desktop-title elementor-active\" data-tab=\"1\" id=\"elementor-tab-title-1221\" role=\"tab\" tabindex=\"0\">Product Features</div>\n</div>\n<div class=\"elementor-tabs-content-wrapper\" role=\"tablist\">\n<div aria-labelledby=\"elementor-tab-title-1221\" class=\"elementor-tab-content elementor-clearfix elementor-active\" data-tab=\"1\" id=\"elementor-tab-content-1221\" role=\"tabpanel\" tabindex=\"0\">\n<div class=\"elementor elementor-2601 elementor-location-single\" data-elementor-id=\"2601\" data-elementor-post-type=\"elementor_library\" data-elementor-type=\"section\">\n<section class=\"elementor-section elementor-top-section elementor-element elementor-element-0f4bfed elementor-section-full_width elementor-section-height-default elementor-section-height-default\" data-element_type=\"section\" data-id=\"0f4bfed\">\n<div class=\"elementor-container elementor-column-gap-default\">\n<div class=\"elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0886602\" data-element_type=\"column\" data-id=\"0886602\">\n<div class=\"elementor-widget-wrap elementor-element-populated\">\n<div class=\"elementor-element elementor-element-ddce5cb elementor-widget elementor-widget-shortcode\" data-element_type=\"widget\" data-id=\"ddce5cb\" data-widget_type=\"shortcode.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-shortcode\">\n<p>Air Mesh Back Training Chair – Black Fabric<br>\nFoldable With Nesting Capabilities<br>\nBlack Mesh Back Rest with Black Fabric Upholstered Seat Pan<br>\nTablet Arm Sold Separately<br>\nFixed Arm Rests<br>\n110 Kg Weight Rating<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/air-mesh-back-training-chair/?print-products=pdf\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_air_tranining_chair.pdf\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/vol_21_line_drawings_airfbk_air_mesh_chair.jpg\">Line Drawing</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/videos_air_mesh_chair_low_res.mp4\">360 View</a></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "AIR FBK",
+ "price_min": 165.0,
+ "price_max": 165.0,
+ "compare_at_price": 170.0,
+ "on_sale": true,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-6-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-6-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  },
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-6-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-6-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  },
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  },
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-5-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-5-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  },
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-4-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-4-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  },
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-3-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-3-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  },
+  {
+   "src": "/assets/images/products/2025/07/air-fbk-2-scaled.webp",
+   "thumb": "/assets/images/products/2025/07/air-fbk-2-scaled-300.webp",
+   "alt": "air mesh back training chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Air Mesh Back Training Chair – Training Chairs Melbourne",
+  "description": "The Air Mesh Back Training Chair is a versatile & durable solution for any training or meeting environment."
+ }
+}

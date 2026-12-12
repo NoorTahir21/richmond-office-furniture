@@ -1,0 +1,19 @@
+{
+ "handle": "visitor-chairs",
+ "title": "Visitor Chairs",
+ "url": "/product-category/chairs/visitor-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 45,
+ "image": "/assets/images/products/2026/01/visitor-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Visitor Chairs - Richmond Office Furniture",
+  "description": "Shop Visitor Chairs at Richmond Office Furniture. Browse a wide range of Visitor Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

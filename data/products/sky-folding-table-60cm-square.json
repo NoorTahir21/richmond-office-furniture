@@ -1,0 +1,207 @@
+{
+ "id": 64076,
+ "handle": "sky-folding-table-60cm-square",
+ "title": "Sky Folding Table 60cm Square",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">The Sky Folding Tables by Siesta offer versatile and reliable solutions for both commercial and domestic spaces, boasting a solid 5-year structural warranty and dimensions of 600W x 600D x 740H. Made in Europe with high-quality materials and UV stabilisation, they ensure longevity and style, though their flexibility may not suit all applications requiring sturdiness.</p>\n<p data-mce-fragment=\"1\"><strong>Product Features</strong></p>\n<ul>\n<li>Made in Europe by Siesta</li>\n<li>High quality polypropylene reinforced with glass fibre</li>\n<li>UV stabilised (will not fade)</li>\n<li>Weather resistant</li>\n<li>Suitable for light commercial and domestic use only</li>\n<li>Produced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard</li>\n<li>5 year warranty</li>\n<li>Stocked in: Black &#8211; Anthracite &#8211; Olive Green &#8211; Taupe &#8211; White</li>\n<li>Suitable for indoor &amp; outdoor commercial application</li>\n<li>Dimensions: 740mmH x 600mmW x 600mmD</li>\n<li>Unit Weight: 7.25kg</li>\n<li>Supplied unassembled</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-36795",
+ "price_min": 325.0,
+ "price_max": 325.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64113,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36796",
+   "image": "/assets/images/products/2025/02/sky-folding-table-black-front.webp",
+   "available": true
+  },
+  {
+   "id": 64114,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36798",
+   "image": "/assets/images/products/2025/02/sky-folding-table-white-front.webp",
+   "available": true
+  },
+  {
+   "id": 64115,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36800",
+   "image": "/assets/images/products/2025/02/sky-folding-table-darkgrey-front.webp",
+   "available": true
+  },
+  {
+   "id": 64116,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36802",
+   "image": "/assets/images/products/2025/02/sky-folding-table-olive-green-front.webp",
+   "available": true
+  },
+  {
+   "id": 64117,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-36804",
+   "image": "/assets/images/products/2025/02/sky-folding-table-taupe-front.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-black-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-black-front-300.webp",
+   "alt": "sky-folding-table-black-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-black-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-black-back-300.webp",
+   "alt": "sky-folding-table-black-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-black-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-black-side-300.webp",
+   "alt": "sky-folding-table-black-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-white-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-white-front-300.webp",
+   "alt": "sky-folding-table-white-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-white-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-white-back-300.webp",
+   "alt": "sky-folding-table-white-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-white-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-white-side-300.webp",
+   "alt": "sky-folding-table-white-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-darkgrey-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-darkgrey-front-300.webp",
+   "alt": "sky-folding-table-darkgrey-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-olive-green-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-olive-green-front-300.webp",
+   "alt": "sky-folding-table-olive-green-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-darkgrey-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-darkgrey-back-300.webp",
+   "alt": "sky-folding-table-darkgrey-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-darkgrey-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-darkgrey-side-300.webp",
+   "alt": "sky-folding-table-darkgrey-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-taupe-front.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-taupe-front-300.webp",
+   "alt": "sky-folding-table-taupe-front.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-taupe-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-taupe-back-300.webp",
+   "alt": "sky-folding-table-taupe-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-taupe-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-taupe-side-300.webp",
+   "alt": "sky-folding-table-taupe-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-olive-green-back.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-olive-green-back-300.webp",
+   "alt": "sky-folding-table-olive-green-back.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-olive-green-side.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-olive-green-side-300.webp",
+   "alt": "sky-folding-table-olive-green-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-stack.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-stack-300.webp",
+   "alt": "sky-folding-table-stack.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/sky-folding-table-stack-1.webp",
+   "thumb": "/assets/images/products/2025/02/sky-folding-table-stack-1-300.webp",
+   "alt": "sky-folding-table-stack-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Folding Table 60cm Square | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

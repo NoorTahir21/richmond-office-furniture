@@ -1,0 +1,154 @@
+{
+ "id": 60527,
+ "handle": "sky-outdoor-comfort-lounge-3-piece-set",
+ "title": "Sky Outdoor Comfort Lounge 3 Piece Set",
+ "type": "variable",
+ "body_html": "<p>Transform your outdoor space with the Sky Outdoor Comfort Lounge 3 Piece Set. Crafted in Europe by Siesta, this set includes 2 Sky Lounges and 1 Sky Lounge Table, offering a perfect blend of style and durability. Constructed with high-quality polypropylene reinforced with fiberglass, these pieces redefine outdoor comfort, ensuring longevity and a contemporary aesthetic.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5-year warranty<br>\nStocked In: Anthracite – Black – Mango – Red – Taupe – White<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nPackage Includes 2 x Sky Lounges and 1 x Sky Lounge Table<br>\nSKY LOUNGE</p>\n<p>SWL:150kg<br>\nDimensions: 830H x 600D x 710W x 380 Seat Height<br>\nUnit weight: 5.2kg<br>\nReplaceable Feet<br>\nSupplied unassembled<br>\nSKY LOUNGE TABLE</p>\n<p>Dimensions: 400H x 600D x 1000W<br>\nUnit weight: 7.3kg<br>\nSupplied assembled</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32643",
+ "price_min": 722.0,
+ "price_max": 722.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Mango",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75285,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32643",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_darkgrey_front_side_acb6c3e4-a3cb-4b20-9c2a-18c45c7936dd.webp",
+   "available": true
+  },
+  {
+   "id": 75286,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32643",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_black_front_side_63934585-c754-4961-ba38-1b16ffe29c19.webp",
+   "available": true
+  },
+  {
+   "id": 75287,
+   "title": "Mango",
+   "options": [
+    "Mango"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32643",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_yellow_front_side_94664275-9978-4aa8-9b45-e701a4e44789.webp",
+   "available": true
+  },
+  {
+   "id": 75288,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32643",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_red_front_side-1_e90fa250-0f40-4e74-8b23-19e0cf7d2b46.webp",
+   "available": true
+  },
+  {
+   "id": 75289,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32643",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_taupe_front_side_fe5fd118-12c1-454b-b9b4-25ebef8b347e.webp",
+   "available": true
+  },
+  {
+   "id": 75290,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 722.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32643",
+   "image": "/assets/images/products/2025/02/outdoor_seating_polypropylene_sky_lounge_white_front_side_a526cd31-b130-4cd7-b3a9-b6e3214bba11.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/620-sky-lounge-sky-lounge-table.webp",
+   "thumb": "/assets/images/products/2025/02/620-sky-lounge-sky-lounge-table-300.webp",
+   "alt": "sky outdoor comfort lounge 3 piece set"
+  },
+  {
+   "src": "/assets/images/products/2025/02/619_sky_lounge_sky_lounge_table.webp",
+   "thumb": "/assets/images/products/2025/02/619_sky_lounge_sky_lounge_table-300.webp",
+   "alt": "sky outdoor comfort lounge 3 piece set"
+  },
+  {
+   "src": "/assets/images/products/2025/02/634_sky_lounge.webp",
+   "thumb": "/assets/images/products/2025/02/634_sky_lounge-300.webp",
+   "alt": "sky outdoor comfort lounge 3 piece set"
+  },
+  {
+   "src": "/assets/images/products/2025/02/654_sky_lounge_table.webp",
+   "thumb": "/assets/images/products/2025/02/654_sky_lounge_table-300.webp",
+   "alt": "sky outdoor comfort lounge 3 piece set"
+  },
+  {
+   "src": "/assets/images/products/2025/02/resin-rattan-dining-florida-chair-stack.webp",
+   "thumb": "/assets/images/products/2025/02/resin-rattan-dining-florida-chair-stack-300.webp",
+   "alt": "3 piece resin rattan pool side setting with florida chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky Outdoor Comfort Lounge 3 Piece Set | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

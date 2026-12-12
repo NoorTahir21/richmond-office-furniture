@@ -1,0 +1,148 @@
+{
+ "id": 60180,
+ "handle": "sky-3-piece-chat-table-setting",
+ "title": "Sky 3 Piece Chat Table Setting",
+ "type": "variable",
+ "body_html": "<p>Elevate your outdoor experience with the Sky 3 Piece Chat Table Setting, featuring 1 Sky Table 80 and 2 Sky Chairs. Crafted in Europe by Siesta, the table is made from high-quality polypropylene reinforced with fiberglass, ensuring durability and style. The UV-stabilized design guarantees fade resistance, making this set a perfect addition to both indoor and outdoor spaces.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibre<br>\nUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n5-year warranty<br>\nStocked In: Anthracite – Black – Taupe – White<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nPackage Includes 2 x Sky Chairs and 1 x Sky Table 80<br>\nSKY CHAIR</p>\n<p>SWL:150kg<br>\nDimensions: 810H x 540D x 600W x 450 Seat Height<br>\nUnit weight: 4.8kg<br>\nReplaceable Feet<br>\nSupplied unassembled<br>\nSKY TABLE 80</p>\n<p>Dimensions: 750H x 800D x 800W<br>\nUnit weight: 14kg</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-furniture-sets"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-furniture-sets",
+   "title": "Outdoor Furniture Sets",
+   "url": "/product-category/hospitality-furniture/outdoor-furniture-sets/"
+  }
+ ],
+ "sku": "ROF00-32009",
+ "price_min": 823.0,
+ "price_max": 823.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 74565,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32009",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-black-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 74566,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32009",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-darkgrey-front-side-2_819e9647-2b67-4afe-849f-0e276415d9d9.webp",
+   "available": true
+  },
+  {
+   "id": 74567,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32009",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-taupe-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 74568,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 823.0,
+   "compare_at_price": null,
+   "sku": "ROF00-32009",
+   "image": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-white-front-side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/606-sky-sky-table.webp",
+   "thumb": "/assets/images/products/2025/02/606-sky-sky-table-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-darkgrey-front-side-2_819e9647-2b67-4afe-849f-0e276415d9d9.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-darkgrey-front-side-2_819e9647-2b67-4afe-849f-0e276415d9d9-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-80-darkgrey-front-side-2.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-80-darkgrey-front-side-2-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-black-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-black-front-side-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-black-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-black-front-side-1-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-taupe-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-taupe-front-side-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-taupe-front-side-1_d4c45373-f209-4715-bafd-cae37bb4d44a.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-taupe-front-side-1_d4c45373-f209-4715-bafd-cae37bb4d44a-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/outdoor-seating-polypropylene-sky-chair-white-front-side-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  },
+  {
+   "src": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-white-front-side-1.webp",
+   "thumb": "/assets/images/products/2025/02/polypropylene-outdoor-cafe-sky-table-70-white-front-side-1-300.webp",
+   "alt": "sky 3 piece chat table setting"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Sky 3 Piece Chat Table Setting | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

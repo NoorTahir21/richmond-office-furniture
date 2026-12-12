@@ -1,0 +1,155 @@
+{
+ "id": 78948,
+ "handle": "eros-bar-stool",
+ "title": "Eros Bar Stool",
+ "type": "variable",
+ "body_html": "<p>Elevate your space with the Eros Bar Stool, a perfect perch for conversation and comfort. Upholstered in a sophisticated Lena fabric and featuring a supportive base with a foot rest, this stool invites you to linger longer. Choose from a range of tasteful colours to complement your style. Enjoy the confidence of a 5-year warranty.</p>\n<p>Product Features</p>\n<p>Eros Bar Stool<br>\n835mm H x 450mm W x 465mm D<br>\nSeat Height: 725mm<br>\nUpholstered In OTE Lena Fabric ( Olive, Charcoal, Stone Or Rust )<br>\nBlack P/C Base With Foor Rest<br>\nComposition: 97% Polyester, 3% Nylon<br>\nColour Fastness To Wash(Discoloration): =4.0<br>\nColour Fastness To Wash(Staining): =3-4<br>\nColour Fastness To Light: =4.0<br>\nColour Fastness To Rubbing: Dry=4.0 Wet=3-4<br>\nPilling: 4.0@(5000rubs)<br>\nMartindale Test: &gt;40000rubs<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "EROSSTOOL75MS",
+ "price_min": 279.0,
+ "price_max": 279.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Charcoal Fabric",
+    "Olive Fabric",
+    "Rust Fabric",
+    "Stone Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78958,
+   "title": "Charcoal Fabric",
+   "options": [
+    "Charcoal Fabric"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "EROS-HS750 C457",
+   "image": "/assets/images/products/2026/01/eros_stool_eros_hs750.webp",
+   "available": true
+  },
+  {
+   "id": 78959,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "EROS-HS750 OLIVE",
+   "image": "/assets/images/products/2026/01/eros_stool_eros_hs750_olive.webp",
+   "available": true
+  },
+  {
+   "id": 78960,
+   "title": "Rust Fabric",
+   "options": [
+    "Rust Fabric"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "EROS-HS750 RUST",
+   "image": "/assets/images/products/2026/01/eros_stool_eros_hs750_rust.webp",
+   "available": true
+  },
+  {
+   "id": 78961,
+   "title": "Stone Fabric",
+   "options": [
+    "Stone Fabric"
+   ],
+   "price": 279.0,
+   "compare_at_price": null,
+   "sku": "EROS-HS750 ST102",
+   "image": "/assets/images/products/2026/01/eros_stool_eros_hs750_st102.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-2-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-3-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-4-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-5-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-6-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-7-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  },
+  {
+   "src": "/assets/images/products/2026/01/eros-bar-stool-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/eros-bar-stool-8-300x300.png-300.webp",
+   "alt": "eros bar stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Eros Bar Stool - Bar Stools Melbourne",
+  "description": "Elevate your space with the Eros Bar Stool, a perfect perch for conversation and comfort. Upholstered in a sophisticated Lena fabric and featuring a foot rest."
+ }
+}

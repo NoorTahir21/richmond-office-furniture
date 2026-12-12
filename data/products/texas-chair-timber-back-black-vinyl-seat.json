@@ -1,0 +1,123 @@
+{
+ "id": 61385,
+ "handle": "texas-chair-timber-back-black-vinyl-seat",
+ "title": "Texas Chair Timber Back Black Vinyl Seat",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Black<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 475 mm<br>Height: 830 mm<br>Depth: 460 mm<br>Seat Height: 450 mm<br>Weight: 6.1 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Natural, Light Oak, Light Walnut, Black?.colour THU-17<br>Black vinyl colour VBK01<br>Contemporary design<br>Highly durable<br>Commercial vinyl rub tested 100000</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-33797",
+ "price_min": 193.0,
+ "price_max": 193.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61405,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 193.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33798",
+   "image": "/assets/images/products/2025/02/TexasChairNaturalBlackvinylseat.webp",
+   "available": true
+  },
+  {
+   "id": 61406,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 193.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33800",
+   "image": "/assets/images/products/2025/02/TexasChairLightOakBlackvinylseat.webp",
+   "available": true
+  },
+  {
+   "id": 61407,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 193.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33802",
+   "image": "/assets/images/products/2025/02/TexasChairLightWalnutBlackvinylseat.webp",
+   "available": true
+  },
+  {
+   "id": 61408,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 193.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33804",
+   "image": "/assets/images/products/2025/02/TexasChairBlackVeneerBlackvinylseat.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/TexasChairNaturalBlackvinylseat.webp",
+   "thumb": "/assets/images/products/2025/02/TexasChairNaturalBlackvinylseat-300.webp",
+   "alt": "TexasChairNaturalBlackvinylseat.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TexasChairLightOakBlackvinylseat.webp",
+   "thumb": "/assets/images/products/2025/02/TexasChairLightOakBlackvinylseat-300.webp",
+   "alt": "TexasChairLightOakBlackvinylseat.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TexasChairLightWalnutBlackvinylseat.webp",
+   "thumb": "/assets/images/products/2025/02/TexasChairLightWalnutBlackvinylseat-300x300.png-300.webp",
+   "alt": "TexasChairLightWalnutBlackvinylseat.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TexasChairBlackVeneerBlackvinylseat.webp",
+   "thumb": "/assets/images/products/2025/02/TexasChairBlackVeneerBlackvinylseat-300x300.png-300.webp",
+   "alt": "TexasChairBlackVeneerBlackvinylseat.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Texas Chair Timber Back Black Vinyl Seat | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

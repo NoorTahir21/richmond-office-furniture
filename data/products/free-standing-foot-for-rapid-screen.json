@@ -1,0 +1,68 @@
+{
+ "id": 39365,
+ "handle": "free-standing-foot-for-rapid-screen",
+ "title": "Free Standing Foot for Rapid Screen",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Free standing Foot with locking wheels for Rapid Screen system. Make your divider screen mobile. Check out all the other accessories for the Rapid Screen system.</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "acoustic-screens",
+  "other",
+  "screen-accessories"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "acoustic-screens",
+   "title": "Acoustic Screens",
+   "url": "/product-category/other/acoustic-screens/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  },
+  {
+   "handle": "screen-accessories",
+   "title": "Screen Accessories",
+   "url": "/product-category/accessories/screen-accessories/"
+  }
+ ],
+ "sku": "ROF00-44621",
+ "price_min": 74.0,
+ "price_max": 74.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Rapid_Screen_Freestanding_Fee_SCREE_STANDING_FOOT_8bcb2b4e-1fc8-4aaf-821d-4fb170d7b65f.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid_Screen_Freestanding_Fee_SCREE_STANDING_FOOT_8bcb2b4e-1fc8-4aaf-821d-4fb170d7b65f-300.webp",
+   "alt": "Rapid_Screen_Freestanding_Fee_SCREE_STANDING_FOOT_8bcb2b4e-1fc8-4aaf-821d-4fb170d7b65f.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Free Standing Foot for Rapid Screen | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

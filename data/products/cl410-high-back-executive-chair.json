@@ -1,0 +1,82 @@
+{
+ "id": 39276,
+ "handle": "cl410-high-back-executive-chair",
+ "title": "CL410 High Back Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Executive high back chair with a different design. Fabric inlay for extra comfort, chrome base and upholstered arms. Comes with an infinite tilt lock allowing the user to set multiple recline positions.</p>\n<p>Upholstered in black PU and backed by a 5 year warranty.</p>\n<p>Product Features</p>\n<ul>\n<li>Back Height: 680mm</li>\n<li>Seat Depth: 480mm</li>\n<li>Seat Width: 530mm</li>\n<li>Gas Height Range: 480-565mm</li>\n<li>\n<div>Soft PU with Fabric inlay</div>\n<div></div>\n</li>\n<li>\n<div>Chrome Base</div>\n<div></div>\n</li>\n<li>\n<div>Infinite Tilt Lock</div>\n</li>\n<li>Warranty 5 Years</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_cl410-scaled.jpg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_cl410_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/cl410-high-back-executive-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div></div>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  }
+ ],
+ "sku": "ROF00-44527",
+ "price_min": 342.0,
+ "price_max": 342.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assembly"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39291,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 342.0,
+   "compare_at_price": 355.0,
+   "sku": "ROF00-44528",
+   "image": "/assets/images/products/2025/02/CL410_2e98526f-e704-4154-821a-13c4d4f03102.webp",
+   "available": true
+  },
+  {
+   "id": 39292,
+   "title": "Yes Pre Assembly",
+   "options": [
+    "Yes Pre Assembly"
+   ],
+   "price": 342.0,
+   "compare_at_price": 375.0,
+   "sku": "ROF00-44530",
+   "image": "/assets/images/products/2025/02/CL410_2e98526f-e704-4154-821a-13c4d4f03102.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CL410_2e98526f-e704-4154-821a-13c4d4f03102.webp",
+   "thumb": "/assets/images/products/2025/02/CL410_2e98526f-e704-4154-821a-13c4d4f03102-300.webp",
+   "alt": "CL410_2e98526f-e704-4154-821a-13c4d4f03102.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "CL410 High Back Executive Chair - Office Chairs Melbourne",
+  "description": "The CL410 High Back Executive chair with chrome base, upholstered arms, and a fabric inlay for added comfort, also features an infinite tilt lock mechanism."
+ }
+}

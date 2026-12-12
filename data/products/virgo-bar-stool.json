@@ -1,0 +1,87 @@
+{
+ "id": 37324,
+ "handle": "virgo-bar-stool",
+ "title": "Virgo Bar Stool",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Attractive bar stool with oak timber legs and polypropylene seat. Use in kitchen or break out areas, ideal for use with the Rapidline high bar table.</p>\n<p>Baked by a 3 year warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2019/01/Virgo-Stool-1.pdf\" rel=\"noopener\" target=\"_blank\">Product Specification Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2019/01/VTF.pdf\" rel=\"noopener\" target=\"_blank\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  }
+ ],
+ "sku": "ROF00-42731",
+ "price_min": 129.0,
+ "price_max": 129.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Grey"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37335,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42732",
+   "image": "/assets/images/products/2025/02/virgo-bar-stool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 37336,
+   "title": "Grey",
+   "options": [
+    "Grey"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42734",
+   "image": "/assets/images/products/2025/02/Timber-Stool-GR-753x1024-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/virgo-bar-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/virgo-bar-stool-300x300.png-300.webp",
+   "alt": "virgo bar stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/virgo-bar-stool-1-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/virgo-bar-stool-1-300x300.png-300.webp",
+   "alt": "virgo bar stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Virgo Bar Stool | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

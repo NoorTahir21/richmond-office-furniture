@@ -1,0 +1,208 @@
+{
+ "id": 32615,
+ "handle": "calypso-wing-back-chair",
+ "title": "Calypso Wing Back Chair",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>The Calypso Wing Back Lounge Chair exudes elegance and durability. Featuring a white Ashwood timber 4-leg base with a clear coloured anti-scratch treatment, and a light grey fabric upholstery to add a modern touch to your lounge space.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Calypso Wing Back Lounge Chair ? Light Grey</p>\n<p>800mm W x 800mm D x 1080mm H</p>\n<p>White Ashwood Timber 4 Leg Base With Clear Coloured Anti-Scratch Treatment</p>\n<p>Fabric Colour: 204 ? Light Grey</p>\n<p>Composition: 100% Polyester</p>\n<p>Colour Fastness To Wash(Discoloration): =4.0</p>\n<p>Colour Fastness To Wash(Staining): =3-4</p>\n<p>Colour Fastness To Light: =4.0</p>\n<p>Colour Fastness To Rubbing: Dry=4.0 Wet=3-4</p>\n<p>Pilling: 4.0@(5000rubs)</p>\n<p>Martindale Test: &gt;40000rubs</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/calypso-wing-back-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_calypso_lg.pdf\" title=\"Line drawing with measurements\">Line Drawings</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating",
+  "breakout-seating-sofas-lounges",
+  "chairs",
+  "single-lounges",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-1607",
+ "price_min": 817.0,
+ "price_max": 837.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32617,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 817.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1608",
+   "image": "/assets/images/products/2025/02/prod_images_calypso_lg-600x438-1.webp",
+   "available": true
+  },
+  {
+   "id": 32618,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 837.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1610",
+   "image": "/assets/images/products/2025/02/prod_images_calypso_lg-600x438-1.webp",
+   "available": true
+  },
+  {
+   "id": 32619,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1612",
+   "image": "/assets/images/products/2025/02/prod_images_calypso_lg_3-600x438-1.webp",
+   "available": true
+  },
+  {
+   "id": 32620,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1614",
+   "image": "/assets/images/products/2024/12/prod_images_calypso_lg_5-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32621,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1616",
+   "image": "/assets/images/products/2024/12/prod_images_calypso_lg_6-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32622,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1618",
+   "image": "/assets/images/products/2024/12/prod_images_calypso_lg_7-100x100-1.webp",
+   "available": true
+  },
+  {
+   "id": 32623,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1620",
+   "image": "/assets/images/products/2025/02/prod_images_calypso_lg_2-600x438-1.webp",
+   "available": true
+  },
+  {
+   "id": 32624,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1622",
+   "image": "/assets/images/products/2024/12/prod_images_calypso_lg-100x100-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg-600x438-1.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg-600x438-1-300.webp",
+   "alt": "prod_images_calypso_lg-600×438"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg_4-600x438-2.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg_4-600x438-2-300.webp",
+   "alt": "prod_images_calypso_lg_4-600×438"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg_5-600x438-2.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg_5-600x438-2-300.webp",
+   "alt": "prod_images_calypso_lg_5-600×438"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg_6-600x438-2-800x800.webp.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg_6-600x438-2-300x300.webp-300.webp",
+   "alt": "prod_images_calypso_lg_6-600×438"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg_7-600x438-2.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg_7-600x438-2-300.webp",
+   "alt": "prod_images_calypso_lg_7-600×438"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg_9-600x438-2.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg_9-600x438-2-300.webp",
+   "alt": "prod_images_calypso_lg_9-600×438"
+  },
+  {
+   "src": "/assets/images/products/2025/02/prod_images_calypso_lg-600x438-1.webp",
+   "thumb": "/assets/images/products/2025/02/prod_images_calypso_lg-600x438-1-300.webp",
+   "alt": "prod_images_calypso_lg-600×438"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Calypso Wing Back Chair – Reception Lounges Melbourne",
+  "description": "The Calypso Wing Back Chair exudes elegance & durability. Featuring a white Ashwood timber 4-leg base & a light grey fabric."
+ }
+}

@@ -1,0 +1,495 @@
+{
+ "id": 39744,
+ "handle": "rapid-span-corner-workstation",
+ "title": "Rapid Span Corner Workstation",
+ "type": "variable",
+ "body_html": "<div><strong>Description</strong></div>\n<div></div>\n<div></div>\n<div>\n<p>Rapid Span is a versatile desk system, allowing choice of top size and colour, leg system and matching storage and tables.</p>\n<p>Use as a stand alone desk or create a workstation layout to suit your requirements.</p>\n<p>Corner workstations come with an E1 one piece top with cable tidy, perforated metal modesty panel and adjustable feet.</p>\n<p><strong>Desk can be assembled either as left or right hand</strong></p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>One Piece Top with Cable Entry Holes for cable management</li>\n<li>E1 Enviroboard Tops</li>\n<li>Metal Powdercoated Leg available in 3 colours</li>\n<li>Cable Tidy Management System in Leg</li>\n<li>Adjustable Feet</li>\n<li>Perforated Metal Modesty Panel</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_rapid_span_corner_workstation_assembly_instructions_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapid-span-corner-workstation/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n</div>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n<div>\n<p>&nbsp;</p>\n</div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "corner-desks",
+  "corner-workstation",
+  "desks",
+  "l-shaped-desks",
+  "office-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "corner-desks",
+   "title": "Corner Desks",
+   "url": "/product-category/desks/corner-desks/"
+  },
+  {
+   "handle": "corner-workstation",
+   "title": "Corner Workstation",
+   "url": "/product-category/workstations/corner-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "l-shaped-desks",
+   "title": "L-Shaped Desks",
+   "url": "/product-category/desks/l-shaped-desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "ROF00-45017",
+ "price_min": 411.0,
+ "price_max": 457.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1500 X 1500 X 700",
+    "1800 X 1200 X 700",
+    "1800 X 1500 X 700",
+    "1800 X 1800 X 700"
+   ]
+  },
+  {
+   "name": "Top Colour",
+   "values": [
+    "Beech",
+    "White"
+   ]
+  },
+  {
+   "name": "Frames Colour",
+   "values": [
+    "Black",
+    "Silver",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39779,
+   "title": "1800 X 1200 X 700 / White / White",
+   "options": [
+    "1800 X 1200 X 700",
+    "White",
+    "White"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45018",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000x631-1.webp",
+   "available": true
+  },
+  {
+   "id": 39780,
+   "title": "1800 X 1200 X 700 / White / Black",
+   "options": [
+    "1800 X 1200 X 700",
+    "White",
+    "Black"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45020",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Black-Frame-with-White-Top-2-1024x501-1.webp",
+   "available": true
+  },
+  {
+   "id": 39781,
+   "title": "1800 X 1200 X 700 / White / Silver",
+   "options": [
+    "1800 X 1200 X 700",
+    "White",
+    "Silver"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45022",
+   "image": "/assets/images/products/2025/02/Corner-Workstation-1800x1200-RSCWS1812-W.webp",
+   "available": true
+  },
+  {
+   "id": 39782,
+   "title": "1800 X 1200 X 700 / Beech / White",
+   "options": [
+    "1800 X 1200 X 700",
+    "Beech",
+    "White"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45024",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000x865-1.webp",
+   "available": true
+  },
+  {
+   "id": 39783,
+   "title": "1800 X 1200 X 700 / Beech / Black",
+   "options": [
+    "1800 X 1200 X 700",
+    "Beech",
+    "Black"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45026",
+   "image": "/assets/images/products/2025/02/RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024x751-1.webp",
+   "available": true
+  },
+  {
+   "id": 39784,
+   "title": "1800 X 1200 X 700 / Beech / Silver",
+   "options": [
+    "1800 X 1200 X 700",
+    "Beech",
+    "Silver"
+   ],
+   "price": 411.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45028",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024x643-1.webp",
+   "available": true
+  },
+  {
+   "id": 39785,
+   "title": "1500 X 1500 X 700 / White / White",
+   "options": [
+    "1500 X 1500 X 700",
+    "White",
+    "White"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45030",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000x631-1.webp",
+   "available": true
+  },
+  {
+   "id": 39786,
+   "title": "1500 X 1500 X 700 / White / Black",
+   "options": [
+    "1500 X 1500 X 700",
+    "White",
+    "Black"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45032",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Black-Frame-with-White-Top-2-1024x501-1.webp",
+   "available": true
+  },
+  {
+   "id": 39787,
+   "title": "1500 X 1500 X 700 / White / Silver",
+   "options": [
+    "1500 X 1500 X 700",
+    "White",
+    "Silver"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45034",
+   "image": "/assets/images/products/2025/02/RSCWS18187M-SW-4-1024x621-1.webp",
+   "available": true
+  },
+  {
+   "id": 39788,
+   "title": "1500 X 1500 X 700 / Beech / White",
+   "options": [
+    "1500 X 1500 X 700",
+    "Beech",
+    "White"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45036",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000x865-1.webp",
+   "available": true
+  },
+  {
+   "id": 39789,
+   "title": "1500 X 1500 X 700 / Beech / Black",
+   "options": [
+    "1500 X 1500 X 700",
+    "Beech",
+    "Black"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45038",
+   "image": "/assets/images/products/2025/02/RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024x751-1.webp",
+   "available": true
+  },
+  {
+   "id": 39790,
+   "title": "1500 X 1500 X 700 / Beech / Silver",
+   "options": [
+    "1500 X 1500 X 700",
+    "Beech",
+    "Silver"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45040",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024x643-1.webp",
+   "available": true
+  },
+  {
+   "id": 39791,
+   "title": "1800 X 1500 X 700 / White / White",
+   "options": [
+    "1800 X 1500 X 700",
+    "White",
+    "White"
+   ],
+   "price": 451.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45042",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000x631-1.webp",
+   "available": true
+  },
+  {
+   "id": 39792,
+   "title": "1800 X 1500 X 700 / White / Black",
+   "options": [
+    "1800 X 1500 X 700",
+    "White",
+    "Black"
+   ],
+   "price": 451.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45044",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Black-Frame-with-White-Top-2-1024x501-1.webp",
+   "available": true
+  },
+  {
+   "id": 39793,
+   "title": "1800 X 1500 X 700 / White / Silver",
+   "options": [
+    "1800 X 1500 X 700",
+    "White",
+    "Silver"
+   ],
+   "price": 451.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45046",
+   "image": "/assets/images/products/2025/02/RSCWS18187M-SW-4-1024x621-1.webp",
+   "available": true
+  },
+  {
+   "id": 39794,
+   "title": "1800 X 1500 X 700 / Beech / White",
+   "options": [
+    "1800 X 1500 X 700",
+    "Beech",
+    "White"
+   ],
+   "price": 451.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45048",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000x865-1.webp",
+   "available": true
+  },
+  {
+   "id": 39795,
+   "title": "1800 X 1500 X 700 / Beech / Black",
+   "options": [
+    "1800 X 1500 X 700",
+    "Beech",
+    "Black"
+   ],
+   "price": 451.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45050",
+   "image": "/assets/images/products/2025/02/RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024x751-1.webp",
+   "available": true
+  },
+  {
+   "id": 39796,
+   "title": "1800 X 1500 X 700 / Beech / Silver",
+   "options": [
+    "1800 X 1500 X 700",
+    "Beech",
+    "Silver"
+   ],
+   "price": 451.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45052",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024x643-1.webp",
+   "available": true
+  },
+  {
+   "id": 39797,
+   "title": "1800 X 1800 X 700 / White / White",
+   "options": [
+    "1800 X 1800 X 700",
+    "White",
+    "White"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45054",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000x631-1.webp",
+   "available": true
+  },
+  {
+   "id": 39798,
+   "title": "1800 X 1800 X 700 / White / Black",
+   "options": [
+    "1800 X 1800 X 700",
+    "White",
+    "Black"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45056",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Black-Frame-with-White-Top-2-1024x501-1.webp",
+   "available": true
+  },
+  {
+   "id": 39799,
+   "title": "1800 X 1800 X 700 / White / Silver",
+   "options": [
+    "1800 X 1800 X 700",
+    "White",
+    "Silver"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45058",
+   "image": "/assets/images/products/2025/02/RSCWS18187M-SW-4-1024x621-1.webp",
+   "available": true
+  },
+  {
+   "id": 39800,
+   "title": "1800 X 1800 X 700 / Beech / White",
+   "options": [
+    "1800 X 1800 X 700",
+    "Beech",
+    "White"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45060",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000x865-1.webp",
+   "available": true
+  },
+  {
+   "id": 39801,
+   "title": "1800 X 1800 X 700 / Beech / Black",
+   "options": [
+    "1800 X 1800 X 700",
+    "Beech",
+    "Black"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45062",
+   "image": "/assets/images/products/2025/02/RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024x751-1.webp",
+   "available": true
+  },
+  {
+   "id": 39802,
+   "title": "1800 X 1800 X 700 / Beech / Silver",
+   "options": [
+    "1800 X 1800 X 700",
+    "Beech",
+    "Silver"
+   ],
+   "price": 457.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45064",
+   "image": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024x643-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M_SW_2.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M_SW_2-300.webp",
+   "alt": "RSCWS18187M_SW_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M_SW_3.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M_SW_3-300.webp",
+   "alt": "RSCWS18187M_SW_3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M_SW_4.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M_SW_4-300.webp",
+   "alt": "RSCWS18187M_SW_4.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M_SW_5.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M_SW_5-300.webp",
+   "alt": "RSCWS18187M_SW_5.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M_SW_SPMP3_W_2.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M_SW_SPMP3_W_2-300.webp",
+   "alt": "RSCWS18187M_SW_SPMP3_W_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M_SW_SPMP3_W.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M_SW_SPMP3_W-300.webp",
+   "alt": "RSCWS18187M_SW_SPMP3_W.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Black-Frame-with-White-Top-2-1024x501-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Black-Frame-with-White-Top-2-1024x501-1-300.webp",
+   "alt": "Rapid-Span-Black-Frame-with-White-Top-2-1024×501-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000x865-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000x865-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-Beech-Span-Leg-White1-RSCWS18187-WB-1-1000×865-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024x751-1.webp",
+   "thumb": "/assets/images/products/2025/02/RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024x751-1-300.webp",
+   "alt": "RAPID-SPAN-CORNER-WORKSTATION-BEECH-TOP-BLACK-FRAME-1024×751-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000x631-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000x631-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-White-White-Span-Leg2-RSCWS18187-WW-1000×631-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/RSCWS18187M-SW-4-1024x621-1.webp",
+   "thumb": "/assets/images/products/2025/02/RSCWS18187M-SW-4-1024x621-1-300.webp",
+   "alt": "RSCWS18187M-SW-4-1024×621-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024x643-1.webp",
+   "thumb": "/assets/images/products/2025/02/Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024x643-1-300.webp",
+   "alt": "Rapid-Span-Corner-Workstation-Beech-Span-Legs-Silver-RCLCWS18187-SB-1024×643-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Corner-Workstation-1800x1200-RSCWS1812-W.webp",
+   "thumb": "/assets/images/products/2025/02/Corner-Workstation-1800x1200-RSCWS1812-W-300.webp",
+   "alt": "Corner-Workstation-1800×1200-RSCWS1812-W.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rapid Span Corner Workstation | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

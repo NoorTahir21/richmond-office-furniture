@@ -1,0 +1,436 @@
+{
+ "id": 63404,
+ "handle": "torino-stool-timber-frame-padded-seat-back",
+ "title": "Torino Stool Timber Frame with Padded Seat & Back",
+ "type": "variable",
+ "body_html": "<p>The Torino stool has American Oak timber frame with durable padded upholstery on the seat &amp; back. Sturdy consruction with aluminium footrail protection made for commercial use.</p>\n<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: American oak<br data-mce-fragment=\"1\">Colours: Light oak, Light Walnut, Black, Natural<br data-mce-fragment=\"1\">Origin: Vietnam<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 535 mm<br data-mce-fragment=\"1\">Height: 1110 mm<br data-mce-fragment=\"1\">Depth: 530 mm<br data-mce-fragment=\"1\">Seat Height: 770 mm<br data-mce-fragment=\"1\">Foot Rail Height: 300 mm<br data-mce-fragment=\"1\">Weight: 9.25 k, blackg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">Contemporary design<br data-mce-fragment=\"1\">Highly durable<br data-mce-fragment=\"1\">Commercial grade vinyl rub tested 100000<br data-mce-fragment=\"1\">Alum. footrail protector<br data-mce-fragment=\"1\">Foot glides attached</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-35843",
+ "price_min": 423.0,
+ "price_max": 436.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Frame Colour",
+   "values": [
+    "Black",
+    "Light Oak",
+    "Natural",
+    "Walnut"
+   ]
+  },
+  {
+   "name": "Upholstery Colour",
+   "values": [
+    "Basalt & Black Vinyl Seat",
+    "Black Vinyl",
+    "Tan Vinyl",
+    "Eastwood Bordeaux",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78264,
+   "title": "Black / Basalt & Black Vinyl Seat",
+   "options": [
+    "Black",
+    "Basalt & Black Vinyl Seat"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-black-timber-frame-basalt-black-vinyl-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78265,
+   "title": "Black / Black Vinyl",
+   "options": [
+    "Black",
+    "Black Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-black-timber-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78266,
+   "title": "Black / Tan Vinyl",
+   "options": [
+    "Black",
+    "Tan Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-black-timber-frame-tan-vinyl-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78267,
+   "title": "Black / Eastwood Bordeaux",
+   "options": [
+    "Black",
+    "Eastwood Bordeaux"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-black-timber-frame-eastwood-bordeaux-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78268,
+   "title": "Black / Pelle Sage",
+   "options": [
+    "Black",
+    "Pelle Sage"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-black-timber-frame-pelle-sage-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78269,
+   "title": "Light Oak / Basalt & Black Vinyl Seat",
+   "options": [
+    "Light Oak",
+    "Basalt & Black Vinyl Seat"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-oak-timber-frame-basalt-black-vinyl-seat-min-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78270,
+   "title": "Light Oak / Black Vinyl",
+   "options": [
+    "Light Oak",
+    "Black Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-oak-timber-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78271,
+   "title": "Light Oak / Tan Vinyl",
+   "options": [
+    "Light Oak",
+    "Tan Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-oak-timber-frame-tan-vinyl-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78272,
+   "title": "Light Oak / Eastwood Bordeaux",
+   "options": [
+    "Light Oak",
+    "Eastwood Bordeaux"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-oak-timber-frame-eastwood-bordeaux-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78273,
+   "title": "Light Oak / Pelle Sage",
+   "options": [
+    "Light Oak",
+    "Pelle Sage"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-oak-timber-frame-pelle-sage-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78274,
+   "title": "Natural / Basalt & Black Vinyl Seat",
+   "options": [
+    "Natural",
+    "Basalt & Black Vinyl Seat"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-natural-timber-frame-basalt-black-vinyl-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78275,
+   "title": "Natural / Black Vinyl",
+   "options": [
+    "Natural",
+    "Black Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78276,
+   "title": "Natural / Tan Vinyl",
+   "options": [
+    "Natural",
+    "Tan Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-natural-timber-frame-tan-vinyl-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78277,
+   "title": "Natural / Eastwood Bordeaux",
+   "options": [
+    "Natural",
+    "Eastwood Bordeaux"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-natural-timber-frame-eastwood-bordeaux-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78278,
+   "title": "Natural / Pelle Sage",
+   "options": [
+    "Natural",
+    "Pelle Sage"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-natural-timber-frame-pelle-sage-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78279,
+   "title": "Walnut / Basalt & Black Vinyl Seat",
+   "options": [
+    "Walnut",
+    "Basalt & Black Vinyl Seat"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-walnut-timber-frame-basalt-black-vinyl-seat-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78280,
+   "title": "Walnut / Black Vinyl",
+   "options": [
+    "Walnut",
+    "Black Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-walnut-timber-frame-black-vinyl-seat-back.webp",
+   "available": true
+  },
+  {
+   "id": 78281,
+   "title": "Walnut / Tan Vinyl",
+   "options": [
+    "Walnut",
+    "Tan Vinyl"
+   ],
+   "price": 423.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-walnut-timber-frame-tan-vinyl-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78282,
+   "title": "Walnut / Eastwood Bordeaux",
+   "options": [
+    "Walnut",
+    "Eastwood Bordeaux"
+   ],
+   "price": 436.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-walnut-timber-frame-eastwood-bordeaux-seat-back-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78283,
+   "title": "Walnut / Pelle Sage",
+   "options": [
+    "Walnut",
+    "Pelle Sage"
+   ],
+   "price": 435.0,
+   "compare_at_price": null,
+   "sku": "ROF00-35843",
+   "image": "/assets/images/products/2025/02/torino-stool-light-walnut-timber-frame-pelle-sage-seat-back-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-2-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-3-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-4-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-5-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-6-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-7-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-8-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-9-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-10-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-11-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-12-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-13-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-14-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-15-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-16-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-17-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-18-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-18-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-19-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-19-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-20-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-20-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  },
+  {
+   "src": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-21-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/torino-stool-timber-frame-with-padded-seat-back-21-300x300.png-300.webp",
+   "alt": "torino stool timber frame with padded seat & back"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Torino Stool Timber Frame with Padded Seat & Back | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

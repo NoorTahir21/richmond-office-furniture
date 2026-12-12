@@ -1,0 +1,186 @@
+{
+ "id": 61478,
+ "handle": "vegas-extendable-table-180-220",
+ "title": "Vegas Extendable Table 180-220",
+ "type": "variable",
+ "body_html": "<p data-mce-fragment=\"1\">Extendable table from 180 to 220 cm in polypropylene reinforced with glass fiber. Easily expandable, giving you a choice of two size options. Smart extending mechanism makes it easy to adjust the table to your preferred size. For indoor and outdoor use with UV protection.</p>\n<p data-mce-fragment=\"1\"><strong>Features</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Made in Europe by Siesta</li>\n<li data-mce-fragment=\"1\">High quality polypropylene reinforced with fibre glass</li>\n<li data-mce-fragment=\"1\">Will not unravel or rust</li>\n<li data-mce-fragment=\"1\">UV resistant</li>\n<li data-mce-fragment=\"1\">Extendable table from 1800 to 2200mm</li>\n<li data-mce-fragment=\"1\">Overall dimensions: 1800/2200x1000x750h</li>\n<li data-mce-fragment=\"1\">Unit weight: 36kg</li>\n<li data-mce-fragment=\"1\">5 year warranty</li>\n<li data-mce-fragment=\"1\">Suitable for indoor &amp; shaded outdoor commercial application</li>\n<li data-mce-fragment=\"1\">Supplied unassembled</li>\n<li data-mce-fragment=\"1\">Produced in accordance with ISO 14001:2015 Environmental Management System Certification</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-33913",
+ "price_min": 846.0,
+ "price_max": 846.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Anthracite R",
+    "Black",
+    "Chocolate",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61532,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 846.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33914",
+   "image": "/assets/images/products/2025/02/001_vegas_table_medium_180_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61533,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 846.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33916",
+   "image": "/assets/images/products/2025/02/004_vegas_table_medium_180_darkgrey_front_sideAnthracite.webp",
+   "available": true
+  },
+  {
+   "id": 61534,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 846.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33918",
+   "image": "/assets/images/products/2025/02/007-vegas-medium-table-180-rattan-brown-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61535,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 846.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33920",
+   "image": "/assets/images/products/2025/02/007_vegas_table_medium_180_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 61536,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 846.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33922",
+   "image": "/assets/images/products/2025/02/016-vegas-medium-table-180-white-front-side.webp",
+   "available": true
+  },
+  {
+   "id": 61537,
+   "title": "Anthracite R",
+   "options": [
+    "Anthracite R"
+   ],
+   "price": 846.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33924",
+   "image": "/assets/images/products/2025/02/014-vegas-medium-table-220-rattan-darkgrey-front-sideAnthraciteR.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/001_vegas_table_medium_180_black_front_side-1.webp",
+   "thumb": "/assets/images/products/2025/02/001_vegas_table_medium_180_black_front_side-1-300.webp",
+   "alt": "001_vegas_table_medium_180_black_front_side"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_vegas_table_medium_180_darkgrey_front_sideAnthracite.webp",
+   "thumb": "/assets/images/products/2025/02/004_vegas_table_medium_180_darkgrey_front_sideAnthracite-300.webp",
+   "alt": "004_vegas_table_medium_180_darkgrey_front_sideAnthracite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007-vegas-medium-table-180-rattan-brown-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/007-vegas-medium-table-180-rattan-brown-front-side-300.webp",
+   "alt": "007-vegas-medium-table-180-rattan-brown-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/007_vegas_table_medium_180_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2025/02/007_vegas_table_medium_180_taupe_front_side-300.webp",
+   "alt": "007_vegas_table_medium_180_taupe_front_side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/016-vegas-medium-table-180-white-front-side.webp",
+   "thumb": "/assets/images/products/2025/02/016-vegas-medium-table-180-white-front-side-300.webp",
+   "alt": "016-vegas-medium-table-180-white-front-side.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/014-vegas-medium-table-220-rattan-darkgrey-front-sideAnthraciteR.webp",
+   "thumb": "/assets/images/products/2025/02/014-vegas-medium-table-220-rattan-darkgrey-front-sideAnthraciteR-300.webp",
+   "alt": "014-vegas-medium-table-220-rattan-darkgrey-front-sideAnthraciteR.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegus_lifestyle.webp",
+   "thumb": "/assets/images/products/2025/02/Vegus_lifestyle-300.webp",
+   "alt": "Vegus_lifestyle.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegas_ext_table.webp",
+   "thumb": "/assets/images/products/2025/02/Vegas_ext_table-300x300.png-300.webp",
+   "alt": "Vegas_ext_table.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Vegas_table_lifestyle.webp",
+   "thumb": "/assets/images/products/2025/02/Vegas_table_lifestyle-300.webp",
+   "alt": "Vegas_table_lifestyle.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Vegas Extendable Table 180-220 | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

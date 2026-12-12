@@ -1,0 +1,104 @@
+{
+ "id": 58449,
+ "handle": "mobile-desk-caddy-black",
+ "title": "Mobile Desk Caddy Black",
+ "type": "variable",
+ "body_html": "<p>The Rapid line Mobile Caddy allows personal storage at the Workstation. Ideal for users with a permanent workstation or Hot Desk users.</p>\n<p>The unit is fully lockable and has a Flush Front mobile pedestal and a Tambour door section with a centre shelf.</p>\n<p>Comes in left-hand or right-hand options.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Foolscap Size Files Run Front to Back in File Drawer</li>\n<li>A4 Size Files Run Side to Side in File Drawer</li>\n<li>Heavy Duty Hard Floor Castors</li>\n<li>Ball Bearing Runners</li>\n<li>Anti-Tilt</li>\n<li>Four Castors with Fifth Wheel on the bottom Draw for extra Support</li>\n<li>Lockable pedestal and Tambour door with key supplied</li>\n<li>Two personal drawers and one filing drawer, a tambour section with an adjustable shelf</li>\n<li>GCADN-L? Tambour door on the left-hand side</li>\n<li>GCADN-r? Tambour door on the right-hand side</li>\n<li>Seat-pad available as extra</li>\n<li>Tambour Size (Internal)? 500mm H x 560mm W x 740mm D</li>\n<li>Top two drawers (internal)? 70mm H x 320mm W x 460mm D</li>\n<li>Bottom filing drawer (Internal)? 240mm H x 320mm W x 460mm D</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/product/go-steel-mobile-caddy-left-tambour/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_gcadn_l.png\" title=\"Line Drawing with Measurements\">Line Drawing with Measurement&#8217;s</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-accessories",
+  "pedestal-drawer-units",
+  "storage",
+  "storage-organisers"
+ ],
+ "categories": [
+  {
+   "handle": "desk-accessories",
+   "title": "Desk Accessories",
+   "url": "/product-category/accessories/desk-accessories/"
+  },
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-organisers",
+   "title": "Storage Organisers",
+   "url": "/product-category/storage/storage-organisers/"
+  }
+ ],
+ "sku": "ROF00-28873",
+ "price_min": 539.0,
+ "price_max": 539.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "Left Hand",
+    "Right Hand"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73780,
+   "title": "Left Hand",
+   "options": [
+    "Left Hand"
+   ],
+   "price": 539.0,
+   "compare_at_price": null,
+   "sku": "ROF00-28873",
+   "image": "/assets/images/products/2025/07/mobiledeskcaddeblack.webp",
+   "available": true
+  },
+  {
+   "id": 73781,
+   "title": "Right Hand",
+   "options": [
+    "Right Hand"
+   ],
+   "price": 539.0,
+   "compare_at_price": null,
+   "sku": "ROF00-28873",
+   "image": "/assets/images/products/2025/07/godeskcaddyblack.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/mobiledeskcaddeblack.webp",
+   "thumb": "/assets/images/products/2025/07/mobiledeskcaddeblack-300.webp",
+   "alt": "mobiledeskcaddeblack"
+  },
+  {
+   "src": "/assets/images/products/2025/07/godeskcaddyblack.webp",
+   "thumb": "/assets/images/products/2025/07/godeskcaddyblack-300.webp",
+   "alt": "godeskcaddyblack"
+  },
+  {
+   "src": "/assets/images/products/2025/07/mobiledeskcaddeblack.webp",
+   "thumb": "/assets/images/products/2025/07/mobiledeskcaddeblack-300.webp",
+   "alt": "mobiledeskcaddeblack"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mobile Desk Caddy Black | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

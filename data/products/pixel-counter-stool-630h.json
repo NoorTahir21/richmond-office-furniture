@@ -1,0 +1,540 @@
+{
+ "id": 79173,
+ "handle": "pixel-counter-stool-630h",
+ "title": "Pixel Counter Stool – 630H",
+ "type": "variable",
+ "body_html": "<p>Featuring a sleek silhouette and ribbed stitching detail, the Pixel Counter Stool offers both style and comfort. Available in a range of upholstery options, the Pixel provides support with its contoured seat and back. Complete with a sturdy sled base and footrest, this stool is built to last.</p>\n<p>Product Features</p>\n<p>Pixel Counter Stool<br>\n480mm W x 535mm D x 845mm H ( Overall )<br>\nPU Leather Or Fabric Upholstery With Ribbed Stitching Detail<br>\nSled Base With Foot Rail Finished In Choice Of Black Or White P/C<br>\nSeat Width: 440mm<br>\nSeat Depth: 390mm<br>\nBack Height: 240mm<br>\nBack Width: 440mm – 390mm<br>\nSeat Height: 630mm<br>\n110 Kg Weight Rating<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "PIX630STOOLMS",
+ "price_min": 180.0,
+ "price_max": 180.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Seat Colour",
+   "values": [
+    "Almond PU",
+    "Amber PU",
+    "French Navy PU",
+    "Light Grey Fabric",
+    "Olive Fabric"
+   ]
+  },
+  {
+   "name": "Base Colour",
+   "values": [
+    "Black P/C",
+    "White P/C"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79242,
+   "title": "Almond PU / Black P/C",
+   "options": [
+    "Almond PU",
+    "Black P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 ALM/BL",
+   "image": "/assets/images/products/2026/01/pixstool63-alm_bl-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79243,
+   "title": "Almond PU / White P/C",
+   "options": [
+    "Almond PU",
+    "White P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 ALM/WS",
+   "image": "/assets/images/products/2026/01/pixstool63-alm_ws-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79244,
+   "title": "Amber PU / Black P/C",
+   "options": [
+    "Amber PU",
+    "Black P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 AMB/BL",
+   "image": "/assets/images/products/2026/01/pixstool63-amb_bl-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79245,
+   "title": "Amber PU / White P/C",
+   "options": [
+    "Amber PU",
+    "White P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 AMB/WS",
+   "image": "/assets/images/products/2026/01/pixstool63-amb_ws-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79246,
+   "title": "French Navy PU / Black P/C",
+   "options": [
+    "French Navy PU",
+    "Black P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 FN/BL",
+   "image": "/assets/images/products/2026/01/pixstool63-fn_bl-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79247,
+   "title": "French Navy PU / White P/C",
+   "options": [
+    "French Navy PU",
+    "White P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 FN/WS",
+   "image": "/assets/images/products/2026/01/pixstool63-fn_ws-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79248,
+   "title": "Light Grey Fabric / Black P/C",
+   "options": [
+    "Light Grey Fabric",
+    "Black P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 LI/BL",
+   "image": "/assets/images/products/2026/01/pixstool63-li_bl-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79249,
+   "title": "Light Grey Fabric / White P/C",
+   "options": [
+    "Light Grey Fabric",
+    "White P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 LI/WS",
+   "image": "/assets/images/products/2026/01/pixstool63-li_ws-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79250,
+   "title": "Olive Fabric / Black P/C",
+   "options": [
+    "Olive Fabric",
+    "Black P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 OL/BL",
+   "image": "/assets/images/products/2026/01/pixstool63-ol_bl-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79251,
+   "title": "Olive Fabric / White P/C",
+   "options": [
+    "Olive Fabric",
+    "White P/C"
+   ],
+   "price": 180.0,
+   "compare_at_price": null,
+   "sku": "PIXSTOOL63 OL/WS",
+   "image": "/assets/images/products/2026/01/pixstool63-ol_ws-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-2-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-3-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-4-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/pixel-counter-stool-–-630h-5-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/307-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/307-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/308-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/308-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/309-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/309-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/310-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/310-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/311-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/311-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/312-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/312-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/313-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/313-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/314-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/314-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/315-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/315-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/316-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/316-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/317-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/317-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/318-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/318-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/319-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/319-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/320-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/320-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/321-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/321-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/322-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/322-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/323-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/323-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/324-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/324-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/325-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/325-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/326-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/326-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/327-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/327-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/328-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/328-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/329-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/329-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/330-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/330-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/331-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/331-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/332-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/332-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/333-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/333-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/334-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/334-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/335-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/335-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/336-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/336-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/337-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/337-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/338-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/338-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/339-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/339-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/340-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/340-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/341-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/341-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/342-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/342-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/343-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/343-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/344-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/344-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/345-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/345-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/346-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/346-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/347-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/347-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/348-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/348-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/349-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/349-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/350-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/350-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/351-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/351-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/352-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/352-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/353-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/353-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/354-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/354-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/355-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/355-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/356-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/356-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/357-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/357-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/358-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/358-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/359-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/359-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/360-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/360-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/361-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/361-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/362-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/362-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/363-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/363-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/364-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/364-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/365-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/365-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/366-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/366-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/367-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/367-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  },
+  {
+   "src": "/assets/images/products/2026/01/368-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/368-300x300.png-300.webp",
+   "alt": "pixel counter stool – 630h"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Pixel Counter Stool – 630H - Bar Stools Melbourne",
+  "description": "Pixel Counter Stool offers both style and comfort. Available in a range of upholstery options, the Pixel provides support with its contoured seat and back."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": 68281,
+ "handle": "plaza-2-seat-lounge",
+ "title": "Plaza 2 Seat Lounge",
+ "type": "simple",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Plaza 2 seat lounge is made of solid wood frame with stainless steel legs &amp; metal spring seat support giving a quality made lounge for your reception area.</p>\n<p><strong>Plaza Features</strong></p>\n<ul>\n<li>Solid hardwood frame</li>\n<li>Stainless steel feet</li>\n<li>Zig zag steel spring</li>\n<li>Webbed base</li>\n<li>Pocket spring seat</li>\n<li>Loose cushions upholstered both sides</li>\n<li>Suitable for indoor use only</li>\n<li>Available in single, double or triple seat options</li>\n<li>Available in black PU only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 130kg per seat</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "2-seater-lounges",
+  "reception-seating",
+  "sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "2-seater-lounges",
+   "title": "2 Seater Lounges",
+   "url": "/product-category/sofas-lounges/2-seater-lounges/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-41677",
+ "price_min": 774.0,
+ "price_max": 774.0,
+ "compare_at_price": 833.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PL-2S_28a9ae70-2236-4b81-86f3-3bbf91c70414.webp",
+   "thumb": "/assets/images/products/2025/02/PL-2S_28a9ae70-2236-4b81-86f3-3bbf91c70414-300.webp",
+   "alt": "PL-2S_28a9ae70-2236-4b81-86f3-3bbf91c70414.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PL-Group_f9237257-4af3-401f-bca2-f34c4bd75127.webp",
+   "thumb": "/assets/images/products/2025/02/PL-Group_f9237257-4af3-401f-bca2-f34c4bd75127-300.webp",
+   "alt": "PL-Group_f9237257-4af3-401f-bca2-f34c4bd75127.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PL-2S_with_dimension_2395fed3-01dc-40fc-ac13-05d9d6961b8b.webp",
+   "thumb": "/assets/images/products/2025/02/PL-2S_with_dimension_2395fed3-01dc-40fc-ac13-05d9d6961b8b-300.webp",
+   "alt": "PL-2S_with_dimension_2395fed3-01dc-40fc-ac13-05d9d6961b8b.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Plaza 2 Seat Lounge | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

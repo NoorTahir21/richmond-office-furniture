@@ -1,0 +1,19 @@
+{
+ "handle": "trolleys",
+ "title": "Trolleys",
+ "url": "/product-category/accessories/trolleys/",
+ "kind": "category",
+ "body_html": "",
+ "count": 4,
+ "image": "/assets/images/products/2026/01/trolleys-150x150-1.webp",
+ "parent": {
+  "handle": "accessories",
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Trolleys - Richmond Office Furniture",
+  "description": "Shop Trolleys at Richmond Office Furniture. Browse a wide range of Trolleys for all your office needs. Quality, style, and great prices."
+ }
+}

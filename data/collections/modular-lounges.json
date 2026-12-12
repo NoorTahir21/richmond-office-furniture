@@ -1,0 +1,19 @@
+{
+ "handle": "modular-lounges",
+ "title": "Modular Lounges",
+ "url": "/product-category/sofas-lounges/modular-lounges/",
+ "kind": "category",
+ "body_html": "",
+ "count": 1,
+ "image": "/assets/images/products/2026/01/modular-lounges-150x150-1.webp",
+ "parent": {
+  "handle": "sofas-lounges",
+  "title": "Sofas & Lounges",
+  "url": "/product-category/sofas-lounges/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Modular Lounges - Richmond Office Furniture",
+  "description": "Shop Modular Lounges at Richmond Office Furniture. Browse a wide range of Modular Lounges for all your office needs. Quality, style, and great prices."
+ }
+}

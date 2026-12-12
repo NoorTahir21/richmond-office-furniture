@@ -1,0 +1,144 @@
+{
+ "id": 62322,
+ "handle": "impact-heavy-duty-office-chair",
+ "title": "Impact Heavy Duty Office Chair",
+ "type": "variable",
+ "body_html": "<p><span style=\"text-decoration: underline\"><strong>Chair comes pre assembled for metro Melbourne Sydney Brisbane</strong></span></p>\n<p><span style=\"text-decoration: underline\"><strong>All other areas will need to be quoted based on post code.</strong></span></p>\n<p><strong>Impact Features</strong><br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat depth (seat slider)</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable headrest</li>\n<li>Adjustable arms</li>\n<li>Adjustable weight tension</li>\n<li>Adjustable lumbar support</li>\n<li>Moulded seat and back foam</li>\n<li>Synchron mechanism with 3 locking positions</li>\n<li>Double steel strengthened for both seat and back</li>\n<li>Saddle seat</li>\n<li>720mm Aluminium base</li>\n<li>Brake castor</li>\n<li>Available in black only</li>\n<li>Suitable for indoor use only</li>\n<li>Minor Assembly required</li>\n<li>AFRDI tested to level 6</li>\n<li>Multi shift use 200KG</li>\n<li>7 Year warranty</li>\n<li>Weight limit is 200kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "heavy-duty-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "heavy-duty-chairs",
+   "title": "Heavy Duty Chairs",
+   "url": "/product-category/chairs/heavy-duty-chairs/"
+  }
+ ],
+ "sku": "ROF00-34677",
+ "price_min": 945.0,
+ "price_max": 999.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62337,
+   "title": "Low",
+   "options": [
+    "Low"
+   ],
+   "price": 945.0,
+   "compare_at_price": 1058.0,
+   "sku": "ROF00-34678",
+   "image": "/assets/images/products/2025/02/impact-executive-chair.webp",
+   "available": true
+  },
+  {
+   "id": 62338,
+   "title": "High",
+   "options": [
+    "High"
+   ],
+   "price": 999.0,
+   "compare_at_price": 1128.0,
+   "sku": "ROF00-34680",
+   "image": "/assets/images/products/2025/02/impact-heavy-duty-office-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/impact-heavy-duty-office-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/impact-heavy-duty-office-chair-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/21-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/21-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/22-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/22-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/23-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/23-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/24-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/24-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/25-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/25-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/26-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/26-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/27-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/27-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/28-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/28-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/29-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/29-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/30-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/30-300x300.png-300.webp",
+   "alt": "impact heavy duty office chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Impact Heavy Duty Office Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

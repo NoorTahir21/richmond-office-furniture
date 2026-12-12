@@ -1,0 +1,134 @@
+{
+ "id": 66620,
+ "handle": "tahiti-outdoor-table",
+ "title": "Tahiti Table",
+ "type": "variable",
+ "body_html": "<h2>Description</h2>\n<p>The Tahiti outdoor table is an injection moulded resin table, the non-metalic frame will never unravel, rust or decay. Reinforced with glass fibre to strengthen the legs and boost the weight capacity. The Tahiti Table is designed for shaded outdoor use, with toughened glass it is stylish and safe, semi UV stable and weather proof. Strong yet lightweight, this table will add class to your venue. It&#8217;s sleek profile is pleasant to the eye so this table is as charming as it is functional. Very easy to clean, just hose it down.</p>\n<h3>Features</h3>\n<ul>\n<li>Suitable for indoor use</li>\n<li>Suitable for shaded outdoor use*</li>\n<li>Top: 5MM dark tempered glass top</li>\n<li>Frame: Aluminium frame covered with semi UV stabilised polypropylene</li>\n<li>Dimensions: 1800W x 940D x 750H</li>\n<li>Unit Weight: 32kg</li>\n<li>Supplied unassembled &#8211; easy to assemble</li>\n<li>Weather resistant, semi UV Stabilised</li>\n<li>Stocked In: Anthracite, Chocolate &#8211; Special Order Colours: White</li>\n<li>4 x adjustable Feet</li>\n<li>Replaceable feet</li>\n<li>CATAS Tested</li>\n<li>Matching Products: Bali Table, All Resin Rattan Range Products</li>\n<li>Made in Europe</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-tables",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-tables",
+   "title": "Outdoor Tables",
+   "url": "/product-category/tables/outdoor-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-40045",
+ "price_min": 675.0,
+ "price_max": 675.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Chocolate"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 66661,
+   "title": "Chocolate",
+   "options": [
+    "Chocolate"
+   ],
+   "price": 675.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40046",
+   "image": "/assets/images/products/2025/02/001_tahiti_brown_front_sideiH37ok.webp",
+   "available": true
+  },
+  {
+   "id": 66662,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 675.0,
+   "compare_at_price": null,
+   "sku": "ROF00-40048",
+   "image": "/assets/images/products/2025/02/004_tahiti_darkgrey_front_side4v88fU.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/001_tahiti_brown_front_sideiH37ok.webp",
+   "thumb": "/assets/images/products/2025/02/001_tahiti_brown_front_sideiH37ok-300.webp",
+   "alt": "001_tahiti_brown_front_sideiH37ok.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/004_tahiti_darkgrey_front_side4v88fU.webp",
+   "thumb": "/assets/images/products/2025/02/004_tahiti_darkgrey_front_side4v88fU-300.webp",
+   "alt": "004_tahiti_darkgrey_front_side4v88fU.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tahiti-DimensionshA22A2.webp",
+   "thumb": "/assets/images/products/2025/02/Tahiti-DimensionshA22A2-300.webp",
+   "alt": "Tahiti-DimensionshA22A2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/087_florida_tahitioiltyW.webp",
+   "thumb": "/assets/images/products/2025/02/087_florida_tahitioiltyW-300.webp",
+   "alt": "087_florida_tahitioiltyW.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/042_florida_tahiti_riva_882ae_RLk.webp",
+   "thumb": "/assets/images/products/2025/02/042_florida_tahiti_riva_882ae_RLk-300.webp",
+   "alt": "042_florida_tahiti_riva_882ae_RLk.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/057_verona_tahitiG90eqC.webp",
+   "thumb": "/assets/images/products/2025/02/057_verona_tahitiG90eqC-300.webp",
+   "alt": "057_verona_tahitiG90eqC.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/086_florida_tahitiH-T5e9.webp",
+   "thumb": "/assets/images/products/2025/02/086_florida_tahitiH-T5e9-300.webp",
+   "alt": "086_florida_tahitiH-T5e9.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tahiti_table_anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/Tahiti_table_anthracite-300x300.png-300.webp",
+   "alt": "Tahiti_table_anthracite.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Tahiti_table_chocolate.webp",
+   "thumb": "/assets/images/products/2025/02/Tahiti_table_chocolate-300x300.png-300.webp",
+   "alt": "Tahiti_table_chocolate.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Tahiti Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "id": 86002,
+ "handle": "zephyr-task-chair",
+ "title": "Zephyr Task Chair",
+ "type": "variable",
+ "body_html": "<section class=\"elementor-section elementor-top-section elementor-element elementor-element-f35dee1 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-e-type=\"section\" data-element_type=\"section\" data-id=\"f35dee1\">\n<div class=\"elementor-container elementor-column-gap-default\">\n<div class=\"elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-25333e8\" data-e-type=\"column\" data-element_type=\"column\" data-id=\"25333e8\">\n<div class=\"elementor-widget-wrap elementor-element-populated\">\n<div class=\"elementor-element elementor-element-2aa569d elementor-widget elementor-widget-woocommerce-product-short-description\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2aa569d\" data-widget_type=\"woocommerce-product-short-description.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"woocommerce-product-details__short-description\">\n<p>Zephyr Task Chair is designed for performance, comfort, and everyday durability, the Zephyr Chair is a dependable seating solution for modern workspaces. With its clean, professional look and ergonomic design, Zephyr delivers all-day support without compromising on style.</p>\n<p>The breathable mesh back promotes airflow to keep you cool, while the generously padded seat provides lasting comfort throughout long work sessions. Adjustable armrests offer additional support and flexibility, allowing users to tailor the chair to their preferred working position. The sturdy five-star base with smooth-rolling castors ensures stability and easy mobility across office floors.</p>\n<p>Backed by a 5-year warranty, the Zephyr Chair is a reliable, high-performance seating solution ideal for offices, education spaces, and collaborative environments.</p>\n<p><strong>Product Features</strong></p>\n<p>Zephyr Mesh Chair<br>\nBlack Mesh Back<br>\nSeat Pan Available In Black Fabric Or Black PU<br>\nBlack Nylon 5 Star Spider Base<br>\n3 Lever Ergonomic Mechanism<br>\nRatchet Backrest Height Adjustment<br>\nBack Height: 530mm<br>\nBack Width: 510mm<br>\nSeat Width: 510mm<br>\nSeat Depth: 490mm<br>\nSeat Height: 460mm-580mm<br>\nOverall Height: 990mm-1110mm<br>\nOverall Width: 655mm<br>\nOverall Depth: 640mm<br>\n120Kg Weight Rating<br>\nAdjustable Arm Rests Available As Optional Extra – Use Code &#8220;BREEZE ARMS&#8221;<br>\n5 Year Warranty</p>\n</div>\n</div>\n</div>\n<div class=\"elementor-element elementor-element-5c4b655 elementor-widget elementor-widget-html\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5c4b655\" data-widget_type=\"html.default\">\n<div class=\"elementor-widget-container\"></div>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section class=\"elementor-section elementor-top-section elementor-element elementor-element-be1f330 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-e-type=\"section\" data-element_type=\"section\" data-id=\"be1f330\">\n<div class=\"elementor-container elementor-column-gap-default\">\n<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b5375c5\" data-e-type=\"column\" data-element_type=\"column\" data-id=\"b5375c5\">\n<div class=\"elementor-widget-wrap elementor-element-populated\">\n<div class=\"elementor-element elementor-element-74fcac9 elementor-tabs-view-horizontal elementor-widget elementor-widget-tabs\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"74fcac9\" data-widget_type=\"tabs.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-tabs\">\n<div class=\"elementor-tabs-wrapper\" role=\"tablist\"></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "mesh-office-chairs",
+  "task-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  },
+  {
+   "handle": "task-chairs",
+   "title": "Task Chairs",
+   "url": "/product-category/chairs/task-chairs/"
+  }
+ ],
+ "sku": "",
+ "price_min": 215.0,
+ "price_max": 285.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Fabric",
+    "Black PU Leather"
+   ]
+  },
+  {
+   "name": "Adjustable Arms Option",
+   "values": [
+    "No Arms",
+    "With Arms"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 86003,
+   "title": "Black Fabric / No Arms / No Send in Box",
+   "options": [
+    "Black Fabric",
+    "No Arms",
+    "No Send in Box"
+   ],
+   "price": 215.0,
+   "compare_at_price": 230.0,
+   "sku": "ZEPHYR BL",
+   "image": "/assets/images/products/2026/08/economic-chairs-11-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 86004,
+   "title": "Black Fabric / No Arms / Yes Pre Assemble",
+   "options": [
+    "Black Fabric",
+    "No Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 235.0,
+   "compare_at_price": 250.0,
+   "sku": "ZEPHYR BL ASSEMBLE",
+   "image": "/assets/images/products/2026/08/economic-chairs-11-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 86005,
+   "title": "Black Fabric / With Arms / No Send in Box",
+   "options": [
+    "Black Fabric",
+    "With Arms",
+    "No Send in Box"
+   ],
+   "price": 265.0,
+   "compare_at_price": 285.0,
+   "sku": "ZEPHYR BL ARMS ASSEMBLE",
+   "image": "/assets/images/products/2026/08/zephyr-with-arms-2.webp",
+   "available": true
+  },
+  {
+   "id": 86006,
+   "title": "Black Fabric / With Arms / Yes Pre Assemble",
+   "options": [
+    "Black Fabric",
+    "With Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 285.0,
+   "compare_at_price": 305.0,
+   "sku": "",
+   "image": "/assets/images/products/2026/08/zephyr-with-arms-2.webp",
+   "available": true
+  },
+  {
+   "id": 86007,
+   "title": "Black PU Leather / No Arms / No Send in Box",
+   "options": [
+    "Black PU Leather",
+    "No Arms",
+    "No Send in Box"
+   ],
+   "price": 215.0,
+   "compare_at_price": 230.0,
+   "sku": "ZEPHYR BPU",
+   "image": "/assets/images/products/2026/08/zephyr-pu-1-1-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 86008,
+   "title": "Black PU Leather / No Arms / Yes Pre Assemble",
+   "options": [
+    "Black PU Leather",
+    "No Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 235.0,
+   "compare_at_price": 250.0,
+   "sku": "ZEPHYR BPU ASSEMBLE",
+   "image": "/assets/images/products/2026/08/zephyr-pu-1-1-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 86009,
+   "title": "Black PU Leather / With Arms / No Send in Box",
+   "options": [
+    "Black PU Leather",
+    "With Arms",
+    "No Send in Box"
+   ],
+   "price": 265.0,
+   "compare_at_price": 285.0,
+   "sku": "ZEPHYR BPU ARMS",
+   "image": "/assets/images/products/2026/08/zephyr-pu-w-arm-2-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 86010,
+   "title": "Black PU Leather / With Arms / Yes Pre Assemble",
+   "options": [
+    "Black PU Leather",
+    "With Arms",
+    "Yes Pre Assemble"
+   ],
+   "price": 285.0,
+   "compare_at_price": 305.0,
+   "sku": "ZEPHYR BPU ARMS ASSEMBLE",
+   "image": "/assets/images/products/2026/08/zephyr-pu-w-arm-2-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/08/economic-chairs-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/economic-chairs-11-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-2-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-3-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-4-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-5-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/economic-chairs-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/economic-chairs-9-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-6-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-9-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-8-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/economic-chairs-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/economic-chairs-10-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-10-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-11-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-12-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-13-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-14-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-15-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-16-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-17-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-17-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-18-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-18-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-19-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-19-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-20-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-20-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-21-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-21-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-22-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-22-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  },
+  {
+   "src": "/assets/images/products/2026/08/zephyr-task-chair-23-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/08/zephyr-task-chair-23-300x300.png-300.webp",
+   "alt": "zephyr task chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Zephyr Task Chair - Office Chairs Melbourne",
+  "description": "Zephyr Task Chair is designed for performance, comfort, and everyday durability, the Zephyr Chair dependable seating solution for modern workspaces"
+ }
+}

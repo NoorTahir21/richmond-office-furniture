@@ -1,0 +1,104 @@
+{
+ "id": 62273,
+ "handle": "captain-leather-executive-chair",
+ "title": "Captain Leather Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong><span style=\"text-decoration: underline\">Chair comes pre assembled for Metro Melbourne, Sydney, Brisbane</span></strong></p>\n<p><strong>All other areas will need to be quoted based on post code.</strong></p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable weight tension</li>\n<li>Adjustable seat depth (seat slider)</li>\n<li>Available in High and Low back</li>\n<li>Synchron mechanism with 3 locking positions</li>\n<li>700mm aluminium base</li>\n<li>Extremely comfortable</li>\n<li>Available in black leather only</li>\n<li>Carbon fibre back upholstery</li>\n<li>Suitable for indoor use only</li>\n<li>5 year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs",
+  "heavy-duty-chairs",
+  "leather-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "heavy-duty-chairs",
+   "title": "Heavy Duty Chairs",
+   "url": "/product-category/chairs/heavy-duty-chairs/"
+  },
+  {
+   "handle": "leather-chairs",
+   "title": "Leather Chairs",
+   "url": "/product-category/chairs/leather-chairs/"
+  }
+ ],
+ "sku": "ROF00-34653",
+ "price_min": 758.0,
+ "price_max": 815.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Back option",
+   "values": [
+    "High",
+    "Low"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62311,
+   "title": "Low",
+   "options": [
+    "Low"
+   ],
+   "price": 758.0,
+   "compare_at_price": 866.0,
+   "sku": "ROF00-34654",
+   "image": "/assets/images/products/2025/02/Renatalowbackchair_bb0cd5f1-0dbb-4a03-b9c4-6349b722be64.webp",
+   "available": true
+  },
+  {
+   "id": 62312,
+   "title": "High",
+   "options": [
+    "High"
+   ],
+   "price": 815.0,
+   "compare_at_price": 928.0,
+   "sku": "ROF00-34656",
+   "image": "/assets/images/products/2025/02/Renatahighbackchair_7c30d657-5307-456f-a779-ee8b60e1ffd8.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/43-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/43-300x300.png-300.webp",
+   "alt": "captain leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/43-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/43-300x300.png-300.webp",
+   "alt": "captain leather executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/captain-leather-executive-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/captain-leather-executive-chair-300x300.png-300.webp",
+   "alt": "captain leather executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Captain Leather Executive Chair – Adjustable Melbourne",
+  "description": "Captain Leather Executive Chair $866-$928 – adjustable seat height, back angle & depth with carbon fibre back. 5-year warranty, fast delivery Australia-wide, in stock."
+ }
+}

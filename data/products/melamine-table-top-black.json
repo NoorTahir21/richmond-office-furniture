@@ -1,0 +1,784 @@
+{
+ "id": 60729,
+ "handle": "melamine-table-top-black",
+ "title": "Melamine Table Top – Black",
+ "type": "variable",
+ "body_html": "<p>Enhance your commercial space with the Melamine Table Top in Black, designed for indoor use with durability in mind. Crafted with a 25mm MDF construction and protected by a 2mm ABS edging, it offers both style and resilience for high-traffic areas. Backed by a 2-year warranty.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Made in Australia</li>\n<li>25mm MDF Melamine table top</li>\n<li>2mm ABS Edging</li>\n<li>Dimensions: made to order</li>\n<li>2 year warranty</li>\n<li>Suitable for indoor commercial application</li>\n<li>Available in a range of finishes (Colour Chart available upon request)</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-tops"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-tops",
+   "title": "Table Tops",
+   "url": "/product-category/hospitality-furniture/table-tops/"
+  }
+ ],
+ "sku": "ROF00-33021",
+ "price_min": 115.0,
+ "price_max": 439.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "1000x1000x25",
+    "1150x1000x25",
+    "1150x400x25",
+    "1150x500x25",
+    "1150x600x25",
+    "1150x700x25",
+    "1150x750x25",
+    "1150x800x25",
+    "1350x1000x25",
+    "1350x400x25",
+    "1350x500x25",
+    "1350x600x25",
+    "1350x700x25",
+    "1350x750x25",
+    "1350x800x25",
+    "1500x1000x25",
+    "1500x400x25",
+    "1500x500x25",
+    "1500x600x25",
+    "1500x700x25",
+    "1500x750x25",
+    "1500x800x25",
+    "1800x1000x25",
+    "1800x400x25",
+    "1800x500x25",
+    "1800x600x25",
+    "1800x700x25",
+    "1800x750x25",
+    "1800x800x25",
+    "400x1000x25",
+    "400x400x25",
+    "400x500x25",
+    "400x600x25",
+    "400x700x25",
+    "400x750x25",
+    "400x800x25",
+    "500x1000x25",
+    "500x500x25",
+    "500x600x25",
+    "500x700x25",
+    "500x750x25",
+    "500x800x25",
+    "600x1000x25",
+    "600x600x25",
+    "600x700x25",
+    "600x750x25",
+    "600x800x25",
+    "700x1000x25",
+    "700x700x25",
+    "700x750x25",
+    "700x800x25",
+    "750x1000x25",
+    "750x750x25",
+    "750x800x25",
+    "800x1000x25",
+    "800x800x25"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 73601,
+   "title": "400x400x25",
+   "options": [
+    "400x400x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73600,
+   "title": "400x500x25",
+   "options": [
+    "400x500x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73599,
+   "title": "400x600x25",
+   "options": [
+    "400x600x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73598,
+   "title": "400x700x25",
+   "options": [
+    "400x700x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73597,
+   "title": "400x750x25",
+   "options": [
+    "400x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73596,
+   "title": "400x800x25",
+   "options": [
+    "400x800x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73494,
+   "title": "400x1000x25",
+   "options": [
+    "400x1000x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73495,
+   "title": "500x500x25",
+   "options": [
+    "500x500x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73496,
+   "title": "500x600x25",
+   "options": [
+    "500x600x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73497,
+   "title": "500x700x25",
+   "options": [
+    "500x700x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73498,
+   "title": "500x750x25",
+   "options": [
+    "500x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73499,
+   "title": "500x800x25",
+   "options": [
+    "500x800x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73501,
+   "title": "500x1000x25",
+   "options": [
+    "500x1000x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73502,
+   "title": "600x600x25",
+   "options": [
+    "600x600x25"
+   ],
+   "price": 115.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73503,
+   "title": "600x700x25",
+   "options": [
+    "600x700x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73504,
+   "title": "600x750x25",
+   "options": [
+    "600x750x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73506,
+   "title": "600x800x25",
+   "options": [
+    "600x800x25"
+   ],
+   "price": 125.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73507,
+   "title": "600x1000x25",
+   "options": [
+    "600x1000x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73508,
+   "title": "700x700x25",
+   "options": [
+    "700x700x25"
+   ],
+   "price": 135.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73509,
+   "title": "700x750x25",
+   "options": [
+    "700x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73510,
+   "title": "700x800x25",
+   "options": [
+    "700x800x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73512,
+   "title": "700x1000x25",
+   "options": [
+    "700x1000x25"
+   ],
+   "price": 169.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73511,
+   "title": "750x750x25",
+   "options": [
+    "750x750x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73514,
+   "title": "750x800x25",
+   "options": [
+    "750x800x25"
+   ],
+   "price": 155.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73515,
+   "title": "750x1000x25",
+   "options": [
+    "750x1000x25"
+   ],
+   "price": 179.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73516,
+   "title": "800x800x25",
+   "options": [
+    "800x800x25"
+   ],
+   "price": 159.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73517,
+   "title": "800x1000x25",
+   "options": [
+    "800x1000x25"
+   ],
+   "price": 189.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73518,
+   "title": "1000x1000x25",
+   "options": [
+    "1000x1000x25"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73519,
+   "title": "1150x400x25",
+   "options": [
+    "1150x400x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73513,
+   "title": "1150x500x25",
+   "options": [
+    "1150x500x25"
+   ],
+   "price": 145.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73521,
+   "title": "1150x600x25",
+   "options": [
+    "1150x600x25"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73522,
+   "title": "1150x700x25",
+   "options": [
+    "1150x700x25"
+   ],
+   "price": 165.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73523,
+   "title": "1150x750x25",
+   "options": [
+    "1150x750x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73524,
+   "title": "1150x800x25",
+   "options": [
+    "1150x800x25"
+   ],
+   "price": 199.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73525,
+   "title": "1150x1000x25",
+   "options": [
+    "1150x1000x25"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73526,
+   "title": "1350x400x25",
+   "options": [
+    "1350x400x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73527,
+   "title": "1350x500x25",
+   "options": [
+    "1350x500x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73528,
+   "title": "1350x600x25",
+   "options": [
+    "1350x600x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73529,
+   "title": "1350x700x25",
+   "options": [
+    "1350x700x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73530,
+   "title": "1350x750x25",
+   "options": [
+    "1350x750x25"
+   ],
+   "price": 229.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73531,
+   "title": "1350x800x25",
+   "options": [
+    "1350x800x25"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73532,
+   "title": "1350x1000x25",
+   "options": [
+    "1350x1000x25"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73533,
+   "title": "1500x400x25",
+   "options": [
+    "1500x400x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73534,
+   "title": "1500x500x25",
+   "options": [
+    "1500x500x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73535,
+   "title": "1500x600x25",
+   "options": [
+    "1500x600x25"
+   ],
+   "price": 185.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73536,
+   "title": "1500x700x25",
+   "options": [
+    "1500x700x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73537,
+   "title": "1500x750x25",
+   "options": [
+    "1500x750x25"
+   ],
+   "price": 229.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73538,
+   "title": "1500x800x25",
+   "options": [
+    "1500x800x25"
+   ],
+   "price": 239.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73539,
+   "title": "1500x1000x25",
+   "options": [
+    "1500x1000x25"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73540,
+   "title": "1800x400x25",
+   "options": [
+    "1800x400x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73541,
+   "title": "1800x500x25",
+   "options": [
+    "1800x500x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 76392,
+   "title": "1800x600x25",
+   "options": [
+    "1800x600x25"
+   ],
+   "price": 219.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73542,
+   "title": "1800x700x25",
+   "options": [
+    "1800x700x25"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 76393,
+   "title": "1800x750x25",
+   "options": [
+    "1800x750x25"
+   ],
+   "price": 325.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 73543,
+   "title": "1800x800x25",
+   "options": [
+    "1800x800x25"
+   ],
+   "price": 345.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  },
+  {
+   "id": 76394,
+   "title": "1800x1000x25",
+   "options": [
+    "1800x1000x25"
+   ],
+   "price": 439.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33021",
+   "image": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/melamine-table-top-black.webp",
+   "thumb": "/assets/images/products/2025/02/melamine-table-top-black-300.webp",
+   "alt": "melamine table top black"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Melamine Table Top - Black | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

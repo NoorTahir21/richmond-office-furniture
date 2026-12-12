@@ -1,0 +1,90 @@
+{
+ "id": 77604,
+ "handle": "apollo-chair-trolley",
+ "title": "Apollo Chair Trolley",
+ "type": "simple",
+ "body_html": "<p>The Apollo trolley is specifically designed to make transporting your Apollo chairs simple, safe, and speedy. Whether you&#8217;re setting up for a large presentation or clearing the floor for a social event, the Apollo Trolley takes the heavy lifting out of the equation.</p>\n<p>Product Features</p>\n<p>Apollo Chair Trolley – Black<br>\nStacks Up To 25 Chairs<br>\nFinished In Black Powdercoat<br>\n5 Year Warranty</p>\n<p>Dimensions<br>\nWeight: 10(kg)<br>\nDepth: 454(mm)<br>\nWidth: 733(mm)<br>\nHeight: 610(mm)</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "accessories",
+  "chair-accessories",
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "accessories",
+   "title": "Accessories",
+   "url": "/product-category/accessories/"
+  },
+  {
+   "handle": "chair-accessories",
+   "title": "Chair Accessories",
+   "url": "/product-category/accessories/chair-accessories/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "APOLLOTROL BL",
+ "price_min": 170.0,
+ "price_max": 170.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/apollo-chair-trolley-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-chair-trolley-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/apollo-chair-trolley-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/apollo-chair-trolley-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Apollo Chair Trolley – Stacking Chairs Melbourne",
+  "description": "The Apollo Chair Trolley is specifically designed to make transporting your Apollo chairs simple, safe, and speedy."
+ }
+}

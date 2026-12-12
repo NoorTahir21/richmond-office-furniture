@@ -1,0 +1,262 @@
+{
+ "id": 40197,
+ "handle": "rapid-worker-desk-return",
+ "title": "Rapid Worker Desk Return",
+ "type": "variable",
+ "body_html": "<p>The Rapid Worker desk return is constructed of environmentally friendly melamine with 25mm thick tops and an 18mm ironstone base. The return can be added to any desk from 1500 mm wide to create a return, comes in 3 sizes, and fits either side of the desk.</p>\n<p>Return can be assembled either for left hand side or right hand side of desk.</p>\n<p>Fits onto Rapid Worker desks to make L shape desks.</p>\n<p>730mm H<br>\nE0 Rated Melamine Board<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_worker_return_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-desk-return/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "desk-fixed-pedestals",
+  "desks",
+  "office-desks",
+  "storage",
+  "straight-desks"
+ ],
+ "categories": [
+  {
+   "handle": "desk-fixed-pedestals",
+   "title": "Desk Fixed Pedestals",
+   "url": "/product-category/storage/desk-fixed-pedestals/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "office-desks",
+   "title": "Office Desks",
+   "url": "/product-category/desks/office-desks/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  }
+ ],
+ "sku": "ROF00-45529",
+ "price_min": 129.0,
+ "price_max": 160.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Beech & Ironstone",
+    "Cherry & Ironstone",
+    "Natural Oak & Ironstone",
+    "Natural White & Ironstone"
+   ]
+  },
+  {
+   "name": "Size",
+   "values": [
+    "1200mm x 600mm",
+    "900mm x 450mm",
+    "900mm x 600mm"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 85589,
+   "title": "Beech & Ironstone / 1200mm x 600mm",
+   "options": [
+    "Beech & Ironstone",
+    "1200mm x 600mm"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "CR12 B/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-beech-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85590,
+   "title": "Beech & Ironstone / 900mm x 450mm",
+   "options": [
+    "Beech & Ironstone",
+    "900mm x 450mm"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "CR45 B/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-beech-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85591,
+   "title": "Beech & Ironstone / 900mm x 600mm",
+   "options": [
+    "Beech & Ironstone",
+    "900mm x 600mm"
+   ],
+   "price": 150.0,
+   "compare_at_price": null,
+   "sku": "CR6 B/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-beech-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85592,
+   "title": "Cherry & Ironstone / 1200mm x 600mm",
+   "options": [
+    "Cherry & Ironstone",
+    "1200mm x 600mm"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "CR12 C/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-cherry-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85593,
+   "title": "Cherry & Ironstone / 900mm x 450mm",
+   "options": [
+    "Cherry & Ironstone",
+    "900mm x 450mm"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "CR45 C/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-cherry-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85594,
+   "title": "Cherry & Ironstone / 900mm x 600mm",
+   "options": [
+    "Cherry & Ironstone",
+    "900mm x 600mm"
+   ],
+   "price": 150.0,
+   "compare_at_price": null,
+   "sku": "CR6 C/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-cherry-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85595,
+   "title": "Natural Oak & Ironstone / 1200mm x 600mm",
+   "options": [
+    "Natural Oak & Ironstone",
+    "1200mm x 600mm"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "CWR12 NO/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85596,
+   "title": "Natural Oak & Ironstone / 900mm x 450mm",
+   "options": [
+    "Natural Oak & Ironstone",
+    "900mm x 450mm"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "CR45 NO/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85597,
+   "title": "Natural Oak & Ironstone / 900mm x 600mm",
+   "options": [
+    "Natural Oak & Ironstone",
+    "900mm x 600mm"
+   ],
+   "price": 150.0,
+   "compare_at_price": null,
+   "sku": "CR6 NO/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85598,
+   "title": "Natural White & Ironstone / 1200mm x 600mm",
+   "options": [
+    "Natural White & Ironstone",
+    "1200mm x 600mm"
+   ],
+   "price": 160.0,
+   "compare_at_price": null,
+   "sku": "CWR12 NW/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-white-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85599,
+   "title": "Natural White & Ironstone / 900mm x 450mm",
+   "options": [
+    "Natural White & Ironstone",
+    "900mm x 450mm"
+   ],
+   "price": 129.0,
+   "compare_at_price": null,
+   "sku": "CR45 NW/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-white-ironstone.webp",
+   "available": true
+  },
+  {
+   "id": 85600,
+   "title": "Natural White & Ironstone / 900mm x 600mm",
+   "options": [
+    "Natural White & Ironstone",
+    "900mm x 600mm"
+   ],
+   "price": 150.0,
+   "compare_at_price": null,
+   "sku": "CR6 NW/I",
+   "image": "/assets/images/products/2025/02/rapid-worker-desk-return-white-ironstone.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone.webp",
+   "thumb": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone-300.webp",
+   "alt": "rapid worker desk return"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid-worker-desk-return-beech-ironstone.webp",
+   "thumb": "/assets/images/products/2025/02/rapid-worker-desk-return-beech-ironstone-300.webp",
+   "alt": "rapid worker desk return"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid-worker-desk-return-cherry-ironstone.webp",
+   "thumb": "/assets/images/products/2025/02/rapid-worker-desk-return-cherry-ironstone-300.webp",
+   "alt": "rapid worker desk return"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone.webp",
+   "thumb": "/assets/images/products/2025/02/rapid-worker-desk-return-oak-ironstone-300.webp",
+   "alt": "rapid worker desk return"
+  },
+  {
+   "src": "/assets/images/products/2025/02/rapid-worker-desk-return-white-ironstone.webp",
+   "thumb": "/assets/images/products/2025/02/rapid-worker-desk-return-white-ironstone-300.webp",
+   "alt": "rapid worker desk return"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "20 kg",
+ "metafields": {},
+ "seo": {
+  "title": "Rapid Worker Desk Return - Office Desk Melbourne",
+  "description": "The Rapid Worker desk return can be added to any desk from 1500 mm wide to create a return, comes in 3 sizes, and fits either side of the desk."
+ }
+}

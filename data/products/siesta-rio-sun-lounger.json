@@ -1,0 +1,134 @@
+{
+ "id": 78295,
+ "handle": "siesta-rio-sun-lounger",
+ "title": "Siesta Rio Sun Lounger",
+ "type": "variable",
+ "body_html": "<p>The Rio Sun Lounger is a high-demand commercial-grade product with a stackable design, durable fibreglass-reinforced frame, and Phifertex® replaceable fabric. Easy to maintain, UV-protected, and moisture-resistant.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibreUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\n4 position back rest<br>\nHidden wheels under back legs and non slip feet<br>\nHigh quality Phifertex® fabric by Phifer<br>\nPVC Vinyl coated polyester yarn<br>\nEasy maintenance<br>\nHygienic &#8211; infused with Microban protection<br>\nUV &amp; fade resistant<br>\nSWL: 150kg<br>\n3 year warranty<br>\nStocked In: Dark Grey/Black – White/Blue – White/Taupe – Taupe/Taupe<br>\nDimensions: 1870D x 690W x 330H<br>\nUnit weight: 13kg<br>\nSuitable for indoor &amp; outdoor commercial application<br>\nRecyclable at end of life<br>\nStackable<br>\nPatented Design: DM/239004</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "",
+ "price_min": 465.0,
+ "price_max": 465.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Dark Grey/Black",
+    "Taupe",
+    "White/Blue",
+    "White/Taupe"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78303,
+   "title": "White/Taupe",
+   "options": [
+    "White/Taupe"
+   ],
+   "price": 465.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14060-262",
+   "image": "/assets/images/products/2026/01/fl-118-14060-262_rio_white_taupe_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78304,
+   "title": "Dark Grey/Black",
+   "options": [
+    "Dark Grey/Black"
+   ],
+   "price": 465.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14060-104",
+   "image": "/assets/images/products/2026/01/fl-118-14060-104_rio_darkgrey_black_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78302,
+   "title": "White/Blue",
+   "options": [
+    "White/Blue"
+   ],
+   "price": 465.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14060-256",
+   "image": "/assets/images/products/2026/01/fl-118-14060-256_rio_white_blue_front_side.webp",
+   "available": true
+  },
+  {
+   "id": 78305,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 465.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14060-228",
+   "image": "/assets/images/products/2026/01/fl-118-14060-228_rio_taupe_taupe_front_side.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/fl-118-14060-104_rio_darkgrey_black_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-14060-104_rio_darkgrey_black_front_side-300x300.webp-300.webp",
+   "alt": "rio sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-14060-104_rio_darkgrey_black_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-14060-104_rio_darkgrey_black_front_side-300x300.webp-300.webp",
+   "alt": "rio sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-14060-228_rio_taupe_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-14060-228_rio_taupe_taupe_front_side-300x300.webp-300.webp",
+   "alt": "rio sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-14060-256_rio_white_blue_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-14060-256_rio_white_blue_front_side-300x300.webp-300.webp",
+   "alt": "rio sun lounger"
+  },
+  {
+   "src": "/assets/images/products/2026/01/fl-118-14060-262_rio_white_taupe_front_side.webp",
+   "thumb": "/assets/images/products/2026/01/fl-118-14060-262_rio_white_taupe_front_side-300x300.webp-300.webp",
+   "alt": "rio sun lounger"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Rio Sun Lounger | Hospitality Furniture Melbourne",
+  "description": "The Rio Sun Lounger is a commercial-grade product with a stackable design, replaceable fabric. Easy to maintain, UV-protected, and moisture-resistant."
+ }
+}

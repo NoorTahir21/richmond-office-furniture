@@ -1,0 +1,272 @@
+{
+ "id": 64412,
+ "handle": "albury-arm-stool-75cm-light-walnut-metal-leg",
+ "title": "Albury Arm Stool 75cm Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Light walnut veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 600 mm<br data-mce-fragment=\"1\">Height: 1120 mm<br data-mce-fragment=\"1\">Depth: 660 mm<br data-mce-fragment=\"1\">Seat Height: 760 mm<br data-mce-fragment=\"1\">Arm Height: 960 mm<br data-mce-fragment=\"1\">Foot Rail Height: 300 mm<br data-mce-fragment=\"1\">Weight: 13.2 kg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">High density foam<br data-mce-fragment=\"1\">Reinforced welds top cross bars<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D25mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-37115",
+ "price_min": 370.0,
+ "price_max": 396.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64447,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37116",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-eastwood-tan.webp",
+   "available": true
+  },
+  {
+   "id": 64449,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 385.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37120",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-eastwood-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64450,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37122",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-slate.webp",
+   "available": true
+  },
+  {
+   "id": 64451,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37124",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-denim.webp",
+   "available": true
+  },
+  {
+   "id": 64452,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37126",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64453,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 374.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37128",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-steel.webp",
+   "available": true
+  },
+  {
+   "id": 64454,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37130",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-black-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64455,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37132",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-charcoal-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64456,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 370.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37134",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-blue-vinyl.webp",
+   "available": true
+  },
+  {
+   "id": 64458,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 396.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37138",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-navy.webp",
+   "available": true
+  },
+  {
+   "id": 64460,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 396.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37142",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-sage-min.webp",
+   "available": true
+  },
+  {
+   "id": 64461,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 396.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37144",
+   "image": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-tan.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-steel-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-black-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-black-vinyl-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-blue-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-blue-vinyl-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-charcoal-vinyl.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-charcoal-vinyl-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-eastwood-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-eastwood-slate-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-eastwood-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-eastwood-tan-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-denim.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-denim-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-navy-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-slate.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-slate-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-steel.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-gravity-steel-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-navy.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-navy-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-tan.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-tan-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-sage-min.webp",
+   "thumb": "/assets/images/products/2025/02/albury-arm-stool-light-walnut-frame-pelle-sage-min-300x300.png-300.webp",
+   "alt": "albury arm stool 75cm light walnut metal leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Arm Stool 75cm Light Walnut Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "id": 32418,
+ "handle": "lotto-medium-back-mesh-operator-chair",
+ "title": "Lotto Medium Back Mesh Operator Chair",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>Designed for comfort, the Lotto Medium Back Mesh Operator Chair offers customisable support and mobility, ideal for extended use in any workspace. With adjustable tilt features and GreenGuard Gold certification, it meets high Australian standards for safety and sustainability.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Lotto Medium Back Mesh Operator Chair</p>\n<p>Mesh Back Rest And Fabric Seat</p>\n<p>Black PP And Fibreglass Mix Frame</p>\n<p>Synchro Mechanism with Gas Lift, Back Rest and Seat Pan Tilt</p>\n<p>Seat Slide and Lumbar Support ? Includes Removable Adjustable Arms</p>\n<p>5 Star Base On Castors</p>\n<p>13.5kg Weight Rating</p>\n<p>GreenGuard GOLD Approved</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/lotto-medium-back-mesh-operator-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_lotto_chair_assembly.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-1249",
+ "price_min": 220.0,
+ "price_max": 317.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Frame",
+    "White-Grey Frame"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  },
+  {
+   "name": "Optional Extra",
+   "values": [
+    "Add Headrest",
+    "No optional Extras"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32425,
+   "title": "Black Frame / No Send in Box / No optional Extras",
+   "options": [
+    "Black Frame",
+    "No Send in Box",
+    "No optional Extras"
+   ],
+   "price": 220.0,
+   "compare_at_price": 230.0,
+   "sku": "ROF00-1250",
+   "image": "/assets/images/products/2024/12/prod_images_lotto_mb_blk_bl-scaled_65d796bf-3215-400f-b05c-24995f51eb80.webp",
+   "available": true
+  },
+  {
+   "id": 32426,
+   "title": "Black Frame / No Send in Box / Add Headrest",
+   "options": [
+    "Black Frame",
+    "No Send in Box",
+    "Add Headrest"
+   ],
+   "price": 247.0,
+   "compare_at_price": 257.0,
+   "sku": "ROF00-1252",
+   "image": "/assets/images/products/2024/12/prod_images_lotto_headr_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32427,
+   "title": "Black Frame / Yes Pre Assemble / No optional Extras",
+   "options": [
+    "Black Frame",
+    "Yes Pre Assemble",
+    "No optional Extras"
+   ],
+   "price": 240.0,
+   "compare_at_price": 250.0,
+   "sku": "ROF00-1254",
+   "image": "/assets/images/products/2024/12/prod_images_lotto_mb_blk_bl-scaled_65d796bf-3215-400f-b05c-24995f51eb80.webp",
+   "available": true
+  },
+  {
+   "id": 32428,
+   "title": "Black Frame / Yes Pre Assemble / Add Headrest",
+   "options": [
+    "Black Frame",
+    "Yes Pre Assemble",
+    "Add Headrest"
+   ],
+   "price": 267.0,
+   "compare_at_price": 277.0,
+   "sku": "ROF00-1256",
+   "image": "/assets/images/products/2024/12/prod_images_lotto_headr_bl.webp",
+   "available": true
+  },
+  {
+   "id": 32429,
+   "title": "White-Grey Frame / No Send in Box / No optional Extras",
+   "options": [
+    "White-Grey Frame",
+    "No Send in Box",
+    "No optional Extras"
+   ],
+   "price": 270.0,
+   "compare_at_price": 282.0,
+   "sku": "ROF00-1258",
+   "image": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-220.00-–-317.00-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32430,
+   "title": "White-Grey Frame / No Send in Box / Add Headrest",
+   "options": [
+    "White-Grey Frame",
+    "No Send in Box",
+    "Add Headrest"
+   ],
+   "price": 297.0,
+   "compare_at_price": 309.0,
+   "sku": "ROF00-1260",
+   "image": "/assets/images/products/2024/12/prod_images_lotto_headr_wh.webp",
+   "available": true
+  },
+  {
+   "id": 32431,
+   "title": "White-Grey Frame / Yes Pre Assemble / No optional Extras",
+   "options": [
+    "White-Grey Frame",
+    "Yes Pre Assemble",
+    "No optional Extras"
+   ],
+   "price": 290.0,
+   "compare_at_price": 302.0,
+   "sku": "ROF00-1262",
+   "image": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-220.00-–-317.00-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 32432,
+   "title": "White-Grey Frame / Yes Pre Assemble / Add Headrest",
+   "options": [
+    "White-Grey Frame",
+    "Yes Pre Assemble",
+    "Add Headrest"
+   ],
+   "price": 317.0,
+   "compare_at_price": 329.0,
+   "sku": "ROF00-1264",
+   "image": "/assets/images/products/2024/12/prod_images_lotto_headr_wh.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-220.00-–-317.00-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-220.00-–-317.00-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-2-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-3-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-4-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-5-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/lotto-medium-back-mesh-operator-chair-6-300x300.png-300.webp",
+   "alt": "lotto medium back mesh operator chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Lotto Medium Back Mesh Operator Chair - Office Chairs Melbourne",
+  "description": "The Lotto Medium Back Mesh Operator Chair offers customisable support and mobility, ideal for extended use in any workspace."
+ }
+}

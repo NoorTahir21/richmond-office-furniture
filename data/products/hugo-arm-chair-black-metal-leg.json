@@ -1,0 +1,123 @@
+{
+ "id": 62482,
+ "handle": "hugo-arm-chair-black-metal-leg",
+ "title": "Hugo Arm Chair Black Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Black semi gloss<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 650 mm<br data-mce-fragment=\"1\">Height: 900 mm<br data-mce-fragment=\"1\">Depth: 660 mm<br data-mce-fragment=\"1\">Seat Height: 490 mm<br data-mce-fragment=\"1\">Arm Height: 690 mm<br data-mce-fragment=\"1\">Weight: 12 kg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">Warwick fabrics pelle range<br data-mce-fragment=\"1\">100% polyester<br data-mce-fragment=\"1\">Martindale rub test : (ISO 12947-2) 100,000 cycles<br data-mce-fragment=\"1\">Fiaa care label #3<br data-mce-fragment=\"1\">Fire tested<br data-mce-fragment=\"1\">Fully welded metal shell frame with moulded foam seat<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-34869",
+ "price_min": 353.0,
+ "price_max": 368.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 62526,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 368.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34870",
+   "image": "/assets/images/products/2025/02/HugoArmchairPelleSageBlackMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62527,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 368.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34872",
+   "image": "/assets/images/products/2025/02/HugoArmchairPelleTanBlackMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 62528,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 368.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34874",
+   "image": "/assets/images/products/2025/02/HugoarmchairBlackmetallegPellenavy.webp",
+   "available": true
+  },
+  {
+   "id": 62529,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 353.0,
+   "compare_at_price": null,
+   "sku": "ROF00-34876",
+   "image": "/assets/images/products/2025/02/KACHUMEBKVBK.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/HugoArmchairPelleSageBlackMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/HugoArmchairPelleSageBlackMetalLeg-300.webp",
+   "alt": "HugoArmchairPelleSageBlackMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/HugoArmchairPelleTanBlackMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/HugoArmchairPelleTanBlackMetalLeg-300.webp",
+   "alt": "HugoArmchairPelleTanBlackMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/HugoarmchairBlackmetallegPellenavy.webp",
+   "thumb": "/assets/images/products/2025/02/HugoarmchairBlackmetallegPellenavy-300x300.png-300.webp",
+   "alt": "HugoarmchairBlackmetallegPellenavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KACHUMEBKVBK.webp",
+   "thumb": "/assets/images/products/2025/02/KACHUMEBKVBK-300x300.png-300.webp",
+   "alt": "KACHUMEBKVBK.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Hugo Arm Chair Black Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": 68235,
+ "handle": "siesta-havana-sunlounger",
+ "title": "Siesta Havana Sunlounger",
+ "type": "simple",
+ "body_html": "<p>The Siesta Havana Sun lounger is the perfect combination of style and durability. Maximise your comfort with the choice of 5 different back positions. The hidden wheels allow easy manoeuvrability which when combined with its stackability makes them ideal for environments where you need to setup and put away your sun loungers daily.</p>\n<p><strong>Features</strong><br>\n1 year structural warranty<br>\nStackable<br>\nWeather resistant, UV Stabilised.<br>\nSuitable for indoor and outdoor light commercial use<br>\nDimensions: 540W x 1870D x 300H<br>\nUnit Weight: 12kg<br>\nSupplied assembled<br>\nStocked In: White<br>\nMade in Europe</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "sun-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "sun-lounges",
+   "title": "Sun Lounges",
+   "url": "/product-category/hospitality-furniture/sun-lounges/"
+  }
+ ],
+ "sku": "FL-118-10134-254",
+ "price_min": 270.0,
+ "price_max": 270.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Set Options",
+   "values": [
+    "Set of 10 Sunlounges",
+    "Set of 6 Sunlounges",
+    "Set of 7 Sunlounges",
+    "Set of 8 Sunlounges",
+    "Set of 9 Sunlounges"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Havana-Sunlounger-White-510x349-1.webp",
+   "thumb": "/assets/images/products/2025/02/Havana-Sunlounger-White-510x349-1-300x300.png-300.webp",
+   "alt": "Havana-Sunlounger-White-510×349-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Havana-Sunlounger-Stack-510x213-1.webp",
+   "thumb": "/assets/images/products/2025/02/Havana-Sunlounger-Stack-510x213-1-300x300.png-300.webp",
+   "alt": "Havana-Sunlounger-Stack-510×213-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/006_havana_detail_01_low-58735-510x473-1.webp",
+   "thumb": "/assets/images/products/2025/02/006_havana_detail_01_low-58735-510x473-1-300x300.png-300.webp",
+   "alt": "006_havana_detail_01_low-58735-510×473-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Havana-Sunlounger-Ambiance-1-510x514-1.webp",
+   "thumb": "/assets/images/products/2025/02/Havana-Sunlounger-Ambiance-1-510x514-1-300.webp",
+   "alt": "Havana-Sunlounger-Ambiance-1-510×514-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Havana Sunlounger | Hospitality Furniture Melbourne",
+  "description": "The Siesta Havana Sun lounger is the perfect combination of style & durability. Hidden wheels allows easy manoeuvrability & stackability makes them ideal."
+ }
+}

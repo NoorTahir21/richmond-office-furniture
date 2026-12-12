@@ -1,0 +1,182 @@
+{
+ "id": 78630,
+ "handle": "siesta-portofino-bar-stool-75",
+ "title": "Siesta Portofino Bar Stool 75",
+ "type": "variable",
+ "body_html": "<p>The Siesta Portofino Bar Stool (H.75 cm) offers exceptional quality and commercial appeal. Made in a single injection using glass-fibre reinforced polypropylene, this stool combines the timeless woven-rope look with the benefits of modern 3D injection moulding technology. It’s lightweight, durable, low-maintenance, and suitable for both indoor and outdoor settings.</p>\n<p><strong>Features</strong></p>\n<p>Made in Europe by Siesta<br>\nHigh quality polypropylene reinforced with glass fibreUV stabilised (will not fade)<br>\nWeather resistant<br>\nCATAS tested<br>\nProduced in a factory accredited to ISO 14001 and ISO 14064-1:2018 Environmental standard<br>\nSWL: 135kg<br>\n5 year warranty<br>\nStocked In: Anthracite &#8211; Black &#8211; Olive Green &#8211; Taupe &#8211; White &#8211; Marsala<br>\nSuitable for indoor &amp; outdoor commercial use<br>\nDimensions: 1060H x 480W x 520D<br>\nSeat Height: 750mm<br>\nUnit Weight: 5kg<br>\nReplaceable feet<br>\nRecyclable at end of life<br>\nSupplied Unassembled (easy to assemble)</p>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-stools",
+  "outdoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  },
+  {
+   "handle": "outdoor-stools",
+   "title": "Outdoor Stools",
+   "url": "/product-category/hospitality-furniture/outdoor-stools/"
+  }
+ ],
+ "sku": "",
+ "price_min": 246.0,
+ "price_max": 246.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black",
+    "Dark Grey",
+    "Marsala",
+    "Olive Green",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 78639,
+   "title": "Marsala",
+   "options": [
+    "Marsala"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14056-532",
+   "image": "/assets/images/products/2026/01/portofino_bar_75_marsala_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78640,
+   "title": "Olive Green",
+   "options": [
+    "Olive Green"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14056-196",
+   "image": "/assets/images/products/2026/01/portofino_bar_75_olive_green_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78641,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14056-228",
+   "image": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 78642,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14056-254",
+   "image": "/assets/images/products/2026/01/portofino_bar_75_white_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78643,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14056-116",
+   "image": "/assets/images/products/2026/01/portofino_bar_75_black_front_side-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 78644,
+   "title": "Dark Grey",
+   "options": [
+    "Dark Grey"
+   ],
+   "price": 246.0,
+   "compare_at_price": null,
+   "sku": "FL-118-14056-102",
+   "image": "/assets/images/products/2026/01/portofino_bar_75_darkgrey_front_side-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-2-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-3-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-4-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-5-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-6-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  },
+  {
+   "src": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2026/01/siesta-portofino-bar-stool-75-7-300x300.png-300.webp",
+   "alt": "siesta portofino bar stool 75"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Portofino Bar Stool 75 - Hospitality Furniture Melboune",
+  "description": "The Siesta Portofino Bar Stool 75 offers exceptional quality, a timeless woven-rope look, suitable for both indoor & outdoor settings."
+ }
+}

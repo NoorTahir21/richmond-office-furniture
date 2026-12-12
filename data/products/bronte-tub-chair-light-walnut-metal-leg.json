@@ -1,0 +1,263 @@
+{
+ "id": 64358,
+ "handle": "bronte-tub-chair-light-walnut-metal-leg",
+ "title": "Bronte Tub Chair Light Walnut Metal Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br data-mce-fragment=\"1\">Frame: Mild steel<br data-mce-fragment=\"1\">Colours: Light walnut veneer<br data-mce-fragment=\"1\">Origin: China<br data-mce-fragment=\"1\">Warranty: 12 Months<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 650 mm<br data-mce-fragment=\"1\">Height: 880 mm<br data-mce-fragment=\"1\">Depth: 650 mm<br data-mce-fragment=\"1\">Seat Height: 470 mm<br data-mce-fragment=\"1\">Arm Height: 600 mm<br data-mce-fragment=\"1\">Weight: 12.1 kg</p>\n<p><strong>Other Information</strong><br data-mce-fragment=\"1\">Metal frame shell with molded foam<br data-mce-fragment=\"1\">Commercial grade vinyl rub tested 100000<br data-mce-fragment=\"1\">Taper legs top D38mm bottom D20mm<br data-mce-fragment=\"1\">Reinforced welds top cross bars</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-37059",
+ "price_min": 352.0,
+ "price_max": 400.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Vinyl",
+    "Charcoal Vinyl",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64384,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37060",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutdenim.webp",
+   "available": true
+  },
+  {
+   "id": 64385,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37062",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutnavy.webp",
+   "available": true
+  },
+  {
+   "id": 64386,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37064",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutslate.webp",
+   "available": true
+  },
+  {
+   "id": 64387,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37066",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutsteel.webp",
+   "available": true
+  },
+  {
+   "id": 64388,
+   "title": "gravity-teal",
+   "options": [
+    "gravity-teal"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37068",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutsteel.webp",
+   "available": true
+  },
+  {
+   "id": 64389,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37070",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutblack.webp",
+   "available": true
+  },
+  {
+   "id": 64390,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 395.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37072",
+   "image": "/assets/images/products/2025/02/Brontelightwalnutcharcoal.webp",
+   "available": true
+  },
+  {
+   "id": 64391,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37074",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64392,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 352.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37076",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64393,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37078",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64394,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37080",
+   "image": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutMetalLeg.webp",
+   "available": true
+  },
+  {
+   "id": 64395,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37082",
+   "image": "/assets/images/products/2025/02/KTUBRMELWGTE.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutdenim.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutdenim-300.webp",
+   "alt": "Brontelightwalnutdenim.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutcloud.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutcloud-300.webp",
+   "alt": "Brontelightwalnutcloud.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutnavy.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutnavy-300x300.png-300.webp",
+   "alt": "Brontelightwalnutnavy.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutslate.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutslate-300x300.png-300.webp",
+   "alt": "Brontelightwalnutslate.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutsteel.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutsteel-300x300.png-300.webp",
+   "alt": "Brontelightwalnutsteel.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutblack.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutblack-300x300.png-300.webp",
+   "alt": "Brontelightwalnutblack.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Brontelightwalnutcharcoal.webp",
+   "thumb": "/assets/images/products/2025/02/Brontelightwalnutcharcoal-300x300.png-300.webp",
+   "alt": "Brontelightwalnutcharcoal.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleJavaLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleJavaLightWalnutMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleJavaLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleNavyLightWalnutMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleNavyLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleOnyxLightWalnutMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleOnyxLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutMetalLeg.webp",
+   "thumb": "/assets/images/products/2025/02/BronteTubChairPelleSageLightWalnutMetalLeg-300x300.png-300.webp",
+   "alt": "BronteTubChairPelleSageLightWalnutMetalLeg.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/KTUBRMELWGTE.webp",
+   "thumb": "/assets/images/products/2025/02/KTUBRMELWGTE-300x300.png-300.webp",
+   "alt": "KTUBRMELWGTE.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Bronte Tub Chair Light Walnut Metal Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

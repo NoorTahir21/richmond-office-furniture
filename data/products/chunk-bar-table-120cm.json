@@ -1,0 +1,137 @@
+{
+ "id": 38595,
+ "handle": "chunk-bar-table-120cm",
+ "title": "Chunk Bar Table 120cm",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong></p>\n<p>Frame: Rubberwood</p>\n<p>Colours: Walnut stain</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 1200 mm</p>\n<p>Height: 1050 mm</p>\n<p>Depth: 700 mm</p>\n<p>Weight: 47 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Walnut colour THU-5</p>\n<p>Hand made &amp; crafted</p>\n<p>90 x 90mm solid legs</p>\n<p>90mm apron</p>\n<p>Deep stain polyurethane process</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-tables",
+  "hospitality-furniture",
+  "tables",
+  "tables-with-tops"
+ ],
+ "categories": [
+  {
+   "handle": "bar-tables",
+   "title": "Bar Tables",
+   "url": "/product-category/tables/bar-tables/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  },
+  {
+   "handle": "tables-with-tops",
+   "title": "Tables with Tops",
+   "url": "/product-category/hospitality-furniture/tables-with-tops/"
+  }
+ ],
+ "sku": "ROF00-43983",
+ "price_min": 789.0,
+ "price_max": 789.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Light Oak",
+    "Natural",
+    "Walnut"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 38618,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 789.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43988",
+   "image": "/assets/images/products/2025/02/TBCHU120NA_TN.webp",
+   "available": true
+  },
+  {
+   "id": 38616,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 789.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43984",
+   "image": "/assets/images/products/2025/02/TBCHU120LO.webp",
+   "available": true
+  },
+  {
+   "id": 38617,
+   "title": "Walnut",
+   "options": [
+    "Walnut"
+   ],
+   "price": 789.0,
+   "compare_at_price": null,
+   "sku": "ROF00-43986",
+   "image": "/assets/images/products/2025/02/2_38970fc0-8764-4d7e-bc16-643aaa0256ae.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/2_38970fc0-8764-4d7e-bc16-643aaa0256ae.webp",
+   "thumb": "/assets/images/products/2025/02/2_38970fc0-8764-4d7e-bc16-643aaa0256ae-300.webp",
+   "alt": "2_38970fc0-8764-4d7e-bc16-643aaa0256ae.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/3_2b8383cd-fcaa-4f21-8055-59da5447e005.webp",
+   "thumb": "/assets/images/products/2025/02/3_2b8383cd-fcaa-4f21-8055-59da5447e005-300.webp",
+   "alt": "3_2b8383cd-fcaa-4f21-8055-59da5447e005.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/4_59e1906b-3283-4733-baf3-8ae3eb8d4373.webp",
+   "thumb": "/assets/images/products/2025/02/4_59e1906b-3283-4733-baf3-8ae3eb8d4373-300.webp",
+   "alt": "4_59e1906b-3283-4733-baf3-8ae3eb8d4373.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/5_407e6f9f-1d7b-4a0c-a3c3-75ad56ee846a.webp",
+   "thumb": "/assets/images/products/2025/02/5_407e6f9f-1d7b-4a0c-a3c3-75ad56ee846a-300.webp",
+   "alt": "5_407e6f9f-1d7b-4a0c-a3c3-75ad56ee846a.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/6_6b67401c-b1c6-46ea-a1c1-4ccb19501945.webp",
+   "thumb": "/assets/images/products/2025/02/6_6b67401c-b1c6-46ea-a1c1-4ccb19501945-300.webp",
+   "alt": "6_6b67401c-b1c6-46ea-a1c1-4ccb19501945.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TBCHU120LO.webp",
+   "thumb": "/assets/images/products/2025/02/TBCHU120LO-300.webp",
+   "alt": "TBCHU120LO.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/TBCHU120NA_TN.webp",
+   "thumb": "/assets/images/products/2025/02/TBCHU120NA_TN-300x300.png-300.webp",
+   "alt": "TBCHU120NA_TN.png"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Chunk Bar Table 120cm | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

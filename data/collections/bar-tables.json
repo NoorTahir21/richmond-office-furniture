@@ -1,0 +1,19 @@
+{
+ "handle": "bar-tables",
+ "title": "Bar Tables",
+ "url": "/product-category/tables/bar-tables/",
+ "kind": "category",
+ "body_html": "",
+ "count": 14,
+ "image": "/assets/images/products/2026/01/bar-tables-150x150-1.webp",
+ "parent": {
+  "handle": "tables",
+  "title": "Tables",
+  "url": "/product-category/tables/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Bar Tables - Richmond Office Furniture",
+  "description": "Shop Bar Tables at Richmond Office Furniture. Browse a wide range of Bar Tables for all your office needs. Quality, style, and great prices."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "stacking-chairs",
+ "title": "Stacking Chairs",
+ "url": "/product-category/chairs/stacking-chairs/",
+ "kind": "category",
+ "body_html": "",
+ "count": 37,
+ "image": "/assets/images/products/2026/01/stacking-chairs-150x150-1.webp",
+ "parent": {
+  "handle": "chairs",
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Stacking Chairs - Richmond Office Furniture",
+  "description": "Shop Stacking Chairs at Richmond Office Furniture. Browse a wide range of Stacking Chairs for all your office needs. Quality, style, and great prices."
+ }
+}

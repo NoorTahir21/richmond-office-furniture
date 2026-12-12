@@ -1,0 +1,102 @@
+{
+ "id": 32388,
+ "handle": "nido-round-coffee-table",
+ "title": "Nido Round Coffee Table",
+ "type": "variable",
+ "body_html": "<h3><strong>Description</strong></h3>\n<p>Experience contemporary elegance with the Nido Coffee Table. Featuring a sleek design with a distinctive cross brace underframe and adjustable leveling feet, it is the perfect combination of style and stability.</p>\n<p>Backed by a 5 year warranty.</p>\n<h3><strong>Features</strong></h3>\n<p>Nido Coffee Table</p>\n<p>800mm Dia x 435mm H OR 600mm Dia x 308mm H</p>\n<p>Black Melamine Table Top</p>\n<p>Black P/C Cross Brace Underframe</p>\n<p>Adjustable Leveling Feet</p>\n<p>E0 Enviroboard Table Top</p>\n<p>Suite Different Size Coffee Tables Together To Create Table Nest</p>\n<p>5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/nido-coffee-table/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_nido_tables.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "coffee-tables",
+  "tables"
+ ],
+ "categories": [
+  {
+   "handle": "coffee-tables",
+   "title": "Coffee Tables",
+   "url": "/product-category/tables/coffee-tables/"
+  },
+  {
+   "handle": "tables",
+   "title": "Tables",
+   "url": "/product-category/tables/"
+  }
+ ],
+ "sku": "ROF00-1197",
+ "price_min": 208.0,
+ "price_max": 252.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "600mm Dia x 308mm H",
+    "800mm Dia x 435mm H"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 32396,
+   "title": "600mm Dia x 308mm H",
+   "options": [
+    "600mm Dia x 308mm H"
+   ],
+   "price": 208.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1198",
+   "image": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_3_c39842c0-3326-4a6b-9293-f4dfd060c55e.webp",
+   "available": true
+  },
+  {
+   "id": 32397,
+   "title": "800mm Dia x 435mm H",
+   "options": [
+    "800mm Dia x 435mm H"
+   ],
+   "price": 252.0,
+   "compare_at_price": null,
+   "sku": "ROF00-1200",
+   "image": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_e5ee030e-9a27-417e-a142-5330bc766858.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_e5ee030e-9a27-417e-a142-5330bc766858.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_e5ee030e-9a27-417e-a142-5330bc766858-300.webp",
+   "alt": "prod_images_nido_ctl800_435_bl_b_e5ee030e-9a27-417e-a142-5330bc766858.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_3_c39842c0-3326-4a6b-9293-f4dfd060c55e.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_3_c39842c0-3326-4a6b-9293-f4dfd060c55e-300.webp",
+   "alt": "prod_images_nido_ctl800_435_bl_b_3_c39842c0-3326-4a6b-9293-f4dfd060c55e.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_7_8cbeeea5-7fc2-4d9f-ab8d-89edd788e25f.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nido_ctl800_435_bl_b_7_8cbeeea5-7fc2-4d9f-ab8d-89edd788e25f-300.webp",
+   "alt": "prod_images_nido_ctl800_435_bl_b_7_8cbeeea5-7fc2-4d9f-ab8d-89edd788e25f.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nido_ctm600_308_bl_b.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nido_ctm600_308_bl_b-300.webp",
+   "alt": "prod_images_nido_ctm600_308_bl_b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2024/12/prod_images_nido_ctm600_308_bl_b_2_06036731-c447-4224-b67f-0cbee45681e3.webp",
+   "thumb": "/assets/images/products/2024/12/prod_images_nido_ctm600_308_bl_b_2_06036731-c447-4224-b67f-0cbee45681e3-300.webp",
+   "alt": "prod_images_nido_ctm600_308_bl_b_2_06036731-c447-4224-b67f-0cbee45681e3.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Nido Round Coffee Table | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

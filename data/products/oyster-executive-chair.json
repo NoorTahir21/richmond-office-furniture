@@ -1,0 +1,181 @@
+{
+ "id": 36927,
+ "handle": "oyster-executive-chair",
+ "title": "Oyster Executive Chair",
+ "type": "variable",
+ "body_html": "<p>Oyster Executive Chair featuring a 4 lever fully ergonomic mechanism with seat depth slider, adjustable headrest, breathable black mesh back, and comfortable fabric seat, it’s built for all-day comfort and support.</p>\n<p>Finished with stylish alloy arms and base, the Oyster is backed by a 10 year warranty and rated to 140kg for lasting durability and performance.</p>\n<p><strong><u>Oyster Features</u></strong></p>\n<ul>\n<li>Adjustable seat height</li>\n<li>Adjustable seat depth</li>\n<li>Adjustable seat and back angle</li>\n<li>Adjustable arms</li>\n<li>Moulded seat foam</li>\n<li>Mesh back</li>\n<li>700mm Aluminium base</li>\n<li>Low back only has ratchet back</li>\n<li>4 Lever ergonomic mechanism</li>\n<li>Available in black only</li>\n<li>10 Year warranty</li>\n<li>Weight limit is 140kg</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "ergonomic-chairs",
+  "executive-chairs",
+  "mesh-office-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "ergonomic-chairs",
+   "title": "Ergonomic Chairs",
+   "url": "/product-category/chairs/ergonomic-chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  },
+  {
+   "handle": "mesh-office-chairs",
+   "title": "Mesh Office Chairs",
+   "url": "/product-category/chairs/mesh-office-chairs/"
+  }
+ ],
+ "sku": "ROF00-42373",
+ "price_min": 413.0,
+ "price_max": 512.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Height",
+   "values": [
+    "High",
+    "Low",
+    "Medium"
+   ]
+  },
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 36949,
+   "title": "Low / No Send in Box",
+   "options": [
+    "Low",
+    "No Send in Box"
+   ],
+   "price": 413.0,
+   "compare_at_price": 445.0,
+   "sku": "ROF00-42374",
+   "image": "/assets/images/products/2025/02/OYEX1L.webp",
+   "available": true
+  },
+  {
+   "id": 36950,
+   "title": "Low / Yes Pre Assemble",
+   "options": [
+    "Low",
+    "Yes Pre Assemble"
+   ],
+   "price": 438.0,
+   "compare_at_price": 470.0,
+   "sku": "ROF00-42376",
+   "image": "/assets/images/products/2025/02/OYEX1L.webp",
+   "available": true
+  },
+  {
+   "id": 36951,
+   "title": "Medium / No Send in Box",
+   "options": [
+    "Medium",
+    "No Send in Box"
+   ],
+   "price": 440.0,
+   "compare_at_price": 474.0,
+   "sku": "ROF00-42378",
+   "image": "/assets/images/products/2025/02/OYEX1M.webp",
+   "available": true
+  },
+  {
+   "id": 36952,
+   "title": "Medium / Yes Pre Assemble",
+   "options": [
+    "Medium",
+    "Yes Pre Assemble"
+   ],
+   "price": 465.0,
+   "compare_at_price": 499.0,
+   "sku": "ROF00-42380",
+   "image": "/assets/images/products/2025/02/OYEX1M.webp",
+   "available": true
+  },
+  {
+   "id": 36953,
+   "title": "High / No Send in Box",
+   "options": [
+    "High",
+    "No Send in Box"
+   ],
+   "price": 487.0,
+   "compare_at_price": 525.0,
+   "sku": "ROF00-42382",
+   "image": "/assets/images/products/2025/02/oyster-executive-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 36954,
+   "title": "High / Yes Pre Assemble",
+   "options": [
+    "High",
+    "Yes Pre Assemble"
+   ],
+   "price": 512.0,
+   "compare_at_price": 550.0,
+   "sku": "ROF00-42384",
+   "image": "/assets/images/products/2025/02/oyster-executive-chair-800x800.png.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/oyster-executive-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/oyster-executive-chair-300x300.png-300.webp",
+   "alt": "oyster executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/361-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/361-300x300.png-300.webp",
+   "alt": "oyster executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/362-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/362-300x300.png-300.webp",
+   "alt": "oyster executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/363-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/363-300x300.png-300.webp",
+   "alt": "oyster executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/364-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/364-300x300.png-300.webp",
+   "alt": "oyster executive chair"
+  },
+  {
+   "src": "/assets/images/products/2025/02/365-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/365-300x300.png-300.webp",
+   "alt": "oyster executive chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Oyster Executive Chair - Office Chairs Melbourne",
+  "description": "Oyster Executive Chair featuring a 4 lever fully ergonomic mechanism with seat depth slider, adjustable headrest, breathable black mesh back, and comfortable fabric seat, it’s built for all-day comfort and support."
+ }
+}

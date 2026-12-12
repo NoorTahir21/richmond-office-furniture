@@ -1,0 +1,194 @@
+{
+ "id": 64685,
+ "handle": "siesta-sky-lounge-chair",
+ "title": "Siesta Sky Lounge Chair",
+ "type": "variable",
+ "body_html": "<p>The Siesta Sky lounge chair is produced with recyclable polypropylene seat and legs reinforced with glass fiber. For indoor and outdoor use. Can be disassembled. The SKY collection also includes a coffee table, designed to match the styling silhouette of the chair to perfection.</p>\n<p><strong>Description</strong></p>\n<ul>\n<li>5 year structural warranty</li>\n<li>Dimensions: 600W x 710D x 830H x 380 Seat Height</li>\n<li>Made in Europe</li>\n<li>Stocked in: Black, Anthracite, Red, White, Mango &amp; Taupe</li>\n<li>Suitable for indoor and outdoor use</li>\n<li>The Sky Lounge is produced with polypropylene reinforced with glass fiber obtained by means of the latest generation of air moulding technology</li>\n<li>Weather resistant, UV Stabilised &#8211; Will not fade under direct sunlight</li>\n<li>Supplied unassembled &#8211; Assembly required</li>\n<li>Not stackable</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Furnlink",
+ "vendor_handle": "furnlink",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "outdoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "outdoor-chairs",
+   "title": "Outdoor Chairs",
+   "url": "/product-category/chairs/outdoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-37579",
+ "price_min": 275.0,
+ "price_max": 275.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Anthracite",
+    "Black",
+    "Mango",
+    "Red",
+    "Taupe",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 64743,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37580",
+   "image": "/assets/images/products/2025/02/Sky-Lounge-White.webp",
+   "available": true
+  },
+  {
+   "id": 64744,
+   "title": "Anthracite",
+   "options": [
+    "Anthracite"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37582",
+   "image": "/assets/images/products/2025/02/Sky-Lounge-Anthracite.webp",
+   "available": true
+  },
+  {
+   "id": 64745,
+   "title": "Black",
+   "options": [
+    "Black"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37584",
+   "image": "/assets/images/products/2025/02/Sky-Lounge-Black.webp",
+   "available": true
+  },
+  {
+   "id": 64746,
+   "title": "Red",
+   "options": [
+    "Red"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37586",
+   "image": "/assets/images/products/2025/02/Sky-Lounge-Red.webp",
+   "available": true
+  },
+  {
+   "id": 64747,
+   "title": "Taupe",
+   "options": [
+    "Taupe"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37588",
+   "image": "/assets/images/products/2025/02/Sky-Lounge-Taupe.webp",
+   "available": true
+  },
+  {
+   "id": 64748,
+   "title": "Mango",
+   "options": [
+    "Mango"
+   ],
+   "price": 275.0,
+   "compare_at_price": null,
+   "sku": "ROF00-37590",
+   "image": "/assets/images/products/2025/02/Sky-Lounge-Mango-Yellow.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/Sky-Lounge-White.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Lounge-White-300.webp",
+   "alt": "Sky-Lounge-White.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Lounge-Anthracite.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Lounge-Anthracite-300.webp",
+   "alt": "Sky-Lounge-Anthracite.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Lounge-Black.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Lounge-Black-300.webp",
+   "alt": "Sky-Lounge-Black.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Lounge-Red.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Lounge-Red-300.webp",
+   "alt": "Sky-Lounge-Red.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Lounge-Taupe.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Lounge-Taupe-300.webp",
+   "alt": "Sky-Lounge-Taupe.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/Sky-Lounge-Mango-Yellow.webp",
+   "thumb": "/assets/images/products/2025/02/Sky-Lounge-Mango-Yellow-300.webp",
+   "alt": "Sky-Lounge-Mango-Yellow.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/026_sky_lounge_yellow_back_low-1524655705-510x811-1.webp",
+   "thumb": "/assets/images/products/2025/02/026_sky_lounge_yellow_back_low-1524655705-510x811-1-300x300.png-300.webp",
+   "alt": "026_sky_lounge_yellow_back_low-1524655705-510×811-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/027_sky_lounge_yellow_back_side_low-1524655675-510x640-1.webp",
+   "thumb": "/assets/images/products/2025/02/027_sky_lounge_yellow_back_side_low-1524655675-510x640-1-300x300.png-300.webp",
+   "alt": "027_sky_lounge_yellow_back_side_low-1524655675-510×640-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/028_sky_lounge_yellow_front_low-1524655641-510x704-1.webp",
+   "thumb": "/assets/images/products/2025/02/028_sky_lounge_yellow_front_low-1524655641-510x704-1-300x300.png-300.webp",
+   "alt": "028_sky_lounge_yellow_front_low-1524655641-510×704-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/030_sky_lounge_yellow_side_low-1524655559-510x652-1.webp",
+   "thumb": "/assets/images/products/2025/02/030_sky_lounge_yellow_side_low-1524655559-510x652-1-300x300.png-300.webp",
+   "alt": "030_sky_lounge_yellow_side_low-1524655559-510×652-1.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/619_sky_lounge_sky_lounge_table-1529393505-510x388_a0dfdf88-3741-47eb-8496-17e977126b33.webp",
+   "thumb": "/assets/images/products/2025/02/619_sky_lounge_sky_lounge_table-1529393505-510x388_a0dfdf88-3741-47eb-8496-17e977126b33-300.webp",
+   "alt": "619_sky_lounge_sky_lounge_table-1529393505-510x388_a0dfdf88-3741-47eb-8496-17e977126b33.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/620_sky_lounge_sky_lounge_table-1529393699-510x388_58fffbbe-90fd-46d4-853e-3733cc23b8c7.webp",
+   "thumb": "/assets/images/products/2025/02/620_sky_lounge_sky_lounge_table-1529393699-510x388_58fffbbe-90fd-46d4-853e-3733cc23b8c7-300.webp",
+   "alt": "620_sky_lounge_sky_lounge_table-1529393699-510x388_58fffbbe-90fd-46d4-853e-3733cc23b8c7.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/603_sky_family-1524647661-1-510x388-1.webp",
+   "thumb": "/assets/images/products/2025/02/603_sky_family-1524647661-1-510x388-1-300.webp",
+   "alt": "603_sky_family-1524647661-1-510×388-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Siesta Sky Lounge Chair - Hospitality Furniture Melbourne",
+  "description": "The Siesta Sky Lounge Chair is extraordinarily strong its due to the entire chair being one-piece injection moulded polypropylene with reinforced legs."
+ }
+}

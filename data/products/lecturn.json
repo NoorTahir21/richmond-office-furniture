@@ -1,0 +1,69 @@
+{
+ "id": 67701,
+ "handle": "lecturn",
+ "title": "Lecturn",
+ "type": "simple",
+ "body_html": "<p><strong>Product Features</strong></p>\n<p>The Rapidline Lectern is fully mobile with lockable castors, and is fitted with 2 shelves and a battery powered light for easy reading.</p>\n<p>Finished in black powder coat and backed by a 3 year warranty.</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "lecturns",
+  "other"
+ ],
+ "categories": [
+  {
+   "handle": "lecturns",
+   "title": "Lecturns",
+   "url": "/product-category/other/lecturns/"
+  },
+  {
+   "handle": "other",
+   "title": "Other",
+   "url": "/product-category/other/"
+  }
+ ],
+ "sku": "ROF00-41077",
+ "price_min": 240.0,
+ "price_max": 240.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/LCT12-BL-Right.webp",
+   "thumb": "/assets/images/products/2025/02/LCT12-BL-Right-300.webp",
+   "alt": "LCT12-BL-Right.png"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LCT12-BL-Left-1000x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/LCT12-BL-Left-1000x1000-1-300.webp",
+   "alt": "LCT12-BL-Left-1000×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LCT12-BL-Side-1000x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/LCT12-BL-Side-1000x1000-1-300.webp",
+   "alt": "LCT12-BL-Side-1000×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LCT12-BL-Back-1000x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/LCT12-BL-Back-1000x1000-1-300.webp",
+   "alt": "LCT12-BL-Back-1000×1000-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/LCT12-BL-Front-1000x1000-1.webp",
+   "thumb": "/assets/images/products/2025/02/LCT12-BL-Front-1000x1000-1-300.webp",
+   "alt": "LCT12-BL-Front-1000×1000-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Lecturn | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

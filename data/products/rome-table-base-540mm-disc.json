@@ -1,0 +1,87 @@
+{
+ "id": 37160,
+ "handle": "rome-table-base-540mm-disc",
+ "title": "Rome Table Base 540mm Disc",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rome table base 540mm Disc finished in brass and copper, part of the Rome range of table bases designed for commercial venues, add any top to complete.</p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Stainless steel #201</p>\n<p>Colours: Copper brushed, Brass</p>\n<p>Origin: China</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Dimensions</strong></p>\n<p>Width: 540 mm</p>\n<p>Height: 730 mm</p>\n<p>Depth: 540 mm</p>\n<p>Weight: 17.2 kg</p>\n<p><strong>Other Information</strong></p>\n<p>Steel spider 600 x 600 x 20mm</p>\n<p>Column D76mm</p>\n<p>Adjustable foot glides to 6mm</p>\n<p>Suggested top dimensions &#8211; up to D1000mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "table-bases"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "table-bases",
+   "title": "Table Bases",
+   "url": "/product-category/hospitality-furniture/table-bases/"
+  }
+ ],
+ "sku": "ROF00-42571",
+ "price_min": 173.0,
+ "price_max": 173.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Brass",
+    "Copper"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 37171,
+   "title": "Copper",
+   "options": [
+    "Copper"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42572",
+   "image": "/assets/images/products/2025/02/BTRODI54CO.webp",
+   "available": true
+  },
+  {
+   "id": 37172,
+   "title": "Brass",
+   "options": [
+    "Brass"
+   ],
+   "price": 173.0,
+   "compare_at_price": null,
+   "sku": "ROF00-42574",
+   "image": "/assets/images/products/2025/02/BTRODI54BR.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/BTRODI54CO-1.webp",
+   "thumb": "/assets/images/products/2025/02/BTRODI54CO-1-300.webp",
+   "alt": "BTRODI54CO"
+  },
+  {
+   "src": "/assets/images/products/2025/02/BTRODI54BR.webp",
+   "thumb": "/assets/images/products/2025/02/BTRODI54BR-300.webp",
+   "alt": "BTRODI54BR.jpg"
+  }
+ ],
+ "dimensions": "540 × 730 mm",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Rome Table Base 540mm Disc | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

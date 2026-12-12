@@ -1,0 +1,307 @@
+{
+ "id": 59276,
+ "handle": "albury-arm-chair-natural-timber-leg",
+ "title": "Albury Arm Chair Natural Timber Leg",
+ "type": "variable",
+ "body_html": "<p><strong>Product Details</strong><br>\nFrame: Solid ash timber<br>\nColours: Natural stain<br>\nOrigin: China<br>\nWarranty: 12 Months</p>\n<p><strong>Dimensions</strong><br>\nWidth: 600 mm<br>\nHeight: 840 mm<br>\nDepth: 660 mm<br>\nSeat Height: 480 mm<br>\nArm Height: 660 mm<br>\nWeight: 10.8 kg</p>\n<p><strong>Other Information</strong><br>\nHigh density foam seat<br>\nCorner block reinforced legs<br>\nTaper legs top D50mm, bottom D38mm</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "hospitality-furniture",
+  "indoor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  }
+ ],
+ "sku": "ROF00-30369",
+ "price_min": 400.0,
+ "price_max": 426.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Add Beige Seat Cushion",
+   "values": [
+    "Black Vinyl",
+    "Blue Vinyl",
+    "Charcoal Vinyl",
+    "Eastwood Slate",
+    "Eastwood Tan",
+    "Gravity Denim",
+    "Gravity Navy",
+    "Gravity Slate",
+    "Gravity Steel",
+    "Pelle Navy",
+    "Pelle Sage",
+    "Pelle Tan"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 75082,
+   "title": "Gravity Navy",
+   "options": [
+    "Gravity Navy"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinagny.webp",
+   "available": true
+  },
+  {
+   "id": 75083,
+   "title": "Gravity Slate",
+   "options": [
+    "Gravity Slate"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinagsl.webp",
+   "available": true
+  },
+  {
+   "id": 75084,
+   "title": "Gravity Steel",
+   "options": [
+    "Gravity Steel"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinagst.webp",
+   "available": true
+  },
+  {
+   "id": 75081,
+   "title": "Gravity Denim",
+   "options": [
+    "Gravity Denim"
+   ],
+   "price": 405.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinagde.webp",
+   "available": true
+  },
+  {
+   "id": 75079,
+   "title": "Eastwood Slate",
+   "options": [
+    "Eastwood Slate"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinafsl.webp",
+   "available": true
+  },
+  {
+   "id": 75080,
+   "title": "Eastwood Tan",
+   "options": [
+    "Eastwood Tan"
+   ],
+   "price": 416.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinafta.webp",
+   "available": true
+  },
+  {
+   "id": 75076,
+   "title": "Black Vinyl",
+   "options": [
+    "Black Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinavbk.webp",
+   "available": true
+  },
+  {
+   "id": 75077,
+   "title": "Charcoal Vinyl",
+   "options": [
+    "Charcoal Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinavcc.webp",
+   "available": true
+  },
+  {
+   "id": 75078,
+   "title": "Blue Vinyl",
+   "options": [
+    "Blue Vinyl"
+   ],
+   "price": 400.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinavbl.webp",
+   "available": true
+  },
+  {
+   "id": 75085,
+   "title": "Pelle Navy",
+   "options": [
+    "Pelle Navy"
+   ],
+   "price": 426.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinapny_tn.webp",
+   "available": true
+  },
+  {
+   "id": 75086,
+   "title": "Pelle Sage",
+   "options": [
+    "Pelle Sage"
+   ],
+   "price": 426.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinapsa_tn.webp",
+   "available": true
+  },
+  {
+   "id": 75087,
+   "title": "Pelle Tan",
+   "options": [
+    "Pelle Tan"
+   ],
+   "price": 426.0,
+   "compare_at_price": null,
+   "sku": "ROF00-30369",
+   "image": "/assets/images/products/2025/02/kacaltinapta_tn.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapsa01.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapsa01-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapsa_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapsa_tn-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapsa02.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapsa02-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapsa03.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapsa03-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapny_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapny_tn-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapny01.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapny01-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapny02.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapny02-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapta_tn.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapta_tn-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapta01.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapta01-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapta02.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapta02-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinagny.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinagny-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinapta03.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinapta03-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinagsl.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinagsl-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinagde.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinagde-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinagst.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinagst-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinafsl.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinafsl-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinafta.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinafta-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinavbk.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinavbk-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinavbl.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinavbl-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/kacaltinavcc.webp",
+   "thumb": "/assets/images/products/2025/02/kacaltinavcc-300x300.png-300.webp",
+   "alt": "albury arm chair natural timber leg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Albury Arm Chair Natural Timber Leg | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

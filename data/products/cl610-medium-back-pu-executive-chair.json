@@ -1,0 +1,82 @@
+{
+ "id": 39275,
+ "handle": "cl610-medium-back-pu-executive-chair",
+ "title": "CL610 Medium Back PU Executive Chair",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>Medium back multiple use chair. The CL610 has black arm rests and base and a single point lock allowing the user to float or sit upright.</p>\n<p>Upholstered in black PU and backed by a 5 year warranty. Use as a desk or meeting chair.</p>\n<p><strong>Product Features</strong></p>\n<ul>\n<li>Back Height: 530mm</li>\n<li>Seat Depth: 500mm</li>\n<li>Seat Width: 480mm</li>\n<li>Gas Height Range: 470-590mm</li>\n<li>Soft PU Black Upholstery</li>\n<li>Single Point Lock Tilt</li>\n<li>Medium Back</li>\n<li>Warranty 5 Years</li>\n</ul>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/line_draw_cl610-scaled.jpg\" title=\"Line Drawing with Measurement&apos;s\">Line Drawing with Measurement&#8217;s</a></p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/assem_inst_cl610_pdf.pdf\" title=\"Assembly Instructions\">Assembly Instructions</a></p>\n<p><a href=\"https://rapidline.com.au/product/cl610-medium-back-pu-executive-chair/?print-products=pdf\" title=\"Spec Sheet\">Spec Sheet</a></p>\n<div></div>\n<div>\n<div>\n<p>&nbsp;</p>\n</div>\n<div></div>\n</div>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "executive-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "executive-chairs",
+   "title": "Executive Chairs",
+   "url": "/product-category/chairs/executive-chairs/"
+  }
+ ],
+ "sku": "ROF00-44523",
+ "price_min": 263.0,
+ "price_max": 263.0,
+ "compare_at_price": null,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Optional Pre Assembly",
+   "values": [
+    "No Send in Box",
+    "Yes Pre Assemble"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39288,
+   "title": "No Send in Box",
+   "options": [
+    "No Send in Box"
+   ],
+   "price": 263.0,
+   "compare_at_price": 274.0,
+   "sku": "ROF00-44524",
+   "image": "/assets/images/products/2025/02/CL610_396791fa-a9dc-4bc8-87f9-81318bc9bf4a.webp",
+   "available": true
+  },
+  {
+   "id": 39289,
+   "title": "Yes Pre Assemble",
+   "options": [
+    "Yes Pre Assemble"
+   ],
+   "price": 263.0,
+   "compare_at_price": 294.0,
+   "sku": "ROF00-44526",
+   "image": "/assets/images/products/2025/02/CL610_396791fa-a9dc-4bc8-87f9-81318bc9bf4a.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/CL610_396791fa-a9dc-4bc8-87f9-81318bc9bf4a.webp",
+   "thumb": "/assets/images/products/2025/02/CL610_396791fa-a9dc-4bc8-87f9-81318bc9bf4a-300.webp",
+   "alt": "CL610_396791fa-a9dc-4bc8-87f9-81318bc9bf4a.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "CL610 Medium Back PU Executive Chair - Office Chairs Melbourne",
+  "description": "The CL610 Medium Back PU Executive chair is suitable for use as an operator desk chair or meeting chair."
+ }
+}

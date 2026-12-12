@@ -1,0 +1,333 @@
+{
+ "id": 61388,
+ "handle": "marco-timber-stool",
+ "title": "Marco Timber Stool",
+ "type": "variable",
+ "body_html": "<p><strong>Dimensions</strong><br data-mce-fragment=\"1\">Width: 520 mm<br data-mce-fragment=\"1\">Height: 1070 mm<br data-mce-fragment=\"1\">Depth: 530 mm<br data-mce-fragment=\"1\">Seat Height: 750 mm<br data-mce-fragment=\"1\">Foot Rail Height: 300 mm<br data-mce-fragment=\"1\">Weight: 8.5 kg</p>\n<p><strong>Product Details</strong></p>\n<p>Frame: Mild Steel</p>\n<p>Colours: Black</p>\n<p>Origin: Vietnam</p>\n<p>Warranty: 12 Months</p>\n<p><strong>Other Information</strong></p>\n<p class=\"pdethd\">Natural, Light Oak, Light Walnut timber</p>\n<p>Contemporary design</p>\n<p>Highly durable</p>\n<p>Tube 20mm dia x 1.8mm gauge</p>",
+ "short_description": "",
+ "vendor": "Ezfurn",
+ "vendor_handle": "ezfurn",
+ "tags": [],
+ "collections": [
+  "bar-stools",
+  "hospitality-furniture",
+  "indoor-stools"
+ ],
+ "categories": [
+  {
+   "handle": "bar-stools",
+   "title": "Bar Stools",
+   "url": "/product-category/chairs/bar-stools/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-stools",
+   "title": "Indoor Stools",
+   "url": "/product-category/hospitality-furniture/indoor-stools/"
+  }
+ ],
+ "sku": "ROF00-33821",
+ "price_min": 257.0,
+ "price_max": 257.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "Black Veneer",
+    "Light Oak",
+    "Light Walnut",
+    "Natural"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 61443,
+   "title": "Natural",
+   "options": [
+    "Natural"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33822",
+   "image": "/assets/images/products/2025/02/marco-timber-stool-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 61444,
+   "title": "Black Veneer",
+   "options": [
+    "Black Veneer"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33824",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVeneer4.webp",
+   "available": true
+  },
+  {
+   "id": 61445,
+   "title": "Light Oak",
+   "options": [
+    "Light Oak"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33826",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightOak.webp",
+   "available": true
+  },
+  {
+   "id": 61446,
+   "title": "Light Walnut",
+   "options": [
+    "Light Walnut"
+   ],
+   "price": 257.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33828",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightWalnut.webp",
+   "available": true
+  },
+  {
+   "id": 61447,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33830",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVeneer.webp",
+   "available": true
+  },
+  {
+   "id": 61448,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33832",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVeneer2.webp",
+   "available": true
+  },
+  {
+   "id": 61449,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33834",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVeneer3.webp",
+   "available": true
+  },
+  {
+   "id": 61450,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33836",
+   "image": "/assets/images/products/2025/02/MarcoStoolBlackVeneer4.webp",
+   "available": true
+  },
+  {
+   "id": 61451,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33838",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightOak.webp",
+   "available": true
+  },
+  {
+   "id": 61452,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33840",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightOak2.webp",
+   "available": true
+  },
+  {
+   "id": 61453,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33842",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightOak3.webp",
+   "available": true
+  },
+  {
+   "id": 61454,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33844",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightOak4.webp",
+   "available": true
+  },
+  {
+   "id": 61455,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33846",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightWalnut.webp",
+   "available": true
+  },
+  {
+   "id": 61456,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33848",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightWalnut2.webp",
+   "available": true
+  },
+  {
+   "id": 61457,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33850",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightWalnut3.webp",
+   "available": true
+  },
+  {
+   "id": 61458,
+   "title": "Any",
+   "options": [
+    null
+   ],
+   "price": 0.0,
+   "compare_at_price": null,
+   "sku": "ROF00-33852",
+   "image": "/assets/images/products/2025/02/MarcoStoolLightWalnut4.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-2-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-3-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-3-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-4-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-4-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-5-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-5-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-6-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-6-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-7-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-7-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-8-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-8-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-9-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-9-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-10-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-10-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-11-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-11-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-12-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-12-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-13-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-13-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-14-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-14-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-15-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-15-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  },
+  {
+   "src": "/assets/images/products/2025/02/marco-timber-stool-16-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/02/marco-timber-stool-16-300x300.png-300.webp",
+   "alt": "marco timber stool"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Timber Bar Stool Melbourne – Mild Steel Frame, 1 Yr Wty",
+  "description": "The Marco Timber Stool is $257.00. Features a durable mild steel frame and timber seat (3 finishes). Contemporary design with a 12-month warranty. Fast delivery. In stock."
+ }
+}

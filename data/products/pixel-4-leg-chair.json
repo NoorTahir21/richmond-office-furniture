@@ -1,0 +1,270 @@
+{
+ "id": 79139,
+ "handle": "pixel-4-leg-chair",
+ "title": "Pixel 4 Leg Chair",
+ "type": "variable",
+ "body_html": "<p>Elevate your workspace with the Pixel Chair, showcasing ribbed stitching detail and a sturdy 4-leg base. Choose from PU leather or fabric upholstery to complement your style.</p>\n<p>Product Features</p>\n<p>Pixel Chair With Steel 4 Leg Base<br>\n525mm W x 510mm D x 790mm H ( Overall )<br>\nPU Leather Or Fabric Upholstery With Ribbed Stitching Detail<br>\n4 Leg Base Finish In Timber Look P/C – Ash Colour<br>\nSeat Width: 450mm<br>\nSeat Depth: 420mm<br>\nBack Height: 380mm<br>\nBack Width: 450mm – 370mm<br>\nSeat Height: 440mm<br>\n120 Kg Weight Rating<br>\n5 Year Warranty</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "breakout-seating",
+  "chairs",
+  "hospitality-furniture",
+  "indoor-chairs",
+  "meeting-chairs",
+  "visitor-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "breakout-seating",
+   "title": "Breakout Seating",
+   "url": "/product-category/chairs/breakout-seating/"
+  },
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "hospitality-furniture",
+   "title": "Hospitality Furniture",
+   "url": "/product-category/hospitality-furniture/"
+  },
+  {
+   "handle": "indoor-chairs",
+   "title": "Indoor Chairs",
+   "url": "/product-category/hospitality-furniture/indoor-chairs/"
+  },
+  {
+   "handle": "meeting-chairs",
+   "title": "Meeting Chairs",
+   "url": "/product-category/chairs/meeting-chairs/"
+  },
+  {
+   "handle": "visitor-chairs",
+   "title": "Visitor Chairs",
+   "url": "/product-category/chairs/visitor-chairs/"
+  }
+ ],
+ "sku": "PIX4LEGMS",
+ "price_min": 174.0,
+ "price_max": 174.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Seat Colour",
+   "values": [
+    "Almond PU",
+    "Amber PU",
+    "French Navy PU",
+    "Light Grey Fabric",
+    "Olive Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79142,
+   "title": "Almond PU",
+   "options": [
+    "Almond PU"
+   ],
+   "price": 174.0,
+   "compare_at_price": null,
+   "sku": "PIXTP4L ALM/ASH",
+   "image": "/assets/images/products/2026/01/pixtp4l-alm_ash.webp",
+   "available": true
+  },
+  {
+   "id": 79143,
+   "title": "Amber PU",
+   "options": [
+    "Amber PU"
+   ],
+   "price": 174.0,
+   "compare_at_price": null,
+   "sku": "PIXTP4L AMB/ASH",
+   "image": "/assets/images/products/2026/01/pixtp4l-amb_ash.webp",
+   "available": true
+  },
+  {
+   "id": 79144,
+   "title": "French Navy PU",
+   "options": [
+    "French Navy PU"
+   ],
+   "price": 174.0,
+   "compare_at_price": null,
+   "sku": "PIXTP4L FN/ASH",
+   "image": "/assets/images/products/2026/01/pixtp4l-fn_ash.webp",
+   "available": true
+  },
+  {
+   "id": 79145,
+   "title": "Light Grey Fabric",
+   "options": [
+    "Light Grey Fabric"
+   ],
+   "price": 174.0,
+   "compare_at_price": null,
+   "sku": "PIXTP4L LI/ASH",
+   "image": "/assets/images/products/2026/01/pixtp4l-li_ash-scaled.webp",
+   "available": true
+  },
+  {
+   "id": 79146,
+   "title": "Olive Fabric",
+   "options": [
+    "Olive Fabric"
+   ],
+   "price": 174.0,
+   "compare_at_price": null,
+   "sku": "PIXTP4L OL/ASH",
+   "image": "/assets/images/products/2026/01/pixtp4l-ol_ash-scaled.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-amb_ash.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-amb_ash-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-ol_ash-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-ol_ash-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-ol_ash-5.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-ol_ash-5-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-ol_ash-4-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-ol_ash-4-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-ol_ash-3-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-ol_ash-3-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-ol_ash-2-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-ol_ash-2-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-li_ash-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-li_ash-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-li_ash-5-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-li_ash-5-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-li_ash-4-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-li_ash-4-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-li_ash-3-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-li_ash-3-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-li_ash-2-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-li_ash-2-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-fn_ash.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-fn_ash-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-fn_ash-5.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-fn_ash-5-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-fn_ash-4-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-fn_ash-4-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-fn_ash-3-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-fn_ash-3-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-fn_ash-2-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-fn_ash-2-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-amb_ash.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-amb_ash-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-amb_ash-5.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-amb_ash-5-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-amb_ash-4.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-amb_ash-4-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-amb_ash-3.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-amb_ash-3-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-amb_ash-2.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-amb_ash-2-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-alm_ash.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-alm_ash-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-alm_ash-5.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-alm_ash-5-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-alm_ash-4.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-alm_ash-4-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-alm_ash-3.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-alm_ash-3-300.webp",
+   "alt": "pixel 4 leg chair"
+  },
+  {
+   "src": "/assets/images/products/2026/01/pixtp4l-alm_ash-2-scaled.webp",
+   "thumb": "/assets/images/products/2026/01/pixtp4l-alm_ash-2-scaled-300.webp",
+   "alt": "pixel 4 leg chair"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Pixel 4 Leg Chair - Visitor Chairs Melbourne",
+  "description": "The Pixel 4 Leg Chair will elevate your workspace, showcasing ribbed stitching detail & a sturdy 4-leg base also offering PU leather or fabric upholstery."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "handle": "cable-management",
+ "title": "Cable Management",
+ "url": "/product-category/desks/cable-management/",
+ "kind": "category",
+ "body_html": "",
+ "count": 1,
+ "image": "/assets/images/products/2026/01/cable-management-150x150-1.webp",
+ "parent": {
+  "handle": "desks",
+  "title": "Desks",
+  "url": "/product-category/desks/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Cable Management - Richmond Office Furniture",
+  "description": "Shop Cable Management at Richmond Office Furniture. Browse a wide range of Cable Management for all your office needs. Quality, style, and great prices."
+ }
+}

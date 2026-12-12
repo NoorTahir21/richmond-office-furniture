@@ -1,0 +1,1697 @@
+{
+ "id": 79335,
+ "handle": "halo-static-back-to-back-workstation",
+ "title": "Halo Static Back to Back Workstation",
+ "type": "variable",
+ "body_html": "<p>Transform your workspace with the Halo Static Back-to-Back Workstation! This robust workstation offers a practical and spacious solution with a rigid edged tabletop and convenient rear scallop cut-out. customise it with optional cable management and privacy screens to create the perfect collaborative environment. Backed by a 10-year warranty, this workstation is built for lasting performance.</p>\n<p><strong>Product Features</strong></p>\n<p>Halo Static Back To Back Workstation<br>\nE0 Rated 25mm T Table Top With Rigid Edging &amp; 50mm D Scallop Cut Out To Rear<br>\nUnderframe Finished In Black Satin Or White Satin Powder Coat<br>\nOptional Fully Ducted Cable Tray With Punchout For Power &amp; Data To be Fitted To Either External Or Internal Of Frame<br>\nOptional 900mm H x 30mm T Pinnable Upholstered Privacy Screen With Matching P/C Extrusion<br>\nColumn Size: 70mm Dia<br>\nFrame Height: 705mm ( Without Table Top )<br>\nAdjustable Levelling Feet<br>\nDesk Mounting Top Plate Size: 500mm<br>\nSteel Gauge: 3.0mm, 2.0mm &amp; 1.5mm Used Throughout<br>\n10 Year Warranty</p>\n<p>Additional Items Also Available Include:<br>\nCable Tray Bridge ( B2-B2BBR )<br>\nFlexible Cable Snake ( BH-HDSNAKE )</p>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "2-person-workstation",
+  "desks",
+  "straight-desks",
+  "workstations"
+ ],
+ "categories": [
+  {
+   "handle": "2-person-workstation",
+   "title": "2 Person Workstation",
+   "url": "/product-category/workstations/2-person-workstation/"
+  },
+  {
+   "handle": "desks",
+   "title": "Desks",
+   "url": "/product-category/desks/"
+  },
+  {
+   "handle": "straight-desks",
+   "title": "Straight Desks",
+   "url": "/product-category/desks/straight-desks/"
+  },
+  {
+   "handle": "workstations",
+   "title": "Workstations",
+   "url": "/product-category/workstations/"
+  }
+ ],
+ "sku": "",
+ "price_min": 830.0,
+ "price_max": 1636.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Desk Top Size",
+   "values": [
+    "1200 x 750mmD",
+    "1500 x 750mmD",
+    "1800 x 750mmD"
+   ]
+  },
+  {
+   "name": "Colour",
+   "values": [
+    "Natural Oak Top & Black Satin Frame",
+    "Natural Oak Top & White Satin Frame",
+    "Natural White Top & Black Satin Frame",
+    "Natural White Top & White Satin Frame"
+   ]
+  },
+  {
+   "name": "Cable Tray",
+   "values": [
+    "With Cable Tray",
+    "Without Cable Tray"
+   ]
+  },
+  {
+   "name": "Divider Screen Type",
+   "values": [
+    "Without Screen",
+    "Eco Panel Screen Black PET",
+    "Eco Panel Screen Marble Grey PET",
+    "Shush30 Aluminium Framed Screen Grey Fabric",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 79668,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1275 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79669,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 OBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79670,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 OBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79671,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1287.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1275 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79673,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 830.0,
+   "compare_at_price": null,
+   "sku": "HS2P1275 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79674,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 OBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79675,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 OBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79676,
+   "title": "1200 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1275 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79678,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 830.0,
+   "compare_at_price": null,
+   "sku": "HS2P1275 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79679,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 OWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79680,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 OWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79682,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1286.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1275 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79683,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 830.0,
+   "compare_at_price": null,
+   "sku": "",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79684,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 OWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79685,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 OWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79687,
+   "title": "1200 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1275 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79688,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1275 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79689,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 WBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79690,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 WBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79691,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1286.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1275 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79693,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 830.0,
+   "compare_at_price": null,
+   "sku": "HS2P1275 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79694,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 WBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79695,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 WBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79696,
+   "title": "1200 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1275 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79698,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 830.0,
+   "compare_at_price": null,
+   "sku": "HS2P1275 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79699,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 WWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79700,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1300.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1275 WWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79702,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1286.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1275 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79703,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 830.0,
+   "compare_at_price": null,
+   "sku": "",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79704,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 WWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79705,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1066.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1275 WWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79707,
+   "title": "1200 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1200 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1050.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1275 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79628,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1575 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79629,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1636.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 OBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79630,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1636.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 OBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79631,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1344.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1575 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79633,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 850.0,
+   "compare_at_price": null,
+   "sku": "HS2P1575 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79634,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 OBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79635,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 OBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79636,
+   "title": "1500 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1094.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1575 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79638,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1575 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79639,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1396.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 OWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79640,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1396.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 OWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79642,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1344.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1575 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79643,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 852.0,
+   "compare_at_price": null,
+   "sku": "HS2P1575 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79644,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 OWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79645,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 OWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79647,
+   "title": "1500 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1095.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1575 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79648,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1575 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79649,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1395.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 WBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79650,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1395.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 WBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79651,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1344.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1575 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79653,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 852.0,
+   "compare_at_price": null,
+   "sku": "HS2P1575 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79654,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1145.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 WBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79655,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1145.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 WBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79656,
+   "title": "1500 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1095.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1575 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79658,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1100.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1575 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79659,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1395.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 WWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79660,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1395.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1575 WWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79662,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1344.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1575 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79663,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 852.0,
+   "compare_at_price": null,
+   "sku": "HS2P1575 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79664,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 WWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79665,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1146.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1575 WWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79667,
+   "title": "1500 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1500 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1094.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1575 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79588,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1875 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79589,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 OBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79590,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 OBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79591,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1408.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1875 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79593,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 894.0,
+   "compare_at_price": null,
+   "sku": "HS2P1875 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79594,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 OBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79595,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 OBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79596,
+   "title": "1800 x 750mmD / Natural Oak Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1875 NO/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79598,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1875 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79599,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 OWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79600,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 OWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79602,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1408.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1875 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79603,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 894.0,
+   "compare_at_price": null,
+   "sku": "HS2P1875 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79604,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 OWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79605,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 OWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79607,
+   "title": "1800 x 750mmD / Natural Oak Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural Oak Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1875 NO/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79608,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1875 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79609,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 WBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "available": true
+  },
+  {
+   "id": 79610,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 WBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79611,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1408.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1875 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79613,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 894.0,
+   "compare_at_price": null,
+   "sku": "HS2P1875 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79614,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 WBB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79615,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 WBG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79616,
+   "title": "1800 x 750mmD / Natural White Top & Black Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & Black Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1875 NW/BL",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79618,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Without Screen"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PCT1875 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79619,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 WWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79620,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Eco Panel Screen Marble Grey PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Eco Panel Screen Marble Grey PET"
+   ],
+   "price": 1549.0,
+   "compare_at_price": null,
+   "sku": "HS2PEPCT1875 WWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79622,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / With Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "With Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1408.0,
+   "compare_at_price": null,
+   "sku": "HS2PWSCT1875 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79623,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Without Screen",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Without Screen"
+   ],
+   "price": 894.0,
+   "compare_at_price": null,
+   "sku": "HS2P1875 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79624,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Eco Panel Screen Black PET",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Eco Panel Screen Black PET"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 WWB",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79625,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Grey Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Grey Fabric"
+   ],
+   "price": 1292.0,
+   "compare_at_price": null,
+   "sku": "HS2PEP1875 WWG",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-white-top.webp",
+   "available": true
+  },
+  {
+   "id": 79627,
+   "title": "1800 x 750mmD / Natural White Top & White Satin Frame / Without Cable Tray / Shush30 Aluminium Framed Screen Black Fabric",
+   "options": [
+    "1800 x 750mmD",
+    "Natural White Top & White Satin Frame",
+    "Without Cable Tray",
+    "Shush30 Aluminium Framed Screen Black Fabric"
+   ],
+   "price": 1150.0,
+   "compare_at_price": null,
+   "sku": "HS2PWS1875 NW/WS",
+   "image": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-white-top.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-grey-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-shush-screen-grey-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-black-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-eco-screen-grey-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-shush-screen-grey-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-black-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-eco-screen-grey-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-cable-tray-shush-screen-black-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-black-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-eco-screen-grey-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-white-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-white-frame-shush-screen-black-natural-white-top-300.webp",
+   "alt": "halo static back to back workstation"
+  },
+  {
+   "src": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-oak-top.webp",
+   "thumb": "/assets/images/products/2026/01/halo-static-2-person-black-frame-cable-tray-eco-screen-black-natural-oak-top-300.webp",
+   "alt": "halo static back to back workstation"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Halo Static Back to Back Workstation - Workstations Melbourne",
+  "description": "Halo Static Back-to-Back Workstation! Robust workstation, customise with optional cable management and privacy screens to create the perfect workstation."
+ }
+}

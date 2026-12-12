@@ -1,0 +1,120 @@
+{
+ "id": 39040,
+ "handle": "mobile-desk-caddy-white",
+ "title": "Mobile Desk Caddy White",
+ "type": "variable",
+ "body_html": "<p><strong>Description</strong></p>\n<p>The Rapidline Mobile Caddy allows personal storage at the Workstation. Ideal for users with a permanent workstation or Hot Desk users.</p>\n<p>The unit is fully lockable and has a Flush Front mobile pedestal and a Tambour door section with a centre shelf.</p>\n<p>Comes in left or right hand options.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Foolscap Size Files Run Front to Back In File Drawer</li>\n<li>A4 Size Files Run Side to Side In File Drawer</li>\n<li>Heavy Duty Hard Floor Castors</li>\n<li>Ball Bearing Runners</li>\n<li>Anti-Tilt</li>\n<li>Four Castors With Fifth Wheel on the bottom Draw for extra Support</li>\n<li>Lockable pedestal and Tambour door with key supplied</li>\n<li>Two personal drawers and one filing drawer, a tambour section with an adjustable shelf</li>\n<li>GCADN-L &#8211; Tambour door on the left-hand side</li>\n<li>GCADN-r &#8211; Tambour door on the right-hand side</li>\n<li>Seat-pad available as extra</li>\n<li>Tambour Size (Internal) &#8211; 500mm H x 560mm W x 740mm D</li>\n<li>Top two drawers (internal) &#8211; 70mm H x 320mm W x 460mm D</li>\n<li>Bottom filing drawer (Internal) &#8211; 240mm H x 320mm W x 460mm D</li>\n</ul>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "pedestal-drawer-units",
+  "sliding-door-cabinets",
+  "storage",
+  "storage-organisers",
+  "storage-trolley"
+ ],
+ "categories": [
+  {
+   "handle": "pedestal-drawer-units",
+   "title": "Pedestal Drawer Units",
+   "url": "/product-category/storage/pedestal-drawer-units/"
+  },
+  {
+   "handle": "sliding-door-cabinets",
+   "title": "Sliding Door Cabinets",
+   "url": "/product-category/storage/sliding-door-cabinets/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-organisers",
+   "title": "Storage Organisers",
+   "url": "/product-category/storage/storage-organisers/"
+  },
+  {
+   "handle": "storage-trolley",
+   "title": "Storage Trolley",
+   "url": "/product-category/storage/storage-trolley/"
+  }
+ ],
+ "sku": "ROF00-44311",
+ "price_min": 499.0,
+ "price_max": 499.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "Left Hand",
+    "Right Hand"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39065,
+   "title": "Left Hand",
+   "options": [
+    "Left Hand"
+   ],
+   "price": 499.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44312",
+   "image": "/assets/images/products/2025/02/GCADL_Caddy_Open_2.webp",
+   "available": true
+  },
+  {
+   "id": 39066,
+   "title": "Right Hand",
+   "options": [
+    "Right Hand"
+   ],
+   "price": 499.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44314",
+   "image": "/assets/images/products/2025/02/GCADL-Caddy-Open.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/GCADL_Caddy_bed045ca-0d99-4fbb-bf42-75d2bec4c4b3.webp",
+   "thumb": "/assets/images/products/2025/02/GCADL_Caddy_bed045ca-0d99-4fbb-bf42-75d2bec4c4b3-300.webp",
+   "alt": "GCADL_Caddy_bed045ca-0d99-4fbb-bf42-75d2bec4c4b3.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCADL_Caddy_Open_2.webp",
+   "thumb": "/assets/images/products/2025/02/GCADL_Caddy_Open_2-300.webp",
+   "alt": "GCADL_Caddy_Open_2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCADL_Caddy_Open.webp",
+   "thumb": "/assets/images/products/2025/02/GCADL_Caddy_Open-300.webp",
+   "alt": "GCADL_Caddy_Open.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCADR_SETTING_cd45e2fc-ff1c-46cf-be3d-dc4e38351a9b.webp",
+   "thumb": "/assets/images/products/2025/02/GCADR_SETTING_cd45e2fc-ff1c-46cf-be3d-dc4e38351a9b-300.webp",
+   "alt": "GCADR_SETTING_cd45e2fc-ff1c-46cf-be3d-dc4e38351a9b.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/GCADL-Caddy-Open.webp",
+   "thumb": "/assets/images/products/2025/02/GCADL-Caddy-Open-300.webp",
+   "alt": "GCADL-Caddy-Open.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Mobile Desk Caddy White | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

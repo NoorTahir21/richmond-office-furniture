@@ -1,0 +1,117 @@
+{
+ "id": 40083,
+ "handle": "pigeon-hole-unit-20-holes",
+ "title": "Pigeon Hole Unit 20 Holes",
+ "type": "variable",
+ "body_html": "<p>The Pigeon Hole Unit 20 Holes Rapid Worker is constructed of environmentally friendly melamine.<br>\nThe 20 hole pigeon hole unit, comes with adjustable shelves so you can vary the size of the holes to suit.</p>\n<p>16 Adjustable Shelves Providing 20 Storage Holes Divided Over 4 Vertical Sections<br>\nSize: 1040mm W x 380mm D x 1040mm H<br>\n5 Year Warranty</p>\n<p><a href=\"https://rapidline.com.au/product/rapid-worker-pigeon-20-hole-storage-unit/?print-products=pdf\" title=\"Rapid Worker Pigeon 20 Hole Storage Unit\">Download Brochure</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "bookcases",
+  "metal-office-shelving",
+  "storage",
+  "storage-organisers"
+ ],
+ "categories": [
+  {
+   "handle": "bookcases",
+   "title": "Bookcases",
+   "url": "/product-category/storage/bookcases/"
+  },
+  {
+   "handle": "metal-office-shelving",
+   "title": "Metal Office Shelving",
+   "url": "/product-category/storage/metal-office-shelving/"
+  },
+  {
+   "handle": "storage",
+   "title": "Storage",
+   "url": "/product-category/storage/"
+  },
+  {
+   "handle": "storage-organisers",
+   "title": "Storage Organisers",
+   "url": "/product-category/storage/storage-organisers/"
+  }
+ ],
+ "sku": "ROF00-45411",
+ "price_min": 430.0,
+ "price_max": 430.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Colour",
+   "values": [
+    "beech/ironstone",
+    "Natural Oak/Ironstone",
+    "Natural White/Ironstone"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 40123,
+   "title": "beech/ironstone",
+   "options": [
+    "beech/ironstone"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45412",
+   "image": "/assets/images/products/2025/02/PH20-BI-4-1000x988-1.webp",
+   "available": true
+  },
+  {
+   "id": 40124,
+   "title": "Natural Oak/Ironstone",
+   "options": [
+    "Natural Oak/Ironstone"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45414",
+   "image": "/assets/images/products/2025/02/PH20-NOI-3-1000x858-1.webp",
+   "available": true
+  },
+  {
+   "id": 40125,
+   "title": "Natural White/Ironstone",
+   "options": [
+    "Natural White/Ironstone"
+   ],
+   "price": 430.0,
+   "compare_at_price": null,
+   "sku": "ROF00-45416",
+   "image": "/assets/images/products/2025/02/PH20-NWI-1000x562-1.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/PH20-BI-4-1000x988-1.webp",
+   "thumb": "/assets/images/products/2025/02/PH20-BI-4-1000x988-1-300.webp",
+   "alt": "PH20-BI-4-1000×988-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PH20-NOI-3-1000x858-1.webp",
+   "thumb": "/assets/images/products/2025/02/PH20-NOI-3-1000x858-1-300.webp",
+   "alt": "PH20-NOI-3-1000×858-1.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/PH20-NWI-1000x562-1.webp",
+   "thumb": "/assets/images/products/2025/02/PH20-NWI-1000x562-1-300.webp",
+   "alt": "PH20-NWI-1000×562-1.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Pigeon Hole Unit Rapid Worker - Office Furnture Melbourne",
+  "description": "Pigeon Hole Unit 20 Holes Rapid Worker. The 20 hole pigeon hole unit, comes with adjustable shelves so you can vary the size of the holes to suit."
+ }
+}

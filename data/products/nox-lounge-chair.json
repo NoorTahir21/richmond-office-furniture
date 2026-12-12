@@ -1,0 +1,120 @@
+{
+ "id": 51215,
+ "handle": "nox-lounge-chair",
+ "title": "Nox Lounge Chair",
+ "type": "simple",
+ "body_html": "<h3><strong>Features</strong></h3>\n<ul>\n<li>Fully Upholstered</li>\n<li>High density foam</li>\n<li>Plywood structure</li>\n<li>Available in black PU only</li>\n<li>Minor assembly required</li>\n<li>Suitable for indoor use only</li>\n<li>5 Year warranty</li>\n<li>Weight limit is 130kg</li>\n</ul>\n<p>&nbsp;</p>",
+ "short_description": "",
+ "vendor": "Style Ergomonics",
+ "vendor_handle": "style",
+ "tags": [],
+ "collections": [
+  "arm-chairs",
+  "breakout-seating-sofas-lounges",
+  "reception-seating",
+  "single-lounges",
+  "sofas-lounges",
+  "tub-chairs-sofas-lounges"
+ ],
+ "categories": [
+  {
+   "handle": "arm-chairs",
+   "title": "Arm Chairs",
+   "url": "/product-category/sofas-lounges/arm-chairs/"
+  },
+  {
+   "handle": "breakout-seating-sofas-lounges",
+   "title": "Breakout Seating",
+   "url": "/product-category/sofas-lounges/breakout-seating-sofas-lounges/"
+  },
+  {
+   "handle": "reception-seating",
+   "title": "Reception Seating",
+   "url": "/product-category/sofas-lounges/reception-seating/"
+  },
+  {
+   "handle": "single-lounges",
+   "title": "Single Lounges",
+   "url": "/product-category/sofas-lounges/single-lounges/"
+  },
+  {
+   "handle": "sofas-lounges",
+   "title": "Sofas & Lounges",
+   "url": "/product-category/sofas-lounges/"
+  },
+  {
+   "handle": "tub-chairs-sofas-lounges",
+   "title": "Tub Chairs",
+   "url": "/product-category/sofas-lounges/tub-chairs-sofas-lounges/"
+  }
+ ],
+ "sku": "ROF00-19247",
+ "price_min": 379.0,
+ "price_max": 379.0,
+ "compare_at_price": 408.0,
+ "on_sale": true,
+ "available": true,
+ "options": [
+  {
+   "name": "Title",
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "variants": [],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/02/NOX.webp",
+   "thumb": "/assets/images/products/2025/02/NOX-300.webp",
+   "alt": "NOX.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOX2.webp",
+   "thumb": "/assets/images/products/2025/02/NOX2-300.webp",
+   "alt": "NOX2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXBacksideview2.webp",
+   "thumb": "/assets/images/products/2025/02/NOXBacksideview2-300.webp",
+   "alt": "NOXBacksideview2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXBacksideview.webp",
+   "thumb": "/assets/images/products/2025/02/NOXBacksideview-300.webp",
+   "alt": "NOXBacksideview.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXbackview.webp",
+   "thumb": "/assets/images/products/2025/02/NOXbackview-300.webp",
+   "alt": "NOXbackview.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXFrontview.webp",
+   "thumb": "/assets/images/products/2025/02/NOXFrontview-300.webp",
+   "alt": "NOXFrontview.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXSideview2.webp",
+   "thumb": "/assets/images/products/2025/02/NOXSideview2-300.webp",
+   "alt": "NOXSideview2.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXSideview.webp",
+   "thumb": "/assets/images/products/2025/02/NOXSideview-300.webp",
+   "alt": "NOXSideview.jpg"
+  },
+  {
+   "src": "/assets/images/products/2025/02/NOXwithDimension.webp",
+   "thumb": "/assets/images/products/2025/02/NOXwithDimension-300.webp",
+   "alt": "NOXwithDimension.jpg"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Shop Nox Lounge Chair | Melbourne - Richmond Office Furniture",
+  "description": "Shop Richmond Office Furniture at Richmond Office Furniture, Melbourne. Enhance your workspace with quality furniture today!"
+ }
+}

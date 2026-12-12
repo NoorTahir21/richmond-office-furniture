@@ -1,0 +1,19 @@
+{
+ "handle": "indoor-stools",
+ "title": "Indoor Stools",
+ "url": "/product-category/hospitality-furniture/indoor-stools/",
+ "kind": "category",
+ "body_html": "",
+ "count": 70,
+ "image": "/assets/images/products/2026/01/indoor-stools-150x150-1.webp",
+ "parent": {
+  "handle": "hospitality-furniture",
+  "title": "Hospitality Furniture",
+  "url": "/product-category/hospitality-furniture/"
+ },
+ "children": [],
+ "seo": {
+  "title": "Indoor Stools - Richmond Office Furniture",
+  "description": "Shop Indoor Stools at Richmond Office Furniture. Browse a wide range of Indoor Stools for all your office needs. Quality, style, and great prices."
+ }
+}

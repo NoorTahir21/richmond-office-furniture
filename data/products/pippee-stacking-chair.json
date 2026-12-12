@@ -1,0 +1,105 @@
+{
+ "id": 39087,
+ "handle": "pippee-stacking-chair",
+ "title": "Pippee Stacking Chair",
+ "type": "variable",
+ "body_html": "<p>Incredibly durable polypropylene stacking chair. This is a one piece molded Monobloc chair, tested to Australian standards, will hold up to 150kg and guaranteed not to break under intended use.</p>\n<p>Backed by a 3 year warranty.</p>\n<p><a href=\"https://rapidline.com.au/wp-content/uploads/2019/01/Pipee-Chair-min.pdf\" rel=\"noopener\" target=\"_blank\">Specification Sheet</a></p>",
+ "short_description": "",
+ "vendor": "Rapidline",
+ "vendor_handle": "furnx",
+ "tags": [],
+ "collections": [
+  "chairs",
+  "event-conference-chairs",
+  "school-chairs",
+  "stacking-chairs",
+  "training-chairs"
+ ],
+ "categories": [
+  {
+   "handle": "chairs",
+   "title": "Chairs",
+   "url": "/product-category/chairs/"
+  },
+  {
+   "handle": "event-conference-chairs",
+   "title": "Event & Conference Chairs",
+   "url": "/product-category/chairs/event-conference-chairs/"
+  },
+  {
+   "handle": "school-chairs",
+   "title": "School Chairs",
+   "url": "/product-category/chairs/school-chairs/"
+  },
+  {
+   "handle": "stacking-chairs",
+   "title": "Stacking Chairs",
+   "url": "/product-category/chairs/stacking-chairs/"
+  },
+  {
+   "handle": "training-chairs",
+   "title": "Training Chairs",
+   "url": "/product-category/chairs/training-chairs/"
+  }
+ ],
+ "sku": "ROF00-44369",
+ "price_min": 34.0,
+ "price_max": 34.0,
+ "compare_at_price": null,
+ "on_sale": false,
+ "available": true,
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Grey",
+    "White"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": 39129,
+   "title": "White",
+   "options": [
+    "White"
+   ],
+   "price": 34.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44370",
+   "image": "/assets/images/products/2025/07/pippee-stacking-chair-800x800.png.webp",
+   "available": true
+  },
+  {
+   "id": 39130,
+   "title": "Grey",
+   "options": [
+    "Grey"
+   ],
+   "price": 34.0,
+   "compare_at_price": null,
+   "sku": "ROF00-44372",
+   "image": "/assets/images/products/2025/02/Pipee_2baac77f-fd88-4562-899a-7eb0566ba95e.webp",
+   "available": true
+  }
+ ],
+ "images": [
+  {
+   "src": "/assets/images/products/2025/07/pippee-stacking-chair-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/pippee-stacking-chair-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  },
+  {
+   "src": "/assets/images/products/2025/07/pippee-stacking-chair-2-800x800.png.webp",
+   "thumb": "/assets/images/products/2025/07/pippee-stacking-chair-2-300x300.png-300.webp",
+   "alt": "air mesh back training chair tablet arm"
+  }
+ ],
+ "dimensions": "N/A",
+ "weight": "N/A",
+ "metafields": {},
+ "seo": {
+  "title": "Pippee Stacking Chair - Stacking Chairs Melbourne",
+  "description": "The Pippee Stacking Chair is a commercial grade durable polypropylene stacking chair. Featuring a one piece moulded Monobloc seat, tested to 150KG."
+ }
+}
