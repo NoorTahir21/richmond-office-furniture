@@ -1,6 +1,6 @@
 // Product detail template: /product/<handle>/
 // Shopify: templates/product.json -> main-product + related-products sections.
-import { getProduct, getProductIndex, esc, html, priceHtml } from '../lib/data.js';
+import { getProduct, getProductIndex, esc, html, priceHtml, applySeo } from '../lib/data.js';
 import { breadcrumbs } from '../components/breadcrumbs.js';
 import { productCard } from '../components/product-card.js';
 import { icon } from '../components/icons.js';
@@ -28,10 +28,22 @@ export default async function product(main) {
   let p;
   try { p = await getProduct(handle); } catch { return notFound(main); }
 
-  document.title = p.seo?.title || `${p.title} - Richmond Office Furniture`;
-  setMeta(p.seo?.description);
-
   const images = p.images?.length ? p.images : [{ src: '/assets/images/site/richmond-logo.webp', thumb: '/assets/images/site/richmond-logo.webp', alt: p.title }];
+  applySeo({
+    title: p.seo?.title || `${p.title} - Richmond Office Furniture`,
+    description: p.seo?.description,
+    image: images[0].src,
+    type: 'product',
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: p.title,
+      sku: p.sku || undefined,
+      image: images.map((im) => `https://richmondofficefurniture.com.au${im.src}`),
+      brand: p.vendor ? { '@type': 'Brand', name: p.vendor } : undefined,
+      offers: p.price_min != null ? { '@type': 'Offer', priceCurrency: 'AUD', price: p.price_min, availability: 'https://schema.org/InStock' } : undefined,
+    },
+  });
   const cats = p.categories || [];
   const crumbItems = cats.length ? cats.slice(0, 2).map((c) => ({ title: c.title, url: c.url })) : [{ title: 'Shop', url: '/shop/' }];
   const crumbHtml = `<nav class="breadcrumbs product-breadcrumbs" aria-label="Breadcrumb">${[{ title: 'Home', url: '/' }, ...crumbItems].map((it, i, arr) =>

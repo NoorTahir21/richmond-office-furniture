@@ -36,3 +36,28 @@ export const html = (strings, ...vals) => strings.reduce((out, s, i) => out + s 
 
 export const qs = (sel, root = document) => root.querySelector(sel);
 export const qsa = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+const SITE = 'https://richmondofficefurniture.com.au';
+const setTag = (sel, create, attr, val) => {
+  if (!val) return;
+  let el = document.head.querySelector(sel);
+  if (!el) { el = create(); document.head.append(el); }
+  el.setAttribute(attr, val);
+};
+
+export function applySeo({ title, description, canonical, image, type = 'website', schema } = {}) {
+  if (title) document.title = title;
+  const url = canonical || `${SITE}${location.pathname}`;
+  setTag('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' }), 'href', url);
+  setTag('meta[name="description"]', () => Object.assign(document.createElement('meta'), { name: 'description' }), 'content', description);
+  setTag('meta[property="og:title"]', () => { const m = document.createElement('meta'); m.setAttribute('property', 'og:title'); return m; }, 'content', title || document.title);
+  setTag('meta[property="og:description"]', () => { const m = document.createElement('meta'); m.setAttribute('property', 'og:description'); return m; }, 'content', description);
+  setTag('meta[property="og:url"]', () => { const m = document.createElement('meta'); m.setAttribute('property', 'og:url'); return m; }, 'content', url);
+  setTag('meta[property="og:type"]', () => { const m = document.createElement('meta'); m.setAttribute('property', 'og:type'); return m; }, 'content', type);
+  if (image) setTag('meta[property="og:image"]', () => { const m = document.createElement('meta'); m.setAttribute('property', 'og:image'); return m; }, 'content', image.startsWith('http') ? image : `${SITE}${image}`);
+  if (schema) {
+    let s = document.head.querySelector('script[data-seo-ld]');
+    if (!s) { s = document.createElement('script'); s.type = 'application/ld+json'; s.dataset.seoLd = '1'; document.head.append(s); }
+    s.textContent = JSON.stringify(schema);
+  }
+}

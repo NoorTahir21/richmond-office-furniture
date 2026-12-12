@@ -20,7 +20,8 @@ export default async function blogArchive(main) {
   if (!m) return notFound(main);
   const page = m[1] ? +m[1] : 1;
 
-  const posts = await getJSON('/data/blog-index.json');
+  const allPosts = await getJSON('/data/blog-index.json');
+  const posts = allPosts.filter((p) => p.listed !== false);
   const total = posts.length;
   const pages = Math.max(1, Math.ceil(total / PER_PAGE));
   if (page < 1 || page > pages) return notFound(main);
@@ -31,7 +32,7 @@ export default async function blogArchive(main) {
 
   main.innerHTML = html`
     <div class="page-banner">
-      <div class="page-banner__bg"><img src="/assets/images/site/hero-office-scene.webp" alt="" fetchpriority="high"></div>
+      <div class="page-banner__bg"><img src="/assets/images/site/banner-blog.jpg" alt="" fetchpriority="high"></div>
       <div class="page-banner__overlay"></div>
       <div class="container page-banner__inner"><h1>Blog</h1></div>
     </div>

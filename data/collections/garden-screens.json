@@ -1,0 +1,17 @@
+{
+ "handle": "garden-screens",
+ "title": "Garden Screens",
+ "kind": "category",
+ "url": "/product-category/accessories/garden-screens/",
+ "image": "/assets/images/site/home-category-accessories.webp",
+ "parent": {
+  "title": "Accessories",
+  "url": "/product-category/accessories/"
+ },
+ "children": [],
+ "body_html": "",
+ "seo": {
+  "title": "Garden Screens - Richmond Office Furniture",
+  "description": "Shop Garden Screens at Richmond Office Furniture, Melbourne."
+ }
+}

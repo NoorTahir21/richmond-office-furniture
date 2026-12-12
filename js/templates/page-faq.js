@@ -10,7 +10,7 @@ export default async function pageFaq(main) {
 
   main.innerHTML = html`
     <div class="page-banner">
-      <div class="page-banner__bg"><img src="/assets/images/site/hero-office-scene.webp" alt="" fetchpriority="high"></div>
+      <div class="page-banner__bg"><img src="/assets/images/site/banner-faq.jpg" alt="" fetchpriority="high"></div>
       <div class="page-banner__overlay"></div>
       <div class="container page-banner__inner"><h1 class="faq-banner-title">FAQs</h1></div>
     </div>

@@ -1,5 +1,5 @@
 // Entry point for every template: renders shared header/footer, then the template module named in <body data-template>.
-import { getSettings, getNavigation } from './lib/data.js';
+import { getSettings, getNavigation, applySeo } from './lib/data.js';
 import { renderHeader } from './components/header.js';
 import { renderFooter } from './components/footer.js';
 import { renderChat } from './components/chat.js';
@@ -18,6 +18,7 @@ async function boot() {
   const name = document.body.dataset.template;
   const load = templates[`./templates/${name}.js`];
   if (load) await (await load()).default(document.getElementById('main'), ctx);
+  applySeo({});
   bindForms(document);
 }
 

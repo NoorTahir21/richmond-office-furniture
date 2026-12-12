@@ -1,0 +1,17 @@
+{
+ "handle": "6-person-workstation",
+ "title": "6 Person Workstation",
+ "kind": "category",
+ "url": "/product-category/workstations/6-person-workstation/",
+ "image": "/assets/images/site/home-category-workstations.webp",
+ "parent": {
+  "title": "Workstations",
+  "url": "/product-category/workstations/"
+ },
+ "children": [],
+ "body_html": "",
+ "seo": {
+  "title": "6 Person Workstation - Richmond Office Furniture",
+  "description": "Shop 6 Person Workstation at Richmond Office Furniture, Melbourne."
+ }
+}

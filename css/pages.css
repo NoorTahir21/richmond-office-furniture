@@ -506,12 +506,14 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .landing-page { overflow-x: clip; }
 .landing-page .section { position: relative; padding: 40px 0; }
 .landing-page .section.dark, .landing-page .section.dark-band { background: var(--color-primary); color: #fff; }
+.landing-page .section.dark *, .landing-page .section.dark-band * { color: #fff; }
 .landing-page .banner .dark { background: transparent; color: #fff; }
-.landing-page .section.dark h1, .landing-page .section.dark h2, .landing-page .section.dark h3, .landing-page .section.dark h4,
-.landing-page .section.dark-band h1, .landing-page .section.dark-band h2, .landing-page .section.dark-band h3, .landing-page .section.dark-band h4,
-.landing-page .dark h1, .landing-page .dark h2, .landing-page .dark h3, .landing-page .dark h4 { color: #fff; }
+.landing-page .section-content > .text { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); text-align: center; }
 .landing-page .row { max-width: var(--container); margin-left: auto; margin-right: auto; }
 .landing-page .col { min-width: 0; }
+.landing-page .col-inner { position: relative; padding: 15px; }
+.landing-page .is-border { position: absolute; inset: 0; border-style: solid; pointer-events: none; }
+.landing-page .dark-band .col-inner { background: transparent !important; text-align: center; }
 .landing-page svg { max-width: 24px; max-height: 24px; flex: none; }
 .landing-page .large-columns-2 > .col { flex: 0 0 50%; max-width: 50%; }
 .landing-page .large-columns-3 > .col { flex: 0 0 33.333%; max-width: 33.333%; }

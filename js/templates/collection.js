@@ -32,6 +32,7 @@ export default async function collection(main) {
   const [col, index, tree, filters] = await Promise.all([getJSON(`/data/collections/${handle}.json`), getProductIndex(), getJSON('/data/category-tree.json'), getJSON('/data/filters.json')]);
 
   const q = new URLSearchParams(location.search);
+  const searchQ = (q.get('s') || '').trim();
   const orderby = SORTERS[q.get('orderby')] || q.get('orderby') === 'rand' ? q.get('orderby') : 'menu_order';
   const allCats = tree.flatMap((t) => [t, ...(t.children || [])]);
   const color = q.get('pa_color') || '';
@@ -48,9 +49,14 @@ export default async function collection(main) {
   else if (col.kind === 'tag') members = index.filter((p) => p.tg.includes(handle.replace('tag--', '')));
   else members = index.slice();
 
+  if (searchQ) {
+    const ql = searchQ.toLowerCase();
+    members = members.filter((p) => p.t.toLowerCase().includes(ql) || p.h.toLowerCase().includes(ql));
+  }
   if (catParam) { const s = catSet(catParam); members = members.filter((p) => inCat(p, s)); }
   const priceBase = color ? members.filter((p) => p.col.includes(color)) : members; // slider bounds ignore the price filter itself
-  const lo = Math.floor(Math.min(...priceBase.map((p) => p.min))); const hi = Math.ceil(Math.max(...priceBase.map((p) => p.max)));
+  const lo = priceBase.length ? Math.floor(Math.min(...priceBase.map((p) => p.min))) : 0;
+  const hi = priceBase.length ? Math.ceil(Math.max(...priceBase.map((p) => p.max))) : 0;
   let items = priceBase.filter((p) => (minP == null || p.max >= minP) && (maxP == null || p.min <= maxP));
   items = orderby === 'rand' ? items.map((p) => [Math.random(), p]).sort((a, b) => a[0] - b[0]).map((x) => x[1]) : items.slice().sort(SORTERS[orderby]);
 
@@ -63,10 +69,10 @@ export default async function collection(main) {
   const pageUrl = (n) => (n === 1 ? base : `${base}page/${n}/`) + location.search;
 
   // --- title bar
-  const crumbs = trail(col, page, base);
-  document.title = col.seo?.title || `${col.title} - Richmond Office Furniture`;
+  const crumbs = searchQ ? [{ title: `Search Results for “${searchQ}”` }] : trail(col, page, base);
+  document.title = searchQ ? `Search Results for “${searchQ}” - Richmond Office Furniture` : (col.seo?.title || `${col.title} - Richmond Office Furniture`);
   setMeta(col.seo?.description);
-  const sortSelect = html`<form class="woocommerce-ordering" method="get"><select name="orderby" class="orderby" aria-label="Shop order">${SORT_SELECT.map(([v, t]) => `<option value="${v}"${v === orderby ? ' selected' : ''}>${t}</option>`)}</select></form>`;
+  const sortSelect = html`<form class="woocommerce-ordering" method="get">${searchQ ? `<input type="hidden" name="s" value="${esc(searchQ)}">` : ''}<select name="orderby" class="orderby" aria-label="Shop order">${SORT_SELECT.map(([v, t]) => `<option value="${v}"${v === orderby ? ' selected' : ''}>${t}</option>`)}</select></form>`;
 
   // --- sidebar
   const directTotal = (h) => index.filter((p) => p.c.includes(h)).length;
@@ -81,6 +87,7 @@ export default async function collection(main) {
   };
   const group = (title, body, open = false, cls = '') => `<div class="filter-group ${cls}${open ? ' is-open' : ''}"><button type="button" class="filter-group__title" aria-expanded="${open}">${title}${icon('angle-down')}</button><div class="is-divider"></div><div class="filter-group__body">${body}</div></div>`;
   const chips = [];
+  if (searchQ) chips.push([`Search: ${searchQ}`, link({ s: '' })]);
   if (activeCat) chips.push([(allCats.find((t) => t.handle === activeCat) || col).title, col.kind === 'category' ? link({}, '/shop/') : link({ product_cat: '' })]);
   if (color) chips.push([(filters.color.find((c) => c.slug === color) || {}).name || color, link({ pa_color: '' })]);
   if (minP != null || maxP != null) chips.push([`${spaced(minP ?? lo)} - ${spaced(maxP ?? hi)}`, link({ rng_min_price: '', rng_max_price: '' })]);

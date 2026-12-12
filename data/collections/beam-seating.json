@@ -1,0 +1,17 @@
+{
+ "handle": "beam-seating",
+ "title": "Beam Seating",
+ "kind": "category",
+ "url": "/product-category/chairs/beam-seating/",
+ "image": "/assets/images/site/home-category-chairs.webp",
+ "parent": {
+  "title": "Chairs",
+  "url": "/product-category/chairs/"
+ },
+ "children": [],
+ "body_html": "",
+ "seo": {
+  "title": "Beam Seating - Richmond Office Furniture",
+  "description": "Shop Beam Seating at Richmond Office Furniture, Melbourne."
+ }
+}

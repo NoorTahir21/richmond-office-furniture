@@ -8,7 +8,7 @@ export default function pageContact(main, { settings }) {
   const c = settings?.contact || {};
   main.innerHTML = html`
     <div class="page-banner">
-      <div class="page-banner__bg"><img src="/assets/images/site/hero-office-scene.webp" alt="" fetchpriority="high"></div>
+      <div class="page-banner__bg"><img src="/assets/images/site/banner-contact.png" alt="" fetchpriority="high"></div>
       <div class="page-banner__overlay"></div>
       <div class="container page-banner__inner"><h1>Contact Us</h1></div>
     </div>

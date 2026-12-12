@@ -6,7 +6,7 @@ export default function pageAbout(main) {
   document.title = 'About Us - Richmond Office Furniture';
   main.innerHTML = html`
     <div class="page-banner">
-      <div class="page-banner__bg"><img src="/assets/images/site/hero-office-scene.webp" alt="" fetchpriority="high"></div>
+      <div class="page-banner__bg"><img src="/assets/images/site/banner-about.jpg" alt="" fetchpriority="high"></div>
       <div class="page-banner__overlay"></div>
       <div class="container page-banner__inner"><h1>About Us</h1></div>
     </div>

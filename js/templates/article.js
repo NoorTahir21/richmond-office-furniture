@@ -1,6 +1,6 @@
 // Blog article template: /<post-slug>/ (falls back to 404 if slug is not a post).
 // Shopify: templates/article.json -> main-article section.
-import { getJSON, esc, html } from '../lib/data.js';
+import { getJSON, esc, html, applySeo } from '../lib/data.js';
 import { icon } from '../components/icons.js';
 import notFound from './not-found.js';
 
@@ -30,12 +30,19 @@ export default async function article(main) {
   let post;
   try { post = await getJSON(`/data/blog/${index[pos].handle}.json`); } catch { return notFound(main); }
 
-  document.title = post.seo?.title || `${post.title} - Richmond Office Furniture`;
-  if (post.seo?.description) {
-    let el = document.querySelector('meta[name="description"]');
-    if (!el) { el = document.createElement('meta'); el.name = 'description'; document.head.append(el); }
-    el.content = post.seo.description;
-  }
+  applySeo({
+    title: post.seo?.title || `${post.title} - Richmond Office Furniture`,
+    description: post.seo?.description,
+    image: post.image,
+    type: 'article',
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: post.title,
+      datePublished: post.published_at,
+      author: { '@type': 'Person', name: 'Admin' },
+    },
+  });
 
   const prev = pos < index.length - 1 ? index[pos + 1] : null;
   const next = pos > 0 ? index[pos - 1] : null;
