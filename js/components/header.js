@@ -90,11 +90,59 @@ function drawer(nav, s) {
   </div>`;
 }
 
+function cartDrawerBody() {
+  const items = cart.items();
+  if (!items.length) {
+    return html`<div class="cart-drawer__empty"><p>No products in the cart.</p><a class="button is-small" href="/shop/">Return to shop</a></div>`;
+  }
+  return html`
+    <ul class="cart-drawer__list">${items.map((it, i) => html`
+      <li class="cart-drawer__item">
+        <a class="cart-drawer__img" href="/product/${esc(it.handle)}/"><img src="${esc(it.image)}" alt="${esc(it.title)}" width="60" height="60"></a>
+        <div class="cart-drawer__details">
+          <div class="cart-drawer__top">
+            <a class="cart-drawer__name" href="/product/${esc(it.handle)}/">${esc(it.title)}${it.variantTitle ? ` - ${esc(it.variantTitle)}` : ''}</a>
+            <button type="button" class="cart-drawer__remove" data-cd-del="${i}" aria-label="Remove item">${icon('close')}</button>
+          </div>
+          <div class="cart-drawer__bottom">
+            <div class="qty-control qty-control--sm">
+              <button type="button" class="qty-btn" data-cd-minus="${i}" aria-label="Decrease quantity">${icon('minus')}</button>
+              <input type="number" value="${it.qty}" min="1" data-cd-qty="${i}" aria-label="Quantity">
+              <button type="button" class="qty-btn" data-cd-plus="${i}" aria-label="Increase quantity">${icon('plus')}</button>
+            </div>
+            <strong class="cart-drawer__price">${money((it.price || 0) * it.qty)}</strong>
+          </div>
+        </div>
+      </li>`)}
+    </ul>
+    <div class="cart-drawer__footer">
+      <div class="cart-drawer__subtotal"><span>Subtotal:</span><strong>${money(cart.total())}</strong></div>
+      <a class="button cart-drawer__btn" href="/cart/">View cart</a>
+      <button type="button" class="button cart-drawer__btn" data-cd-checkout>Checkout</button>
+      <div class="cart-demo-note is-hidden" data-cd-note role="status">Demo only: checkout and payment processing are not connected.</div>
+    </div>`;
+}
+
+function cartDrawer() {
+  return html`<div id="cart-drawer" class="drawer cart-drawer" role="dialog" aria-modal="true" aria-label="Cart" hidden>
+    <div class="drawer__overlay" data-close-cart></div>
+    <div class="drawer__panel cart-drawer__panel">
+      <div class="cart-drawer__header">
+        <h3 class="cart-drawer__title">Cart</h3>
+        <button type="button" class="cart-drawer__close" data-close-cart aria-label="Close cart">${icon('close')}</button>
+      </div>
+      <div class="cart-drawer__body" data-cart-drawer-body>${cartDrawerBody()}</div>
+    </div>
+  </div>`;
+}
+
 function updateCartUI() {
   const n = cart.count();
   qsa('[data-cart-count]').forEach((el) => { el.textContent = n; el.hidden = n === 0; });
   const mc = qs('[data-mini-cart]');
   if (mc) mc.innerHTML = miniCart();
+  const cdb = qs('[data-cart-drawer-body]');
+  if (cdb) cdb.innerHTML = cartDrawerBody();
 }
 
 function bindDrawer() {
@@ -141,11 +189,48 @@ function bindSticky() {
   onScroll();
 }
 
+function bindCartDrawer() {
+  const d = qs('#cart-drawer');
+  if (!d) return;
+  const open = () => {
+    updateCartUI();
+    d.hidden = false;
+    requestAnimationFrame(() => d.classList.add('is-open'));
+    document.documentElement.classList.add('has-drawer');
+  };
+  const close = () => {
+    d.classList.remove('is-open');
+    document.documentElement.classList.remove('has-drawer');
+    setTimeout(() => { d.hidden = true; }, 300);
+  };
+  qsa('.cart-link').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(); }));
+  qsa('[data-close-cart]', d).forEach((b) => b.addEventListener('click', close));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !d.hidden) close(); });
+  document.addEventListener('cart:open', open);
+
+  d.addEventListener('click', (e) => {
+    const minus = e.target.closest('[data-cd-minus]');
+    const plus = e.target.closest('[data-cd-plus]');
+    const del = e.target.closest('[data-cd-del]');
+    const co = e.target.closest('[data-cd-checkout]');
+    const items = cart.items();
+    if (minus) { const i = +minus.dataset.cdMinus; if (items[i]) cart.setQty(i, items[i].qty - 1); }
+    else if (plus) { const i = +plus.dataset.cdPlus; if (items[i]) cart.setQty(i, items[i].qty + 1); }
+    else if (del) { cart.remove(+del.dataset.cdDel); }
+    else if (co) { qs('[data-cd-note]', d)?.classList.remove('is-hidden'); }
+  });
+  d.addEventListener('change', (e) => {
+    const qty = e.target.closest('[data-cd-qty]');
+    if (qty) cart.setQty(+qty.dataset.cdQty, +qty.value || 1);
+  });
+}
+
 export function renderHeader(root, { settings, nav }) {
   root.innerHTML = html`<header id="header" class="site-header">
     <div class="header-wrapper">${topBar(settings)}${headerMain(settings)}${categoryNav(nav)}${mobileBar(settings)}</div>
-  </header>${drawer(nav, settings)}`;
+  </header>${drawer(nav, settings)}${cartDrawer()}`;
   bindDrawer();
+  bindCartDrawer();
   bindSearch();
   bindSticky();
   updateCartUI();

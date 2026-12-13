@@ -132,7 +132,7 @@ async function openQuickView(handle) {
       qty: Math.max(1, +qtyEl.value || 1),
     });
     close();
-    toast(`“${esc(p.title)}” has been added to your cart. <a href="/cart/">View cart</a>`);
+    document.dispatchEvent(new CustomEvent('cart:open'));
   });
 }
 
@@ -151,6 +151,6 @@ export function bindCardActions() {
     if (!p) return;
     if (p.var) { location.href = `/product/${p.h}/`; return; }
     cart.add({ handle: p.h, variantId: null, title: p.t, variantTitle: '', price: p.min, image: p.img, qty: 1 });
-    toast(`“${esc(p.t)}” has been added to your cart. <a href="/cart/">View cart</a>`);
+    document.dispatchEvent(new CustomEvent('cart:open'));
   });
 }

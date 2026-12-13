@@ -239,7 +239,7 @@ function bindProduct(main, p, images, defaultPrice) {
     const item = buildItem();
     if (!item) return;
     cart.add(item);
-    toast(`“${esc(p.title)}” has been added to your cart. <a href="/cart/">View cart</a>`);
+    document.dispatchEvent(new CustomEvent('cart:open'));
   });
 
   main.querySelector('[data-add-quote]').addEventListener('click', () => {
