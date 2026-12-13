@@ -1,0 +1,15 @@
+/* Static HTML handoff overrides — ensures @font-face loads via file:// relative paths */
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('../assets/fonts/open-sans-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('../assets/fonts/open-sans-italic-latin.woff2') format('woff2');
+}
