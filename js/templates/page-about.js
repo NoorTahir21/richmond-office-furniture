@@ -65,8 +65,8 @@ export default function pageAbout(main) {
       </div>
     </section>
 
-    <section class="section cta-banner" style="--overlay:0.55">
-      <div class="cta-banner__bg"><img src="/assets/images/site/banner-about.jpg" alt="" loading="lazy"></div>
+    <section class="section cta-banner" style="--overlay:0.55;min-height:180px;padding:24px 0">
+      <div class="cta-banner__bg"><img src="/assets/images/site/cta-project-management.webp" alt="" loading="lazy"></div>
       <div class="container text-center" style="position:relative;z-index:1;padding:24px 15px">
         <h2 style="color:#fff;font-size:26px;text-transform:uppercase;margin:0"><a href="/request-a-quote/" style="color:#fff;text-decoration:none">Let’s create a better workplace together — Get your free quote today.</a></h2>
       </div>

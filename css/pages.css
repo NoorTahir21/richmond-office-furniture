@@ -436,12 +436,13 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .policy-title { margin-bottom: 14px; font-size: 27.2px; text-transform: uppercase; }
 
 .about-intro { padding: 40px 0 20px; }
+.about-intro h2 { padding-bottom: 12px; border-bottom: 1px solid #ececec; margin-bottom: 18px; }
 .about-intro__actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
 .about-intro__actions .button { margin: 0; }
 .about-rule { border: 0; border-top: 1px solid #ececec; margin: 24px 0; }
 .about-split { padding: 30px 0; }
 .about-split__row { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
-.about-split__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.about-split__media img { width: 100%; aspect-ratio: 6 / 5; object-fit: cover; }
 .about-split__body h2 { margin-bottom: 16px; }
 .about-list { list-style: none; margin: 0 0 1.2em; }
 .about-list li { margin-bottom: 6px; }
@@ -450,7 +451,7 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
 .contact-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; text-align: center; }
 .contact-box__icon { color: var(--color-primary); margin-bottom: 10px; }
-.contact-box__icon .icon { width: 56px; height: 56px; }
+.contact-box__icon .icon { width: 64px; height: 64px; }
 .contact-box h4 { margin-bottom: 6px; font-size: 16px; }
 .contact-box p { margin: 0; font-size: 14.5px; }
 .contact-card { padding: 30px; background: #fff; box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.11); }
@@ -524,15 +525,19 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .landing-page { overflow-x: clip; }
 .landing-page .section { position: relative; padding: 24px 0; }
 .landing-page .section.section-grey { background: #f5f5f5; }
-.landing-page .section.pricing-help-band { background: #e8e8e8 !important; color: #111 !important; padding: 40px 0; }
-.landing-page .section.pricing-help-band .section-bg { display: none; }
-.landing-page .section.pricing-help-band * { color: #111 !important; }
-.landing-page .section:has(.large-columns-2) { padding: 4px 0; }
-.landing-page .section:has(.large-columns-2) .col { padding-bottom: 4px; }
+.landing-page .image-cover { position: relative; overflow: hidden; }
+.landing-page .image-cover img { position: absolute; inset: 0; width: 100% !important; height: 100% !important; object-fit: cover; }
+.landing-page .section.pricing-help-band { background: #e8e8e8; color: #111; padding: 20px 0; }
+.landing-page .pricing-help-band .banner { min-height: 0; height: auto; background: transparent; color: #111; padding: 0 !important; }
+.landing-page .pricing-help-band .banner h2, .landing-page .pricing-help-band .banner p { color: #111 !important; }
+.landing-page .pricing-help-band .banner-bg { display: none; }
+.landing-page .pricing-help-band .banner-inner { position: static; height: auto; }
+.landing-page .pricing-help-band .banner-layers { position: static; padding: 0 15px; }
 .landing-page .section.dark, .landing-page .section.dark-band { background: var(--color-primary); color: #fff; }
 .landing-page .section.dark *, .landing-page .section.dark-band * { color: #fff; }
 .landing-page .banner .dark { background: transparent; color: #fff; }
 .landing-page .section-content > .text { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); text-align: center; }
+.landing-page h2 { text-align: center; }
 .landing-page .row { max-width: var(--container); margin-left: auto; margin-right: auto; }
 .landing-page .col { min-width: 0; padding-bottom: 14px; }
 .landing-page .col-inner { position: relative; padding: 14px; }
@@ -541,7 +546,6 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .landing-page .gap-element { display: none; }
 .landing-page .large-columns-2 > .col { flex: 0 0 50%; max-width: 50%; padding-bottom: 14px; }
 .landing-page .large-columns-2 .col-inner { padding: 6px; }
-.landing-page .large-columns-2 .box-image img { height: 220px; }
 .landing-page .large-columns-2 .box-text { padding: 10px 8px 4px; }
 .landing-page .banner { min-height: 260px; }
 .landing-page .dark-band .col-inner { background: transparent !important; text-align: center; }

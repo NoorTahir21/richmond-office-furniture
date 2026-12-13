@@ -28,11 +28,7 @@ export default async function product(main) {
   let p;
   try { p = await getProduct(handle); } catch { return notFound(main); }
 
-  const rawImages = p.images?.length ? p.images : [{ src: '/assets/images/site/richmond-logo.webp', thumb: '/assets/images/site/richmond-logo.webp', alt: p.title }];
-  const seenSrc = new Set();
-  const images = rawImages.filter((im) => { if (seenSrc.has(im.src)) return false; seenSrc.add(im.src); return true; });
-  const variantOnly = new Set((p.variants || []).map((v) => v.image).filter(Boolean));
-  const galleryThumbs = images.filter((im, idx) => idx === 0 || !variantOnly.has(im.src));
+  const images = p.images?.length ? p.images : [{ src: '/assets/images/site/richmond-logo.webp', thumb: '/assets/images/site/richmond-logo.webp', alt: p.title }];
   applySeo({
     title: p.seo?.title || `${p.title} - Richmond Office Furniture`,
     description: p.seo?.description,
@@ -85,8 +81,8 @@ export default async function product(main) {
             <img id="product-main-img" src="${images[0].src}" alt="${esc(images[0].alt || p.title)}" fetchpriority="high">
             <button type="button" class="product-gallery__zoom" data-zoom-img aria-label="Enlarge image">${icon('search')}</button>
           </div>
-          ${galleryThumbs.length ? html`<div class="product-gallery__thumbs">
-            ${galleryThumbs.map((im, i) => `<button type="button" class="product-thumb${i === 0 ? ' is-active' : ''}" data-thumb="${i}" aria-label="View image ${i + 1}"><img src="${im.thumb || im.src}" alt="${esc(im.alt || p.title)}" width="120" height="120" loading="lazy"></button>`)}
+          ${images.length > 1 ? html`<div class="product-gallery__thumbs">
+            ${images.map((im, i) => `<button type="button" class="product-thumb${i === 0 ? ' is-active' : ''}" data-thumb="${i}" aria-label="View image ${i + 1}"><img src="${im.thumb || im.src}" alt="${esc(im.alt || p.title)}" width="120" height="120" loading="lazy"></button>`)}
           </div>` : ''}
         </div>
 
