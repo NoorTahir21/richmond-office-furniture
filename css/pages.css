@@ -414,7 +414,7 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .article-author__info p { margin: 0; font-size: 14.5px; }
 .article-nav { display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid #ececec; font-size: 14.5px; }
 .article-nav a { display: inline-flex; align-items: center; gap: 6px; }
-.article-comments { padding-top: 28px; }
+.article-comments { margin-top: 24px; padding: 24px 28px; background: #f2f2f2; }
 .article-comments__note { font-size: 14px; color: var(--color-text-soft); }
 .comment-form .gfield { margin-bottom: 14px; }
 .comment-form__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
@@ -428,8 +428,12 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 }
 
 /* ===== Policy, About, Contact, FAQ, Quote ===== */
-.policy-container { max-width: var(--container); padding-top: 10px; padding-bottom: 30px; font-size: 15.5px; }
-.policy-title { margin-bottom: 20px; font-size: 27.2px; text-transform: uppercase; }
+.policy-container { max-width: var(--container); padding-top: 10px; padding-bottom: 30px; font-size: 14.4px; line-height: 1.55; }
+.policy-page .section { padding: 8px 0; }
+.policy-page .gap-element { display: none; }
+.policy-page p { margin-bottom: 1em; }
+.policy-page h1, .policy-page h2, .policy-page h3 { margin-top: 0.8em; margin-bottom: 0.4em; }
+.policy-title { margin-bottom: 14px; font-size: 27.2px; text-transform: uppercase; }
 
 .about-intro { padding: 40px 0 20px; }
 .about-intro__actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
@@ -437,16 +441,16 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .about-rule { border: 0; border-top: 1px solid #ececec; margin: 24px 0; }
 .about-split { padding: 30px 0; }
 .about-split__row { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
-.about-split__media img { width: 100%; height: auto; }
-.about-split__body h2 { display: inline-block; padding-bottom: 6px; border-bottom: 2px solid var(--color-primary); margin-bottom: 18px; }
-.about-list { list-style: disc; margin: 0 0 1.2em 1.4em; }
+.about-split__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.about-split__body h2 { margin-bottom: 16px; }
+.about-list { list-style: none; margin: 0 0 1.2em; }
 .about-list li { margin-bottom: 6px; }
 
 .contact-page { padding: 40px 0 60px; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
 .contact-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; text-align: center; }
 .contact-box__icon { color: var(--color-primary); margin-bottom: 10px; }
-.contact-box__icon .icon { width: 42px; height: 42px; }
+.contact-box__icon .icon { width: 56px; height: 56px; }
 .contact-box h4 { margin-bottom: 6px; font-size: 16px; }
 .contact-box p { margin: 0; font-size: 14.5px; }
 .contact-card { padding: 30px; background: #fff; box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.11); }
@@ -460,7 +464,8 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 .faq-jump-nav { padding: 24px 0 8px; }
 .faq-jump-nav__row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .faq-jump-nav__row .button { margin: 0; }
-.faq-section { padding: 36px 0; }
+.faq-section { padding: 44px 0; }
+[data-template="page-faq"] .page-banner { min-height: 280px; }
 .faq-section--alt { background: #f2f2f2; }
 .faq-container { max-width: var(--container); }
 .faq-group-title { margin-bottom: 16px; font-size: 18px; text-transform: uppercase; letter-spacing: 0.04em; }
@@ -517,18 +522,28 @@ a.page-number:hover, .page-number.current { border-color: var(--color-primary); 
 
 /* ===== SEO Landing Pages (Flatsome UX Builder sections) ===== */
 .landing-page { overflow-x: clip; }
-.landing-page .section { position: relative; padding: 40px 0; }
+.landing-page .section { position: relative; padding: 24px 0; }
+.landing-page .section.section-grey { background: #f5f5f5; }
+.landing-page .section.pricing-help-band { background: #e8e8e8 !important; color: #111 !important; padding: 40px 0; }
+.landing-page .section.pricing-help-band .section-bg { display: none; }
+.landing-page .section.pricing-help-band * { color: #111 !important; }
+.landing-page .section:has(.large-columns-2) { padding: 4px 0; }
+.landing-page .section:has(.large-columns-2) .col { padding-bottom: 4px; }
 .landing-page .section.dark, .landing-page .section.dark-band { background: var(--color-primary); color: #fff; }
 .landing-page .section.dark *, .landing-page .section.dark-band * { color: #fff; }
 .landing-page .banner .dark { background: transparent; color: #fff; }
 .landing-page .section-content > .text { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); text-align: center; }
 .landing-page .row { max-width: var(--container); margin-left: auto; margin-right: auto; }
-.landing-page .col { min-width: 0; }
-.landing-page .col-inner { position: relative; padding: 15px; }
+.landing-page .col { min-width: 0; padding-bottom: 14px; }
+.landing-page .col-inner { position: relative; padding: 14px; }
 .landing-page .is-border { position: absolute; inset: 0; border-style: solid; border-width: 1px; border-color: #ddd; border-radius: 6px; pointer-events: none; }
 .landing-page .has-border { border: 1px solid #ddd; border-radius: 6px; padding: 20px; background: #fff; }
 .landing-page .gap-element { display: none; }
-.landing-page .large-columns-2 > .col { flex: 0 0 50%; max-width: 50%; padding-bottom: 24px; }
+.landing-page .large-columns-2 > .col { flex: 0 0 50%; max-width: 50%; padding-bottom: 14px; }
+.landing-page .large-columns-2 .col-inner { padding: 6px; }
+.landing-page .large-columns-2 .box-image img { height: 220px; }
+.landing-page .large-columns-2 .box-text { padding: 10px 8px 4px; }
+.landing-page .banner { min-height: 260px; }
 .landing-page .dark-band .col-inner { background: transparent !important; text-align: center; }
 .landing-page .dark-band .row > .col { flex: 1 1 0; max-width: none; }
 .landing-page svg { max-width: 24px; max-height: 24px; flex: none; }

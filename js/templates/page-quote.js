@@ -1,11 +1,14 @@
 // Request a Quote template: /request-a-quote/
 // Shows any products added to the quote list (localStorage demo) + the quote request form.
-import { esc, html, money } from '../lib/data.js';
+import { esc, html, money, applySeo } from '../lib/data.js';
 import { quote } from '../store/cart.js';
 import { icon } from '../components/icons.js';
 
 export default function pageQuote(main) {
-  document.title = 'Request A Quote - Richmond Office Furniture';
+  applySeo({
+    title: 'Get a Quote | Richmond Office Furniture',
+    description: 'Request a free quote for bulk office furniture orders at Richmond Office Furniture. Get custom pricing for desks, chairs, storage, and more.',
+  });
   const render = () => {
     const items = quote.items();
     const listHtml = items.length ? html`<div class="quote-items">
