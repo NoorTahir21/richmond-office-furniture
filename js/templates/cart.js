@@ -5,9 +5,9 @@ import { icon } from '../components/icons.js';
 
 const CART_STEPS = `<nav class="cart-steps" aria-label="Checkout steps">
   <span class="cart-step is-active">Shopping Cart</span>
-  <span class="cart-step__sep">&gt;</span>
+  <span class="cart-step__sep">${icon('angle-right')}</span>
   <span class="cart-step">Checkout Details</span>
-  <span class="cart-step__sep">&gt;</span>
+  <span class="cart-step__sep">${icon('angle-right')}</span>
   <span class="cart-step">Order Complete</span>
 </nav>`;
 
@@ -18,9 +18,9 @@ export default function cartPage(main) {
     const items = cart.items();
     if (!items.length) {
       main.innerHTML = html`<section class="section cart-page">
-        <div class="container text-center" style="padding:30px 15px 60px">
+        <div class="container text-center">
           ${CART_STEPS}
-          <p style="margin:24px 0 20px">Your cart is currently empty.</p>
+          <p class="cart-empty-msg">Your cart is currently empty.</p>
           <a class="button" href="/shop/">Return to shop</a>
         </div>
       </section>`;

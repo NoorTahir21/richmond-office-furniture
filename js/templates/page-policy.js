@@ -12,10 +12,10 @@ export default async function pagePolicy(main) {
     title: data.seo_title || `${data.title} - Richmond Office Furniture`,
     description: data.seo_description,
   });
-  const hasH1 = /<h1[\s>]/i.test(data.body_html || '');
+  const hasHeading = /<h[12][\s>]/i.test(data.body_html || '');
   main.innerHTML = html`<section class="section policy-page">
     <div class="container policy-container">
-      ${hasH1 ? '' : `<h1 class="policy-title">${esc(data.title)}</h1>`}
+      ${hasHeading ? '' : `<h1 class="policy-title">${esc(data.title)}</h1>`}
       <div class="entry-content">${data.body_html}</div>
     </div>
   </section>`;

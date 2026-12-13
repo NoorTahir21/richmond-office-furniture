@@ -105,7 +105,7 @@ export default async function collection(main) {
         <div class="price-range__track"><div class="price-range__bar"></div>
           <input type="range" min="${lo}" max="${hi}" step="1" value="${minP ?? lo}" aria-label="Minimum price" data-range="min">
           <input type="range" min="${lo}" max="${hi}" step="1" value="${maxP ?? hi}" aria-label="Maximum price" data-range="max"></div></div>` : '<p class="filter-empty">No price range</p>', false, 'filter-group--price')}
-    <a class="filter-reset" href="/shop/">${icon('reset')} Clear filters</a>
+    ${col.kind !== 'shop' || chips.length ? '<a class="filter-reset" href="/shop/"><svg class="icon icon-reset" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11"/><path d="M15.5 8.6a4.8 4.8 0 100 6.8" fill="none" stroke="#fff" stroke-width="2.2"/></svg> Clear filters</a>' : ''}
   </aside>`;
 
   main.innerHTML = html`<div class="shop-page-title${col.image ? '' : ' no-image'}">
