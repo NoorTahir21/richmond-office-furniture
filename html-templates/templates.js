@@ -184,9 +184,20 @@
     });
   });
 
-  // 6. Product gallery thumbnails
+  // 6. Product gallery thumbnails & slider arrows
   var mainImg = document.getElementById('product-main-img');
   var thumbs = document.querySelectorAll('[data-thumb]');
+  var thumbsTrack = document.querySelector('[data-thumbs-track]');
+  var thumbOffset = 0;
+  function slideThumbs(delta) {
+    if (!thumbsTrack || thumbs.length <= 4) return;
+    thumbOffset = Math.max(0, Math.min(thumbs.length - 4, thumbOffset + delta));
+    thumbsTrack.style.transform = 'translateX(calc(-' + thumbOffset + ' * (25% + 2.5px)))';
+  }
+  var prevThumb = document.querySelector('[data-thumbs-prev]');
+  var nextThumb = document.querySelector('[data-thumbs-next]');
+  if (prevThumb) prevThumb.addEventListener('click', function () { slideThumbs(-1); });
+  if (nextThumb) nextThumb.addEventListener('click', function () { slideThumbs(1); });
   thumbs.forEach(function (btn) {
     btn.addEventListener('click', function () {
       var img = btn.querySelector('img');

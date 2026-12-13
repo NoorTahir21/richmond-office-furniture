@@ -81,8 +81,14 @@ export default async function product(main) {
             <img id="product-main-img" src="${images[0].src}" alt="${esc(images[0].alt || p.title)}" fetchpriority="high">
             <button type="button" class="product-gallery__zoom" data-zoom-img aria-label="Enlarge image">${icon('search')}</button>
           </div>
-          ${images.length > 1 ? html`<div class="product-gallery__thumbs">
-            ${images.map((im, i) => `<button type="button" class="product-thumb${i === 0 ? ' is-active' : ''}" data-thumb="${i}" aria-label="View image ${i + 1}"><img src="${im.thumb || im.src}" alt="${esc(im.alt || p.title)}" width="120" height="120" loading="lazy"></button>`)}
+          ${images.length > 1 ? html`<div class="product-gallery__thumbs-wrap">
+            ${images.length > 4 ? `<button type="button" class="thumbs-arrow thumbs-arrow--prev" data-thumbs-prev aria-label="Previous thumbnails">${icon('angle-left')}</button>` : ''}
+            <div class="product-gallery__thumbs-viewport">
+              <div class="product-gallery__thumbs" data-thumbs-track>
+                ${images.map((im, i) => `<button type="button" class="product-thumb${i === 0 ? ' is-active' : ''}" data-thumb="${i}" aria-label="View image ${i + 1}"><img src="${im.thumb || im.src}" alt="${esc(im.alt || p.title)}" width="120" height="120" loading="lazy"></button>`)}
+              </div>
+            </div>
+            ${images.length > 4 ? `<button type="button" class="thumbs-arrow thumbs-arrow--next" data-thumbs-next aria-label="Next thumbnails">${icon('angle-right')}</button>` : ''}
           </div>` : ''}
         </div>
 
@@ -154,9 +160,23 @@ export default async function product(main) {
 function bindProduct(main, p, images, defaultPrice) {
   const mainImg = main.querySelector('#product-main-img');
   const thumbs = [...main.querySelectorAll('[data-thumb]')];
+  const track = main.querySelector('[data-thumbs-track]');
+  let thumbOffset = 0;
+  const slideThumbs = (delta) => {
+    if (!track || thumbs.length <= 4) return;
+    thumbOffset = Math.max(0, Math.min(thumbs.length - 4, thumbOffset + delta));
+    track.style.transform = `translateX(calc(-${thumbOffset} * (25% + 2.5px)))`;
+  };
+  main.querySelector('[data-thumbs-prev]')?.addEventListener('click', () => slideThumbs(-1));
+  main.querySelector('[data-thumbs-next]')?.addEventListener('click', () => slideThumbs(1));
+
   const setImage = (src, idx = -1) => {
     if (src) mainImg.src = src;
     thumbs.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+    if (idx >= 0) {
+      if (idx < thumbOffset) { thumbOffset = idx; slideThumbs(0); }
+      else if (idx >= thumbOffset + 4) { thumbOffset = idx - 3; slideThumbs(0); }
+    }
   };
   thumbs.forEach((b) => b.addEventListener('click', () => {
     const i = +b.dataset.thumb;
