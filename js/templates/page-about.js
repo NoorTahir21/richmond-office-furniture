@@ -1,9 +1,12 @@
 // About Us template: /about-us/
 // Shopify: templates/page.about.json -> banner + rich-text + image-with-text + cta-banner sections.
-import { html } from '../lib/data.js';
+import { html, applySeo } from '../lib/data.js';
 
 export default function pageAbout(main) {
-  document.title = 'About Us - Richmond Office Furniture';
+  applySeo({
+    title: 'About Us | Richmond Office Furniture',
+    description: 'Learn about Richmond Office Furniture, your trusted supplier of high-quality office furniture in Australia. Discover our mission, values, and expertise.',
+  });
   main.innerHTML = html`
     <div class="page-banner">
       <div class="page-banner__bg"><img src="/assets/images/site/banner-about.jpg" alt="" fetchpriority="high"></div>
@@ -29,7 +32,7 @@ export default function pageAbout(main) {
     <section class="section about-split">
       <div class="container about-split__row">
         <div class="about-split__media">
-          <img src="/assets/images/site/about-adam.webp" alt="Modern glass-partitioned office space" loading="lazy">
+          <img src="/assets/images/site/about-workspace.jpg" alt="Modern glass-partitioned office space" loading="lazy">
         </div>
         <div class="about-split__body">
           <h2>Our Commitment</h2>
@@ -57,13 +60,13 @@ export default function pageAbout(main) {
           <p>At Richmond Office Furniture, we believe that every workspace — from small offices to large institutions — deserves furniture that not only looks impressive but performs exceptionally. We are proud to be the partner of choice for countless organisations across Australia, delivering office solutions that stand the test of time.</p>
         </div>
         <div class="about-split__media">
-          <img src="/assets/images/site/cta-project-management.webp" alt="Commercial reception desk installation" loading="lazy">
+          <img src="/assets/images/site/about-reception.jpg" alt="Commercial reception desk installation" loading="lazy">
         </div>
       </div>
     </section>
 
     <section class="section cta-banner" style="--overlay:0.55">
-      <div class="cta-banner__bg"><img src="/assets/images/site/cta-project-management.webp" alt="" loading="lazy"></div>
+      <div class="cta-banner__bg"><img src="/assets/images/site/banner-about.jpg" alt="" loading="lazy"></div>
       <div class="container text-center" style="position:relative;z-index:1;padding:30px 15px">
         <h2 style="color:#fff;font-size:28px;text-transform:uppercase;margin:0">Let’s create a better workplace together — <a href="/request-a-quote/" style="color:#fff;text-decoration:underline">Get your free quote today.</a></h2>
       </div>

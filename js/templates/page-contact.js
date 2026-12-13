@@ -1,10 +1,13 @@
 // Contact Us template: /contact-us/
 // Shopify: templates/page.contact.json -> banner + contact-section.
-import { esc, html } from '../lib/data.js';
+import { esc, html, applySeo } from '../lib/data.js';
 import { icon } from '../components/icons.js';
 
 export default function pageContact(main, { settings }) {
-  document.title = 'Contact Us - Richmond Office Furniture';
+  applySeo({
+    title: 'Contact Richmond Office Furniture | Get in Touch',
+    description: 'Have questions? Contact Richmond Office Furniture for inquiries about products, orders, or custom solutions. Call, email, or visit us today.',
+  });
   const c = settings?.contact || {};
   main.innerHTML = html`
     <div class="page-banner">
@@ -20,12 +23,12 @@ export default function pageContact(main, { settings }) {
           <p class="text-center">Welcome to Richmond Office Furniture — we’re here to help with any questions you have and look forward to assisting you. Whether you’re browsing, placing an order, or need support after your purchase, you can contact us anytime — we’re always happy to help!</p>
           <div class="contact-boxes">
             <div class="contact-box">
-              <div class="contact-box__icon">${icon('verified')}</div>
+              <div class="contact-box__icon">${icon('pin')}</div>
               <h4>VIC</h4>
               <p>Head Office (No Showroom): Unit 2, 366 Church Street, Richmond, 3121</p>
             </div>
             <div class="contact-box">
-              <div class="contact-box__icon">${icon('verified')}</div>
+              <div class="contact-box__icon">${icon('pin')}</div>
               <h4>VIC</h4>
               <p>Melbourne Showroom (By Appointment only): 95 Queen Street, Melbourne, 3000</p>
             </div>

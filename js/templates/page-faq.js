@@ -1,10 +1,13 @@
 // FAQ template: /faq/
 // Shopify: templates/page.faq.json -> banner + faq-groups sections.
-import { getPage, esc, html } from '../lib/data.js';
+import { getPage, esc, html, applySeo } from '../lib/data.js';
 import { icon } from '../components/icons.js';
 
 export default async function pageFaq(main) {
-  document.title = 'FAQs - Richmond Office Furniture';
+  applySeo({
+    title: 'FAQs | Richmond Office Furniture',
+    description: 'Find answers to common questions about Richmond Office Furniture, including delivery, warranties, returns, and product care. Get quick support here.',
+  });
   const data = await getPage('faq');
   const groups = (data.groups || []).filter((g) => g.title !== 'Get a Quote');
 

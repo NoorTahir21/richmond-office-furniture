@@ -1,10 +1,10 @@
 // Inline SVG icon set (drawn for this project; replaces the theme's licensed icon font).
 const P = {
-  envelope: '<path d="M2 5h20v14H2z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 5l10 8 10-8M2 19l7-7M22 19l-7-7" fill="none" stroke="currentColor" stroke-width="2"/>',
+  envelope: '<path d="M2 5h20v14H2z"/><path d="M2 5l10 8 10-8" fill="none" stroke="#fff" stroke-width="1.8"/>',
   phone: '<path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/>',
   user: '<circle cx="12" cy="7.5" r="5"/><path d="M2.5 23c0-5.2 4.3-8.5 9.5-8.5s9.5 3.3 9.5 8.5z"/>',
   cart: '<path d="M1 2h3.3l3.2 12.2h12.3L23 5.5H6.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M6.5 7.5h15.3l-2.6 6.7H8.2z"/><circle cx="9" cy="19.5" r="2"/><circle cx="18" cy="19.5" r="2"/>',
-  'angle-down': '<path d="M5 8.5l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2"/>',
+  'angle-down': '<path d="M4.5 8l7.5 7.5L19.5 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
   'chevron-down': '<path d="M4 8l8 8 8-8" fill="none" stroke="currentColor" stroke-width="2.6"/>',
   'angle-left': '<path d="M15.5 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2"/>',
   'angle-right': '<path d="M8.5 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2"/>',
@@ -27,6 +27,8 @@ const P = {
   plus: '<path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2"/>',
   minus: '<path d="M4 12h16" stroke="currentColor" stroke-width="2"/>',
   heart: '<path d="M12 21s-7.5-4.6-9.6-9.2C.7 8 3.1 4 6.9 4c2.2 0 3.7 1.2 5.1 3 1.4-1.8 2.9-3 5.1-3 3.8 0 6.2 4 4.5 7.8C19.5 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/>',
+  pin: '<path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/>',
+  whatsapp: '<path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.1-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.7-3-1.3-4.9-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.4.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.7.8 1.8.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.4.5-.1.2-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.7.8 2 .9.3.2.5.2.6.4.1.2.1.8-.1 1.4z"/>',
 };
 
 export const icon = (name, cls = '') =>

@@ -3,6 +3,14 @@ import { esc, html, money } from '../lib/data.js';
 import { cart } from '../store/cart.js';
 import { icon } from '../components/icons.js';
 
+const CART_STEPS = `<nav class="cart-steps" aria-label="Checkout steps">
+  <span class="cart-step is-active">Shopping Cart</span>
+  <span class="cart-step__sep">&gt;</span>
+  <span class="cart-step">Checkout Details</span>
+  <span class="cart-step__sep">&gt;</span>
+  <span class="cart-step">Order Complete</span>
+</nav>`;
+
 export default function cartPage(main) {
   document.title = 'Cart - Richmond Office Furniture';
 
@@ -10,9 +18,9 @@ export default function cartPage(main) {
     const items = cart.items();
     if (!items.length) {
       main.innerHTML = html`<section class="section cart-page">
-        <div class="container text-center" style="padding:40px 15px 60px">
-          <h1>Cart</h1>
-          <p class="woocommerce-info" style="max-width:600px;margin:20px auto">Your cart is currently empty.</p>
+        <div class="container text-center" style="padding:30px 15px 60px">
+          ${CART_STEPS}
+          <p style="margin:24px 0 20px">Your cart is currently empty.</p>
           <a class="button" href="/shop/">Return to shop</a>
         </div>
       </section>`;
@@ -22,7 +30,7 @@ export default function cartPage(main) {
     const total = cart.total();
     main.innerHTML = html`<section class="section cart-page">
       <div class="container">
-        <h1 class="cart-title">Cart</h1>
+        ${CART_STEPS}
         <div class="cart-layout">
           <div class="cart-table-wrap">
             <table class="shop-table">

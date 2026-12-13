@@ -1,6 +1,6 @@
 // Blog archive template: /blog/, /blog/page/N/
 // Shopify: templates/blog.json -> main-blog section.
-import { getJSON, esc, html } from '../lib/data.js';
+import { getJSON, esc, html, applySeo } from '../lib/data.js';
 import { pagination } from '../components/pagination.js';
 import notFound from './not-found.js';
 
@@ -28,7 +28,10 @@ export default async function blogArchive(main) {
 
   const shown = posts.slice((page - 1) * PER_PAGE, page * PER_PAGE);
   const pageUrl = (n) => (n === 1 ? '/blog/' : `/blog/page/${n}/`);
-  document.title = page > 1 ? `Blog - Page ${page} - Richmond Office Furniture` : 'Blog - Richmond Office Furniture';
+  applySeo({
+    title: page > 1 ? `Office Furniture Insights | Richmond Blog & Tips - Page ${page}` : 'Office Furniture Insights | Richmond Blog & Tips',
+    description: 'Explore office furniture trends, ergonomic tips, and workspace ideas on the Richmond Office Furniture blog. Enhance productivity with expert advice.',
+  });
 
   main.innerHTML = html`
     <div class="page-banner">

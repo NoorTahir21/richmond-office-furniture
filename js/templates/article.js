@@ -115,6 +115,7 @@ export default async function article(main) {
               <input id="comment-url" type="text" name="url">
             </div>
           </div>
+          <label class="comment-form__save"><input type="checkbox" name="wp-comment-cookies-consent"> Save my name, email, and website in this browser for the next time I comment.</label>
           <button type="submit" class="button">Post Comment</button>
         </form>
       </div>

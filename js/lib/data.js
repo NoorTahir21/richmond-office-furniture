@@ -47,6 +47,10 @@ const setTag = (sel, create, attr, val) => {
 
 export function applySeo({ title, description, canonical, image, type = 'website', schema } = {}) {
   if (title) document.title = title;
+  if (document.body.dataset.notFound === '1') {
+    document.head.querySelector('link[rel="canonical"]')?.remove();
+    return;
+  }
   const url = canonical || `${SITE}${location.pathname}`;
   setTag('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' }), 'href', url);
   setTag('meta[name="description"]', () => Object.assign(document.createElement('meta'), { name: 'description' }), 'content', description);

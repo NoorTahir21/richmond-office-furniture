@@ -98,7 +98,7 @@ export default async function collection(main) {
     <div class="filter-title">${icon('filter')}<span class="filter-title__label">Filter products</span><span class="filter-title__count">${showing}</span></div>
     ${chips.length ? `<div class="filter-chips">${chips.map(([t, href]) => `<a class="filter-chip" href="${href}" aria-label="Remove filter ${esc(t)}">${icon('close')} ${esc(t)}</a>`).join('')}</div>` : ''}
     ${group('Order By', `<ul class="filter-list filter-list--fixed">${SORT_SIDEBAR.map(([v, t]) => `<li${v === orderby ? ' class="is-active"' : ''}><a href="${link({ orderby: v === 'menu_order' ? '' : v })}"><span class="filter-name">${t}</span></a></li>`).join('')}</ul>`)}
-    ${group('Categories', `<ul class="filter-list filter-list--fixed">${tree.map((t) => catOpt(t, false) + (t.children || []).map((c) => catOpt(c, true)).join('')).join('')}</ul>`, true)}
+    ${group('Categories', `<ul class="filter-list filter-list--fixed">${tree.map((t) => catOpt(t, false) + (t.children || []).map((c) => catOpt(c, true)).join('')).join('')}</ul>`, false)}
     ${group('Color', `<ul class="filter-list">${[{ slug: '', name: 'None' }, ...filters.color].map((c) => `<li${c.slug === color && color ? ' class="is-active"' : ''}><a href="${link({ pa_color: c.slug })}"><span class="filter-name">${esc(c.name)}</span></a></li>`).join('')}</ul>`)}
     ${group('Price', lo < hi ? html`<div class="price-range" data-min="${lo}" data-max="${hi}">
         <div class="price-range__labels"><span class="price-range__from">${spaced(minP ?? lo)}</span><span class="price-range__to">${spaced(maxP ?? hi)}</span></div>

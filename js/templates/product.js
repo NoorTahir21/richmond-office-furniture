@@ -54,12 +54,12 @@ export default async function product(main) {
   const inWish = wishlist.items().some((w) => w.handle === p.handle);
 
   const optionsHtml = p.options?.length ? html`<div class="product-variations">
-    <button type="button" class="variations-clear is-hidden" data-clear-vars>Clear</button>
+    <button type="button" class="variations-clear" data-clear-vars>Clear</button>
     ${p.options.map((opt, idx) => html`<div class="variation-row">
       <label for="var-opt-${idx}">${esc(opt.name)}</label>
       <select id="var-opt-${idx}" data-var-select="${idx}">
         <option value="">Choose an option</option>
-        ${opt.values.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`)}
+        ${opt.values.map((v, vi) => `<option value="${esc(v)}"${vi === 0 ? ' selected' : ''}>${esc(v)}</option>`)}
       </select>
     </div>`)}
   </div>` : '';
@@ -100,7 +100,6 @@ export default async function product(main) {
             </div>
             <button type="button" class="button product-add-cart" data-add-cart>Add to cart</button>
             <button type="button" class="button product-add-quote" data-add-quote>Get a quote</button>
-            <button type="button" class="product-wishlist-btn${inWish ? ' is-active' : ''}" data-toggle-wish aria-label="Add to wishlist" title="Wishlist">${icon('heart')}</button>
           </div>
 
           <div class="express-pay-demo" aria-label="Express checkout demo">
@@ -109,6 +108,7 @@ export default async function product(main) {
               <button type="button" class="express-btn express-btn--gpay" data-demo-pay>G Pay</button>
             </div>
             <button type="button" class="express-btn express-btn--link" data-demo-pay>Pay securely with link</button>
+            <p class="express-pay-demo__note" data-pay-in-4>${p.price_min != null ? `Pay in 4 interest-free payments of <strong>$${(p.price_min / 4).toFixed(2)}</strong> with <strong>PayPal</strong>. <a href="#pay-in-4" data-demo-pay>Learn more</a>` : ''}</p>
             <button type="button" class="express-btn express-btn--paypal" data-demo-pay>Pay with PayPal</button>
           </div>
 
@@ -119,6 +119,7 @@ export default async function product(main) {
           </div>
 
           <div class="product-share" aria-label="Share product">
+            <a href="https://wa.me/?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">${icon('whatsapp')}</a>
             <a href="https://www.facebook.com/sharer.php?u=${shareUrl}" target="_blank" rel="noopener" aria-label="Share on Facebook">${icon('facebook')}</a>
             <a href="https://twitter.com/share?url=${shareUrl}&text=${shareTitle}" target="_blank" rel="noopener" aria-label="Share on Twitter">${icon('twitter')}</a>
             <a href="mailto:?subject=${shareTitle}&body=${shareUrl}" aria-label="Email product">${icon('envelope')}</a>
@@ -204,6 +205,7 @@ function bindProduct(main, p, images, defaultPrice) {
     }
   };
   selects.forEach((s) => s.addEventListener('change', updateVariant));
+  if (selects.length) updateVariant();
   clearBtn?.addEventListener('click', () => {
     selects.forEach((s) => { s.value = ''; });
     updateVariant();
@@ -247,7 +249,7 @@ function bindProduct(main, p, images, defaultPrice) {
   });
 
   const wishBtn = main.querySelector('[data-toggle-wish]');
-  wishBtn.addEventListener('click', () => {
+  wishBtn?.addEventListener('click', () => {
     const existing = wishlist.items().findIndex((w) => w.handle === p.handle);
     if (existing >= 0) {
       wishlist.remove(existing);
