@@ -84,6 +84,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1 Person 1200mmW",
+  "Natural Oak",
+  "Black"
+ ],
  "variants": [
   {
    "id": 65585,

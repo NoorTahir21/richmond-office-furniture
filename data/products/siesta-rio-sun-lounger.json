@@ -47,6 +47,9 @@
    ]
   }
  ],
+ "default_options": [
+  "White/Blue"
+ ],
  "variants": [
   {
    "id": 78303,

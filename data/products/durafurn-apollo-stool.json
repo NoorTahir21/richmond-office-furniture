@@ -45,6 +45,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural Frame"
+ ],
  "variants": [
   {
    "id": 64132,

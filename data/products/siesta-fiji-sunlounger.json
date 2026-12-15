@@ -47,6 +47,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Anthracite",
+  "No"
+ ],
  "variants": [
   {
    "id": 68239,

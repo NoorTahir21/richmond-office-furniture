@@ -48,6 +48,10 @@
    ]
   }
  ],
+ "default_options": [
+  "450mmDia",
+  "Black"
+ ],
  "variants": [
   {
    "id": 60877,

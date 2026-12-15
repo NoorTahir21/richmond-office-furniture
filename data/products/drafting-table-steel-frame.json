@@ -53,6 +53,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1500 x 750mm",
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 39892,

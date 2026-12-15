@@ -85,7 +85,7 @@ export default async function collection(main) {
     const href = col.kind === 'category' ? link({ product_cat: '' }, c.url) : link({ product_cat: on ? '' : c.handle });
     return `<li class="${sub ? 'is-sub' : ''}${on ? ' is-active' : ''}${n ? '' : ' is-empty'}"><a href="${href}"><span class="filter-name">${esc(c.title)}</span> <span class="filter-count">${on ? n : `${n}/${directTotal(c.handle)}`}</span></a></li>`;
   };
-  const group = (title, body, open = false, cls = '') => `<div class="filter-group ${cls}${open ? ' is-open' : ''}"><button type="button" class="filter-group__title" aria-expanded="${open}">${title}${icon('angle-down')}</button><div class="is-divider"></div><div class="filter-group__body">${body}</div></div>`;
+  const group = (title, body, open = false, cls = '') => `<div class="filter-group ${cls}${open ? ' is-open' : ''}"><button type="button" class="filter-group__title" aria-expanded="${open}">${title}${icon('filter-down')}</button><div class="is-divider"></div><div class="filter-group__body">${body}</div></div>`;
   const chips = [];
   if (searchQ) chips.push([`Search: ${searchQ}`, link({ s: '' })]);
   if (activeCat) chips.push([(allCats.find((t) => t.handle === activeCat) || col).title, col.kind === 'category' ? link({}, '/shop/') : link({ product_cat: '' })]);
@@ -96,7 +96,7 @@ export default async function collection(main) {
   const sidebar = html`<aside id="shop-sidebar" class="shop-sidebar" aria-label="Product filters">
     <button type="button" class="shop-sidebar__close" data-close-filters aria-label="Close filters">${icon('close')}</button>
     <div class="filter-title">${icon('filter')}<span class="filter-title__label">Filter products</span><span class="filter-title__count">${showing}</span></div>
-    ${chips.length ? `<div class="filter-chips">${chips.map(([t, href]) => `<a class="filter-chip" href="${href}" aria-label="Remove filter ${esc(t)}">${icon('close')} ${esc(t)}</a>`).join('')}</div>` : ''}
+    ${chips.length ? `<div class="filter-chips">${chips.map(([t, href]) => `<a class="filter-chip" href="${href}" aria-label="Remove filter ${esc(t)}">${icon('filter-delete')} ${esc(t)}</a>`).join('')}</div>` : ''}
     ${group('Order By', `<ul class="filter-list filter-list--fixed">${SORT_SIDEBAR.map(([v, t]) => `<li${v === orderby ? ' class="is-active"' : ''}><a href="${link({ orderby: v === 'menu_order' ? '' : v })}"><span class="filter-name">${t}</span></a></li>`).join('')}</ul>`)}
     ${group('Categories', `<ul class="filter-list filter-list--fixed">${tree.map((t) => catOpt(t, false) + (t.children || []).map((c) => catOpt(c, true)).join('')).join('')}</ul>`, false)}
     ${group('Color', `<ul class="filter-list">${[{ slug: '', name: 'None' }, ...filters.color].map((c) => `<li${c.slug === color && color ? ' class="is-active"' : ''}><a href="${link({ pa_color: c.slug })}"><span class="filter-name">${esc(c.name)}</span></a></li>`).join('')}</ul>`)}
@@ -105,7 +105,7 @@ export default async function collection(main) {
         <div class="price-range__track"><div class="price-range__bar"></div>
           <input type="range" min="${lo}" max="${hi}" step="1" value="${minP ?? lo}" aria-label="Minimum price" data-range="min">
           <input type="range" min="${lo}" max="${hi}" step="1" value="${maxP ?? hi}" aria-label="Maximum price" data-range="max"></div></div>` : '<p class="filter-empty">No price range</p>', false, 'filter-group--price')}
-    ${col.kind !== 'shop' || chips.length ? '<a class="filter-reset" href="/shop/"><svg class="icon icon-reset" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11"/><path d="M15.5 8.6a4.8 4.8 0 100 6.8" fill="none" stroke="#fff" stroke-width="2.2"/></svg> Clear filters</a>' : ''}
+    ${col.kind !== 'shop' || chips.length ? `<a class="filter-reset" href="/shop/">${icon('filter-clear')} Clear filters</a>` : ''}
   </aside>`;
 
   main.innerHTML = html`<div class="shop-page-title${col.image ? '' : ' no-image'}">

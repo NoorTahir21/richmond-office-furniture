@@ -59,6 +59,11 @@
    ]
   }
  ],
+ "default_options": [
+  "Low",
+  "No",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 37058,

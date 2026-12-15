@@ -30,7 +30,7 @@ export default function wishlistPage(main) {
               <td><a href="/product/${it.handle}/"><strong>${esc(it.title)}</strong></a></td>
               <td>${it.price != null ? money(it.price) : '—'}</td>
               <td><button type="button" class="button is-small" data-w-cart="${i}">Add to cart</button></td>
-              <td><button type="button" class="remove-item" data-w-del="${i}" aria-label="Remove">${icon('close')}</button></td>
+              <td><button type="button" class="remove-item" data-w-del="${i}" aria-label="Remove">&times;</button></td>
             </tr>`)}
           </tbody>
         </table>

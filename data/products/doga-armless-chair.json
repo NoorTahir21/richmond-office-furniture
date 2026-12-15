@@ -43,6 +43,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Agave"
+ ],
  "variants": [
   {
    "id": 62441,

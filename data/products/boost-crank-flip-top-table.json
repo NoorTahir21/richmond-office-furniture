@@ -86,6 +86,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1500mm W x 750mm D",
+  "Beech",
+  "Black P/C"
+ ],
  "variants": [
   {
    "id": 32588,

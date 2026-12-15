@@ -68,6 +68,11 @@
    ]
   }
  ],
+ "default_options": [
+  "900mm DIA",
+  "White Satin",
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 39933,

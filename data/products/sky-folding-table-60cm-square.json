@@ -48,6 +48,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Black"
+ ],
  "variants": [
   {
    "id": 64113,

@@ -56,6 +56,11 @@
    ]
   }
  ],
+ "default_options": [
+  "600mm Dia x 1050mm H",
+  "Beech",
+  "Black P/C"
+ ],
  "variants": [
   {
    "id": 32517,

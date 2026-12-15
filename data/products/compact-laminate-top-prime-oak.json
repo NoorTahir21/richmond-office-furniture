@@ -93,6 +93,9 @@
    ]
   }
  ],
+ "default_options": [
+  "400 x 1000 x 13"
+ ],
  "variants": [
   {
    "id": 74826,

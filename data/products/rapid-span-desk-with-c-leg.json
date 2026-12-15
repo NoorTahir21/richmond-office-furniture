@@ -53,6 +53,10 @@
    ]
   }
  ],
+ "default_options": [
+  "White",
+  "1200 x 700"
+ ],
  "variants": [
   {
    "id": 39847,

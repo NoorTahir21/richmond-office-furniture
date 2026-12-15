@@ -60,6 +60,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Black Fabric / White P/C Frame",
+  "1200mmW x 1200mmH x 30mmT"
+ ],
  "variants": [
   {
    "id": 75789,

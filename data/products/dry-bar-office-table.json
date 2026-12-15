@@ -61,6 +61,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural Oak",
+  "White"
+ ],
  "variants": [
   {
    "id": 65334,

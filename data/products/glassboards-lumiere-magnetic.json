@@ -48,6 +48,9 @@
    ]
   }
  ],
+ "default_options": [
+  "900 x 600mm"
+ ],
  "variants": [
   {
    "id": 37311,

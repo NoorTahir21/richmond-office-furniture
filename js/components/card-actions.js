@@ -1,5 +1,5 @@
 // Delegated product-card actions: Quick Add to cart + Quick View modal popup.
-import { getProductIndex, getProduct, esc, html, priceHtml } from '../lib/data.js';
+import { getProductIndex, getProduct, esc, html, priceHtml, variantPriceHtml } from '../lib/data.js';
 import { cart } from '../store/cart.js';
 import { icon } from './icons.js';
 
@@ -14,7 +14,6 @@ async function openQuickView(handle) {
   try { p = await getProduct(handle); } catch { location.href = `/product/${handle}/`; return; }
 
   const images = p.images?.length ? p.images : [{ src: '/assets/images/site/richmond-logo.webp', alt: p.title }];
-  const defaultPrice = { min: p.price_min, max: p.price_max, cmp: p.compare_at_price, sale: p.on_sale };
   const cats = p.categories || [];
   const optionsHtml = p.options?.length ? html`<div class="product-variations">
     <button type="button" class="variations-clear is-hidden" data-qv-clear>Clear</button>
@@ -22,39 +21,43 @@ async function openQuickView(handle) {
       <label for="qv-opt-${idx}">${esc(opt.name)}</label>
       <select id="qv-opt-${idx}" data-qv-select="${idx}">
         <option value="">Choose an option</option>
-        ${opt.values.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`)}
+        ${opt.values.map((v) => `<option value="${esc(v)}"${v === p.default_options?.[idx] ? ' selected' : ''}>${esc(v)}</option>`)}
       </select>
     </div>`)}
   </div>` : '';
 
   document.querySelector('.qv-overlay')?.remove();
   document.body.insertAdjacentHTML('beforeend', html`<div class="qv-overlay" role="dialog" aria-modal="true" aria-label="${esc(p.title)}">
+    <button type="button" class="qv-close" data-qv-close aria-label="Close">${icon('close')}</button>
     <div class="qv-dialog">
-      <button type="button" class="qv-close" data-qv-close aria-label="Close">${icon('close')}</button>
       <div class="qv-grid">
         <div class="qv-gallery">
+          ${p.on_sale ? '<div class="badge-container"><div class="badge"><span class="badge-inner on-sale">Sale!</span></div></div>' : ''}
           <img id="qv-img" src="${images[0].src}" alt="${esc(images[0].alt || p.title)}">
           ${images.length > 1 ? html`
-            <button type="button" class="qv-arrow qv-arrow--prev" data-qv-prev aria-label="Previous image">${icon('angle-left')}</button>
-            <button type="button" class="qv-arrow qv-arrow--next" data-qv-next aria-label="Next image">${icon('angle-right')}</button>
+            <button type="button" class="qv-arrow qv-arrow--prev" data-qv-prev aria-label="Previous image">${icon('slider-prev')}</button>
+            <button type="button" class="qv-arrow qv-arrow--next" data-qv-next aria-label="Next image">${icon('slider-next')}</button>
             <div class="qv-dots">${images.map((_, i) => `<button type="button" class="qv-dot${i === 0 ? ' is-active' : ''}" data-qv-dot="${i}" aria-label="Image ${i + 1}"></button>`)}</div>
           ` : ''}
         </div>
         <div class="qv-info">
-          <h2 class="qv-title"><a href="/product/${p.handle}/">${esc(p.title)}</a></h2>
+          <h2 class="product-info__title"><a href="/product/${p.handle}/">${esc(p.title)}</a></h2>
           <div class="is-divider"></div>
-          <div class="qv-price" data-qv-price>${priceHtml(defaultPrice)}</div>
+          <div class="product-info__price">${priceHtml({ min: p.price_min, max: p.price_max, cmp: p.compare_at_price, sale: p.on_sale })}</div>
+          ${p.short_description ? `<div class="product-info__short">${p.short_description}</div>` : ''}
           ${optionsHtml}
-          <div class="qv-actions">
+          <div class="variant-desc" data-qv-variant-desc></div>
+          <div class="variant-price is-hidden" data-qv-variant-price></div>
+          <div class="product-actions">
             <div class="qty-control">
-              <button type="button" class="qty-btn" data-qv-minus aria-label="Decrease quantity">${icon('minus')}</button>
+              <button type="button" class="qty-btn" data-qv-minus aria-label="Decrease quantity">-</button>
               <input type="number" id="qv-qty" value="1" min="1" step="1" aria-label="Quantity">
-              <button type="button" class="qty-btn" data-qv-plus aria-label="Increase quantity">${icon('plus')}</button>
+              <button type="button" class="qty-btn" data-qv-plus aria-label="Increase quantity">+</button>
             </div>
             <button type="button" class="button" data-qv-add>Add to cart</button>
           </div>
           <div class="product-meta">
-            ${p.sku ? `<div><span>SKU:</span> <strong data-qv-sku>${esc(p.sku)}</strong></div>` : ''}
+            ${p.sku ? `<div><span>SKU:</span> <span data-qv-sku>${esc(p.sku)}</span></div>` : ''}
             ${cats.length ? `<div><span>Categories:</span> ${cats.map((c) => `<a href="${c.url}">${esc(c.title)}</a>`).join(', ')}</div>` : ''}
             ${p.vendor ? `<div><span>Brand:</span> ${p.vendor_handle ? `<a href="/brand/${esc(p.vendor_handle)}/">${esc(p.vendor)}</a>` : esc(p.vendor)}</div>` : ''}
           </div>
@@ -83,8 +86,9 @@ async function openQuickView(handle) {
 
   const selects = [...modal.querySelectorAll('[data-qv-select]')];
   const clearBtn = modal.querySelector('[data-qv-clear]');
-  const priceEl = modal.querySelector('[data-qv-price]');
+  const variantPriceEl = modal.querySelector('[data-qv-variant-price]');
   const skuEl = modal.querySelector('[data-qv-sku]');
+  const variantDescEl = modal.querySelector('[data-qv-variant-desc]');
   let activeVariant = null;
 
   const updateVariant = () => {
@@ -93,23 +97,21 @@ async function openQuickView(handle) {
     activeVariant = selects.length && chosen.every(Boolean)
       ? (p.variants || []).find((v) => v.options.every((val, idx) => val === chosen[idx])) || null
       : null;
+    variantPriceEl.classList.toggle('is-hidden', !activeVariant);
+    variantDescEl.innerHTML = activeVariant?.description || '';
     if (activeVariant) {
-      priceEl.innerHTML = priceHtml({
-        min: activeVariant.price, max: activeVariant.price,
-        cmp: activeVariant.compare_at_price,
-        sale: !!(activeVariant.compare_at_price && activeVariant.compare_at_price > activeVariant.price),
-      });
+      variantPriceEl.innerHTML = variantPriceHtml(p, activeVariant);
       if (skuEl && activeVariant.sku) skuEl.textContent = activeVariant.sku;
       if (activeVariant.image) {
         const idx = images.findIndex((im) => im.src === activeVariant.image);
         if (idx >= 0) setImg(idx); else imgEl.src = activeVariant.image;
       }
-    } else {
-      priceEl.innerHTML = priceHtml(defaultPrice);
-      if (skuEl && p.sku) skuEl.textContent = p.sku;
+    } else if (skuEl && p.sku) {
+      skuEl.textContent = p.sku;
     }
   };
   selects.forEach((s) => s.addEventListener('change', updateVariant));
+  updateVariant();
   clearBtn?.addEventListener('click', () => { selects.forEach((s) => { s.value = ''; }); updateVariant(); setImg(0); });
 
   const qtyEl = modal.querySelector('#qv-qty');

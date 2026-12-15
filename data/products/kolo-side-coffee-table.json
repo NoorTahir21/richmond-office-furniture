@@ -62,6 +62,11 @@
    ]
   }
  ],
+ "default_options": [
+  "500mm Dia x 457mm H",
+  "Black",
+  "Black P/C"
+ ],
  "variants": [
   {
    "id": 32433,

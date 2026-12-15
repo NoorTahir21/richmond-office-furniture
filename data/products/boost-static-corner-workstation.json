@@ -58,6 +58,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1500 x 1500mm",
+  "White Satin Frame / White Top",
+  "No Optional Extra"
+ ],
  "variants": [
   {
    "id": 74480,

@@ -47,6 +47,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Rustic"
+ ],
  "variants": [
   {
    "id": 76706,

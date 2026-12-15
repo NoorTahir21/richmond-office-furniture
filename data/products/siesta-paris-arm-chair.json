@@ -43,6 +43,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Marsala"
+ ],
  "variants": [
   {
    "id": 60996,

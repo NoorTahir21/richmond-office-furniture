@@ -74,6 +74,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1200mm W x 1200mm W x 600mm D",
+  "Beech & Ironstone"
+ ],
  "variants": [
   {
    "id": 85229,
@@ -86,7 +90,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1212 B/I",
    "image": "/assets/images/products/2026/07/rwcws1212-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85230,
@@ -99,7 +104,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1212 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1212-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85231,
@@ -112,7 +118,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1212 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1212-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85232,
@@ -125,7 +132,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1215 B/I",
    "image": "/assets/images/products/2026/07/rwcws1215-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85233,
@@ -138,7 +146,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1215 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1215-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85234,
@@ -151,7 +160,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1215 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1215-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85235,
@@ -164,7 +174,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1218 B/I",
    "image": "/assets/images/products/2026/07/rwcws1218-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85236,
@@ -177,7 +188,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1218 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1218-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85237,
@@ -190,7 +202,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1218 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1218-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85238,
@@ -203,7 +216,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1221 B/I",
    "image": "/assets/images/products/2026/07/rwcws1221-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85239,
@@ -216,7 +230,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1221 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1221-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85240,
@@ -229,7 +244,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1221 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1221-nw_i-1.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85241,
@@ -242,7 +258,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1515 B/I",
    "image": "/assets/images/products/2026/07/rwcws1515-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85242,
@@ -255,7 +272,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1515 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1515-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85243,
@@ -268,7 +286,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1515 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1515-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85244,
@@ -281,7 +300,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1815 B/I",
    "image": "/assets/images/products/2026/07/rwcws1518-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85245,
@@ -294,7 +314,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1815 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1815-no_i-3.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85246,
@@ -307,7 +328,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1815 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1815-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85247,
@@ -320,7 +342,8 @@
    "compare_at_price": null,
    "sku": "CCW1875 B/I",
    "image": "/assets/images/products/2026/07/rwcws1818-b_i-2-scaled.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85250,
@@ -333,7 +356,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1818 B/I",
    "image": "/assets/images/products/2026/07/rwcws1818-b_i-2-scaled.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85251,
@@ -346,7 +370,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1818 NO/I",
    "image": "/assets/images/products/2026/07/rwcws1818-no_i-scaled.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85252,
@@ -359,7 +384,8 @@
    "compare_at_price": null,
    "sku": "RWCWS1818 NW/I",
    "image": "/assets/images/products/2026/07/rwcws1818-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85253,
@@ -372,7 +398,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2115 B/I",
    "image": "/assets/images/products/2026/07/rwcws1518-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85254,
@@ -385,7 +412,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2115 NO/I",
    "image": "/assets/images/products/2026/07/rwcws2115-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85255,
@@ -398,7 +426,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2115 NW/I",
    "image": "/assets/images/products/2026/07/rwcws2115-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85256,
@@ -411,7 +440,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2118 B/I",
    "image": "/assets/images/products/2026/07/rwcws1821-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85257,
@@ -424,7 +454,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2118 NO/I",
    "image": "/assets/images/products/2026/07/rwcws2118-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85258,
@@ -437,7 +468,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2118 NW/I",
    "image": "/assets/images/products/2026/07/rwcws2118-nw_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85259,
@@ -450,7 +482,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2121 B/I",
    "image": "/assets/images/products/2026/07/rwcws2121-b_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   },
   {
    "id": 85260,
@@ -463,7 +496,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2121 NO/I",
    "image": "/assets/images/products/2026/07/rwcws2121-no_i.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Raoid Worker Corner Workstation</p>"
   },
   {
    "id": 85261,
@@ -476,7 +510,8 @@
    "compare_at_price": null,
    "sku": "RWCWS2121 NW/I",
    "image": "/assets/images/products/2026/07/rwcws2121-nw_i-1.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Corner Workstation</p>"
   }
  ],
  "images": [

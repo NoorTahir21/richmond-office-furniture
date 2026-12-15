@@ -51,6 +51,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Left Hand"
+ ],
  "variants": [
   {
    "id": 73780,

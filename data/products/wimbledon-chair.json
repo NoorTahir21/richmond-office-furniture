@@ -65,6 +65,10 @@
    ]
   }
  ],
+ "default_options": [
+  "No Arms",
+  "No Pads"
+ ],
  "variants": [
   {
    "id": 39150,

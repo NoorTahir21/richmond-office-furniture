@@ -51,6 +51,10 @@
    ]
   }
  ],
+ "default_options": [
+  "880mm Wide",
+  "Black"
+ ],
  "variants": [
   {
    "id": 37551,

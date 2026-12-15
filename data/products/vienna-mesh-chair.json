@@ -55,6 +55,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Black",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 39192,

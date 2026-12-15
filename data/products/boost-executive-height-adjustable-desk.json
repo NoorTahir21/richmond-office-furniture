@@ -94,6 +94,13 @@
    ]
   }
  ],
+ "default_options": [
+  "1800mm x 1800mm x 750mm-500mm",
+  "Natural Oak",
+  "black P/C",
+  "Yes",
+  "Left Hand Side Cabinet Return"
+ ],
  "variants": [
   {
    "id": 76722,

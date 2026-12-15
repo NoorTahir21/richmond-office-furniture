@@ -76,6 +76,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Light Grey Fabric",
+  "No Send in Box -"
+ ],
  "variants": [
   {
    "id": 77066,

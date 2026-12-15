@@ -43,6 +43,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Green"
+ ],
  "variants": [
   {
    "id": 67590,

@@ -1,6 +1,5 @@
 // Product card (Flatsome .product-small box). Shopify: snippets/product-card.liquid.
 import { esc, html, priceHtml } from '../lib/data.js';
-import { icon } from './icons.js';
 
 export function productCard(p, { cls = '' } = {}) {
   const url = `/product/${p.h}/`;
@@ -10,9 +9,8 @@ export function productCard(p, { cls = '' } = {}) {
       <div class="box-image">
         <a href="${url}" aria-label="${esc(p.t)}">
           <img src="${p.img || ''}" alt="${esc(p.t)}" width="300" height="300" loading="lazy">
-          ${p.img2 ? `<img class="back-image" src="${p.img2}" alt="" width="300" height="300" loading="lazy">` : ''}
         </a>
-        <button type="button" class="card-cart" data-card-add="${p.h}" aria-label="${p.var ? `Select options for ${esc(p.t)}` : `Add ${esc(p.t)} to cart`}">${icon('cart')}</button>
+        <button type="button" class="card-cart" data-card-add="${p.h}" aria-label="${p.var ? `Select options for ${esc(p.t)}` : `Add ${esc(p.t)} to cart`}">+</button>
         <a class="quick-view" href="${url}" data-quick-view="${p.h}">Quick View</a>
       </div>
       <div class="box-text">

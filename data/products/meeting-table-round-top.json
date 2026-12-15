@@ -74,6 +74,11 @@
    ]
   }
  ],
+ "default_options": [
+  "900mm Round Top",
+  "Natural Oak",
+  "White"
+ ],
  "variants": [
   {
    "id": 66138,

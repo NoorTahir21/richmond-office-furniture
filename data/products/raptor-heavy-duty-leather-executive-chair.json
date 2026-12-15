@@ -57,6 +57,9 @@
    ]
   }
  ],
+ "default_options": [
+  "No"
+ ],
  "variants": [
   {
    "id": 78839,

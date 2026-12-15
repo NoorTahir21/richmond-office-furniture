@@ -46,6 +46,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Sienna",
+  "600mmR"
+ ],
  "variants": [
   {
    "id": 68192,

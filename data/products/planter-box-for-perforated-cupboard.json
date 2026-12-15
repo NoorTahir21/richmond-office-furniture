@@ -65,6 +65,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Black",
+  "1200mm"
+ ],
  "variants": [
   {
    "id": 75203,

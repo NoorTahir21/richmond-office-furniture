@@ -81,6 +81,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200 x 750mm",
+  "Black frame with Natural Oak top",
+  "No Optional Extras"
+ ],
  "variants": [
   {
    "id": 75939,

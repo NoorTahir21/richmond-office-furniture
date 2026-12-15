@@ -44,6 +44,9 @@
    ]
   }
  ],
+ "default_options": [
+  "800W x 800H"
+ ],
  "variants": [
   {
    "id": 42352,

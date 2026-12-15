@@ -82,6 +82,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200 x 750mm",
+  "White Frame Oak Top",
+  "No Optional Extras"
+ ],
  "variants": [
   {
    "id": 63236,

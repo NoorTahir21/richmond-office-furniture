@@ -61,6 +61,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Oak",
+  "Navy Vinyl"
+ ],
  "variants": [
   {
    "id": 80999,

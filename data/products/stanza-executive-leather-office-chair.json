@@ -57,6 +57,9 @@
    ]
   }
  ],
+ "default_options": [
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 85443,
@@ -68,7 +71,8 @@
    "compare_at_price": 2275.0,
    "sku": "ROF00-20555",
    "image": "/assets/images/products/2025/02/stanza-executive-leather-office-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Stanza executive leather chair</p>"
   },
   {
    "id": 85444,
@@ -80,7 +84,8 @@
    "compare_at_price": 2330.0,
    "sku": "ROF00-20555",
    "image": "/assets/images/products/2025/02/stanza-executive-leather-office-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Stanza executive leather chair</p>"
   }
  ],
  "images": [

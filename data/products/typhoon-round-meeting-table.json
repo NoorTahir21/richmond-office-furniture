@@ -58,6 +58,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural Oak",
+  "Black Base"
+ ],
  "variants": [
   {
    "id": 32316,

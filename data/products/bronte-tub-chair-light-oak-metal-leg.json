@@ -45,6 +45,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Gravity Slate"
+ ],
  "variants": [
   {
    "id": 64829,

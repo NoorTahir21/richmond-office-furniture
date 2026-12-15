@@ -80,6 +80,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1800 x 1200mm",
+  "Oak",
+  "Black"
+ ],
  "variants": [
   {
    "id": 61138,

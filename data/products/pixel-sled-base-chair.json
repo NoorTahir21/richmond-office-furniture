@@ -67,6 +67,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Amber PU",
+  "Black P/C"
+ ],
  "variants": [
   {
    "id": 79260,

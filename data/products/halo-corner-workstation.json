@@ -82,6 +82,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1500 x 1500mm",
+  "White frame with White top",
+  "No Optional Extra"
+ ],
  "variants": [
   {
    "id": 73805,

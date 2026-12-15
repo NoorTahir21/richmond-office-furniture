@@ -81,7 +81,7 @@ export default async function article(main) {
       </footer>
 
       <div class="article-author">
-        <div class="article-author__avatar">${icon('user')}</div>
+        <div class="article-author__avatar"><img src="/assets/images/site/author-avatar.webp" alt="" width="90" height="90" loading="lazy"></div>
         <div class="article-author__info">
           <h5>Admin</h5>
           <p>Adam Sherwell has been in the furniture industry for 45 years. Starting with upholstery factory manufacturing and designing. Retail office furniture supplying furniture, design &amp; installation. Retail domestic furniture showroom in Richmond VIC. Commercial furniture for hotels &amp; resorts, design, manufacture and project manage from quoting to installation.</p>

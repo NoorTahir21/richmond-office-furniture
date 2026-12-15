@@ -1,8 +1,9 @@
 // Product detail template: /product/<handle>/
 // Shopify: templates/product.json -> main-product + related-products sections.
-import { getProduct, getProductIndex, esc, html, priceHtml, applySeo } from '../lib/data.js';
+import { getProduct, getProductIndex, esc, html, priceHtml, variantPriceHtml, applySeo } from '../lib/data.js';
 import { breadcrumbs } from '../components/breadcrumbs.js';
 import { productCard } from '../components/product-card.js';
+import { sliderShell, initSlider } from '../components/slider.js';
 import { icon } from '../components/icons.js';
 import { cart, quote, wishlist } from '../store/cart.js';
 import notFound from './not-found.js';
@@ -51,7 +52,6 @@ export default async function product(main) {
     `${i ? '<span class="divider">/</span>' : ''}<a href="${it.url}">${esc(it.title)}</a>`
   ).join(' ')}</nav>`;
 
-  const defaultPrice = { min: p.price_min, max: p.price_max, cmp: p.compare_at_price, sale: p.on_sale };
   const inWish = wishlist.items().some((w) => w.handle === p.handle);
 
   const optionsHtml = p.options?.length ? html`<div class="product-variations">
@@ -60,7 +60,7 @@ export default async function product(main) {
       <label for="var-opt-${idx}">${esc(opt.name)}</label>
       <select id="var-opt-${idx}" data-var-select="${idx}">
         <option value="">Choose an option</option>
-        ${opt.values.map((v, vi) => `<option value="${esc(v)}"${vi === 0 ? ' selected' : ''}>${esc(v)}</option>`)}
+        ${opt.values.map((v) => `<option value="${esc(v)}"${v === p.default_options?.[idx] ? ' selected' : ''}>${esc(v)}</option>`)}
       </select>
     </div>`)}
   </div>` : '';
@@ -79,16 +79,16 @@ export default async function product(main) {
           <div class="product-gallery__main">
             ${p.on_sale ? '<div class="badge-container"><div class="badge"><span class="badge-inner on-sale">Sale!</span></div></div>' : ''}
             <img id="product-main-img" src="${images[0].src}" alt="${esc(images[0].alt || p.title)}" fetchpriority="high">
-            <button type="button" class="product-gallery__zoom" data-zoom-img aria-label="Enlarge image">${icon('search')}</button>
+            <button type="button" class="product-gallery__zoom" data-zoom-img aria-label="Enlarge image">${icon('expand')}</button>
           </div>
           ${images.length > 1 ? html`<div class="product-gallery__thumbs-wrap">
-            ${images.length > 4 ? `<button type="button" class="thumbs-arrow thumbs-arrow--prev" data-thumbs-prev aria-label="Previous thumbnails">${icon('angle-left')}</button>` : ''}
+            ${images.length > 4 ? `<button type="button" class="thumbs-arrow thumbs-arrow--prev" data-thumbs-prev aria-label="Previous thumbnails">${icon('slider-prev')}</button>` : ''}
             <div class="product-gallery__thumbs-viewport">
               <div class="product-gallery__thumbs" data-thumbs-track>
                 ${images.map((im, i) => `<button type="button" class="product-thumb${i === 0 ? ' is-active' : ''}" data-thumb="${i}" aria-label="View image ${i + 1}"><img src="${im.thumb || im.src}" alt="${esc(im.alt || p.title)}" width="120" height="120" loading="lazy"></button>`)}
               </div>
             </div>
-            ${images.length > 4 ? `<button type="button" class="thumbs-arrow thumbs-arrow--next" data-thumbs-next aria-label="Next thumbnails">${icon('angle-right')}</button>` : ''}
+            ${images.length > 4 ? `<button type="button" class="thumbs-arrow thumbs-arrow--next" data-thumbs-next aria-label="Next thumbnails">${icon('slider-next')}</button>` : ''}
           </div>` : ''}
         </div>
 
@@ -96,14 +96,16 @@ export default async function product(main) {
           ${crumbHtml}
           <h1 class="product-info__title">${esc(p.title)}</h1>
           <div class="is-divider"></div>
-          <div class="product-info__price" data-price>${priceHtml(defaultPrice)}</div>
+          <div class="product-info__price">${priceHtml({ min: p.price_min, max: p.price_max, cmp: p.compare_at_price, sale: p.on_sale })}</div>
           ${p.short_description ? `<div class="product-info__short">${p.short_description}</div>` : ''}
           ${optionsHtml}
+          <div class="variant-desc" data-variant-desc></div>
+          <div class="variant-price is-hidden" data-variant-price></div>
           <div class="product-actions">
             <div class="qty-control">
-              <button type="button" class="qty-btn" data-qty-minus aria-label="Decrease quantity">${icon('minus')}</button>
+              <button type="button" class="qty-btn" data-qty-minus aria-label="Decrease quantity">-</button>
               <input type="number" id="product-qty" value="1" min="1" step="1" aria-label="Quantity">
-              <button type="button" class="qty-btn" data-qty-plus aria-label="Increase quantity">${icon('plus')}</button>
+              <button type="button" class="qty-btn" data-qty-plus aria-label="Increase quantity">+</button>
             </div>
             <button type="button" class="button product-add-cart" data-add-cart>Add to cart</button>
             <button type="button" class="button product-add-quote" data-add-quote>Get a quote</button>
@@ -111,22 +113,22 @@ export default async function product(main) {
 
           <div class="express-pay-demo" aria-label="Express checkout demo">
             <div class="express-pay-demo__row">
-              <button type="button" class="express-btn express-btn--apple" data-demo-pay>Apple Pay</button>
-              <button type="button" class="express-btn express-btn--gpay" data-demo-pay>G Pay</button>
+              <button type="button" class="express-btn express-btn--apple" data-demo-pay><img src="/assets/images/site/payment/btn-apple-pay.svg" alt="Apple Pay" width="57" height="23"></button>
+              <button type="button" class="express-btn express-btn--gpay" data-demo-pay><img src="/assets/images/site/payment/btn-google-pay.svg" alt="Google Pay" width="50" height="21"></button>
             </div>
-            <button type="button" class="express-btn express-btn--link" data-demo-pay>Pay securely with link</button>
-            <p class="express-pay-demo__note" data-pay-in-4>${p.price_min != null ? `Pay in 4 interest-free payments of <strong>$${(p.price_min / 4).toFixed(2)}</strong> with <strong>PayPal</strong>. <a href="#pay-in-4" data-demo-pay>Learn more</a>` : ''}</p>
-            <button type="button" class="express-btn express-btn--paypal" data-demo-pay>Pay with PayPal</button>
+            <button type="button" class="express-btn express-btn--link" data-demo-pay>Pay securely with <img src="/assets/images/site/payment/btn-link.svg" alt="Link" width="60" height="20"></button>
+            <p class="express-pay-demo__note" data-pay-in-4>${p.price_min != null ? `Pay in 4 interest-free payments of <span data-pay-amount>$${(p.price_min / 4).toFixed(2)}</span> with <img src="/assets/images/site/payment/btn-paypal.svg" alt="PayPal" width="47" height="15">. <a href="#pay-in-4" data-demo-pay>Learn more</a>` : ''}</p>
+            <button type="button" class="express-btn express-btn--paypal" data-demo-pay>Pay with <img src="/assets/images/site/payment/btn-paypal.svg" alt="PayPal" width="73" height="23"></button>
           </div>
 
           <div class="product-meta">
-            ${p.sku ? `<div><span>SKU:</span> <strong data-sku>${esc(p.sku)}</strong></div>` : ''}
+            ${p.sku ? `<div><span>SKU:</span> <span data-sku>${esc(p.sku)}</span></div>` : ''}
             ${cats.length ? `<div><span>Categories:</span> ${cats.map((c) => `<a href="${c.url}">${esc(c.title)}</a>`).join(', ')}</div>` : ''}
             ${p.vendor ? `<div><span>Brand:</span> ${p.vendor_handle ? `<a href="/brand/${esc(p.vendor_handle)}/">${esc(p.vendor)}</a>` : esc(p.vendor)}</div>` : ''}
           </div>
 
           <div class="product-share" aria-label="Share product">
-            <a href="https://wa.me/?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">${icon('whatsapp')}</a>
+            <a class="share-whatsapp" href="https://wa.me/?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">${icon('whatsapp')}</a>
             <a href="https://www.facebook.com/sharer.php?u=${shareUrl}" target="_blank" rel="noopener" aria-label="Share on Facebook">${icon('facebook')}</a>
             <a href="https://twitter.com/share?url=${shareUrl}&text=${shareTitle}" target="_blank" rel="noopener" aria-label="Share on Twitter">${icon('twitter')}</a>
             <a href="mailto:?subject=${shareTitle}&body=${shareUrl}" aria-label="Email product">${icon('envelope')}</a>
@@ -153,11 +155,11 @@ export default async function product(main) {
     </div>
   </section>`;
 
-  bindProduct(main, p, images, defaultPrice);
+  bindProduct(main, p, images);
   loadRelated(main.querySelector('#related-products'), p);
 }
 
-function bindProduct(main, p, images, defaultPrice) {
+function bindProduct(main, p, images) {
   const mainImg = main.querySelector('#product-main-img');
   const thumbs = [...main.querySelectorAll('[data-thumb]')];
   const track = main.querySelector('[data-thumbs-track]');
@@ -187,7 +189,7 @@ function bindProduct(main, p, images, defaultPrice) {
   main.querySelector('[data-zoom-img]')?.addEventListener('click', () => {
     const modal = document.createElement('div');
     modal.className = 'lightbox';
-    modal.innerHTML = `<button type="button" class="lightbox__close" aria-label="Close">${icon('close')}</button><img src="${mainImg.src}" alt="${esc(p.title)}">`;
+    modal.innerHTML = `<button type="button" class="lightbox__close" aria-label="Close">${icon('lightbox-close')}</button><img src="${mainImg.src}" alt="${esc(p.title)}">`;
     modal.addEventListener('click', (e) => { if (e.target === modal || e.target.closest('.lightbox__close')) modal.remove(); });
     document.body.append(modal);
   });
@@ -195,11 +197,12 @@ function bindProduct(main, p, images, defaultPrice) {
   // Variations
   const selects = [...main.querySelectorAll('[data-var-select]')];
   const clearBtn = main.querySelector('[data-clear-vars]');
-  const priceEl = main.querySelector('[data-price]');
+  const variantPriceEl = main.querySelector('[data-variant-price]');
+  const variantDescEl = main.querySelector('[data-variant-desc]');
+  const payIn4El = main.querySelector('[data-pay-amount]');
   const skuEl = main.querySelector('[data-sku]');
   let activeVariant = null;
 
-  // Auto-select first value if only 1 option? No, WooCommerce starts unselected or matches selected.
   const updateVariant = () => {
     const chosen = selects.map((s) => s.value);
     const anyChosen = chosen.some(Boolean);
@@ -209,20 +212,18 @@ function bindProduct(main, p, images, defaultPrice) {
     } else {
       activeVariant = null;
     }
+    variantPriceEl.classList.toggle('is-hidden', !activeVariant);
+    variantDescEl.innerHTML = activeVariant?.description || '';
+    if (payIn4El) payIn4El.textContent = `$${((activeVariant?.price ?? p.price_min) / 4).toFixed(2)}`;
     if (activeVariant) {
-      priceEl.innerHTML = priceHtml({
-        min: activeVariant.price, max: activeVariant.price,
-        cmp: activeVariant.compare_at_price,
-        sale: !!(activeVariant.compare_at_price && activeVariant.compare_at_price > activeVariant.price),
-      });
+      variantPriceEl.innerHTML = variantPriceHtml(p, activeVariant);
       if (skuEl && activeVariant.sku) skuEl.textContent = activeVariant.sku;
       if (activeVariant.image) {
         const idx = images.findIndex((im) => im.src === activeVariant.image);
         setImage(activeVariant.image, idx);
       }
-    } else {
-      priceEl.innerHTML = priceHtml(defaultPrice);
-      if (skuEl && p.sku) skuEl.textContent = p.sku;
+    } else if (skuEl && p.sku) {
+      skuEl.textContent = p.sku;
     }
   };
   selects.forEach((s) => s.addEventListener('change', updateVariant));
@@ -301,7 +302,8 @@ async function loadRelated(el, p) {
   if (!el) return;
   const idx = await getProductIndex();
   const cols = new Set(p.collections || []);
-  const rel = idx.filter((x) => x.h !== p.handle && x.c.some((c) => cols.has(c))).slice(0, 4);
+  const rel = idx.filter((x) => x.h !== p.handle && x.c.some((c) => cols.has(c))).slice(0, 8);
   if (!rel.length) return;
-  el.innerHTML = `<h3 class="related-products__heading">Related products</h3><div class="related-products__grid">${rel.map((x) => productCard(x)).join('')}</div>`;
+  el.innerHTML = `<h3 class="related-products__heading">Related products</h3>${sliderShell('slider--related')}`;
+  initSlider(el, rel.map((x) => productCard(x)), { cols: { 0: 2, 550: 3, 850: 4 } });
 }

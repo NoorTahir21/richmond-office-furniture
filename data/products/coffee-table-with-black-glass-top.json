@@ -39,6 +39,9 @@
    ]
   }
  ],
+ "default_options": [
+  "1200 x 600"
+ ],
  "variants": [
   {
    "id": 39990,

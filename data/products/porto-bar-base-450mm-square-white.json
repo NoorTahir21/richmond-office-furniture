@@ -38,6 +38,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Default Title"
+ ],
  "variants": [
   {
    "id": 62403,

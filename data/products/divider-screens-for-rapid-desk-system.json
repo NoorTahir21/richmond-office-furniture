@@ -64,6 +64,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Grey",
+  "1250H x 750mmW"
+ ],
  "variants": [
   {
    "id": 39606,

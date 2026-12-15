@@ -46,6 +46,9 @@
    ]
   }
  ],
+ "default_options": [
+  "MOD 1"
+ ],
  "variants": [
   {
    "id": 40100,

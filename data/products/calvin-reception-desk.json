@@ -53,6 +53,10 @@
    ]
   }
  ],
+ "default_options": [
+  "2100mm Wide",
+  "Left Hand"
+ ],
  "variants": [
   {
    "id": 39021,

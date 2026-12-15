@@ -53,6 +53,11 @@
    ]
   }
  ],
+ "default_options": [
+  "Black Frame",
+  "No Send in Box",
+  "No optional Extras"
+ ],
  "variants": [
   {
    "id": 32425,

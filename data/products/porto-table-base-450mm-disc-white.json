@@ -39,6 +39,9 @@
    ]
   }
  ],
+ "default_options": [
+  "700mmH"
+ ],
  "variants": [
   {
    "id": 38323,

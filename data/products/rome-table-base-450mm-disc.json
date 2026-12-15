@@ -45,6 +45,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Brass",
+  "730mmH"
+ ],
  "variants": [
   {
    "id": 38288,

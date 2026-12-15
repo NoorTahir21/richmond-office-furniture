@@ -51,6 +51,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Low"
+ ],
  "variants": [
   {
    "id": 62311,

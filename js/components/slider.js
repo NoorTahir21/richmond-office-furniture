@@ -10,8 +10,8 @@ const pick = (map) => {
 
 export const sliderShell = (cls = '') => `<div class="slider ${cls}" data-slider>
   <div class="slider__viewport"><div class="slider__track"></div></div>
-  <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Previous">${icon('angle-left')}</button>
-  <button type="button" class="slider__arrow slider__arrow--next" aria-label="Next">${icon('angle-right')}</button>
+  <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Previous">${icon('slider-prev')}</button>
+  <button type="button" class="slider__arrow slider__arrow--next" aria-label="Next">${icon('slider-next')}</button>
 </div>`;
 
 export function initSlider(root, items, { cols = { 0: 1 }, per = null, step = 'page', wrap = true } = {}) {

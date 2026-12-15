@@ -46,6 +46,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 40003,

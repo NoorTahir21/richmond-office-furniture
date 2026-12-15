@@ -39,6 +39,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Copper"
+ ],
  "variants": [
   {
    "id": 37732,

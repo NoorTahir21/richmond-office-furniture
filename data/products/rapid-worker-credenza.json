@@ -54,6 +54,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural Oak/Ironstone",
+  "1200W x 450D x 730H"
+ ],
  "variants": [
   {
    "id": 40167,

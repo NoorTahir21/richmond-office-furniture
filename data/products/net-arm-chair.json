@@ -50,6 +50,10 @@
    ]
   }
  ],
+ "default_options": [
+  "White",
+  "No Seat Pad"
+ ],
  "variants": [
   {
    "id": 38940,

@@ -50,6 +50,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Gravity Steel"
+ ],
  "variants": [
   {
    "id": 64958,

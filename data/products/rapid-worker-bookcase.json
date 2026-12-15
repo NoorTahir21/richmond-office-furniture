@@ -54,6 +54,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural Oak/Ironstone",
+  "900W X 315D X 900H"
+ ],
  "variants": [
   {
    "id": 40185,

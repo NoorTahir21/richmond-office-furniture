@@ -88,6 +88,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200",
+  "White Frame with White top",
+  "No Optional Extra"
+ ],
  "variants": [
   {
    "id": 76216,

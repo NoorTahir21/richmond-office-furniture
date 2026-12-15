@@ -53,6 +53,11 @@
    ]
   }
  ],
+ "default_options": [
+  "Black Fabric",
+  "No Adjustable Arms",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 74583,

@@ -67,6 +67,11 @@
    ]
   }
  ],
+ "default_options": [
+  "900mm DIA",
+  "Beech",
+  "Black Frame"
+ ],
  "variants": [
   {
    "id": 32298,

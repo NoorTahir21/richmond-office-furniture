@@ -61,6 +61,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200X700D",
+  "White",
+  "White"
+ ],
  "variants": [
   {
    "id": 39827,

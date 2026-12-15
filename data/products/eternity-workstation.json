@@ -75,6 +75,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200 x 750mmD",
+  "White",
+  "White"
+ ],
  "variants": [
   {
    "id": 63693,

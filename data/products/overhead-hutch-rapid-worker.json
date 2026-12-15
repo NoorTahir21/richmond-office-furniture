@@ -78,6 +78,10 @@
    ]
   }
  ],
+ "default_options": [
+  "beech/ironstone",
+  "1200W x 315D x 1070H"
+ ],
  "variants": [
   {
    "id": 40151,

@@ -58,6 +58,10 @@
    ]
   }
  ],
+ "default_options": [
+  "White",
+  "Natural"
+ ],
  "variants": [
   {
    "id": 63492,

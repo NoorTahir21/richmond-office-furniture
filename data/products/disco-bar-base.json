@@ -48,6 +48,10 @@
    ]
   }
  ],
+ "default_options": [
+  "450DIA",
+  "Black"
+ ],
  "variants": [
   {
    "id": 60865,

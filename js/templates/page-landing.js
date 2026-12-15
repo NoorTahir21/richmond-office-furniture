@@ -18,10 +18,11 @@ export default async function pageLanding(main) {
 
   main.innerHTML = html`<div class="landing-page">${data.body_html}</div>`;
 
+  // The page content carries the original icon-font markup (<i class="icon-angle-down">); swap in the inline SVGs
+  main.querySelectorAll('i[class^="icon-"]').forEach((i) => { i.outerHTML = icon(i.className.slice(5)); });
+
   // Wire Flatsome accordion toggles in landing pages
   main.querySelectorAll('.accordion-title').forEach((a) => {
-    const toggleBtn = a.querySelector('.toggle');
-    if (toggleBtn && !toggleBtn.querySelector('svg')) toggleBtn.innerHTML = icon('angle-down');
     a.addEventListener('click', (e) => {
       e.preventDefault();
       const item = a.closest('.accordion-item');

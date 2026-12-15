@@ -58,6 +58,10 @@
    ]
   }
  ],
+ "default_options": [
+  "No",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 77394,
@@ -70,7 +74,8 @@
    "compare_at_price": 230.0,
    "sku": "P350H-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-high-back-task-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 high back task chair</p>"
   },
   {
    "id": 77395,
@@ -83,7 +88,8 @@
    "compare_at_price": 255.0,
    "sku": "P350H-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-high-back-task-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 high back task chair</p>"
   },
   {
    "id": 77396,
@@ -96,7 +102,8 @@
    "compare_at_price": 277.0,
    "sku": "P350H-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-high-back-task-chair-with-arms.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 high back task chair with arms</p>"
   },
   {
    "id": 77397,
@@ -109,7 +116,8 @@
    "compare_at_price": 302.0,
    "sku": "P350H-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-high-back-task-chair-with-arms.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 high back task chair with arms</p>"
   }
  ],
  "images": [

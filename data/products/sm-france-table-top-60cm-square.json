@@ -47,6 +47,9 @@
    ]
   }
  ],
+ "default_options": [
+  "City"
+ ],
  "variants": [
   {
    "id": 76709,

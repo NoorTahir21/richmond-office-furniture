@@ -47,6 +47,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1016mmH",
+  "White"
+ ],
  "variants": [
   {
    "id": 65263,

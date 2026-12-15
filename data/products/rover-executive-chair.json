@@ -57,6 +57,9 @@
    ]
   }
  ],
+ "default_options": [
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 53697,

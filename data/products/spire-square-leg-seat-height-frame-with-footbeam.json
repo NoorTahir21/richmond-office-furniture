@@ -53,6 +53,10 @@
    ]
   }
  ],
+ "default_options": [
+  "990 x 390 x 420H with footbeam",
+  "Black"
+ ],
  "variants": [
   {
    "id": 60851,

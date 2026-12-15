@@ -98,7 +98,7 @@ export const SECTIONS = {
       ${sliderShell('slider--reviews')}</div></section>`,
     init(el, s) {
       const items = s.blocks.map((r) => html`<div class="review-card"><div class="review-card__inner">
-        <div class="review-card__top"><span class="review-card__stars" aria-label="${r.rating} out of 5 stars">${icon('star').repeat(r.rating)}</span>${icon('verified', 'review-card__verified')}<span class="review-card__g">${icon('google')}</span></div>
+        <div class="review-card__top"><span class="review-card__stars" aria-label="${r.rating} out of 5 stars">${icon('star').repeat(r.rating)}</span>${icon('verified', 'review-card__verified')}<span class="review-card__g"><img src="/assets/images/site/review-google.webp" alt="Google" width="20" height="20" loading="lazy"></span></div>
         <p class="review-card__text" data-review-text>${esc(r.text)}</p>
         ${r.text.length > 110 ? '<button type="button" class="review-card__more" data-read-more>Read more</button>' : ''}
       </div>

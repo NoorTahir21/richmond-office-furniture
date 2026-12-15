@@ -48,6 +48,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Oak",
+  "White"
+ ],
  "variants": [
   {
    "id": 39970,

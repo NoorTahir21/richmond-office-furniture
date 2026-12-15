@@ -73,6 +73,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Oak",
+  "Taupe Vinyl"
+ ],
  "variants": [
   {
    "id": 80765,

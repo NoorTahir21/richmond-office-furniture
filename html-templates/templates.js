@@ -90,6 +90,8 @@
       initStaticSlider(el, { cols: { 0: 2, 550: 3, 850: 4 }, per: { 0: 2, 550: 8 }, step: 'page' });
     } else if (el.classList.contains('slider--collections')) {
       initStaticSlider(el, { cols: { 0: 2, 550: 3, 850: 4 }, step: 'item' });
+    } else if (el.classList.contains('slider--related')) {
+      initStaticSlider(el, { cols: { 0: 2, 550: 3, 850: 4 } });
     } else if (el.classList.contains('slider--reviews')) {
       initStaticSlider(el, { cols: { 0: 1, 550: 2, 850: 3, 1000: 4 }, step: 'item' });
     } else {
@@ -216,12 +218,4 @@
     if (plus) plus.addEventListener('click', function () { input.value = (+input.value || 1) + 1; });
   });
 
-  // 8. Chat bubble dismiss
-  var dismiss = document.querySelector('.chat-widget__dismiss');
-  if (dismiss) {
-    dismiss.addEventListener('click', function () {
-      var bubble = document.querySelector('.chat-widget__bubble');
-      if (bubble) bubble.remove();
-    });
-  }
 })();

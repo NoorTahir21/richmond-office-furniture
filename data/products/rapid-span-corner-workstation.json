@@ -80,6 +80,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1800 X 1200 X 700",
+  "White",
+  "White"
+ ],
  "variants": [
   {
    "id": 39779,

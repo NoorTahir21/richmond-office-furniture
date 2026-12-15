@@ -58,6 +58,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200mm",
+  "White Satin Frame / White Top",
+  "No Optional Extras"
+ ],
  "variants": [
   {
    "id": 74112,

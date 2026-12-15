@@ -72,6 +72,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1800X1200X700D",
+  "White"
+ ],
  "variants": [
   {
    "id": 39807,

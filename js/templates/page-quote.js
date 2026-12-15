@@ -21,7 +21,7 @@ export default function pageQuote(main) {
             <td><a href="/product/${it.handle}/">${esc(it.title)}</a>${it.variantTitle ? ` — <small>${esc(it.variantTitle)}</small>` : ''}</td>
             <td>${it.price != null ? money(it.price) : 'POA'}</td>
             <td><input type="number" class="quote-qty" data-q-qty="${i}" value="${it.qty}" min="1" aria-label="Quantity"></td>
-            <td><button type="button" class="remove-item" data-q-del="${i}" aria-label="Remove">${icon('close')}</button></td>
+            <td><button type="button" class="remove-item" data-q-del="${i}" aria-label="Remove">&times;</button></td>
           </tr>`)}
         </tbody>
       </table>

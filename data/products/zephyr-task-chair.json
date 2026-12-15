@@ -65,6 +65,11 @@
    ]
   }
  ],
+ "default_options": [
+  "Black Fabric",
+  "No Arms",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 86003,

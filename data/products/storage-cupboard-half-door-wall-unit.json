@@ -52,6 +52,9 @@
    ]
   }
  ],
+ "default_options": [
+  "beech/ironstone"
+ ],
  "variants": [
   {
    "id": 40137,

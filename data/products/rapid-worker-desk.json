@@ -57,6 +57,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Natural White/Ironstone",
+  "1500mm x 750mm"
+ ],
  "variants": [
   {
    "id": 85601,
@@ -199,7 +203,8 @@
    "compare_at_price": null,
    "sku": "CDK126 NO/I",
    "image": "/assets/images/products/2025/07/cdk126-noi-1000x767-1.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73800,
@@ -212,7 +217,8 @@
    "compare_at_price": null,
    "sku": "CDK1575 NO/I",
    "image": "/assets/images/products/2025/02/cdk1575-no_i-2-scaled.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73801,
@@ -225,7 +231,8 @@
    "compare_at_price": null,
    "sku": "CDK1875 NO/I",
    "image": "/assets/images/products/2025/02/cdk189-noi-1000x604-2.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73802,
@@ -238,7 +245,8 @@
    "compare_at_price": null,
    "sku": "CDK189 NO/I",
    "image": "/assets/images/products/2025/02/cdk189-noi-1000x604-2.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73803,
@@ -251,7 +259,8 @@
    "compare_at_price": null,
    "sku": "CDK96 NO/I",
    "image": "/assets/images/products/2025/07/cdk96-noi-1000x927-1.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73804,
@@ -264,7 +273,8 @@
    "compare_at_price": null,
    "sku": "CDK126 NW/I",
    "image": "/assets/images/products/2025/07/cdk126-nwi-1000x715-1.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73785,
@@ -277,7 +287,8 @@
    "compare_at_price": null,
    "sku": "CDK1575 NW/I",
    "image": "/assets/images/products/2025/07/cdk1575-nwi-1000x1000-1-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73786,
@@ -290,7 +301,8 @@
    "compare_at_price": null,
    "sku": "CDK1875 NW/I",
    "image": "/assets/images/products/2025/02/CDK1575-NWI-1000x1000-1-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73787,
@@ -303,7 +315,8 @@
    "compare_at_price": null,
    "sku": "CDK189 NW/I",
    "image": "/assets/images/products/2025/07/cdk1575-nwi-1000x1000-1-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   },
   {
    "id": 73788,
@@ -316,7 +329,8 @@
    "compare_at_price": null,
    "sku": "CDK96 NW/I",
    "image": "/assets/images/products/2025/07/cdk96-nwi-1000x817-1.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Rapid Worker Desk</p>"
   }
  ],
  "images": [

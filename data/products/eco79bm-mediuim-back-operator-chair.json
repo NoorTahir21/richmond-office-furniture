@@ -64,6 +64,11 @@
    ]
   }
  ],
+ "default_options": [
+  "Black",
+  "No Arms",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 39353,

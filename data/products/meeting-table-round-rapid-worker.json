@@ -64,6 +64,10 @@
    ]
   }
  ],
+ "default_options": [
+  "900 Round",
+  "Beech Top"
+ ],
  "variants": [
   {
    "id": 85642,

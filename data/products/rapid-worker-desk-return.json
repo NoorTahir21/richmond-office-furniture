@@ -67,6 +67,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Beech & Ironstone",
+  "1200mm x 600mm"
+ ],
  "variants": [
   {
    "id": 85589,

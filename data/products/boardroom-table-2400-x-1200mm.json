@@ -46,6 +46,9 @@
    ]
   }
  ],
+ "default_options": [
+  "White"
+ ],
  "variants": [
   {
    "id": 40076,

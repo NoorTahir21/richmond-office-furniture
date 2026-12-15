@@ -61,6 +61,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Oak",
+  "Grey Fabric"
+ ],
  "variants": [
   {
    "id": 80937,

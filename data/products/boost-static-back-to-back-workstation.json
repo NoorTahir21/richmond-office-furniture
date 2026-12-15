@@ -58,6 +58,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200mm",
+  "Black Satin Frame / Oak Top",
+  "Add Cable Tray"
+ ],
  "variants": [
   {
    "id": 76045,

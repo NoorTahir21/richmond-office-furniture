@@ -2,7 +2,6 @@
 import { getSettings, getNavigation, applySeo } from "./lib/data.js";
 import { renderHeader } from "./components/header.js";
 import { renderFooter } from "./components/footer.js";
-import { renderChat } from "./components/chat.js";
 import { bindForms } from "./components/forms.js";
 import { bindCardActions } from "./components/card-actions.js";
 
@@ -13,7 +12,6 @@ async function boot() {
   const ctx = { settings, nav };
   renderHeader(document.getElementById("site-header"), ctx);
   renderFooter(document.getElementById("site-footer"), ctx);
-  renderChat(document.body);
   bindCardActions();
   const name = document.body.dataset.template;
   const load = templates[`./templates/${name}.js`];

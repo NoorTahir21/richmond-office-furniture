@@ -66,6 +66,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Amber PU / Black Base",
+  "No Arms"
+ ],
  "variants": [
   {
    "id": 79287,

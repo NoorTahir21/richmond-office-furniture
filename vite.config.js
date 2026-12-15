@@ -35,6 +35,6 @@ export default defineConfig({
   appType: 'mpa',
   plugins: [originalUrls(), copyRuntimeFiles()],
   build: { rollupOptions: { input: { index: 'index.html', ...templates } } },
-  // assets/docs/tools hold thousands of generated files; watching them makes the dev server reload constantly.
-  server: { port: 5173, watch: { ignored: ['**/assets/**', '**/docs/**', '**/tools/**', '**/dist/**'] } },
+  // assets/ holds thousands of files; watching it makes the dev server reload constantly.
+  server: { port: 5173, watch: { ignored: ['**/assets/**', '**/dist/**'] } },
 });

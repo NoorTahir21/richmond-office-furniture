@@ -42,6 +42,9 @@
    ]
   }
  ],
+ "default_options": [
+  "1200 x 900mm"
+ ],
  "variants": [
   {
    "id": 39093,

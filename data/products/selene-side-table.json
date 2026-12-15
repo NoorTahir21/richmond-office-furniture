@@ -47,6 +47,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Black",
+  "Black Base"
+ ],
  "variants": [
   {
    "id": 32320,

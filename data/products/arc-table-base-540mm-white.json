@@ -45,6 +45,10 @@
    ]
   }
  ],
+ "default_options": [
+  "700mm",
+  "Black"
+ ],
  "variants": [
   {
    "id": 68329,

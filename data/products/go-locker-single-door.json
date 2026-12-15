@@ -64,6 +64,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1800H x 305W x 455mmD",
+  "White"
+ ],
  "variants": [
   {
    "id": 39459,

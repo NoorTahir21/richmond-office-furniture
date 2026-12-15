@@ -45,6 +45,9 @@
    ]
   }
  ],
+ "default_options": [
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 75239,
@@ -56,7 +59,8 @@
    "compare_at_price": null,
    "sku": "ROF00-31545",
    "image": "/assets/images/products/2025/02/accord-high-back-executive-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>The Rapidline Accord is an executive high back chair made from genuine black leather. Featuring a stylish aluminium 5 star base for added stability and longevity, a heavy duty tilt mechanism and adjustable tilt tension control.</p>"
   },
   {
    "id": 75240,

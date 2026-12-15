@@ -53,6 +53,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Tan/Black Frame",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 39261,

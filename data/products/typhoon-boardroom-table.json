@@ -63,6 +63,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1500 x 750mm",
+  "Natural Oak",
+  "Black P/C All Over"
+ ],
  "variants": [
   {
    "id": 40039,

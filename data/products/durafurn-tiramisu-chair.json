@@ -64,6 +64,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Black Vinyl",
+  "Black Frame with Brass Tip"
+ ],
  "variants": [
   {
    "id": 81098,

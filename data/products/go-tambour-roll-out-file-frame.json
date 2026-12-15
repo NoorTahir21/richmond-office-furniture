@@ -52,6 +52,10 @@
    ]
   }
  ],
+ "default_options": [
+  "900mmW",
+  "White"
+ ],
  "variants": [
   {
    "id": 37412,

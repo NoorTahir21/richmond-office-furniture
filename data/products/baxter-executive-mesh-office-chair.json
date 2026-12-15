@@ -58,6 +58,10 @@
    ]
   }
  ],
+ "default_options": [
+  "No Headrest",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 62315,

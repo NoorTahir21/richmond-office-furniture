@@ -83,6 +83,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Oak/Ironstone",
+  "1500 x 350 x 400"
+ ],
  "variants": [
   {
    "id": 85632,

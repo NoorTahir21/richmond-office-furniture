@@ -68,6 +68,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1200 x 600mm",
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 39902,

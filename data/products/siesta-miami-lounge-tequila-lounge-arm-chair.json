@@ -47,6 +47,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Chocolate",
+  "No"
+ ],
  "variants": [
   {
    "id": 66395,

@@ -72,6 +72,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1500 x 1500 x 750mmD",
+  "White",
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 63661,

@@ -81,7 +81,7 @@ function drawer(nav, s) {
       <ul class="drawer__nav">${nav.drawer.map((m) => m.items.length ? html`
         <li class="drawer__item has-children">
           <a href="${m.url}">${esc(m.title)}</a>
-          <button type="button" class="drawer__toggle" aria-expanded="false" aria-label="Toggle ${esc(m.title)}">${icon('chevron-down')}</button>
+          <button type="button" class="drawer__toggle" aria-expanded="false" aria-label="Toggle ${esc(m.title)}">${icon('angle-down')}</button>
           <ul class="drawer__sub">${m.items.map((i) => `<li><a href="${i.url}">${esc(i.title)}</a></li>`)}</ul>
         </li>` : '')}
       </ul>
@@ -102,13 +102,13 @@ function cartDrawerBody() {
         <div class="cart-drawer__details">
           <div class="cart-drawer__top">
             <a class="cart-drawer__name" href="/product/${esc(it.handle)}/">${esc(it.title)}${it.variantTitle ? ` - ${esc(it.variantTitle)}` : ''}</a>
-            <button type="button" class="cart-drawer__remove" data-cd-del="${i}" aria-label="Remove item">${icon('close')}</button>
+            <button type="button" class="cart-drawer__remove" data-cd-del="${i}" aria-label="Remove item">&times;</button>
           </div>
           <div class="cart-drawer__bottom">
             <div class="qty-control qty-control--sm">
-              <button type="button" class="qty-btn" data-cd-minus="${i}" aria-label="Decrease quantity">${icon('minus')}</button>
+              <button type="button" class="qty-btn" data-cd-minus="${i}" aria-label="Decrease quantity">-</button>
               <input type="number" value="${it.qty}" min="1" data-cd-qty="${i}" aria-label="Quantity">
-              <button type="button" class="qty-btn" data-cd-plus="${i}" aria-label="Increase quantity">${icon('plus')}</button>
+              <button type="button" class="qty-btn" data-cd-plus="${i}" aria-label="Increase quantity">+</button>
             </div>
             <strong class="cart-drawer__price">${money((it.price || 0) * it.qty)}</strong>
           </div>

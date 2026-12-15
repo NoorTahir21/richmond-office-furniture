@@ -29,6 +29,12 @@ export function priceHtml({ min, max, cmp, sale }) {
   return amt(min);
 }
 
+// Price row under the options. Like WooCommerce: empty unless variants differ in price or one is on sale.
+export function variantPriceHtml(p, v) {
+  if (!p.variants.some((x) => x.price !== p.variants[0].price || x.compare_at_price)) return '';
+  return priceHtml({ min: v.price, max: v.price, cmp: v.compare_at_price, sale: true });
+}
+
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 

@@ -43,6 +43,9 @@
    ]
   }
  ],
+ "default_options": [
+  "Mango"
+ ],
  "variants": [
   {
    "id": 67472,

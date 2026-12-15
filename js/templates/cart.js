@@ -47,13 +47,13 @@ export default function cartPage(main) {
                   <td>${money(it.price || 0)}</td>
                   <td>
                     <div class="qty-control qty-control--sm">
-                      <button type="button" class="qty-btn" data-c-minus="${i}" aria-label="Decrease quantity">${icon('minus')}</button>
+                      <button type="button" class="qty-btn" data-c-minus="${i}" aria-label="Decrease quantity">-</button>
                       <input type="number" value="${it.qty}" min="1" data-c-qty="${i}" aria-label="Quantity">
-                      <button type="button" class="qty-btn" data-c-plus="${i}" aria-label="Increase quantity">${icon('plus')}</button>
+                      <button type="button" class="qty-btn" data-c-plus="${i}" aria-label="Increase quantity">+</button>
                     </div>
                   </td>
                   <td><strong>${money((it.price || 0) * it.qty)}</strong></td>
-                  <td><button type="button" class="remove-item" data-c-del="${i}" aria-label="Remove item">${icon('close')}</button></td>
+                  <td><button type="button" class="remove-item" data-c-del="${i}" aria-label="Remove item">&times;</button></td>
                 </tr>`)}
               </tbody>
             </table>

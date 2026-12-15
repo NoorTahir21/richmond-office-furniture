@@ -71,6 +71,11 @@
    ]
   }
  ],
+ "default_options": [
+  "2400mm x 1200mm",
+  "Char 040",
+  "12mm"
+ ],
  "variants": [
   {
    "id": 88440,

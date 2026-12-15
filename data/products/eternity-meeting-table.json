@@ -60,6 +60,11 @@
    ]
   }
  ],
+ "default_options": [
+  "900mm Round",
+  "Black",
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 64295,

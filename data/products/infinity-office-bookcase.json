@@ -46,6 +46,10 @@
    ]
   }
  ],
+ "default_options": [
+  "1200H x 900W x 315mmD",
+  "Natural Oak"
+ ],
  "variants": [
   {
    "id": 65316,

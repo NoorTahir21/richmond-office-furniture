@@ -52,6 +52,10 @@
    ]
   }
  ],
+ "default_options": [
+  "Amber PU",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 32487,

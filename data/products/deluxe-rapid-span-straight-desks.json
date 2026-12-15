@@ -73,6 +73,11 @@
    ]
   }
  ],
+ "default_options": [
+  "1200mm",
+  "Oak",
+  "White"
+ ],
  "variants": [
   {
    "id": 61113,

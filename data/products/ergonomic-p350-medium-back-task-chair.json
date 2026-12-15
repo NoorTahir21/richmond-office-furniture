@@ -58,6 +58,10 @@
    ]
   }
  ],
+ "default_options": [
+  "No",
+  "No Send in Box"
+ ],
  "variants": [
   {
    "id": 77382,
@@ -70,7 +74,8 @@
    "compare_at_price": 208.0,
    "sku": "P350-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-medium-back-task-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 medium back task chair</p>"
   },
   {
    "id": 77383,
@@ -83,7 +88,8 @@
    "compare_at_price": 233.0,
    "sku": "P350-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-medium-back-task-chair-800x800.png.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 medium back task chair</p>"
   },
   {
    "id": 77384,
@@ -96,7 +102,8 @@
    "compare_at_price": 255.0,
    "sku": "P350-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-medium-back-task-chair-with-arms.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 medium back task chair with arms</p>"
   },
   {
    "id": 77385,
@@ -109,7 +116,8 @@
    "compare_at_price": 280.0,
    "sku": "P350-MB",
    "image": "/assets/images/products/2025/11/ergonomic-p350-medium-back-task-chair-with-arms.webp",
-   "available": true
+   "available": true,
+   "description": "<p>Ergonomic P350 medium back task chair with arms</p>"
   }
  ],
  "images": [

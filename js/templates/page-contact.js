@@ -1,7 +1,6 @@
 // Contact Us template: /contact-us/
 // Shopify: templates/page.contact.json -> banner + contact-section.
 import { esc, html, applySeo } from '../lib/data.js';
-import { icon } from '../components/icons.js';
 
 export default function pageContact(main, { settings }) {
   applySeo({
@@ -23,22 +22,22 @@ export default function pageContact(main, { settings }) {
           <p class="text-center">Welcome to Richmond Office Furniture — we’re here to help with any questions you have and look forward to assisting you. Whether you’re browsing, placing an order, or need support after your purchase, you can contact us anytime — we’re always happy to help!</p>
           <div class="contact-boxes">
             <div class="contact-box">
-              <div class="contact-box__icon">${icon('pin')}</div>
-              <h4>VIC</h4>
-              <p>Head Office (No Showroom): Unit 2, 366 Church Street, Richmond, 3121</p>
+              <div class="contact-box__icon"><img src="/assets/images/site/contact-pin.webp" alt="" width="60" height="60" loading="lazy"></div>
+              <h4>HEAD OFFICE</h4>
+              <p>(No Showroom) Unit 2, 366 Church Street, Richmond, 3121</p>
             </div>
             <div class="contact-box">
-              <div class="contact-box__icon">${icon('pin')}</div>
+              <div class="contact-box__icon"><img src="/assets/images/site/contact-pin.webp" alt="" width="60" height="60" loading="lazy"></div>
               <h4>VIC</h4>
               <p>Melbourne Showroom (By Appointment only): 95 Queen Street, Melbourne, 3000</p>
             </div>
             <div class="contact-box">
-              <div class="contact-box__icon">${icon('envelope')}</div>
+              <div class="contact-box__icon"><img src="/assets/images/site/contact-mail.webp" alt="" width="60" height="60" loading="lazy"></div>
               <h4>E-MAIL</h4>
               <p><a href="mailto:${esc(c.email || 'info@richmondofficefurniture.com.au')}">${esc(c.email || 'info@richmondofficefurniture.com.au')}</a></p>
             </div>
             <div class="contact-box">
-              <div class="contact-box__icon">${icon('phone')}</div>
+              <div class="contact-box__icon"><img src="/assets/images/site/contact-phone.webp" alt="" width="60" height="60" loading="lazy"></div>
               <h4>PHONE</h4>
               <p><a href="tel:0459431767">0459 431 767</a></p>
             </div>
